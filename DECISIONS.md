@@ -2,6 +2,22 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-11-30 — Échelle de breakpoints watch → tv (0.52.0, CASSANT)
+
+- **Décision** (Axel) : six breakpoints aux noms explicites, préfixés `breakpoint` :
+  `--breakpoint-watch` 0, `--breakpoint-mobile` 280, `--breakpoint-tablet` 600,
+  `--breakpoint-laptop` 1200, `--breakpoint-desktop` 1536, `--breakpoint-tv` 1920. Remplace
+  `--breakpoint-sm/md/lg` de la 0.49.0. Rattrapage : la PR #10 a été mergée avant ce commit.
+- **Valeurs** : reprises du tableau Breakpoints de Figma (issu de comete_webapp) en ne gardant
+  que les noms explicites. `mobile` à 280 pour couvrir l'écran externe des pliants ; `desktop`
+  à 1536, début du petit desktop ; `watch` et `tv` ajoutés (montres ; démos et présentations,
+  vidéoprojecteurs et TV en 1920 — les moniteurs 1920 correspondent aussi). L'ancien palier
+  900 disparaît : le DS bascule sur `tablet`.
+- **Miroir** : `BREAKPOINTS` du DS (mêmes clés, mêmes valeurs) et la collection Figma
+  `base/breakpoints` (code syntax `var(--breakpoint-*)`). Sortie Omnis : `breakpointWatch`…
+- **Limite** : un `@media` / `@container` ne lit pas `var()` ; les CSS du DS recopient les
+  valeurs sous la garde de `breakpoints.test.ts`.
+
 ## 2026-11-27 — `accent.turquoise.subtle` en clair calé sur Figma (0.51.1)
 
 - **Décision** (Axel) : turquoise corrigé dans Figma, `background.accent.turquoise.subtle` en clair passe de 100/200/300 à 200/300/400. Il ne duplique plus `accent.turquoise.subtlest` (100/200/300). Le sombre ne change pas.

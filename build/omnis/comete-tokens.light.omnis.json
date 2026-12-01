@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.51.1",
+ "version": "0.52.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -365,19 +365,30 @@
   "backgroundNeutralSubtleDefault": 15658474,
   "backgroundNeutralSubtleHovered": 14671576,
   "backgroundNeutralSubtlePressed": 12894645,
-  "backgroundNeutralBoldDefault": 5065279,
-  "backgroundNeutralBoldHovered": 4407351,
-  "backgroundNeutralBoldPressed": 2894373,
-  "backgroundNeutralBoldestDefault": 2894373,
+  "backgroundNeutralBoldDefault": 5986377,
+  "backgroundNeutralBoldHovered": 5065279,
+  "backgroundNeutralBoldPressed": 4407351,
+  "backgroundNeutralBoldestDefault": 5065279,
   "backgroundNeutralBoldestHovered": 4407351,
-  "backgroundNeutralBoldestPressed": 5065279,
+  "backgroundNeutralBoldestPressed": 2894373,
   "backgroundInvertedSubtlestDefault": 16777215,
   "backgroundInvertedSubtlestHovered": 16777215,
   "backgroundInvertedSubtlestPressed": 16777215,
   "backgroundInvertedSubtleDefault": 16777215,
   "backgroundInvertedSubtleHovered": 16777215,
   "backgroundInvertedSubtlePressed": 16777215,
-  "backgroundDisabledDefault": 15132390,
+  "backgroundCometeSubtlestDefault": 16641756,
+  "backgroundCometeSubtlestHovered": 16573377,
+  "backgroundCometeSubtlestPressed": 16372375,
+  "backgroundCometeSubtleDefault": 16573377,
+  "backgroundCometeSubtleHovered": 16372375,
+  "backgroundCometeSubtlePressed": 16037990,
+  "backgroundCometeBoldDefault": 14974508,
+  "backgroundCometeBoldHovered": 13723428,
+  "backgroundCometeBoldPressed": 11162659,
+  "backgroundCometeBoldestDefault": 11162659,
+  "backgroundCometeBoldestHovered": 8800546,
+  "backgroundCometeBoldestPressed": 6370846,
   "backgroundBrandSubtlestDefault": 16641756,
   "backgroundBrandSubtlestHovered": 16573377,
   "backgroundBrandSubtlestPressed": 16372375,
@@ -387,28 +398,15 @@
   "backgroundBrandBoldDefault": 13723428,
   "backgroundBrandBoldHovered": 11162659,
   "backgroundBrandBoldPressed": 8800546,
-  "backgroundBrandBoldestDefault": 6370846,
+  "backgroundBrandBoldestDefault": 11162659,
   "backgroundBrandBoldestHovered": 8800546,
-  "backgroundBrandBoldestPressed": 11162659,
-  "backgroundCometeSubtlestDefault": 16641756,
-  "backgroundCometeSubtlestHovered": 16573377,
-  "backgroundCometeSubtlestPressed": 16372375,
-  "backgroundCometeSubtleDefault": 16573377,
-  "backgroundCometeSubtleHovered": 16372375,
-  "backgroundCometeSubtlePressed": 16037990,
-  "backgroundCometeBoldDefault": 13723428,
-  "backgroundCometeBoldHovered": 11162659,
-  "backgroundCometeBoldPressed": 8800546,
-  "backgroundCometeBoldestDefault": 6370846,
-  "backgroundCometeBoldestHovered": 8800546,
-  "backgroundCometeBoldestPressed": 11162659,
+  "backgroundBrandBoldestPressed": 6370846,
   "backgroundSelectedSubtleDefault": 16641756,
   "backgroundSelectedSubtleHovered": 16573377,
   "backgroundSelectedSubtlePressed": 16372375,
   "backgroundSelectedBoldDefault": 11162659,
   "backgroundSelectedBoldHovered": 8800546,
   "backgroundSelectedBoldPressed": 6370846,
-  "backgroundFieldDefault": 16777215,
   "backgroundSuccessSubtlestDefault": 14875600,
   "backgroundSuccessSubtlestHovered": 13301412,
   "backgroundSuccessSubtlestPressed": 11463530,
@@ -418,9 +416,9 @@
   "backgroundSuccessBoldDefault": 5076992,
   "backgroundSuccessBoldHovered": 4219395,
   "backgroundSuccessBoldPressed": 4280356,
-  "backgroundSuccessBoldestDefault": 2370830,
+  "backgroundSuccessBoldestDefault": 4219395,
   "backgroundSuccessBoldestHovered": 4280356,
-  "backgroundSuccessBoldestPressed": 4219395,
+  "backgroundSuccessBoldestPressed": 2370830,
   "backgroundWarningSubtlestDefault": 13956863,
   "backgroundWarningSubtlestHovered": 11135231,
   "backgroundWarningSubtlestPressed": 7526143,
@@ -430,9 +428,9 @@
   "backgroundWarningBoldDefault": 3783166,
   "backgroundWarningBoldHovered": 1286396,
   "backgroundWarningBoldPressed": 625142,
-  "backgroundWarningBoldestDefault": 401220,
+  "backgroundWarningBoldestDefault": 1068956,
   "backgroundWarningBoldestHovered": 1065598,
-  "backgroundWarningBoldestPressed": 1068956,
+  "backgroundWarningBoldestPressed": 401220,
   "backgroundCriticalSubtlestDefault": 14803455,
   "backgroundCriticalSubtlestHovered": 13158655,
   "backgroundCriticalSubtlestPressed": 10658559,
@@ -442,9 +440,9 @@
   "backgroundCriticalBoldDefault": 2171361,
   "backgroundCriticalBoldHovered": 1513406,
   "backgroundCriticalBoldPressed": 1513373,
-  "backgroundCriticalBoldestDefault": 1513262,
+  "backgroundCriticalBoldestDefault": 1513373,
   "backgroundCriticalBoldestHovered": 1710722,
-  "backgroundCriticalBoldestPressed": 1513373,
+  "backgroundCriticalBoldestPressed": 1513262,
   "backgroundInformationSubtlestDefault": 16773597,
   "backgroundInformationSubtlestHovered": 16769972,
   "backgroundInformationSubtlestPressed": 16764273,
@@ -454,9 +452,9 @@
   "backgroundInformationBoldDefault": 14185984,
   "backgroundInformationBoldHovered": 11558912,
   "backgroundInformationBoldPressed": 9523968,
-  "backgroundInformationBoldestDefault": 5844994,
+  "backgroundInformationBoldestDefault": 9523968,
   "backgroundInformationBoldestHovered": 7816195,
-  "backgroundInformationBoldestPressed": 9523968,
+  "backgroundInformationBoldestPressed": 5844994,
   "backgroundAccentPurpleSubtlestDefault": 16378086,
   "backgroundAccentPurpleSubtlestHovered": 16045265,
   "backgroundAccentPurpleSubtlestPressed": 15513781,
@@ -466,9 +464,9 @@
   "backgroundAccentPurpleBoldDefault": 13000046,
   "backgroundAccentPurpleBoldHovered": 11685214,
   "backgroundAccentPurpleBoldPressed": 7486789,
-  "backgroundAccentPurpleBoldestDefault": 4334633,
+  "backgroundAccentPurpleBoldestDefault": 9323857,
   "backgroundAccentPurpleBoldestHovered": 7486789,
-  "backgroundAccentPurpleBoldestPressed": 9323857,
+  "backgroundAccentPurpleBoldestPressed": 4334633,
   "backgroundAccentTealSubtlestDefault": 16314837,
   "backgroundAccentTealSubtlestHovered": 15917999,
   "backgroundAccentTealSubtlestPressed": 15191673,
@@ -478,9 +476,9 @@
   "backgroundAccentTealBoldDefault": 10384668,
   "backgroundAccentTealBoldHovered": 8413214,
   "backgroundAccentTealBoldPressed": 6901793,
-  "backgroundAccentTealBoldestDefault": 4008719,
+  "backgroundAccentTealBoldestDefault": 6901793,
   "backgroundAccentTealBoldestHovered": 5915423,
-  "backgroundAccentTealBoldestPressed": 6901793,
+  "backgroundAccentTealBoldestPressed": 4008719,
   "backgroundAccentTurquoiseSubtlestDefault": 16580544,
   "backgroundAccentTurquoiseSubtlestHovered": 16514945,
   "backgroundAccentTurquoiseSubtlestPressed": 16383802,
@@ -490,9 +488,9 @@
   "backgroundAccentTurquoiseBoldDefault": 11646720,
   "backgroundAccentTurquoiseBoldHovered": 9277696,
   "backgroundAccentTurquoiseBoldPressed": 7434752,
-  "backgroundAccentTurquoiseBoldestDefault": 3815168,
+  "backgroundAccentTurquoiseBoldestDefault": 7434752,
   "backgroundAccentTurquoiseBoldestHovered": 6118660,
-  "backgroundAccentTurquoiseBoldestPressed": 7434752,
+  "backgroundAccentTurquoiseBoldestPressed": 3815168,
   "backgroundAccentMagentaSubtlestDefault": 16116473,
   "backgroundAccentMagentaSubtlestHovered": 15455478,
   "backgroundAccentMagentaSubtlestPressed": 14332655,
@@ -502,9 +500,9 @@
   "backgroundAccentMagentaBoldDefault": 9059526,
   "backgroundAccentMagentaBoldHovered": 7285930,
   "backgroundAccentMagentaBoldPressed": 6104973,
-  "backgroundAccentMagentaBoldestDefault": 2953287,
+  "backgroundAccentMagentaBoldestDefault": 6104973,
   "backgroundAccentMagentaBoldestHovered": 5252470,
-  "backgroundAccentMagentaBoldestPressed": 6104973,
+  "backgroundAccentMagentaBoldestPressed": 2953287,
   "backgroundAccentBlueGreySubtlestDefault": 16051690,
   "backgroundAccentBlueGreySubtlestHovered": 15129041,
   "backgroundAccentBlueGreySubtlestPressed": 13744552,
@@ -514,9 +512,11 @@
   "backgroundAccentBlueGreyBoldDefault": 8674629,
   "backgroundAccentBlueGreyBoldHovered": 7097144,
   "backgroundAccentBlueGreyBoldPressed": 5914930,
-  "backgroundAccentBlueGreyBoldestDefault": 3351838,
+  "backgroundAccentBlueGreyBoldestDefault": 5914930,
   "backgroundAccentBlueGreyBoldestHovered": 4929324,
-  "backgroundAccentBlueGreyBoldestPressed": 5914930,
+  "backgroundAccentBlueGreyBoldestPressed": 3351838,
+  "backgroundDisabledDefault": 15132390,
+  "backgroundFieldDefault": 16777215,
   "backgroundCycleNightSubtleDefault": 16775407,
   "backgroundCycleNightSubtleHovered": 16773597,
   "backgroundCycleNightSubtlePressed": 16769972,
@@ -531,93 +531,551 @@
   "backgroundCycleDayBoldPressed": 625142,
   "backgroundFocusedDefault": 15702594,
   "surfaceDefault": 16777215,
+  "surfaceInverted": 2894373,
+  "surfaceComete": 6370846,
   "surfaceSunkenDefault": 16316663,
   "surfaceSunkenHovered": 15658474,
   "surfaceSunkenPressed": 14671576,
   "surfaceRaiseDefault": 16777215,
   "surfaceOverlayDefault": 16777215,
-  "surfaceOverlayCritical": 15921918,
   "surfaceOverlaySuccess": 16056043,
+  "surfaceOverlayWarning": 15596543,
+  "surfaceOverlayCritical": 15921918,
+  "surfaceOverlayInformation": 16775407,
   "surfaceOverlayAccentPurple": 16773363,
   "surfaceOverlayAccentTeal": 16644846,
   "surfaceOverlayAccentTurquoise": 16646125,
   "surfaceOverlayAccentMagenta": 16380924,
   "surfaceOverlayAccentBlueGrey": 16447477,
-  "surfaceOverlayInformation": 16775407,
-  "surfaceOverlayWarning": 15596543,
   "surfaceMaskDefault": 9537668,
   "surfaceMaskHovered": 12236210,
   "surfaceMaskPressed": 14540509,
-  "surfaceComete": 6370846,
-  "surfaceInverted": 2894373,
   "textDefaultDefault": 2894373,
+  "textDefaultSubtlestDefault": 8946799,
+  "textDefaultSubtlestHovered": 7367513,
+  "textDefaultSubtlestPressed": 5986377,
+  "textDefaultSubtleDefault": 5986377,
+  "textDefaultSubtleHovered": 5065279,
+  "textDefaultSubtlePressed": 4407351,
+  "textDefaultBoldDefault": 4407351,
+  "textDefaultBoldHovered": 5065279,
+  "textDefaultBoldPressed": 5986377,
+  "textDefaultBoldestDefault": 2894373,
+  "textDefaultBoldestHovered": 4407351,
+  "textDefaultBoldestPressed": 5065279,
   "textDefaultHovered": 4407351,
   "textDefaultPressed": 5065279,
-  "textSelected": 14974508,
+  "textSubtlestDefault": 8946799,
+  "textSubtlestHovered": 7367513,
+  "textSubtlestPressed": 5986377,
+  "textSubtleDefault": 5986377,
+  "textSubtleHovered": 5065279,
+  "textSubtlePressed": 4407351,
+  "textInvertedDefault": 16777215,
+  "textInvertedSubtlestDefault": 8946799,
+  "textInvertedSubtlestHovered": 10723213,
+  "textInvertedSubtlestPressed": 12894645,
+  "textInvertedSubtleDefault": 12894645,
+  "textInvertedSubtleHovered": 14671576,
+  "textInvertedSubtlePressed": 15658474,
+  "textInvertedBoldDefault": 15658474,
+  "textInvertedBoldHovered": 14671576,
+  "textInvertedBoldPressed": 12894645,
+  "textInvertedBoldestDefault": 16777215,
+  "textInvertedBoldestHovered": 16777215,
+  "textInvertedBoldestPressed": 16777215,
+  "textInvertedHovered": 16777215,
+  "textInvertedPressed": 16777215,
+  "textCometeDefault": 13723428,
+  "textCometeSubtlestDefault": 15702594,
+  "textCometeSubtlestHovered": 14974508,
+  "textCometeSubtlestPressed": 13723428,
+  "textCometeSubtleDefault": 14974508,
+  "textCometeSubtleHovered": 13723428,
+  "textCometeSubtlePressed": 11162659,
+  "textCometeBoldDefault": 13723428,
+  "textCometeBoldHovered": 11162659,
+  "textCometeBoldPressed": 8800546,
+  "textCometeBoldest": 11162659,
+  "textCometeBoldestDefault": 11162659,
+  "textCometeBoldestHovered": 8800546,
+  "textCometeBoldestPressed": 6370846,
+  "textCometeHovered": 11162659,
+  "textCometePressed": 8800546,
+  "textBrandDefault": 13723428,
+  "textBrandSubtlestDefault": 15702594,
+  "textBrandSubtlestHovered": 14974508,
+  "textBrandSubtlestPressed": 13723428,
+  "textBrandSubtleDefault": 14974508,
+  "textBrandSubtleHovered": 13723428,
+  "textBrandSubtlePressed": 11162659,
+  "textBrandBoldDefault": 13723428,
+  "textBrandBoldHovered": 11162659,
+  "textBrandBoldPressed": 8800546,
+  "textBrandBoldest": 11162659,
+  "textBrandBoldestDefault": 11162659,
+  "textBrandBoldestHovered": 8800546,
+  "textBrandBoldestPressed": 6370846,
+  "textBrandHovered": 11162659,
+  "textBrandPressed": 8800546,
+  "textSelected": 13723428,
+  "textSelectedDefault": 13723428,
+  "textSuccessDefault": 5076992,
+  "textSuccessSubtlestDefault": 7782154,
+  "textSuccessSubtlestHovered": 6331136,
+  "textSuccessSubtlestPressed": 5076992,
+  "textSuccessSubtleDefault": 6331136,
+  "textSuccessSubtleHovered": 5076992,
+  "textSuccessSubtlePressed": 4219395,
+  "textSuccessBoldDefault": 5076992,
+  "textSuccessBoldHovered": 4219395,
+  "textSuccessBoldPressed": 4280356,
+  "textSuccessBoldestDefault": 4219395,
+  "textSuccessBoldestHovered": 4280356,
+  "textSuccessBoldestPressed": 2370830,
+  "textSuccessHovered": 4219395,
+  "textSuccessPressed": 4280356,
+  "textWarningDefault": 615877,
+  "textWarningSubtlestDefault": 1286396,
+  "textWarningSubtlestHovered": 625142,
+  "textWarningSubtlestPressed": 615877,
+  "textWarningSubtleDefault": 625142,
+  "textWarningSubtleHovered": 615877,
+  "textWarningSubtlePressed": 1068956,
+  "textWarningBoldDefault": 615877,
+  "textWarningBoldHovered": 1068956,
+  "textWarningBoldPressed": 1065598,
+  "textWarningBoldestDefault": 1068956,
+  "textWarningBoldestHovered": 1065598,
+  "textWarningBoldestPressed": 401220,
+  "textWarningHovered": 1068956,
+  "textWarningPressed": 1065598,
+  "textCriticalDefault": 1513406,
+  "textCriticalSubtlestDefault": 4210932,
+  "textCriticalSubtlestHovered": 2171361,
+  "textCriticalSubtlestPressed": 1513406,
+  "textCriticalSubtleDefault": 2171361,
+  "textCriticalSubtleHovered": 1513406,
+  "textCriticalSubtlePressed": 1513373,
+  "textCriticalBoldDefault": 1513406,
+  "textCriticalBoldHovered": 1513373,
+  "textCriticalBoldPressed": 1710722,
+  "textCriticalBoldestDefault": 1513373,
+  "textCriticalBoldestHovered": 1710722,
+  "textCriticalBoldestPressed": 1513262,
+  "textCriticalHovered": 1513373,
+  "textCriticalPressed": 1710722,
+  "textInformationDefault": 11558912,
+  "textInformationSubtlestDefault": 16685824,
+  "textInformationSubtlestHovered": 14185984,
+  "textInformationSubtlestPressed": 11558912,
+  "textInformationSubtleDefault": 14185984,
+  "textInformationSubtleHovered": 11558912,
+  "textInformationSubtlePressed": 9523968,
+  "textInformationBoldDefault": 11558912,
+  "textInformationBoldHovered": 9523968,
+  "textInformationBoldPressed": 7816195,
+  "textInformationBoldestDefault": 9523968,
+  "textInformationBoldestHovered": 7816195,
+  "textInformationBoldestPressed": 5844994,
+  "textInformationHovered": 9523968,
+  "textInformationPressed": 7816195,
+  "textAccentPurpleDefault": 11685214,
+  "textAccentPurpleSubtlestDefault": 14381186,
+  "textAccentPurpleSubtlestHovered": 13000046,
+  "textAccentPurpleSubtlestPressed": 11685214,
+  "textAccentPurpleSubtleDefault": 13000046,
+  "textAccentPurpleSubtleHovered": 11685214,
+  "textAccentPurpleSubtlePressed": 9323857,
+  "textAccentPurpleBoldDefault": 11685214,
+  "textAccentPurpleBoldHovered": 9323857,
+  "textAccentPurpleBoldPressed": 7486789,
+  "textAccentPurpleBoldestDefault": 9323857,
+  "textAccentPurpleBoldestHovered": 7486789,
+  "textAccentPurpleBoldestPressed": 4334633,
+  "textAccentPurpleHovered": 9323857,
+  "textAccentPurplePressed": 7486789,
+  "textAccentTealDefault": 8413214,
+  "textAccentTealSubtlestDefault": 12292639,
+  "textAccentTealSubtlestHovered": 10384668,
+  "textAccentTealSubtlestPressed": 8413214,
+  "textAccentTealSubtleDefault": 10384668,
+  "textAccentTealSubtleHovered": 8413214,
+  "textAccentTealSubtlePressed": 6901793,
+  "textAccentTealBoldDefault": 8413214,
+  "textAccentTealBoldHovered": 6901793,
+  "textAccentTealBoldPressed": 5915423,
+  "textAccentTealBoldestDefault": 6901793,
+  "textAccentTealBoldestHovered": 5915423,
+  "textAccentTealBoldestPressed": 4008719,
+  "textAccentTealHovered": 6901793,
+  "textAccentTealPressed": 5915423,
+  "textAccentTurquoiseDefault": 9277696,
+  "textAccentTurquoiseSubtlestDefault": 14017024,
+  "textAccentTurquoiseSubtlestHovered": 11646720,
+  "textAccentTurquoiseSubtlestPressed": 9277696,
+  "textAccentTurquoiseSubtleDefault": 11646720,
+  "textAccentTurquoiseSubtleHovered": 9277696,
+  "textAccentTurquoiseSubtlePressed": 7434752,
+  "textAccentTurquoiseBoldDefault": 9277696,
+  "textAccentTurquoiseBoldHovered": 7434752,
+  "textAccentTurquoiseBoldPressed": 6118660,
+  "textAccentTurquoiseBoldestDefault": 7434752,
+  "textAccentTurquoiseBoldestHovered": 6118660,
+  "textAccentTurquoiseBoldestPressed": 3815168,
+  "textAccentTurquoiseHovered": 7434752,
+  "textAccentTurquoisePressed": 6118660,
+  "textAccentMagentaDefault": 7285930,
+  "textAccentMagentaSubtlestDefault": 11297498,
+  "textAccentMagentaSubtlestHovered": 9059526,
+  "textAccentMagentaSubtlestPressed": 7285930,
+  "textAccentMagentaSubtleDefault": 9059526,
+  "textAccentMagentaSubtleHovered": 7285930,
+  "textAccentMagentaSubtlePressed": 6104973,
+  "textAccentMagentaBoldDefault": 7285930,
+  "textAccentMagentaBoldHovered": 6104973,
+  "textAccentMagentaBoldPressed": 5252470,
+  "textAccentMagentaBoldestDefault": 6104973,
+  "textAccentMagentaBoldestHovered": 5252470,
+  "textAccentMagentaBoldestPressed": 2953287,
+  "textAccentMagentaHovered": 6104973,
+  "textAccentMagentaPressed": 5252470,
+  "textAccentBlueGreyDefault": 7097144,
+  "textAccentBlueGreySubtlestDefault": 10450264,
+  "textAccentBlueGreySubtlestHovered": 8674629,
+  "textAccentBlueGreySubtlestPressed": 7097144,
+  "textAccentBlueGreySubtleDefault": 8674629,
+  "textAccentBlueGreySubtleHovered": 7097144,
+  "textAccentBlueGreySubtlePressed": 5914930,
+  "textAccentBlueGreyBoldDefault": 7097144,
+  "textAccentBlueGreyBoldHovered": 5914930,
+  "textAccentBlueGreyBoldPressed": 4929324,
+  "textAccentBlueGreyBoldestDefault": 5914930,
+  "textAccentBlueGreyBoldestHovered": 4929324,
+  "textAccentBlueGreyBoldestPressed": 3351838,
+  "textAccentBlueGreyHovered": 5914930,
+  "textAccentBlueGreyPressed": 4929324,
   "textDisabled": 10329501,
   "textLinkDefault": 14185984,
   "textLinkHovered": 11558912,
   "textLinkPressed": 9523968,
-  "textSubtlestDefault": 8946799,
-  "textSubtlestHovered": 7367513,
-  "textSubtlestPressed": 5986377,
-  "textInvertedDefault": 16777215,
-  "textInvertedHovered": 16777215,
-  "textInvertedPressed": 16777215,
   "textSubtleInverted": 12894645,
-  "textSuccessDefault": 4219395,
-  "textSuccessHovered": 4280356,
-  "textSuccessPressed": 2370830,
-  "textInformationDefault": 11558912,
-  "textInformationHovered": 9523968,
-  "textInformationPressed": 7816195,
-  "textWarningDefault": 1068956,
-  "textWarningHovered": 1065598,
-  "textWarningPressed": 401220,
-  "textCriticalDefault": 1513373,
-  "textCriticalHovered": 1710722,
-  "textCriticalPressed": 1513262,
-  "textSubtleDefault": 5986377,
-  "textSubtleHovered": 5065279,
-  "textSubtlePressed": 4407351,
-  "textAccentPurpleDefault": 11685214,
-  "textAccentPurpleHovered": 9323857,
-  "textAccentPurplePressed": 7486789,
-  "textAccentTealDefault": 6901793,
-  "textAccentTealHovered": 5915423,
-  "textAccentTealPressed": 4008719,
-  "textAccentTurquoiseDefault": 7434752,
-  "textAccentTurquoiseHovered": 6118660,
-  "textAccentTurquoisePressed": 3815168,
-  "textAccentMagentaDefault": 6104973,
-  "textAccentMagentaHovered": 5252470,
-  "textAccentMagentaPressed": 2953287,
-  "textAccentBlueGreyDefault": 5914930,
-  "textAccentBlueGreyHovered": 4929324,
-  "textAccentBlueGreyPressed": 3351838,
-  "textBrandDefault": 8800546,
-  "textBrandHovered": 11162659,
-  "textBrandPressed": 13723428,
-  "textBrandBoldest": 6370846,
-  "textCometeDefault": 8800546,
-  "textCometeHovered": 11162659,
-  "textCometePressed": 13723428,
-  "textCometeBoldest": 6370846,
   "textOnLightSurface": 2894373,
+  "textOnLightSurfaceNeutralSubtlestDefault": 8946799,
+  "textOnLightSurfaceNeutralSubtlestHovered": 7367513,
+  "textOnLightSurfaceNeutralSubtlestPressed": 5986377,
+  "textOnLightSurfaceNeutralSubtleDefault": 5986377,
+  "textOnLightSurfaceNeutralSubtleHovered": 5065279,
+  "textOnLightSurfaceNeutralSubtlePressed": 4407351,
+  "textOnLightSurfaceNeutralBoldDefault": 4407351,
+  "textOnLightSurfaceNeutralBoldHovered": 5065279,
+  "textOnLightSurfaceNeutralBoldPressed": 5986377,
+  "textOnLightSurfaceNeutralBoldestDefault": 2894373,
+  "textOnLightSurfaceNeutralBoldestHovered": 4407351,
+  "textOnLightSurfaceNeutralBoldestPressed": 5065279,
+  "textOnLightSurfaceCometeSubtlestDefault": 15702594,
+  "textOnLightSurfaceCometeSubtlestHovered": 14974508,
+  "textOnLightSurfaceCometeSubtlestPressed": 13723428,
+  "textOnLightSurfaceCometeSubtleDefault": 14974508,
+  "textOnLightSurfaceCometeSubtleHovered": 13723428,
+  "textOnLightSurfaceCometeSubtlePressed": 11162659,
+  "textOnLightSurfaceCometeBoldDefault": 13723428,
+  "textOnLightSurfaceCometeBoldHovered": 11162659,
+  "textOnLightSurfaceCometeBoldPressed": 8800546,
+  "textOnLightSurfaceCometeBoldestDefault": 11162659,
+  "textOnLightSurfaceCometeBoldestHovered": 8800546,
+  "textOnLightSurfaceCometeBoldestPressed": 6370846,
+  "textOnLightSurfaceBrandSubtlestDefault": 15702594,
+  "textOnLightSurfaceBrandSubtlestHovered": 14974508,
+  "textOnLightSurfaceBrandSubtlestPressed": 13723428,
+  "textOnLightSurfaceBrandSubtleDefault": 14974508,
+  "textOnLightSurfaceBrandSubtleHovered": 13723428,
+  "textOnLightSurfaceBrandSubtlePressed": 11162659,
+  "textOnLightSurfaceBrandBoldDefault": 13723428,
+  "textOnLightSurfaceBrandBoldHovered": 11162659,
+  "textOnLightSurfaceBrandBoldPressed": 8800546,
+  "textOnLightSurfaceBrandBoldestDefault": 11162659,
+  "textOnLightSurfaceBrandBoldestHovered": 8800546,
+  "textOnLightSurfaceBrandBoldestPressed": 6370846,
+  "textOnLightSurfaceSuccessSubtlestDefault": 7782154,
+  "textOnLightSurfaceSuccessSubtlestHovered": 6331136,
+  "textOnLightSurfaceSuccessSubtlestPressed": 5076992,
+  "textOnLightSurfaceSuccessSubtleDefault": 6331136,
+  "textOnLightSurfaceSuccessSubtleHovered": 5076992,
+  "textOnLightSurfaceSuccessSubtlePressed": 4219395,
+  "textOnLightSurfaceSuccessBoldDefault": 5076992,
+  "textOnLightSurfaceSuccessBoldHovered": 4219395,
+  "textOnLightSurfaceSuccessBoldPressed": 4280356,
+  "textOnLightSurfaceSuccessBoldestDefault": 4219395,
+  "textOnLightSurfaceSuccessBoldestHovered": 4280356,
+  "textOnLightSurfaceSuccessBoldestPressed": 2370830,
+  "textOnLightSurfaceWarningSubtlestDefault": 1286396,
+  "textOnLightSurfaceWarningSubtlestHovered": 625142,
+  "textOnLightSurfaceWarningSubtlestPressed": 615877,
+  "textOnLightSurfaceWarningSubtleDefault": 625142,
+  "textOnLightSurfaceWarningSubtleHovered": 615877,
+  "textOnLightSurfaceWarningSubtlePressed": 1068956,
+  "textOnLightSurfaceWarningBoldDefault": 615877,
+  "textOnLightSurfaceWarningBoldHovered": 1068956,
+  "textOnLightSurfaceWarningBoldPressed": 1065598,
+  "textOnLightSurfaceWarningBoldestDefault": 1068956,
+  "textOnLightSurfaceWarningBoldestHovered": 1065598,
+  "textOnLightSurfaceWarningBoldestPressed": 401220,
+  "textOnLightSurfaceCriticalSubtlestDefault": 4210932,
+  "textOnLightSurfaceCriticalSubtlestHovered": 2171361,
+  "textOnLightSurfaceCriticalSubtlestPressed": 1513406,
+  "textOnLightSurfaceCriticalSubtleDefault": 2171361,
+  "textOnLightSurfaceCriticalSubtleHovered": 1513406,
+  "textOnLightSurfaceCriticalSubtlePressed": 1513373,
+  "textOnLightSurfaceCriticalBoldDefault": 1513406,
+  "textOnLightSurfaceCriticalBoldHovered": 1513373,
+  "textOnLightSurfaceCriticalBoldPressed": 1710722,
+  "textOnLightSurfaceCriticalBoldestDefault": 1513373,
+  "textOnLightSurfaceCriticalBoldestHovered": 1710722,
+  "textOnLightSurfaceCriticalBoldestPressed": 1513262,
+  "textOnLightSurfaceInformationSubtlestDefault": 16685824,
+  "textOnLightSurfaceInformationSubtlestHovered": 14185984,
+  "textOnLightSurfaceInformationSubtlestPressed": 11558912,
+  "textOnLightSurfaceInformationSubtleDefault": 14185984,
+  "textOnLightSurfaceInformationSubtleHovered": 11558912,
+  "textOnLightSurfaceInformationSubtlePressed": 9523968,
+  "textOnLightSurfaceInformationBoldDefault": 11558912,
+  "textOnLightSurfaceInformationBoldHovered": 9523968,
+  "textOnLightSurfaceInformationBoldPressed": 7816195,
+  "textOnLightSurfaceInformationBoldestDefault": 9523968,
+  "textOnLightSurfaceInformationBoldestHovered": 7816195,
+  "textOnLightSurfaceInformationBoldestPressed": 5844994,
+  "textOnLightSurfaceAccentPurpleSubtlestDefault": 14381186,
+  "textOnLightSurfaceAccentPurpleSubtlestHovered": 13000046,
+  "textOnLightSurfaceAccentPurpleSubtlestPressed": 11685214,
+  "textOnLightSurfaceAccentPurpleSubtleDefault": 13000046,
+  "textOnLightSurfaceAccentPurpleSubtleHovered": 11685214,
+  "textOnLightSurfaceAccentPurpleSubtlePressed": 9323857,
+  "textOnLightSurfaceAccentPurpleBoldDefault": 11685214,
+  "textOnLightSurfaceAccentPurpleBoldHovered": 9323857,
+  "textOnLightSurfaceAccentPurpleBoldPressed": 7486789,
+  "textOnLightSurfaceAccentPurpleBoldestDefault": 9323857,
+  "textOnLightSurfaceAccentPurpleBoldestHovered": 7486789,
+  "textOnLightSurfaceAccentPurpleBoldestPressed": 4334633,
+  "textOnLightSurfaceAccentTealSubtlestDefault": 12292639,
+  "textOnLightSurfaceAccentTealSubtlestHovered": 10384668,
+  "textOnLightSurfaceAccentTealSubtlestPressed": 8413214,
+  "textOnLightSurfaceAccentTealSubtleDefault": 10384668,
+  "textOnLightSurfaceAccentTealSubtleHovered": 8413214,
+  "textOnLightSurfaceAccentTealSubtlePressed": 6901793,
+  "textOnLightSurfaceAccentTealBoldDefault": 8413214,
+  "textOnLightSurfaceAccentTealBoldHovered": 6901793,
+  "textOnLightSurfaceAccentTealBoldPressed": 5915423,
+  "textOnLightSurfaceAccentTealBoldestDefault": 6901793,
+  "textOnLightSurfaceAccentTealBoldestHovered": 5915423,
+  "textOnLightSurfaceAccentTealBoldestPressed": 4008719,
+  "textOnLightSurfaceAccentTurquoiseSubtlestDefault": 14017024,
+  "textOnLightSurfaceAccentTurquoiseSubtlestHovered": 11646720,
+  "textOnLightSurfaceAccentTurquoiseSubtlestPressed": 9277696,
+  "textOnLightSurfaceAccentTurquoiseSubtleDefault": 11646720,
+  "textOnLightSurfaceAccentTurquoiseSubtleHovered": 9277696,
+  "textOnLightSurfaceAccentTurquoiseSubtlePressed": 7434752,
+  "textOnLightSurfaceAccentTurquoiseBoldDefault": 9277696,
+  "textOnLightSurfaceAccentTurquoiseBoldHovered": 7434752,
+  "textOnLightSurfaceAccentTurquoiseBoldPressed": 6118660,
+  "textOnLightSurfaceAccentTurquoiseBoldestDefault": 7434752,
+  "textOnLightSurfaceAccentTurquoiseBoldestHovered": 6118660,
+  "textOnLightSurfaceAccentTurquoiseBoldestPressed": 3815168,
+  "textOnLightSurfaceAccentMagentaSubtlestDefault": 11297498,
+  "textOnLightSurfaceAccentMagentaSubtlestHovered": 9059526,
+  "textOnLightSurfaceAccentMagentaSubtlestPressed": 7285930,
+  "textOnLightSurfaceAccentMagentaSubtleDefault": 9059526,
+  "textOnLightSurfaceAccentMagentaSubtleHovered": 7285930,
+  "textOnLightSurfaceAccentMagentaSubtlePressed": 6104973,
+  "textOnLightSurfaceAccentMagentaBoldDefault": 7285930,
+  "textOnLightSurfaceAccentMagentaBoldHovered": 6104973,
+  "textOnLightSurfaceAccentMagentaBoldPressed": 5252470,
+  "textOnLightSurfaceAccentMagentaBoldestDefault": 6104973,
+  "textOnLightSurfaceAccentMagentaBoldestHovered": 5252470,
+  "textOnLightSurfaceAccentMagentaBoldestPressed": 2953287,
+  "textOnLightSurfaceAccentBlueGreySubtlestDefault": 10450264,
+  "textOnLightSurfaceAccentBlueGreySubtlestHovered": 8674629,
+  "textOnLightSurfaceAccentBlueGreySubtlestPressed": 7097144,
+  "textOnLightSurfaceAccentBlueGreySubtleDefault": 8674629,
+  "textOnLightSurfaceAccentBlueGreySubtleHovered": 7097144,
+  "textOnLightSurfaceAccentBlueGreySubtlePressed": 5914930,
+  "textOnLightSurfaceAccentBlueGreyBoldDefault": 7097144,
+  "textOnLightSurfaceAccentBlueGreyBoldHovered": 5914930,
+  "textOnLightSurfaceAccentBlueGreyBoldPressed": 4929324,
+  "textOnLightSurfaceAccentBlueGreyBoldestDefault": 5914930,
+  "textOnLightSurfaceAccentBlueGreyBoldestHovered": 4929324,
+  "textOnLightSurfaceAccentBlueGreyBoldestPressed": 3351838,
   "textOnDarkSurface": 16777215,
-  "borderDisabled": 13553358,
+  "textOnDarkSurfaceNeutralSubtlestDefault": 8946799,
+  "textOnDarkSurfaceNeutralSubtlestHovered": 10723213,
+  "textOnDarkSurfaceNeutralSubtlestPressed": 12894645,
+  "textOnDarkSurfaceNeutralSubtleDefault": 12894645,
+  "textOnDarkSurfaceNeutralSubtleHovered": 14671576,
+  "textOnDarkSurfaceNeutralSubtlePressed": 15658474,
+  "textOnDarkSurfaceNeutralBoldDefault": 15658474,
+  "textOnDarkSurfaceNeutralBoldHovered": 14671576,
+  "textOnDarkSurfaceNeutralBoldPressed": 12894645,
+  "textOnDarkSurfaceNeutralBoldestDefault": 16777215,
+  "textOnDarkSurfaceNeutralBoldestHovered": 16777215,
+  "textOnDarkSurfaceNeutralBoldestPressed": 16777215,
+  "textOnDarkSurfaceCometeSubtlestDefault": 14974508,
+  "textOnDarkSurfaceCometeSubtlestHovered": 15702594,
+  "textOnDarkSurfaceCometeSubtlestPressed": 16037990,
+  "textOnDarkSurfaceCometeSubtleDefault": 15702594,
+  "textOnDarkSurfaceCometeSubtleHovered": 16037990,
+  "textOnDarkSurfaceCometeSubtlePressed": 16372375,
+  "textOnDarkSurfaceCometeBoldDefault": 16037990,
+  "textOnDarkSurfaceCometeBoldHovered": 16372375,
+  "textOnDarkSurfaceCometeBoldPressed": 16573377,
+  "textOnDarkSurfaceCometeBoldestDefault": 16372375,
+  "textOnDarkSurfaceCometeBoldestHovered": 16573377,
+  "textOnDarkSurfaceCometeBoldestPressed": 16641756,
+  "textOnDarkSurfaceBrandSubtlestDefault": 14974508,
+  "textOnDarkSurfaceBrandSubtlestHovered": 15702594,
+  "textOnDarkSurfaceBrandSubtlestPressed": 16037990,
+  "textOnDarkSurfaceBrandSubtleDefault": 15702594,
+  "textOnDarkSurfaceBrandSubtleHovered": 16037990,
+  "textOnDarkSurfaceBrandSubtlePressed": 16372375,
+  "textOnDarkSurfaceBrandBoldDefault": 16037990,
+  "textOnDarkSurfaceBrandBoldHovered": 16372375,
+  "textOnDarkSurfaceBrandBoldPressed": 16573377,
+  "textOnDarkSurfaceBrandBoldestDefault": 16372375,
+  "textOnDarkSurfaceBrandBoldestHovered": 16573377,
+  "textOnDarkSurfaceBrandBoldestPressed": 16641756,
+  "textOnDarkSurfaceSuccessSubtlestDefault": 6331136,
+  "textOnDarkSurfaceSuccessSubtlestHovered": 7782154,
+  "textOnDarkSurfaceSuccessSubtlestPressed": 9361455,
+  "textOnDarkSurfaceSuccessSubtleDefault": 7782154,
+  "textOnDarkSurfaceSuccessSubtleHovered": 9361455,
+  "textOnDarkSurfaceSuccessSubtlePressed": 11463530,
+  "textOnDarkSurfaceSuccessBoldDefault": 9361455,
+  "textOnDarkSurfaceSuccessBoldHovered": 11463530,
+  "textOnDarkSurfaceSuccessBoldPressed": 13301412,
+  "textOnDarkSurfaceSuccessBoldestDefault": 11463530,
+  "textOnDarkSurfaceSuccessBoldestHovered": 13301412,
+  "textOnDarkSurfaceSuccessBoldestPressed": 14875600,
+  "textOnDarkSurfaceWarningSubtlestDefault": 625142,
+  "textOnDarkSurfaceWarningSubtlestHovered": 1286396,
+  "textOnDarkSurfaceWarningSubtlestPressed": 3783166,
+  "textOnDarkSurfaceWarningSubtleDefault": 1286396,
+  "textOnDarkSurfaceWarningSubtleHovered": 3783166,
+  "textOnDarkSurfaceWarningSubtlePressed": 7526143,
+  "textOnDarkSurfaceWarningBoldDefault": 3783166,
+  "textOnDarkSurfaceWarningBoldHovered": 7526143,
+  "textOnDarkSurfaceWarningBoldPressed": 11135231,
+  "textOnDarkSurfaceWarningBoldestDefault": 7526143,
+  "textOnDarkSurfaceWarningBoldestHovered": 11135231,
+  "textOnDarkSurfaceWarningBoldestPressed": 13956863,
+  "textOnDarkSurfaceCriticalSubtlestDefault": 2171361,
+  "textOnDarkSurfaceCriticalSubtlestHovered": 4210932,
+  "textOnDarkSurfaceCriticalSubtlestPressed": 7171580,
+  "textOnDarkSurfaceCriticalSubtleDefault": 4210932,
+  "textOnDarkSurfaceCriticalSubtleHovered": 7171580,
+  "textOnDarkSurfaceCriticalSubtlePressed": 10658559,
+  "textOnDarkSurfaceCriticalBoldDefault": 7171580,
+  "textOnDarkSurfaceCriticalBoldHovered": 10658559,
+  "textOnDarkSurfaceCriticalBoldPressed": 13158655,
+  "textOnDarkSurfaceCriticalBoldestDefault": 10658559,
+  "textOnDarkSurfaceCriticalBoldestHovered": 13158655,
+  "textOnDarkSurfaceCriticalBoldestPressed": 14803455,
+  "textOnDarkSurfaceInformationSubtlestDefault": 14185984,
+  "textOnDarkSurfaceInformationSubtlestHovered": 16685824,
+  "textOnDarkSurfaceInformationSubtlestPressed": 16758054,
+  "textOnDarkSurfaceInformationSubtleDefault": 16685824,
+  "textOnDarkSurfaceInformationSubtleHovered": 16758054,
+  "textOnDarkSurfaceInformationSubtlePressed": 16764273,
+  "textOnDarkSurfaceInformationBoldDefault": 16758054,
+  "textOnDarkSurfaceInformationBoldHovered": 16764273,
+  "textOnDarkSurfaceInformationBoldPressed": 16769972,
+  "textOnDarkSurfaceInformationBoldestDefault": 16764273,
+  "textOnDarkSurfaceInformationBoldestHovered": 16769972,
+  "textOnDarkSurfaceInformationBoldestPressed": 16773597,
+  "textOnDarkSurfaceAccentPurpleSubtlestDefault": 13000046,
+  "textOnDarkSurfaceAccentPurpleSubtlestHovered": 14381186,
+  "textOnDarkSurfaceAccentPurpleSubtlestPressed": 14849944,
+  "textOnDarkSurfaceAccentPurpleSubtleDefault": 14381186,
+  "textOnDarkSurfaceAccentPurpleSubtleHovered": 14849944,
+  "textOnDarkSurfaceAccentPurpleSubtlePressed": 15513781,
+  "textOnDarkSurfaceAccentPurpleBoldDefault": 14849944,
+  "textOnDarkSurfaceAccentPurpleBoldHovered": 15513781,
+  "textOnDarkSurfaceAccentPurpleBoldPressed": 16045265,
+  "textOnDarkSurfaceAccentPurpleBoldestDefault": 15513781,
+  "textOnDarkSurfaceAccentPurpleBoldestHovered": 16045265,
+  "textOnDarkSurfaceAccentPurpleBoldestPressed": 16378086,
+  "textOnDarkSurfaceAccentTealSubtlestDefault": 10384668,
+  "textOnDarkSurfaceAccentTealSubtlestHovered": 12292639,
+  "textOnDarkSurfaceAccentTealSubtlestPressed": 14135874,
+  "textOnDarkSurfaceAccentTealSubtleDefault": 12292639,
+  "textOnDarkSurfaceAccentTealSubtleHovered": 14135874,
+  "textOnDarkSurfaceAccentTealSubtlePressed": 15191673,
+  "textOnDarkSurfaceAccentTealBoldDefault": 14135874,
+  "textOnDarkSurfaceAccentTealBoldHovered": 15191673,
+  "textOnDarkSurfaceAccentTealBoldPressed": 15917999,
+  "textOnDarkSurfaceAccentTealBoldestDefault": 15191673,
+  "textOnDarkSurfaceAccentTealBoldestHovered": 15917999,
+  "textOnDarkSurfaceAccentTealBoldestPressed": 16314837,
+  "textOnDarkSurfaceAccentTurquoiseSubtlestDefault": 11646720,
+  "textOnDarkSurfaceAccentTurquoiseSubtlestHovered": 14017024,
+  "textOnDarkSurfaceAccentTurquoiseSubtlestPressed": 15728384,
+  "textOnDarkSurfaceAccentTurquoiseSubtleDefault": 14017024,
+  "textOnDarkSurfaceAccentTurquoiseSubtleHovered": 15728384,
+  "textOnDarkSurfaceAccentTurquoiseSubtlePressed": 16383802,
+  "textOnDarkSurfaceAccentTurquoiseBoldDefault": 15728384,
+  "textOnDarkSurfaceAccentTurquoiseBoldHovered": 16383802,
+  "textOnDarkSurfaceAccentTurquoiseBoldPressed": 16514945,
+  "textOnDarkSurfaceAccentTurquoiseBoldestDefault": 16383802,
+  "textOnDarkSurfaceAccentTurquoiseBoldestHovered": 16514945,
+  "textOnDarkSurfaceAccentTurquoiseBoldestPressed": 16580544,
+  "textOnDarkSurfaceAccentMagentaSubtlestDefault": 9059526,
+  "textOnDarkSurfaceAccentMagentaSubtlestHovered": 11297498,
+  "textOnDarkSurfaceAccentMagentaSubtlestPressed": 12681701,
+  "textOnDarkSurfaceAccentMagentaSubtleDefault": 11297498,
+  "textOnDarkSurfaceAccentMagentaSubtleHovered": 12681701,
+  "textOnDarkSurfaceAccentMagentaSubtlePressed": 14332655,
+  "textOnDarkSurfaceAccentMagentaBoldDefault": 12681701,
+  "textOnDarkSurfaceAccentMagentaBoldHovered": 14332655,
+  "textOnDarkSurfaceAccentMagentaBoldPressed": 15455478,
+  "textOnDarkSurfaceAccentMagentaBoldestDefault": 14332655,
+  "textOnDarkSurfaceAccentMagentaBoldestHovered": 15455478,
+  "textOnDarkSurfaceAccentMagentaBoldestPressed": 16116473,
+  "textOnDarkSurfaceAccentBlueGreySubtlestDefault": 8674629,
+  "textOnDarkSurfaceAccentBlueGreySubtlestHovered": 10450264,
+  "textOnDarkSurfaceAccentBlueGreySubtlestPressed": 12030841,
+  "textOnDarkSurfaceAccentBlueGreySubtleDefault": 10450264,
+  "textOnDarkSurfaceAccentBlueGreySubtleHovered": 12030841,
+  "textOnDarkSurfaceAccentBlueGreySubtlePressed": 13744552,
+  "textOnDarkSurfaceAccentBlueGreyBoldDefault": 12030841,
+  "textOnDarkSurfaceAccentBlueGreyBoldHovered": 13744552,
+  "textOnDarkSurfaceAccentBlueGreyBoldPressed": 15129041,
+  "textOnDarkSurfaceAccentBlueGreyBoldestDefault": 13744552,
+  "textOnDarkSurfaceAccentBlueGreyBoldestHovered": 15129041,
+  "textOnDarkSurfaceAccentBlueGreyBoldestPressed": 16051690,
+  "borderNeutral": 4407351,
+  "borderNeutralSubtlest": 15658474,
+  "borderNeutralSubtle": 14671576,
+  "borderNeutralBold": 12894645,
+  "borderNeutralBoldest": 4407351,
+  "borderDefault": 14671576,
   "borderSubtle": 15658474,
-  "borderFocused": 15702594,
   "borderBold": 12894645,
+  "borderInverted": 16777215,
+  "borderCometeSubtle": 16573377,
+  "borderCometeBold": 8800546,
+  "borderCometeBoldest": 6370846,
+  "borderBrandSubtle": 16573377,
+  "borderBrandBold": 8800546,
+  "borderBrandBoldest": 6370846,
+  "borderSelected": 15702594,
+  "borderSelectedDefault": 15702594,
+  "borderSelectedInverted": 16573377,
   "borderSuccessSubtle": 13301412,
   "borderSuccessBold": 6331136,
-  "borderCriticalSubtle": 13158655,
-  "borderCriticalBold": 2171361,
   "borderWarningSubtle": 11135231,
   "borderWarningBold": 625142,
+  "borderCriticalSubtle": 13158655,
+  "borderCriticalBold": 2171361,
   "borderInformationSubtle": 16769972,
   "borderInformationBold": 14185984,
-  "borderSelected": 15702594,
   "borderAccentPurpleSubtle": 16045265,
   "borderAccentPurpleBold": 14381186,
   "borderAccentTealSubtle": 15917999,
@@ -628,60 +1086,84 @@
   "borderAccentMagentaBold": 11297498,
   "borderAccentBlueGreySubtle": 15129041,
   "borderAccentBlueGreyBold": 10450264,
-  "borderSelectedInverted": 16573377,
-  "borderFocusInverted": 16641756,
-  "borderNeutral": 4407351,
-  "borderDefault": 14671576,
-  "borderInvisible": 16777215,
-  "borderInverted": 16777215,
-  "borderOnDarkSurface": 16777215,
-  "borderDaySubtle": 13956863,
-  "borderDayBold": 625142,
+  "borderDisabled": 13553358,
   "borderNightSubtle": 16764273,
   "borderNightBold": 14185984,
-  "borderBrandSubtle": 16573377,
-  "borderBrandBold": 8800546,
-  "borderBrandBoldest": 6370846,
-  "borderCometeSubtle": 16573377,
-  "borderCometeBold": 8800546,
-  "borderCometeBoldest": 6370846,
-  "iconDefault": 5914930,
-  "iconDisabled": 10329501,
-  "iconInverted": 16316663,
-  "iconWarning": 1068956,
-  "iconCritical": 2171361,
-  "iconSuccess": 6331136,
-  "iconBrandDefault": 11162659,
-  "iconBrandBoldest": 6370846,
-  "iconCometeDefault": 11162659,
-  "iconCometeBoldest": 6370846,
-  "iconSelected": 14974508,
-  "iconInformation": 14185984,
+  "borderDaySubtle": 13956863,
+  "borderDayBold": 625142,
+  "borderFocused": 15702594,
+  "borderFocusedDefault": 15702594,
+  "borderFocusedInverted": 16641756,
+  "borderOnDarkSurface": 16777215,
+  "borderFocusInverted": 16641756,
+  "borderInvisible": 16777215,
+  "iconNeutralSubtlest": 8946799,
+  "iconNeutralSubtle": 7367513,
+  "iconNeutralBold": 5986377,
+  "iconNeutralBoldest": 2894373,
+  "iconDefault": 5986377,
   "iconSubtlest": 8946799,
   "iconSubtle": 7367513,
+  "iconBold": 2894373,
+  "iconInverted": 16316663,
+  "iconComete": 11162659,
+  "iconCometeDefault": 11162659,
+  "iconCometeBoldest": 6370846,
+  "iconBrand": 11162659,
+  "iconBrandDefault": 11162659,
+  "iconBrandBoldest": 6370846,
+  "iconSelected": 14974508,
+  "iconSuccess": 6331136,
+  "iconWarning": 1068956,
+  "iconCritical": 2171361,
+  "iconInformation": 14185984,
   "iconAccentPurple": 14381186,
   "iconAccentTeal": 12292639,
   "iconAccentTurquoise": 11646720,
   "iconAccentMagenta": 11297498,
   "iconAccentBlueGrey": 10450264,
-  "iconDay": 625142,
+  "iconDisabled": 10329501,
   "iconNight": 14185984,
+  "iconDay": 625142,
   "iconOnLightSurface": 2894373,
+  "iconOnLightSurfaceComete": 11162659,
+  "iconOnLightSurfaceBrand": 11162659,
+  "iconOnLightSurfaceSuccess": 6331136,
+  "iconOnLightSurfaceWarning": 1068956,
+  "iconOnLightSurfaceCritical": 2171361,
+  "iconOnLightSurfaceInformation": 14185984,
+  "iconOnLightSurfaceAccentPurple": 14381186,
+  "iconOnLightSurfaceAccentTeal": 12292639,
+  "iconOnLightSurfaceAccentTurquoise": 11646720,
+  "iconOnLightSurfaceAccentMagenta": 11297498,
+  "iconOnLightSurfaceAccentBlueGrey": 10450264,
   "iconOnDarkSurface": 16777215,
-  "iconBold": 2894373,
+  "iconOnDarkSurfaceComete": 16573377,
+  "iconOnDarkSurfaceBrand": 16573377,
+  "iconOnDarkSurfaceSuccess": 9361455,
+  "iconOnDarkSurfaceWarning": 7526143,
+  "iconOnDarkSurfaceCritical": 10658559,
+  "iconOnDarkSurfaceInformation": 16764273,
+  "iconOnDarkSurfaceAccentPurple": 15513781,
+  "iconOnDarkSurfaceAccentTeal": 15191673,
+  "iconOnDarkSurfaceAccentTurquoise": 16383802,
+  "iconOnDarkSurfaceAccentMagenta": 14332655,
+  "iconOnDarkSurfaceAccentBlueGrey": 13744552,
+  "logoCometeNeutral": 8800546,
   "logoCometeDefault": 6370846,
+  "logoCometeSubtle": 7367513,
+  "logoCometeInverted": 16709872,
+  "logoCometeSubtleInverted": 12894645,
   "logoCometeGradientDark": 114680,
   "logoCometeGradientLight": 4649471,
-  "logoCometeNeutral": 8800546,
-  "logoCometeInverted": 16709872,
-  "logoCometeSubtle": 7367513,
-  "logoCometeSubtleInverted": 12894645,
   "blanketDefault": 9537668,
+  "blanketHovered": 12236210,
+  "blanketPressed": 14540509,
   "autosaveIndicatorColorDefaultText": 2894373,
-  "autosaveIndicatorColorDefaultIcon": 5914930,
-  "autosaveIndicatorColorSuccessText": 4219395,
+  "autosaveIndicatorColorDefaultIcon": 5986377,
+  "autosaveIndicatorColorSuccessText": 5076992,
   "autosaveIndicatorColorSuccessIcon": 6331136,
-  "autosaveIndicatorColorCriticalText": 1513373,
+  "autosaveIndicatorColorCriticalText": 1513406,
   "autosaveIndicatorColorCriticalIcon": 2171361,
   "autosaveIndicatorSpacingGap": 2,
   "avatarGroupBorderWidthXsmall": 1,
@@ -702,11 +1184,11 @@
   "avatarColorNeutralBackgroundHovered": 14671576,
   "avatarColorNeutralBackgroundPressed": 12894645,
   "avatarColorNeutralText": 2894373,
-  "avatarColorNeutralIcon": 5914930,
+  "avatarColorNeutralIcon": 5986377,
   "avatarColorCometeBackgroundDefault": 16641756,
   "avatarColorCometeBackgroundHovered": 16573377,
   "avatarColorCometeBackgroundPressed": 16372375,
-  "avatarColorCometeText": 8800546,
+  "avatarColorCometeText": 13723428,
   "avatarColorCometeIcon": 11162659,
   "avatarColorAccentPurpleBackgroundDefault": 16378086,
   "avatarColorAccentPurpleBackgroundHovered": 16045265,
@@ -716,25 +1198,25 @@
   "avatarColorAccentTealBackgroundDefault": 16314837,
   "avatarColorAccentTealBackgroundHovered": 15917999,
   "avatarColorAccentTealBackgroundPressed": 15191673,
-  "avatarColorAccentTealText": 6901793,
+  "avatarColorAccentTealText": 8413214,
   "avatarColorAccentTealIcon": 12292639,
   "avatarColorAccentTurquoiseBackgroundDefault": 16580544,
   "avatarColorAccentTurquoiseBackgroundHovered": 16514945,
   "avatarColorAccentTurquoiseBackgroundPressed": 16383802,
-  "avatarColorAccentTurquoiseText": 7434752,
+  "avatarColorAccentTurquoiseText": 9277696,
   "avatarColorAccentTurquoiseIcon": 11646720,
   "avatarColorAccentMagentaBackgroundDefault": 16116473,
   "avatarColorAccentMagentaBackgroundHovered": 15455478,
   "avatarColorAccentMagentaBackgroundPressed": 14332655,
-  "avatarColorAccentMagentaText": 6104973,
+  "avatarColorAccentMagentaText": 7285930,
   "avatarColorAccentMagentaIcon": 11297498,
   "avatarColorAccentBlueGreyBackgroundDefault": 16051690,
   "avatarColorAccentBlueGreyBackgroundHovered": 15129041,
   "avatarColorAccentBlueGreyBackgroundPressed": 13744552,
-  "avatarColorAccentBlueGreyText": 5914930,
+  "avatarColorAccentBlueGreyText": 7097144,
   "avatarColorAccentBlueGreyIcon": 10450264,
   "avatarColorSelectedBackground": 16641756,
-  "avatarColorSelectedText": 14974508,
+  "avatarColorSelectedText": 13723428,
   "avatarColorSelectedIcon": 14974508,
   "avatarSizeXsmallContainer": 16,
   "avatarSizeXsmallIcon": 10,
@@ -772,11 +1254,11 @@
   "bannerSizeIcon": 24,
   "bottomNavColorBackground": 16777215,
   "bottomNavColorItemLabelDefault": 8946799,
-  "bottomNavColorItemLabelSelected": 14974508,
+  "bottomNavColorItemLabelSelected": 13723428,
   "bottomNavColorItemIconDefault": 8946799,
   "bottomNavColorItemIconSelected": 14974508,
   "bottomNavColorItemBackgroundSelected": 16641756,
-  "bottomNavColorActionBackground": 13723428,
+  "bottomNavColorActionBackground": 14974508,
   "bottomNavColorActionIcon": 16316663,
   "bottomNavColorActionCradle": 16777215,
   "bottomNavSizeItemIcon": 24,
@@ -813,9 +1295,9 @@
   "buttonColorContainedSubtlestBackgroundHovered": 14671576,
   "buttonColorContainedSubtlestBackgroundPressed": 12894645,
   "buttonColorContainedCometeTextDefault": 16777215,
-  "buttonColorContainedCometeBackgroundDefault": 13723428,
-  "buttonColorContainedCometeBackgroundHovered": 11162659,
-  "buttonColorContainedCometeBackgroundPressed": 8800546,
+  "buttonColorContainedCometeBackgroundDefault": 14974508,
+  "buttonColorContainedCometeBackgroundHovered": 13723428,
+  "buttonColorContainedCometeBackgroundPressed": 11162659,
   "buttonColorContainedSuccessTextDefault": 16777215,
   "buttonColorContainedSuccessBackgroundDefault": 5076992,
   "buttonColorContainedSuccessBackgroundHovered": 4219395,
@@ -872,19 +1354,19 @@
   "buttonColorOutlinedSubtlestBorderDefault": 15658474,
   "buttonColorOutlinedSubtlestBackgroundHovered": 15658474,
   "buttonColorOutlinedSubtlestBackgroundPressed": 14671576,
-  "buttonColorOutlinedCometeTextDefault": 8800546,
+  "buttonColorOutlinedCometeTextDefault": 13723428,
   "buttonColorOutlinedCometeBorderDefault": 8800546,
   "buttonColorOutlinedCometeBackgroundHovered": 16573377,
   "buttonColorOutlinedCometeBackgroundPressed": 16372375,
-  "buttonColorOutlinedSuccessTextDefault": 4219395,
+  "buttonColorOutlinedSuccessTextDefault": 5076992,
   "buttonColorOutlinedSuccessBorderDefault": 6331136,
   "buttonColorOutlinedSuccessBackgroundHovered": 13301412,
   "buttonColorOutlinedSuccessBackgroundPressed": 11463530,
-  "buttonColorOutlinedCriticalTextDefault": 1513373,
+  "buttonColorOutlinedCriticalTextDefault": 1513406,
   "buttonColorOutlinedCriticalBorderDefault": 2171361,
   "buttonColorOutlinedCriticalBackgroundHovered": 13158655,
   "buttonColorOutlinedCriticalBackgroundPressed": 10658559,
-  "buttonColorOutlinedWarningTextDefault": 1068956,
+  "buttonColorOutlinedWarningTextDefault": 615877,
   "buttonColorOutlinedWarningBorderDefault": 625142,
   "buttonColorOutlinedWarningBackgroundHovered": 11135231,
   "buttonColorOutlinedWarningBackgroundPressed": 7526143,
@@ -893,7 +1375,7 @@
   "buttonColorOutlinedInformationBackgroundHovered": 16769972,
   "buttonColorOutlinedInformationBackgroundPressed": 16764273,
   "buttonColorOutlinedBrandBorderDefault": 8800546,
-  "buttonColorOutlinedBrandTextDefault": 8800546,
+  "buttonColorOutlinedBrandTextDefault": 13723428,
   "buttonColorOutlinedBrandBackgroundHovered": 16573377,
   "buttonColorOutlinedBrandBackgroundPressed": 16372375,
   "buttonColorOutlinedAccentPurpleBorderDefault": 14381186,
@@ -901,19 +1383,19 @@
   "buttonColorOutlinedAccentPurpleBackgroundHovered": 16045265,
   "buttonColorOutlinedAccentPurpleBackgroundPressed": 15513781,
   "buttonColorOutlinedAccentTealBorderDefault": 12292639,
-  "buttonColorOutlinedAccentTealTextDefault": 6901793,
+  "buttonColorOutlinedAccentTealTextDefault": 8413214,
   "buttonColorOutlinedAccentTealBackgroundHovered": 15917999,
   "buttonColorOutlinedAccentTealBackgroundPressed": 15191673,
   "buttonColorOutlinedAccentTurquoiseBorderDefault": 14017024,
-  "buttonColorOutlinedAccentTurquoiseTextDefault": 7434752,
+  "buttonColorOutlinedAccentTurquoiseTextDefault": 9277696,
   "buttonColorOutlinedAccentTurquoiseBackgroundHovered": 16514945,
   "buttonColorOutlinedAccentTurquoiseBackgroundPressed": 16383802,
   "buttonColorOutlinedAccentMagentaBorderDefault": 11297498,
-  "buttonColorOutlinedAccentMagentaTextDefault": 6104973,
+  "buttonColorOutlinedAccentMagentaTextDefault": 7285930,
   "buttonColorOutlinedAccentMagentaBackgroundHovered": 15455478,
   "buttonColorOutlinedAccentMagentaBackgroundPressed": 14332655,
   "buttonColorOutlinedAccentBlueGreyBorderDefault": 10450264,
-  "buttonColorOutlinedAccentBlueGreyTextDefault": 5914930,
+  "buttonColorOutlinedAccentBlueGreyTextDefault": 7097144,
   "buttonColorOutlinedAccentBlueGreyBackgroundHovered": 15129041,
   "buttonColorOutlinedAccentBlueGreyBackgroundPressed": 13744552,
   "buttonColorSubtleNeutralTextDefault": 2894373,
@@ -928,37 +1410,37 @@
   "buttonColorSubtleSubtlestTextDefault": 8946799,
   "buttonColorSubtleSubtlestBackgroundHovered": 15658474,
   "buttonColorSubtleSubtlestBackgroundPressed": 14671576,
-  "buttonColorSubtleCometeTextDefault": 8800546,
+  "buttonColorSubtleCometeTextDefault": 13723428,
   "buttonColorSubtleCometeBackgroundHovered": 16573377,
   "buttonColorSubtleCometeBackgroundPressed": 16372375,
-  "buttonColorSubtleSuccessTextDefault": 4219395,
+  "buttonColorSubtleSuccessTextDefault": 5076992,
   "buttonColorSubtleSuccessBackgroundHovered": 13301412,
   "buttonColorSubtleSuccessBackgroundPressed": 11463530,
-  "buttonColorSubtleCriticalTextDefault": 1513373,
+  "buttonColorSubtleCriticalTextDefault": 1513406,
   "buttonColorSubtleCriticalBackgroundHovered": 13158655,
   "buttonColorSubtleCriticalBackgroundPressed": 10658559,
-  "buttonColorSubtleWarningTextDefault": 1068956,
+  "buttonColorSubtleWarningTextDefault": 615877,
   "buttonColorSubtleWarningBackgroundHovered": 11135231,
   "buttonColorSubtleWarningBackgroundPressed": 7526143,
   "buttonColorSubtleInformationTextDefault": 11558912,
   "buttonColorSubtleInformationBackgroundHovered": 16769972,
   "buttonColorSubtleInformationBackgroundPressed": 16764273,
-  "buttonColorSubtleBrandTextDefault": 8800546,
+  "buttonColorSubtleBrandTextDefault": 13723428,
   "buttonColorSubtleBrandBackgroundHovered": 16573377,
   "buttonColorSubtleBrandBackgroundPressed": 16372375,
   "buttonColorSubtleAccentPurpleTextDefault": 11685214,
   "buttonColorSubtleAccentPurpleBackgroundHovered": 16045265,
   "buttonColorSubtleAccentPurpleBackgroundPressed": 15513781,
-  "buttonColorSubtleAccentTealTextDefault": 6901793,
+  "buttonColorSubtleAccentTealTextDefault": 8413214,
   "buttonColorSubtleAccentTealBackgroundHovered": 15917999,
   "buttonColorSubtleAccentTealBackgroundPressed": 15191673,
-  "buttonColorSubtleAccentTurquoiseTextDefault": 7434752,
+  "buttonColorSubtleAccentTurquoiseTextDefault": 9277696,
   "buttonColorSubtleAccentTurquoiseBackgroundHovered": 16514945,
   "buttonColorSubtleAccentTurquoiseBackgroundPressed": 16383802,
-  "buttonColorSubtleAccentMagentaTextDefault": 6104973,
+  "buttonColorSubtleAccentMagentaTextDefault": 7285930,
   "buttonColorSubtleAccentMagentaBackgroundHovered": 15455478,
   "buttonColorSubtleAccentMagentaBackgroundPressed": 14332655,
-  "buttonColorSubtleAccentBlueGreyTextDefault": 5914930,
+  "buttonColorSubtleAccentBlueGreyTextDefault": 7097144,
   "buttonColorSubtleAccentBlueGreyBackgroundHovered": 15129041,
   "buttonColorSubtleAccentBlueGreyBackgroundPressed": 13744552,
   "buttonColorLinkNeutralTextDefault": 2894373,
@@ -967,18 +1449,18 @@
   "buttonColorLinkInvertedTextDefault": 16777215,
   "buttonColorLinkInvertedTextHovered": 16777215,
   "buttonColorLinkInvertedTextPressed": 16777215,
-  "buttonColorLinkCometeTextDefault": 8800546,
+  "buttonColorLinkCometeTextDefault": 13723428,
   "buttonColorLinkCometeTextHovered": 11162659,
-  "buttonColorLinkCometeTextPressed": 13723428,
-  "buttonColorLinkSuccessTextDefault": 4219395,
-  "buttonColorLinkSuccessTextHovered": 4280356,
-  "buttonColorLinkSuccessTextPressed": 2370830,
-  "buttonColorLinkCriticalTextDefault": 1513373,
-  "buttonColorLinkCriticalTextHovered": 1710722,
-  "buttonColorLinkCriticalTextPressed": 1513262,
-  "buttonColorLinkWarningTextDefault": 1068956,
-  "buttonColorLinkWarningTextHovered": 1065598,
-  "buttonColorLinkWarningTextPressed": 401220,
+  "buttonColorLinkCometeTextPressed": 8800546,
+  "buttonColorLinkSuccessTextDefault": 5076992,
+  "buttonColorLinkSuccessTextHovered": 4219395,
+  "buttonColorLinkSuccessTextPressed": 4280356,
+  "buttonColorLinkCriticalTextDefault": 1513406,
+  "buttonColorLinkCriticalTextHovered": 1513373,
+  "buttonColorLinkCriticalTextPressed": 1710722,
+  "buttonColorLinkWarningTextDefault": 615877,
+  "buttonColorLinkWarningTextHovered": 1068956,
+  "buttonColorLinkWarningTextPressed": 1065598,
   "buttonColorLinkInformationTextDefault": 11558912,
   "buttonColorLinkInformationTextHovered": 9523968,
   "buttonColorLinkInformationTextPressed": 7816195,
@@ -988,42 +1470,42 @@
   "buttonColorLinkSubtlestTextDefault": 8946799,
   "buttonColorLinkSubtlestTextHovered": 7367513,
   "buttonColorLinkSubtlestTextPressed": 5986377,
-  "buttonColorLinkBrandTextDefault": 8800546,
+  "buttonColorLinkBrandTextDefault": 13723428,
   "buttonColorLinkBrandTextHovered": 11162659,
-  "buttonColorLinkBrandTextPressed": 13723428,
+  "buttonColorLinkBrandTextPressed": 8800546,
   "buttonColorLinkAccentPurpleTextDefault": 11685214,
   "buttonColorLinkAccentPurpleTextHovered": 9323857,
   "buttonColorLinkAccentPurpleTextPressed": 7486789,
-  "buttonColorLinkAccentTealTextDefault": 6901793,
-  "buttonColorLinkAccentTealTextHovered": 5915423,
-  "buttonColorLinkAccentTealTextPressed": 4008719,
-  "buttonColorLinkAccentTurquoiseTextDefault": 7434752,
-  "buttonColorLinkAccentTurquoiseTextHovered": 6118660,
-  "buttonColorLinkAccentTurquoiseTextPressed": 3815168,
-  "buttonColorLinkAccentMagentaTextDefault": 6104973,
-  "buttonColorLinkAccentMagentaTextHovered": 5252470,
-  "buttonColorLinkAccentMagentaTextPressed": 2953287,
-  "buttonColorLinkAccentBlueGreyTextDefault": 5914930,
-  "buttonColorLinkAccentBlueGreyTextHovered": 4929324,
-  "buttonColorLinkAccentBlueGreyTextPressed": 3351838,
+  "buttonColorLinkAccentTealTextDefault": 8413214,
+  "buttonColorLinkAccentTealTextHovered": 6901793,
+  "buttonColorLinkAccentTealTextPressed": 5915423,
+  "buttonColorLinkAccentTurquoiseTextDefault": 9277696,
+  "buttonColorLinkAccentTurquoiseTextHovered": 7434752,
+  "buttonColorLinkAccentTurquoiseTextPressed": 6118660,
+  "buttonColorLinkAccentMagentaTextDefault": 7285930,
+  "buttonColorLinkAccentMagentaTextHovered": 6104973,
+  "buttonColorLinkAccentMagentaTextPressed": 5252470,
+  "buttonColorLinkAccentBlueGreyTextDefault": 7097144,
+  "buttonColorLinkAccentBlueGreyTextHovered": 5914930,
+  "buttonColorLinkAccentBlueGreyTextPressed": 4929324,
   "buttonColorLinkSubtleNeutralTextDefault": 2894373,
   "buttonColorLinkSubtleNeutralTextHovered": 5065279,
   "buttonColorLinkSubtleNeutralTextPressed": 5065279,
   "buttonColorLinkSubtleInvertedTextDefault": 16777215,
   "buttonColorLinkSubtleInvertedTextHovered": 16777215,
   "buttonColorLinkSubtleInvertedTextPressed": 16777215,
-  "buttonColorLinkSubtleCometeTextDefault": 8800546,
+  "buttonColorLinkSubtleCometeTextDefault": 13723428,
   "buttonColorLinkSubtleCometeTextHovered": 11162659,
-  "buttonColorLinkSubtleCometeTextPressed": 13723428,
-  "buttonColorLinkSubtleSuccessTextDefault": 4219395,
-  "buttonColorLinkSubtleSuccessTextHovered": 4280356,
-  "buttonColorLinkSubtleSuccessTextPressed": 2370830,
-  "buttonColorLinkSubtleCriticalTextDefault": 1513373,
-  "buttonColorLinkSubtleCriticalTextHovered": 1710722,
-  "buttonColorLinkSubtleCriticalTextPressed": 1513262,
-  "buttonColorLinkSubtleWarningTextDefault": 1068956,
-  "buttonColorLinkSubtleWarningTextHovered": 1065598,
-  "buttonColorLinkSubtleWarningTextPressed": 401220,
+  "buttonColorLinkSubtleCometeTextPressed": 8800546,
+  "buttonColorLinkSubtleSuccessTextDefault": 5076992,
+  "buttonColorLinkSubtleSuccessTextHovered": 4219395,
+  "buttonColorLinkSubtleSuccessTextPressed": 4280356,
+  "buttonColorLinkSubtleCriticalTextDefault": 1513406,
+  "buttonColorLinkSubtleCriticalTextHovered": 1513373,
+  "buttonColorLinkSubtleCriticalTextPressed": 1710722,
+  "buttonColorLinkSubtleWarningTextDefault": 615877,
+  "buttonColorLinkSubtleWarningTextHovered": 1068956,
+  "buttonColorLinkSubtleWarningTextPressed": 1065598,
   "buttonColorLinkSubtleInformationTextDefault": 11558912,
   "buttonColorLinkSubtleInformationTextHovered": 9523968,
   "buttonColorLinkSubtleInformationTextPressed": 7816195,
@@ -1033,28 +1515,28 @@
   "buttonColorLinkSubtleSubtlestTextDefault": 8946799,
   "buttonColorLinkSubtleSubtlestTextHovered": 7367513,
   "buttonColorLinkSubtleSubtlestTextPressed": 5986377,
-  "buttonColorLinkSubtleBrandTextDefault": 8800546,
+  "buttonColorLinkSubtleBrandTextDefault": 13723428,
   "buttonColorLinkSubtleBrandTextHovered": 11162659,
-  "buttonColorLinkSubtleBrandTextPressed": 13723428,
+  "buttonColorLinkSubtleBrandTextPressed": 8800546,
   "buttonColorLinkSubtleAccentPurpleTextDefault": 11685214,
   "buttonColorLinkSubtleAccentPurpleTextHovered": 9323857,
   "buttonColorLinkSubtleAccentPurpleTextPressed": 7486789,
-  "buttonColorLinkSubtleAccentTealTextDefault": 6901793,
-  "buttonColorLinkSubtleAccentTealTextHovered": 5915423,
-  "buttonColorLinkSubtleAccentTealTextPressed": 4008719,
-  "buttonColorLinkSubtleAccentTurquoiseTextDefault": 7434752,
-  "buttonColorLinkSubtleAccentTurquoiseTextHovered": 6118660,
-  "buttonColorLinkSubtleAccentTurquoiseTextPressed": 3815168,
-  "buttonColorLinkSubtleAccentMagentaTextDefault": 6104973,
-  "buttonColorLinkSubtleAccentMagentaTextHovered": 5252470,
-  "buttonColorLinkSubtleAccentMagentaTextPressed": 2953287,
-  "buttonColorLinkSubtleAccentBlueGreyTextDefault": 5914930,
-  "buttonColorLinkSubtleAccentBlueGreyTextHovered": 4929324,
-  "buttonColorLinkSubtleAccentBlueGreyTextPressed": 3351838,
+  "buttonColorLinkSubtleAccentTealTextDefault": 8413214,
+  "buttonColorLinkSubtleAccentTealTextHovered": 6901793,
+  "buttonColorLinkSubtleAccentTealTextPressed": 5915423,
+  "buttonColorLinkSubtleAccentTurquoiseTextDefault": 9277696,
+  "buttonColorLinkSubtleAccentTurquoiseTextHovered": 7434752,
+  "buttonColorLinkSubtleAccentTurquoiseTextPressed": 6118660,
+  "buttonColorLinkSubtleAccentMagentaTextDefault": 7285930,
+  "buttonColorLinkSubtleAccentMagentaTextHovered": 6104973,
+  "buttonColorLinkSubtleAccentMagentaTextPressed": 5252470,
+  "buttonColorLinkSubtleAccentBlueGreyTextDefault": 7097144,
+  "buttonColorLinkSubtleAccentBlueGreyTextHovered": 5914930,
+  "buttonColorLinkSubtleAccentBlueGreyTextPressed": 4929324,
   "buttonColorSelectedBackgroundDefault": 16641756,
   "buttonColorSelectedBackgroundHovered": 16573377,
   "buttonColorSelectedBackgroundPressed": 16372375,
-  "buttonColorSelectedTextDefault": 14974508,
+  "buttonColorSelectedTextDefault": 13723428,
   "buttonColorFocusBorder": 15702594,
   "buttonColorFocusBorderInverted": 16641756,
   "buttonSizeCompactHeight": 24,
@@ -1119,7 +1601,7 @@
   "sideNavColorItemSelectedBackgroundDefault": 16641756,
   "sideNavColorItemSelectedBackgroundHovered": 16573377,
   "sideNavColorItemSelectedBackgroundPressed": 16372375,
-  "sideNavColorItemSelectedText": 14974508,
+  "sideNavColorItemSelectedText": 13723428,
   "sideNavColorSectionTitle": 5986377,
   "sideNavColorDivider": 15658474,
   "sideNavColorEmptyIconBackground": 16316663,
@@ -1164,19 +1646,104 @@
   "spinnerSizeMedium": 24,
   "spinnerSizeLarge": 48,
   "spinnerSizeXlarge": 96,
-  "spinnerColorDefault": 5914930,
+  "spinnerColorDefault": 5986377,
   "spinnerColorInverted": 16316663,
   "spinnerColorCometeLight": 4649471,
   "spinnerColorCometeDark": 114680
  },
  "deprecated": [
   "backgroundDisabledDefault",
+  "backgroundCycleNightSubtleDefault",
+  "backgroundCycleNightSubtleHovered",
+  "backgroundCycleNightSubtlePressed",
+  "backgroundCycleNightBoldDefault",
+  "backgroundCycleNightBoldHovered",
+  "backgroundCycleNightBoldPressed",
+  "backgroundCycleDaySubtleDefault",
+  "backgroundCycleDaySubtleHovered",
+  "backgroundCycleDaySubtlePressed",
+  "backgroundCycleDayBoldDefault",
+  "backgroundCycleDayBoldHovered",
+  "backgroundCycleDayBoldPressed",
+  "textDefaultDefault",
+  "textDefaultHovered",
+  "textDefaultPressed",
+  "textSubtlestDefault",
+  "textSubtlestHovered",
+  "textSubtlestPressed",
+  "textSubtleDefault",
+  "textSubtleHovered",
+  "textSubtlePressed",
+  "textInvertedDefault",
+  "textInvertedHovered",
+  "textInvertedPressed",
+  "textCometeDefault",
+  "textCometeBoldest",
+  "textCometeHovered",
+  "textCometePressed",
+  "textBrandDefault",
+  "textBrandBoldest",
+  "textBrandHovered",
+  "textBrandPressed",
+  "textSelected",
+  "textSuccessDefault",
+  "textSuccessHovered",
+  "textSuccessPressed",
+  "textWarningDefault",
+  "textWarningHovered",
+  "textWarningPressed",
+  "textCriticalDefault",
+  "textCriticalHovered",
+  "textCriticalPressed",
+  "textInformationDefault",
+  "textInformationHovered",
+  "textInformationPressed",
+  "textAccentPurpleDefault",
+  "textAccentPurpleHovered",
+  "textAccentPurplePressed",
+  "textAccentTealDefault",
+  "textAccentTealHovered",
+  "textAccentTealPressed",
+  "textAccentTurquoiseDefault",
+  "textAccentTurquoiseHovered",
+  "textAccentTurquoisePressed",
+  "textAccentMagentaDefault",
+  "textAccentMagentaHovered",
+  "textAccentMagentaPressed",
+  "textAccentBlueGreyDefault",
+  "textAccentBlueGreyHovered",
+  "textAccentBlueGreyPressed",
   "textDisabled",
   "textLinkDefault",
   "textLinkHovered",
   "textLinkPressed",
+  "textSubtleInverted",
+  "textOnLightSurface",
+  "textOnDarkSurface",
+  "borderNeutral",
+  "borderDefault",
+  "borderSubtle",
+  "borderBold",
+  "borderSelected",
   "borderDisabled",
-  "iconDisabled"
+  "borderNightSubtle",
+  "borderNightBold",
+  "borderDaySubtle",
+  "borderDayBold",
+  "borderFocused",
+  "borderOnDarkSurface",
+  "borderFocusInverted",
+  "iconDefault",
+  "iconSubtlest",
+  "iconSubtle",
+  "iconBold",
+  "iconCometeDefault",
+  "iconCometeBoldest",
+  "iconBrandDefault",
+  "iconBrandBoldest",
+  "iconDisabled",
+  "iconNight",
+  "iconDay"
  ],
  "catalog": [
   {
@@ -3045,7 +3612,62 @@
    "tier": "theme"
   },
   {
-   "name": "backgroundDisabledDefault",
+   "name": "backgroundCometeSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeBoldestPressed",
    "type": "color",
    "tier": "theme"
   },
@@ -3110,66 +3732,6 @@
    "tier": "theme"
   },
   {
-   "name": "backgroundCometeSubtlestDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeSubtlestHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeSubtlestPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeSubtleDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeSubtleHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeSubtlePressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeBoldDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeBoldHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeBoldPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeBoldestDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeBoldestHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundCometeBoldestPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "backgroundSelectedSubtleDefault",
    "type": "color",
    "tier": "theme"
@@ -3196,11 +3758,6 @@
   },
   {
    "name": "backgroundSelectedBoldPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "backgroundFieldDefault",
    "type": "color",
    "tier": "theme"
   },
@@ -3745,6 +4302,16 @@
    "tier": "theme"
   },
   {
+   "name": "backgroundDisabledDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundFieldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "backgroundCycleNightSubtleDefault",
    "type": "color",
    "tier": "theme"
@@ -3815,6 +4382,16 @@
    "tier": "theme"
   },
   {
+   "name": "surfaceInverted",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "surfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "surfaceSunkenDefault",
    "type": "color",
    "tier": "theme"
@@ -3840,12 +4417,22 @@
    "tier": "theme"
   },
   {
+   "name": "surfaceOverlaySuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "surfaceOverlayWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "surfaceOverlayCritical",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "surfaceOverlaySuccess",
+   "name": "surfaceOverlayInformation",
    "type": "color",
    "tier": "theme"
   },
@@ -3875,16 +4462,6 @@
    "tier": "theme"
   },
   {
-   "name": "surfaceOverlayInformation",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "surfaceOverlayWarning",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "surfaceMaskDefault",
    "type": "color",
    "tier": "theme"
@@ -3900,17 +4477,67 @@
    "tier": "theme"
   },
   {
-   "name": "surfaceComete",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "surfaceInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "textDefaultDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textDefaultBoldestPressed",
    "type": "color",
    "tier": "theme"
   },
@@ -3925,7 +4552,952 @@
    "tier": "theme"
   },
   {
+   "name": "textSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInvertedPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textBrandPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "textSelected",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSelectedDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textSuccessPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textWarningPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCriticalPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textInformationPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurpleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentPurplePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTealPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoiseHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentTurquoisePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentMagentaPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textAccentBlueGreyPressed",
    "type": "color",
    "tier": "theme"
   },
@@ -3950,227 +5522,7 @@
    "tier": "theme"
   },
   {
-   "name": "textSubtlestDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSubtlestHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSubtlestPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textInvertedDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textInvertedHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textInvertedPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "textSubtleInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSuccessDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSuccessHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSuccessPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textInformationDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textInformationHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textInformationPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textWarningDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textWarningHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textWarningPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCriticalDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCriticalHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCriticalPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSubtleDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSubtleHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textSubtlePressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentPurpleDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentPurpleHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentPurplePressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentTealDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentTealHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentTealPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentTurquoiseDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentTurquoiseHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentTurquoisePressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentMagentaDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentMagentaHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentMagentaPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentBlueGreyDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentBlueGreyHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textAccentBlueGreyPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textBrandDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textBrandHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textBrandPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textBrandBoldest",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCometeDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCometeHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCometePressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "textCometeBoldest",
    "type": "color",
    "tier": "theme"
   },
@@ -4180,12 +5532,1477 @@
    "tier": "theme"
   },
   {
+   "name": "textOnLightSurfaceNeutralSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceNeutralBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometeBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceBrandBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceSuccessBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceWarningBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCriticalBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceInformationBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentPurpleBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTealBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentTurquoiseBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentMagentaBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreyBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreyBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreyBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreyBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreyBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceAccentBlueGreyBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "textOnDarkSurface",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderDisabled",
+   "name": "textOnDarkSurfaceNeutralSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceNeutralBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceBrandBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceSuccessBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceWarningBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCriticalBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceInformationBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentPurpleBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTealBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentTurquoiseBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaSubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaSubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaSubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaSubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaSubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaSubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentMagentaBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreyBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreyBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreyBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreyBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreyBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceAccentBlueGreyBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderNeutral",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderNeutralSubtlest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderNeutralSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderNeutralBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderNeutralBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderDefault",
    "type": "color",
    "tier": "theme"
   },
@@ -4195,12 +7012,57 @@
    "tier": "theme"
   },
   {
-   "name": "borderFocused",
+   "name": "borderBold",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderBold",
+   "name": "borderInverted",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometeSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometeBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometeBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderBrandSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderBrandBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderBrandBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderSelected",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderSelectedDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderSelectedInverted",
    "type": "color",
    "tier": "theme"
   },
@@ -4215,16 +7077,6 @@
    "tier": "theme"
   },
   {
-   "name": "borderCriticalSubtle",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderCriticalBold",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "borderWarningSubtle",
    "type": "color",
    "tier": "theme"
@@ -4235,17 +7087,22 @@
    "tier": "theme"
   },
   {
+   "name": "borderCriticalSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCriticalBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "borderInformationSubtle",
    "type": "color",
    "tier": "theme"
   },
   {
    "name": "borderInformationBold",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderSelected",
    "type": "color",
    "tier": "theme"
   },
@@ -4300,47 +7157,7 @@
    "tier": "theme"
   },
   {
-   "name": "borderSelectedInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderFocusInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderNeutral",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderInvisible",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderOnDarkSurface",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderDaySubtle",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "borderDayBold",
+   "name": "borderDisabled",
    "type": "color",
    "tier": "theme"
   },
@@ -4355,32 +7172,62 @@
    "tier": "theme"
   },
   {
-   "name": "borderBrandSubtle",
+   "name": "borderDaySubtle",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderBrandBold",
+   "name": "borderDayBold",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderBrandBoldest",
+   "name": "borderFocused",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderCometeSubtle",
+   "name": "borderFocusedDefault",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderCometeBold",
+   "name": "borderFocusedInverted",
    "type": "color",
    "tier": "theme"
   },
   {
-   "name": "borderCometeBoldest",
+   "name": "borderOnDarkSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderFocusInverted",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderInvisible",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconNeutralSubtlest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconNeutralSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconNeutralBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconNeutralBoldest",
    "type": "color",
    "tier": "theme"
   },
@@ -4390,7 +7237,17 @@
    "tier": "theme"
   },
   {
-   "name": "iconDisabled",
+   "name": "iconSubtlest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconBold",
    "type": "color",
    "tier": "theme"
   },
@@ -4400,27 +7257,7 @@
    "tier": "theme"
   },
   {
-   "name": "iconWarning",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "iconCritical",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "iconSuccess",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "iconBrandDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "iconBrandBoldest",
+   "name": "iconComete",
    "type": "color",
    "tier": "theme"
   },
@@ -4435,22 +7272,42 @@
    "tier": "theme"
   },
   {
+   "name": "iconBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconBrandDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconBrandBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "iconSelected",
    "type": "color",
    "tier": "theme"
   },
   {
+   "name": "iconSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "iconInformation",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "iconSubtlest",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "iconSubtle",
    "type": "color",
    "tier": "theme"
   },
@@ -4480,7 +7337,7 @@
    "tier": "theme"
   },
   {
-   "name": "iconDay",
+   "name": "iconDisabled",
    "type": "color",
    "tier": "theme"
   },
@@ -4490,7 +7347,67 @@
    "tier": "theme"
   },
   {
+   "name": "iconDay",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "iconOnLightSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceInformation",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceAccentPurple",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceAccentTeal",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceAccentTurquoise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceAccentMagenta",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnLightSurfaceAccentBlueGrey",
    "type": "color",
    "tier": "theme"
   },
@@ -4500,12 +7417,82 @@
    "tier": "theme"
   },
   {
-   "name": "iconBold",
+   "name": "iconOnDarkSurfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceInformation",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceAccentPurple",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceAccentTeal",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceAccentTurquoise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceAccentMagenta",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconOnDarkSurfaceAccentBlueGrey",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "logoCometeNeutral",
    "type": "color",
    "tier": "theme"
   },
   {
    "name": "logoCometeDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "logoCometeSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "logoCometeInverted",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "logoCometeSubtleInverted",
    "type": "color",
    "tier": "theme"
   },
@@ -4520,27 +7507,17 @@
    "tier": "theme"
   },
   {
-   "name": "logoCometeNeutral",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "logoCometeInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "logoCometeSubtle",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "logoCometeSubtleInverted",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "blanketDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "blanketHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "blanketPressed",
    "type": "color",
    "tier": "theme"
   },

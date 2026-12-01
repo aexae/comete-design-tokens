@@ -71,7 +71,7 @@ const flatten = (node: Json, file: string, prefix: string[] = []): Leaf[] => {
   if ("$value" in node) return [{ path: prefix, node, file }];
   const out: Leaf[] = [];
   for (const [key, child] of Object.entries(node)) {
-    if (key.startsWith("$")) continue;
+    if (key.startsWith("$") && key !== "$root") continue;
     if (child && typeof child === "object") out.push(...flatten(child as Json, file, [...prefix, key]));
   }
   return out;
@@ -118,7 +118,7 @@ const kebab = (segment: string): string =>
     .replace(/([A-Z])([A-Z][a-z])/g, "$1-$2")
     .toLowerCase();
 
-const cssName = (p: string[]): string => `--${p.map(kebab).join("-")}`;
+const cssName = (p: string[]): string => `--${p.filter((s) => s !== "$root").map(kebab).join("-")}`;
 
 // ─── Lots de revue ──────────────────────────────────────────────────
 

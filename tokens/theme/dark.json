@@ -1082,48 +1082,57 @@
       "success": {
         "$type": "color",
         "$value": "{green.950}",
-        "$description": "Surface teintée succès pour une couche modale ou un encart de confirmation. Texte en text.success.bold.default ou text.default.boldest.default."
+        "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+        "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
       },
       "warning": {
         "$type": "color",
         "$value": "{orange.950}",
-        "$description": "Surface teintée avertissement pour une couche modale ou un encart d'alerte. Texte en text.default.boldest.default."
+        "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+        "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
       },
       "critical": {
         "$type": "color",
         "$value": "{red.950}",
-        "$description": "Surface teintée erreur pour une couche modale ou un encart d'erreur. Texte en text.critical.bold.default ou text.default.boldest.default."
+        "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+        "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
       },
       "information": {
         "$type": "color",
         "$value": "{blue.950}",
-        "$description": "Surface teintée information pour une couche modale ou un encart informatif. Texte en text.information.bold.default ou text.default.boldest.default."
+        "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+        "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
       },
       "accent": {
         "purple": {
           "$type": "color",
           "$value": "{purple.950}",
-          "$description": "Surface teintée de l'accent purple pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default."
+          "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+          "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
         },
         "teal": {
           "$type": "color",
           "$value": "{teal.950}",
-          "$description": "Surface teintée de l'accent teal pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default."
+          "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+          "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
         },
         "turquoise": {
           "$type": "color",
           "$value": "{turquoise.950}",
-          "$description": "Surface teintée de l'accent turquoise pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default."
+          "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+          "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
         },
         "magenta": {
           "$type": "color",
           "$value": "{magenta.950}",
-          "$description": "Surface teintée de l'accent magenta pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default."
+          "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+          "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
         },
         "blue-grey": {
           "$type": "color",
           "$value": "{blue-grey.950}",
-          "$description": "Surface teintée de l'accent blue-grey pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default."
+          "$description": "DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage.",
+          "$deprecated": "Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage."
         }
       }
     },

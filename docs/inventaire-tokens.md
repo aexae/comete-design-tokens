@@ -9,13 +9,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Lot | Tokens | Décrits (ok) | À écrire ou réécrire | Non consommés par le DS |
 |---|---:|---:|---:|---:|
-| A | 458 | 314 (69 %) | 110 | 411 |
-| B | 120 | 68 (57 %) | 40 | 85 |
-| C | 244 | 133 (55 %) | 66 | 182 |
-| D | 199 | 116 (58 %) | 83 | 77 |
-| E | 189 | 0 (0 %) | 189 | 186 |
-| F | 495 | 177 (36 %) | 318 | 12 |
-| **Total** | **1705** | **808 (47 %)** | **806** | **953** |
+| A | 458 | 415 (91 %) | 0 | 411 |
+| B | 120 | 108 (90 %) | 0 | 85 |
+| C | 244 | 199 (82 %) | 0 | 182 |
+| D | 199 | 198 (99 %) | 1 | 77 |
+| E | 189 | 189 (100 %) | 0 | 186 |
+| F | 495 | 472 (95 %) | 23 | 12 |
+| **Total** | **1705** | **1581 (93 %)** | **24** | **953** |
 
 ## Lot A — sémantique neutre : text, background, border, icon (default, neutral, surface, selected…)
 
@@ -52,22 +52,22 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 3 / 0 | ok | Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List,… |
 | `--surface-default` | color | #ffffff | #1d1d1f | `white.100` | 9 / 14 | ok | Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBa… |
 | `--surface-inverted` | color | #252a2c | #ffffff | `cool-grey.950` | 0 / 6 | ok | Surface inversée par rapport au thème, pour un bloc qui s'oppose à la page. Texte en text.inverted.boldest.de… |
-| `--surface-sunken-default` | color | #f7f8f8 | #18181a | `cool-grey.50` | 2 / 15 | ok | Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un… |
-| `--surface-sunken-hovered` | color | #eaedee | #1d1d1f | `cool-grey.100` | 1 / 0 | ok | État survolé de surface.sunken.default. |
-| `--surface-sunken-pressed` | color | #d8dedf | #202124 | `cool-grey.200` | 0 / 0 | ok | État pressé de surface.sunken.default. |
-| `--surface-raise-default` | color | #f6f6f6 | #303134 | `grey.solid.50` | 8 / 2 | ok | Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d'heure, carte.… |
-| `--surface-raise-hovered` | color | #f8f8f8 | #3d3f43 | `grey.solid.100` | 0 / 0 | ok | État survolé de surface.raise.default. |
-| `--surface-raise-pressed` | color | #f0f1f2 | #63666b | `grey.solid.200` | 0 / 0 | ok | État pressé de surface.raise.default. |
+| `--surface-sunken-default` | color | #f4f4f4 | #18181a | `grey.solid.100` | 2 / 15 | ok | Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un… |
+| `--surface-sunken-hovered` | color | #f0f1f2 | #1d1d1f | `grey.solid.200` | 1 / 0 | ok | État survolé de surface.sunken.default. |
+| `--surface-sunken-pressed` | color | #dddee1 | #202124 | `grey.solid.300` | 0 / 0 | ok | État pressé de surface.sunken.default. |
+| `--surface-raise-default` | color | #ffffff | #303134 | `white.100` | 8 / 2 | ok | Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d'heure, carte.… |
+| `--surface-raise-hovered` | color | #f8f8f8 | #3d3f43 | `grey.solid.50` | 0 / 0 | ok | État survolé de surface.raise.default. |
+| `--surface-raise-pressed` | color | #f4f4f4 | #63666b | `grey.solid.100` | 0 / 0 | ok | État pressé de surface.raise.default. |
 | `--surface-overlay-default` | color | #ffffff | #303134 | `white.100` | 7 / 0 | ok | Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le … |
-| `--surface-overlay-success` | color | #ebfef4 | #0e2d24 | `green.50` | 0 / 0 | ok | Surface teintée succès pour une couche modale ou un encart de confirmation. Texte en text.success.bold.defaul… |
-| `--surface-overlay-warning` | color | #fffbed | #441f06 | `orange.50` | 0 / 0 | ok | Surface teintée avertissement pour une couche modale ou un encart d'alerte. Texte en text.default.boldest.def… |
-| `--surface-overlay-critical` | color | #fef2f2 | #2e1717 | `red.50` | 0 / 0 | ok | Surface teintée erreur pour une couche modale ou un encart d'erreur. Texte en text.critical.bold.default ou t… |
-| `--surface-overlay-information` | color | #eff8ff | #023059 | `blue.50` | 0 / 0 | ok | Surface teintée information pour une couche modale ou un encart informatif. Texte en text.information.bold.de… |
-| `--surface-overlay-accent-purple` | color | #f3f0ff | #292442 | `purple.50` | 0 / 0 | ok | Surface teintée de l'accent purple pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text… |
-| `--surface-overlay-accent-teal` | color | #eefafd | #0f2b3d | `teal.50` | 0 / 0 | ok | Surface teintée de l'accent teal pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.d… |
-| `--surface-overlay-accent-turquoise` | color | #edfffd | #00373a | `turquoise.50` | 0 / 0 | ok | Surface teintée de l'accent turquoise pour un encart décoratif ou catégoriel, sans sens de statut. Texte en t… |
-| `--surface-overlay-accent-magenta` | color | #fcf3f9 | #47102d | `magenta.50` | 0 / 0 | ok | Surface teintée de l'accent magenta pour un encart décoratif ou catégoriel, sans sens de statut. Texte en tex… |
-| `--surface-overlay-accent-blue-grey` | color | #f5f7fa | #1e2533 | `blue-grey.50` | 0 / 0 | ok | Surface teintée de l'accent blue-grey pour un encart décoratif ou catégoriel, sans sens de statut. Texte en t… |
+| `--surface-overlay-success` | color | #ebfef4 | #0e2d24 | `green.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-warning` | color | #fffbed | #441f06 | `orange.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-critical` | color | #fef2f2 | #2e1717 | `red.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-information` | color | #eff8ff | #023059 | `blue.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-accent-purple` | color | #f3f0ff | #292442 | `purple.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-accent-teal` | color | #eefafd | #0f2b3d | `teal.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-accent-turquoise` | color | #edfffd | #00373a | `turquoise.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-accent-magenta` | color | #fcf3f9 | #47102d | `magenta.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
+| `--surface-overlay-accent-blue-grey` | color | #f5f7fa | #1e2533 | `blue-grey.50` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un … |
 | `--surface-mask-default` | color | #050c1f7d | = | `grey.alpha.500A` | 0 / 1 | ok | Voile local posé sur un élément, pas sur l'écran : chargement d'une table ou d'une liste, média en cours d'en… |
 | `--surface-mask-hovered` | color | #080f214f | = | `grey.alpha.400A` | 0 / 0 | ok | État survolé de surface.mask.default (média cliquable). |
 | `--surface-mask-pressed` | color | #0b120e24 | = | `grey.alpha.300A` | 0 / 0 | ok | État pressé de surface.mask.default (média cliquable). |
@@ -127,136 +127,136 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-light-surface-neutral-boldest-default` | color | #252a2c | = | `cool-grey.950` | 8 / 0 | ok | Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge e… |
 | `--text-on-light-surface-neutral-boldest-hovered` | color | #374043 | = | `cool-grey.900` | 0 / 0 | ok | État survolé de text.on-light-surface.neutral.boldest.default. |
 | `--text-on-light-surface-neutral-boldest-pressed` | color | #3f4a4d | = | `cool-grey.800` | 0 / 0 | ok | État pressé de text.on-light-surface.neutral.boldest.default. |
-| `--text-on-light-surface-comete-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-comete-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-comete-subtlest-hovered` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.subtlest.default. |
 | `--text-on-light-surface-comete-subtlest-pressed` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.subtlest.default. |
-| `--text-on-light-surface-comete-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-comete-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Texte Comète fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-comete-subtle-hovered` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.subtle.default. |
 | `--text-on-light-surface-comete-subtle-pressed` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.subtle.default. |
-| `--text-on-light-surface-comete-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-comete-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Texte Comète fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-comete-bold-hovered` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.bold.default. |
 | `--text-on-light-surface-comete-bold-pressed` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.bold.default. |
-| `--text-on-light-surface-comete-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-comete-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Texte Comète fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-comete-boldest-hovered` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.boldest.default. |
 | `--text-on-light-surface-comete-boldest-pressed` | color | #1e3661 | = | `comete.blue.950` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.boldest.default. |
-| `--text-on-light-surface-brand-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-brand-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-light-surface-brand-subtlest-hovered` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.subtlest.default. |
 | `--text-on-light-surface-brand-subtlest-pressed` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.subtlest.default. |
-| `--text-on-light-surface-brand-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-brand-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-light-surface-brand-subtle-hovered` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.subtle.default. |
 | `--text-on-light-surface-brand-subtle-pressed` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.subtle.default. |
-| `--text-on-light-surface-brand-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-brand-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-light-surface-brand-bold-hovered` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.bold.default. |
 | `--text-on-light-surface-brand-bold-pressed` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.bold.default. |
-| `--text-on-light-surface-brand-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-brand-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-light-surface-brand-boldest-hovered` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.boldest.default. |
 | `--text-on-light-surface-brand-boldest-pressed` | color | #1e3661 | = | `comete.blue.950` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.boldest.default. |
-| `--text-on-light-surface-success-subtlest-default` | color | #0abf76 | = | `green.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-success-subtlest-default` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | Texte succès fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-success-subtlest-hovered` | color | #009b60 | = | `green.600` | 0 / 0 | ok | État survolé de text.on-light-surface.success.subtlest.default. |
 | `--text-on-light-surface-success-subtlest-pressed` | color | #00784d | = | `green.700` | 0 / 0 | ok | État pressé de text.on-light-surface.success.subtlest.default. |
-| `--text-on-light-surface-success-subtle-default` | color | #009b60 | = | `green.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-success-subtle-default` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Texte succès fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-success-subtle-hovered` | color | #00784d | = | `green.700` | 0 / 0 | ok | État survolé de text.on-light-surface.success.subtle.default. |
 | `--text-on-light-surface-success-subtle-pressed` | color | #036240 | = | `green.800` | 0 / 0 | ok | État pressé de text.on-light-surface.success.subtle.default. |
-| `--text-on-light-surface-success-bold-default` | color | #00784d | = | `green.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-success-bold-default` | color | #00784d | = | `green.700` | 0 / 0 | ok | Texte succès fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-success-bold-hovered` | color | #036240 | = | `green.800` | 0 / 0 | ok | État survolé de text.on-light-surface.success.bold.default. |
 | `--text-on-light-surface-success-bold-pressed` | color | #245041 | = | `green.900` | 0 / 0 | ok | État pressé de text.on-light-surface.success.bold.default. |
-| `--text-on-light-surface-success-boldest-default` | color | #036240 | = | `green.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-success-boldest-default` | color | #036240 | = | `green.800` | 0 / 0 | ok | Texte succès fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-success-boldest-hovered` | color | #245041 | = | `green.900` | 0 / 0 | ok | État survolé de text.on-light-surface.success.boldest.default. |
 | `--text-on-light-surface-success-boldest-pressed` | color | #0e2d24 | = | `green.950` | 0 / 0 | ok | État pressé de text.on-light-surface.success.boldest.default. |
-| `--text-on-light-surface-warning-subtlest-default` | color | #fca013 | = | `orange.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-warning-subtlest-default` | color | #fca013 | = | `orange.500` | 0 / 0 | ok | Texte avertissement fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-warning-subtlest-hovered` | color | #f68909 | = | `orange.600` | 0 / 0 | ok | État survolé de text.on-light-surface.warning.subtlest.default. |
 | `--text-on-light-surface-warning-subtlest-pressed` | color | #c56509 | = | `orange.700` | 0 / 0 | ok | État pressé de text.on-light-surface.warning.subtlest.default. |
-| `--text-on-light-surface-warning-subtle-default` | color | #f68909 | = | `orange.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-warning-subtle-default` | color | #f68909 | = | `orange.600` | 0 / 0 | ok | Texte avertissement fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-warning-subtle-hovered` | color | #c56509 | = | `orange.700` | 0 / 0 | ok | État survolé de text.on-light-surface.warning.subtle.default. |
 | `--text-on-light-surface-warning-subtle-pressed` | color | #9c4f10 | = | `orange.800` | 0 / 0 | ok | État pressé de text.on-light-surface.warning.subtle.default. |
-| `--text-on-light-surface-warning-bold-default` | color | #c56509 | = | `orange.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-warning-bold-default` | color | #c56509 | = | `orange.700` | 0 / 0 | ok | Texte avertissement fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-warning-bold-hovered` | color | #9c4f10 | = | `orange.800` | 0 / 0 | ok | État survolé de text.on-light-surface.warning.bold.default. |
 | `--text-on-light-surface-warning-bold-pressed` | color | #7e4210 | = | `orange.900` | 0 / 0 | ok | État pressé de text.on-light-surface.warning.bold.default. |
-| `--text-on-light-surface-warning-boldest-default` | color | #9c4f10 | = | `orange.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-warning-boldest-default` | color | #9c4f10 | = | `orange.800` | 0 / 0 | ok | Texte avertissement fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-warning-boldest-hovered` | color | #7e4210 | = | `orange.900` | 0 / 0 | ok | État survolé de text.on-light-surface.warning.boldest.default. |
 | `--text-on-light-surface-warning-boldest-pressed` | color | #441f06 | = | `orange.950` | 0 / 0 | ok | État pressé de text.on-light-surface.warning.boldest.default. |
-| `--text-on-light-surface-critical-subtlest-default` | color | #f44040 | = | `red.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-critical-subtlest-default` | color | #f44040 | = | `red.500` | 0 / 0 | ok | Texte critique fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-critical-subtlest-hovered` | color | #e12121 | = | `red.600` | 0 / 0 | ok | État survolé de text.on-light-surface.critical.subtlest.default. |
 | `--text-on-light-surface-critical-subtlest-pressed` | color | #be1717 | = | `red.700` | 0 / 0 | ok | État pressé de text.on-light-surface.critical.subtlest.default. |
-| `--text-on-light-surface-critical-subtle-default` | color | #e12121 | = | `red.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-critical-subtle-default` | color | #e12121 | = | `red.600` | 0 / 0 | ok | Texte critique fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-critical-subtle-hovered` | color | #be1717 | = | `red.700` | 0 / 0 | ok | État survolé de text.on-light-surface.critical.subtle.default. |
 | `--text-on-light-surface-critical-subtle-pressed` | color | #9d1717 | = | `red.800` | 0 / 0 | ok | État pressé de text.on-light-surface.critical.subtle.default. |
-| `--text-on-light-surface-critical-bold-default` | color | #be1717 | = | `red.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-critical-bold-default` | color | #be1717 | = | `red.700` | 0 / 0 | ok | Texte critique fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-critical-bold-hovered` | color | #9d1717 | = | `red.800` | 0 / 0 | ok | État survolé de text.on-light-surface.critical.bold.default. |
 | `--text-on-light-surface-critical-bold-pressed` | color | #821a1a | = | `red.900` | 0 / 0 | ok | État pressé de text.on-light-surface.critical.bold.default. |
-| `--text-on-light-surface-critical-boldest-default` | color | #9d1717 | = | `red.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-critical-boldest-default` | color | #9d1717 | = | `red.800` | 0 / 0 | ok | Texte critique fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-critical-boldest-hovered` | color | #821a1a | = | `red.900` | 0 / 0 | ok | État survolé de text.on-light-surface.critical.boldest.default. |
 | `--text-on-light-surface-critical-boldest-pressed` | color | #2e1717 | = | `red.950` | 0 / 0 | ok | État pressé de text.on-light-surface.critical.boldest.default. |
-| `--text-on-light-surface-information-subtlest-default` | color | #009bfe | = | `blue.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-information-subtlest-default` | color | #009bfe | = | `blue.500` | 0 / 0 | ok | Texte information fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-information-subtlest-hovered` | color | #0076d8 | = | `blue.600` | 0 / 0 | ok | État survolé de text.on-light-surface.information.subtlest.default. |
 | `--text-on-light-surface-information-subtlest-pressed` | color | #0060b0 | = | `blue.700` | 0 / 0 | ok | État pressé de text.on-light-surface.information.subtlest.default. |
-| `--text-on-light-surface-information-subtle-default` | color | #0076d8 | = | `blue.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-information-subtle-default` | color | #0076d8 | = | `blue.600` | 0 / 0 | ok | Texte information fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-information-subtle-hovered` | color | #0060b0 | = | `blue.700` | 0 / 0 | ok | État survolé de text.on-light-surface.information.subtle.default. |
 | `--text-on-light-surface-information-subtle-pressed` | color | #005391 | = | `blue.800` | 0 / 0 | ok | État pressé de text.on-light-surface.information.subtle.default. |
-| `--text-on-light-surface-information-bold-default` | color | #0060b0 | = | `blue.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-information-bold-default` | color | #0060b0 | = | `blue.700` | 0 / 0 | ok | Texte information fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-information-bold-hovered` | color | #005391 | = | `blue.800` | 0 / 0 | ok | État survolé de text.on-light-surface.information.bold.default. |
 | `--text-on-light-surface-information-bold-pressed` | color | #034477 | = | `blue.900` | 0 / 0 | ok | État pressé de text.on-light-surface.information.bold.default. |
-| `--text-on-light-surface-information-boldest-default` | color | #005391 | = | `blue.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-information-boldest-default` | color | #005391 | = | `blue.800` | 0 / 0 | ok | Texte information fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-information-boldest-hovered` | color | #034477 | = | `blue.900` | 0 / 0 | ok | État survolé de text.on-light-surface.information.boldest.default. |
 | `--text-on-light-surface-information-boldest-pressed` | color | #023059 | = | `blue.950` | 0 / 0 | ok | État pressé de text.on-light-surface.information.boldest.default. |
-| `--text-on-light-surface-accent-purple-subtlest-default` | color | #8270db | = | `purple.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-purple-subtlest-default` | color | #8270db | = | `purple.500` | 0 / 0 | ok | Texte de l'accent purple tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-purple-subtlest-hovered` | color | #6e5dc6 | = | `purple.600` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.purple.subtlest.default. |
 | `--text-on-light-surface-accent-purple-subtlest-pressed` | color | #5e4db2 | = | `purple.700` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.purple.subtlest.default. |
-| `--text-on-light-surface-accent-purple-subtle-default` | color | #6e5dc6 | = | `purple.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-purple-subtle-default` | color | #6e5dc6 | = | `purple.600` | 0 / 0 | ok | Texte de l'accent purple secondaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-purple-subtle-hovered` | color | #5e4db2 | = | `purple.700` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.purple.subtle.default. |
 | `--text-on-light-surface-accent-purple-subtle-pressed` | color | #51458e | = | `purple.800` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.purple.subtle.default. |
-| `--text-on-light-surface-accent-purple-bold-default` | color | #5e4db2 | = | `purple.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-purple-bold-default` | color | #5e4db2 | = | `purple.700` | 0 / 0 | ok | Texte de l'accent purple de référence fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-purple-bold-hovered` | color | #51458e | = | `purple.800` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.purple.bold.default. |
 | `--text-on-light-surface-accent-purple-bold-pressed` | color | #453d72 | = | `purple.900` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.purple.bold.default. |
-| `--text-on-light-surface-accent-purple-boldest-default` | color | #51458e | = | `purple.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-purple-boldest-default` | color | #51458e | = | `purple.800` | 0 / 0 | ok | Texte de l'accent purple le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-purple-boldest-hovered` | color | #453d72 | = | `purple.900` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.purple.boldest.default. |
 | `--text-on-light-surface-accent-purple-boldest-pressed` | color | #292442 | = | `purple.950` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.purple.boldest.default. |
-| `--text-on-light-surface-accent-teal-subtlest-default` | color | #1f92bb | = | `teal.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-teal-subtlest-default` | color | #1f92bb | = | `teal.500` | 0 / 0 | ok | Texte de l'accent teal tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-teal-subtlest-hovered` | color | #1c759e | = | `teal.600` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.teal.subtlest.default. |
 | `--text-on-light-surface-accent-teal-subtlest-pressed` | color | #1e6080 | = | `teal.700` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.teal.subtlest.default. |
-| `--text-on-light-surface-accent-teal-subtle-default` | color | #1c759e | = | `teal.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-teal-subtle-default` | color | #1c759e | = | `teal.600` | 0 / 0 | ok | Texte de l'accent teal secondaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-teal-subtle-hovered` | color | #1e6080 | = | `teal.700` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.teal.subtle.default. |
 | `--text-on-light-surface-accent-teal-subtle-pressed` | color | #215069 | = | `teal.800` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.teal.subtle.default. |
-| `--text-on-light-surface-accent-teal-bold-default` | color | #1e6080 | = | `teal.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-teal-bold-default` | color | #1e6080 | = | `teal.700` | 0 / 0 | ok | Texte de l'accent teal de référence fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-teal-bold-hovered` | color | #215069 | = | `teal.800` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.teal.bold.default. |
 | `--text-on-light-surface-accent-teal-bold-pressed` | color | #1f435a | = | `teal.900` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.teal.bold.default. |
-| `--text-on-light-surface-accent-teal-boldest-default` | color | #215069 | = | `teal.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-teal-boldest-default` | color | #215069 | = | `teal.800` | 0 / 0 | ok | Texte de l'accent teal le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-teal-boldest-hovered` | color | #1f435a | = | `teal.900` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.teal.boldest.default. |
 | `--text-on-light-surface-accent-teal-boldest-pressed` | color | #0f2b3d | = | `teal.950` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.teal.boldest.default. |
-| `--text-on-light-surface-accent-turquoise-subtlest-default` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-turquoise-subtlest-default` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | ok | Texte de l'accent turquoise tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-turquoise-subtlest-hovered` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.turquoise.subtlest.default. |
 | `--text-on-light-surface-accent-turquoise-subtlest-pressed` | color | #00918d | = | `turquoise.700` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.turquoise.subtlest.default. |
-| `--text-on-light-surface-accent-turquoise-subtle-default` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-turquoise-subtle-default` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | ok | Texte de l'accent turquoise secondaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-turquoise-subtle-hovered` | color | #00918d | = | `turquoise.700` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.turquoise.subtle.default. |
 | `--text-on-light-surface-accent-turquoise-subtle-pressed` | color | #007271 | = | `turquoise.800` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.turquoise.subtle.default. |
-| `--text-on-light-surface-accent-turquoise-bold-default` | color | #00918d | = | `turquoise.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-turquoise-bold-default` | color | #00918d | = | `turquoise.700` | 0 / 0 | ok | Texte de l'accent turquoise de référence fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-turquoise-bold-hovered` | color | #007271 | = | `turquoise.800` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.turquoise.bold.default. |
 | `--text-on-light-surface-accent-turquoise-bold-pressed` | color | #045d5d | = | `turquoise.900` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.turquoise.bold.default. |
-| `--text-on-light-surface-accent-turquoise-boldest-default` | color | #007271 | = | `turquoise.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-turquoise-boldest-default` | color | #007271 | = | `turquoise.800` | 0 / 0 | ok | Texte de l'accent turquoise le plus contrasté fixe sur une surface claire fixe, identique dans les deux thème… |
 | `--text-on-light-surface-accent-turquoise-boldest-hovered` | color | #045d5d | = | `turquoise.900` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.turquoise.boldest.default. |
 | `--text-on-light-surface-accent-turquoise-boldest-pressed` | color | #00373a | = | `turquoise.950` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.turquoise.boldest.default. |
-| `--text-on-light-surface-accent-magenta-subtlest-default` | color | #da62ac | = | `magenta.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-magenta-subtlest-default` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Texte de l'accent magenta tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-magenta-subtlest-hovered` | color | #c63c8a | = | `magenta.600` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.magenta.subtlest.default. |
 | `--text-on-light-surface-accent-magenta-subtlest-pressed` | color | #aa2c6f | = | `magenta.700` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.magenta.subtlest.default. |
-| `--text-on-light-surface-accent-magenta-subtle-default` | color | #c63c8a | = | `magenta.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-magenta-subtle-default` | color | #c63c8a | = | `magenta.600` | 0 / 0 | ok | Texte de l'accent magenta secondaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-magenta-subtle-hovered` | color | #aa2c6f | = | `magenta.700` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.magenta.subtle.default. |
 | `--text-on-light-surface-accent-magenta-subtle-pressed` | color | #8d275d | = | `magenta.800` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.magenta.subtle.default. |
-| `--text-on-light-surface-accent-magenta-bold-default` | color | #aa2c6f | = | `magenta.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-magenta-bold-default` | color | #aa2c6f | = | `magenta.700` | 0 / 0 | ok | Texte de l'accent magenta de référence fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-magenta-bold-hovered` | color | #8d275d | = | `magenta.800` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.magenta.bold.default. |
 | `--text-on-light-surface-accent-magenta-bold-pressed` | color | #762550 | = | `magenta.900` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.magenta.bold.default. |
-| `--text-on-light-surface-accent-magenta-boldest-default` | color | #8d275d | = | `magenta.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-magenta-boldest-default` | color | #8d275d | = | `magenta.800` | 0 / 0 | ok | Texte de l'accent magenta le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-magenta-boldest-hovered` | color | #762550 | = | `magenta.900` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.magenta.boldest.default. |
 | `--text-on-light-surface-accent-magenta-boldest-pressed` | color | #47102d | = | `magenta.950` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.magenta.boldest.default. |
-| `--text-on-light-surface-accent-blue-grey-subtlest-default` | color | #58759f | = | `blue-grey.500` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-blue-grey-subtlest-default` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Texte de l'accent blue-grey tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-blue-grey-subtlest-hovered` | color | #455d84 | = | `blue-grey.600` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.blue-grey.subtlest.default. |
 | `--text-on-light-surface-accent-blue-grey-subtlest-pressed` | color | #384b6c | = | `blue-grey.700` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.blue-grey.subtlest.default. |
-| `--text-on-light-surface-accent-blue-grey-subtle-default` | color | #455d84 | = | `blue-grey.600` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-blue-grey-subtle-default` | color | #455d84 | = | `blue-grey.600` | 0 / 0 | ok | Texte de l'accent blue-grey secondaire fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-blue-grey-subtle-hovered` | color | #384b6c | = | `blue-grey.700` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.blue-grey.subtle.default. |
 | `--text-on-light-surface-accent-blue-grey-subtle-pressed` | color | #32415a | = | `blue-grey.800` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.blue-grey.subtle.default. |
-| `--text-on-light-surface-accent-blue-grey-bold-default` | color | #384b6c | = | `blue-grey.700` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-blue-grey-bold-default` | color | #384b6c | = | `blue-grey.700` | 0 / 0 | ok | Texte de l'accent blue-grey de référence fixe sur une surface claire fixe, identique dans les deux thèmes. |
 | `--text-on-light-surface-accent-blue-grey-bold-hovered` | color | #32415a | = | `blue-grey.800` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.blue-grey.bold.default. |
 | `--text-on-light-surface-accent-blue-grey-bold-pressed` | color | #2c374b | = | `blue-grey.900` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.blue-grey.bold.default. |
-| `--text-on-light-surface-accent-blue-grey-boldest-default` | color | #32415a | = | `blue-grey.800` | 0 / 0 | absente |  |
+| `--text-on-light-surface-accent-blue-grey-boldest-default` | color | #32415a | = | `blue-grey.800` | 0 / 0 | ok | Texte de l'accent blue-grey le plus contrasté fixe sur une surface claire fixe, identique dans les deux thème… |
 | `--text-on-light-surface-accent-blue-grey-boldest-hovered` | color | #2c374b | = | `blue-grey.900` | 0 / 0 | ok | État survolé de text.on-light-surface.accent.blue-grey.boldest.default. |
 | `--text-on-light-surface-accent-blue-grey-boldest-pressed` | color | #1e2533 | = | `blue-grey.950` | 0 / 0 | ok | État pressé de text.on-light-surface.accent.blue-grey.boldest.default. |
 | `--text-on-dark-surface` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.neutral.boldest.default. |
@@ -272,143 +272,143 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-dark-surface-neutral-boldest-default` | color | #ffffff | = | `white.100` | 7 / 4 | ok | Texte blanc fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Button contained col… |
 | `--text-on-dark-surface-neutral-boldest-hovered` | color | #ffffffcc | = | `white.80` | 0 / 0 | ok | État survolé de text.on-dark-surface.neutral.boldest.default. |
 | `--text-on-dark-surface-neutral-boldest-pressed` | color | #ffffffb3 | = | `white.70` | 0 / 0 | ok | État pressé de text.on-dark-surface.neutral.boldest.default. |
-| `--text-on-dark-surface-comete-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-comete-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Texte Comète fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-comete-subtlest-hovered` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.subtlest.default. |
 | `--text-on-dark-surface-comete-subtlest-pressed` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.subtlest.default. |
-| `--text-on-dark-surface-comete-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-comete-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Texte Comète fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-comete-subtle-hovered` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.subtle.default. |
 | `--text-on-dark-surface-comete-subtle-pressed` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.subtle.default. |
-| `--text-on-dark-surface-comete-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-comete-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | Texte Comète fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-comete-bold-hovered` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.bold.default. |
 | `--text-on-dark-surface-comete-bold-pressed` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.bold.default. |
-| `--text-on-dark-surface-comete-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-comete-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | Texte Comète fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-comete-boldest-hovered` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.boldest.default. |
 | `--text-on-dark-surface-comete-boldest-pressed` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.boldest.default. |
-| `--text-on-dark-surface-brand-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-brand-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-dark-surface-brand-subtlest-hovered` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.subtlest.default. |
 | `--text-on-dark-surface-brand-subtlest-pressed` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.subtlest.default. |
-| `--text-on-dark-surface-brand-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-brand-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-dark-surface-brand-subtle-hovered` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.subtle.default. |
 | `--text-on-dark-surface-brand-subtle-pressed` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.subtle.default. |
-| `--text-on-dark-surface-brand-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-brand-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-dark-surface-brand-bold-hovered` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.bold.default. |
 | `--text-on-dark-surface-brand-bold-pressed` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.bold.default. |
-| `--text-on-dark-surface-brand-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-brand-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-on-dark-surface-brand-boldest-hovered` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.boldest.default. |
 | `--text-on-dark-surface-brand-boldest-pressed` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.boldest.default. |
-| `--text-on-dark-surface-success-subtlest-default` | color | #009b60 | = | `green.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-success-subtlest-default` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Texte succès fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-success-subtlest-hovered` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.success.subtlest.default. |
 | `--text-on-dark-surface-success-subtlest-pressed` | color | #2fd88e | = | `green.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.success.subtlest.default. |
-| `--text-on-dark-surface-success-subtle-default` | color | #0abf76 | = | `green.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-success-subtle-default` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | Texte succès fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-success-subtle-hovered` | color | #2fd88e | = | `green.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.success.subtle.default. |
 | `--text-on-dark-surface-success-subtle-pressed` | color | #6aebae | = | `green.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.success.subtle.default. |
-| `--text-on-dark-surface-success-bold-default` | color | #2fd88e | = | `green.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-success-bold-default` | color | #2fd88e | = | `green.400` | 0 / 0 | ok | Texte succès fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-success-bold-hovered` | color | #6aebae | = | `green.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.success.bold.default. |
 | `--text-on-dark-surface-success-bold-pressed` | color | #a4f6ca | = | `green.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.success.bold.default. |
-| `--text-on-dark-surface-success-boldest-default` | color | #6aebae | = | `green.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-success-boldest-default` | color | #6aebae | = | `green.300` | 0 / 0 | ok | Texte succès fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-success-boldest-hovered` | color | #a4f6ca | = | `green.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.success.boldest.default. |
 | `--text-on-dark-surface-success-boldest-pressed` | color | #d0fbe2 | = | `green.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.success.boldest.default. |
-| `--text-on-dark-surface-warning-subtlest-default` | color | #f68909 | = | `orange.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-warning-subtlest-default` | color | #f68909 | = | `orange.600` | 0 / 0 | ok | Texte avertissement fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-warning-subtlest-hovered` | color | #fca013 | = | `orange.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.warning.subtlest.default. |
 | `--text-on-dark-surface-warning-subtlest-pressed` | color | #feb939 | = | `orange.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.warning.subtlest.default. |
-| `--text-on-dark-surface-warning-subtle-default` | color | #fca013 | = | `orange.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-warning-subtle-default` | color | #fca013 | = | `orange.500` | 0 / 0 | ok | Texte avertissement fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-warning-subtle-hovered` | color | #feb939 | = | `orange.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.warning.subtle.default. |
 | `--text-on-dark-surface-warning-subtle-pressed` | color | #ffd672 | = | `orange.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.warning.subtle.default. |
-| `--text-on-dark-surface-warning-bold-default` | color | #feb939 | = | `orange.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-warning-bold-default` | color | #feb939 | = | `orange.400` | 0 / 0 | ok | Texte avertissement fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-warning-bold-hovered` | color | #ffd672 | = | `orange.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.warning.bold.default. |
 | `--text-on-dark-surface-warning-bold-pressed` | color | #ffe8a9 | = | `orange.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.warning.bold.default. |
-| `--text-on-dark-surface-warning-boldest-default` | color | #ffd672 | = | `orange.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-warning-boldest-default` | color | #ffd672 | = | `orange.300` | 0 / 0 | ok | Texte avertissement fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-warning-boldest-hovered` | color | #ffe8a9 | = | `orange.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.warning.boldest.default. |
 | `--text-on-dark-surface-warning-boldest-pressed` | color | #fff6d4 | = | `orange.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.warning.boldest.default. |
-| `--text-on-dark-surface-critical-subtlest-default` | color | #e12121 | = | `red.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-critical-subtlest-default` | color | #e12121 | = | `red.600` | 0 / 0 | ok | Texte critique fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-critical-subtlest-hovered` | color | #f44040 | = | `red.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.critical.subtlest.default. |
 | `--text-on-dark-surface-critical-subtlest-pressed` | color | #fc6d6d | = | `red.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.critical.subtlest.default. |
-| `--text-on-dark-surface-critical-subtle-default` | color | #f44040 | = | `red.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-critical-subtle-default` | color | #f44040 | = | `red.500` | 0 / 0 | ok | Texte critique fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-critical-subtle-hovered` | color | #fc6d6d | = | `red.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.critical.subtle.default. |
 | `--text-on-dark-surface-critical-subtle-pressed` | color | #ffa2a2 | = | `red.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.critical.subtle.default. |
-| `--text-on-dark-surface-critical-bold-default` | color | #fc6d6d | = | `red.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-critical-bold-default` | color | #fc6d6d | = | `red.400` | 0 / 0 | ok | Texte critique fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-critical-bold-hovered` | color | #ffa2a2 | = | `red.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.critical.bold.default. |
 | `--text-on-dark-surface-critical-bold-pressed` | color | #ffc8c8 | = | `red.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.critical.bold.default. |
-| `--text-on-dark-surface-critical-boldest-default` | color | #ffa2a2 | = | `red.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-critical-boldest-default` | color | #ffa2a2 | = | `red.300` | 0 / 0 | ok | Texte critique fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-critical-boldest-hovered` | color | #ffc8c8 | = | `red.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.critical.boldest.default. |
 | `--text-on-dark-surface-critical-boldest-pressed` | color | #ffe1e1 | = | `red.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.critical.boldest.default. |
-| `--text-on-dark-surface-information-subtlest-default` | color | #0076d8 | = | `blue.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-information-subtlest-default` | color | #0076d8 | = | `blue.600` | 0 / 0 | ok | Texte information fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-information-subtlest-hovered` | color | #009bfe | = | `blue.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.information.subtlest.default. |
 | `--text-on-dark-surface-information-subtlest-pressed` | color | #26b5ff | = | `blue.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.information.subtlest.default. |
-| `--text-on-dark-surface-information-subtle-default` | color | #009bfe | = | `blue.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-information-subtle-default` | color | #009bfe | = | `blue.500` | 0 / 0 | ok | Texte information fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-information-subtle-hovered` | color | #26b5ff | = | `blue.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.information.subtle.default. |
 | `--text-on-dark-surface-information-subtle-pressed` | color | #71cdff | = | `blue.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.information.subtle.default. |
-| `--text-on-dark-surface-information-bold-default` | color | #26b5ff | = | `blue.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-information-bold-default` | color | #26b5ff | = | `blue.400` | 0 / 0 | ok | Texte information fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-information-bold-hovered` | color | #71cdff | = | `blue.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.information.bold.default. |
 | `--text-on-dark-surface-information-bold-pressed` | color | #b4e3ff | = | `blue.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.information.bold.default. |
-| `--text-on-dark-surface-information-boldest-default` | color | #71cdff | = | `blue.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-information-boldest-default` | color | #71cdff | = | `blue.300` | 0 / 0 | ok | Texte information fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-information-boldest-hovered` | color | #b4e3ff | = | `blue.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.information.boldest.default. |
 | `--text-on-dark-surface-information-boldest-pressed` | color | #ddf1ff | = | `blue.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.information.boldest.default. |
-| `--text-on-dark-surface-accent-purple-subtlest-default` | color | #6e5dc6 | = | `purple.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-purple-subtlest-default` | color | #6e5dc6 | = | `purple.600` | 0 / 0 | ok | Texte de l'accent purple tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-purple-subtlest-hovered` | color | #8270db | = | `purple.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.purple.subtlest.default. |
 | `--text-on-dark-surface-accent-purple-subtlest-pressed` | color | #9897e2 | = | `purple.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.purple.subtlest.default. |
-| `--text-on-dark-surface-accent-purple-subtle-default` | color | #8270db | = | `purple.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-purple-subtle-default` | color | #8270db | = | `purple.500` | 0 / 0 | ok | Texte de l'accent purple secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-purple-subtle-hovered` | color | #9897e2 | = | `purple.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.purple.subtle.default. |
 | `--text-on-dark-surface-accent-purple-subtle-pressed` | color | #b5b8ec | = | `purple.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.purple.subtle.default. |
-| `--text-on-dark-surface-accent-purple-bold-default` | color | #9897e2 | = | `purple.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-purple-bold-default` | color | #9897e2 | = | `purple.400` | 0 / 0 | ok | Texte de l'accent purple de référence fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-purple-bold-hovered` | color | #b5b8ec | = | `purple.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.purple.bold.default. |
 | `--text-on-dark-surface-accent-purple-bold-pressed` | color | #d1d4f4 | = | `purple.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.purple.bold.default. |
-| `--text-on-dark-surface-accent-purple-boldest-default` | color | #b5b8ec | = | `purple.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-purple-boldest-default` | color | #b5b8ec | = | `purple.300` | 0 / 0 | ok | Texte de l'accent purple le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-purple-boldest-hovered` | color | #d1d4f4 | = | `purple.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.purple.boldest.default. |
 | `--text-on-dark-surface-accent-purple-boldest-pressed` | color | #e6e8f9 | = | `purple.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.purple.boldest.default. |
-| `--text-on-dark-surface-accent-teal-subtlest-default` | color | #1c759e | = | `teal.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-teal-subtlest-default` | color | #1c759e | = | `teal.600` | 0 / 0 | ok | Texte de l'accent teal tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-teal-subtlest-hovered` | color | #1f92bb | = | `teal.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.teal.subtlest.default. |
 | `--text-on-dark-surface-accent-teal-subtlest-pressed` | color | #42b2d7 | = | `teal.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.teal.subtlest.default. |
-| `--text-on-dark-surface-accent-teal-subtle-default` | color | #1f92bb | = | `teal.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-teal-subtle-default` | color | #1f92bb | = | `teal.500` | 0 / 0 | ok | Texte de l'accent teal secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-teal-subtle-hovered` | color | #42b2d7 | = | `teal.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.teal.subtle.default. |
 | `--text-on-dark-surface-accent-teal-subtle-pressed` | color | #79cee7 | = | `teal.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.teal.subtle.default. |
-| `--text-on-dark-surface-accent-teal-bold-default` | color | #42b2d7 | = | `teal.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-teal-bold-default` | color | #42b2d7 | = | `teal.400` | 0 / 0 | ok | Texte de l'accent teal de référence fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-teal-bold-hovered` | color | #79cee7 | = | `teal.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.teal.bold.default. |
 | `--text-on-dark-surface-accent-teal-bold-pressed` | color | #afe3f2 | = | `teal.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.teal.bold.default. |
-| `--text-on-dark-surface-accent-teal-boldest-default` | color | #79cee7 | = | `teal.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-teal-boldest-default` | color | #79cee7 | = | `teal.300` | 0 / 0 | ok | Texte de l'accent teal le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-teal-boldest-hovered` | color | #afe3f2 | = | `teal.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.teal.boldest.default. |
 | `--text-on-dark-surface-accent-teal-boldest-pressed` | color | #d5f1f8 | = | `teal.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.teal.boldest.default. |
-| `--text-on-dark-surface-accent-turquoise-subtlest-default` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-turquoise-subtlest-default` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | ok | Texte de l'accent turquoise tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-turquoise-subtlest-hovered` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.turquoise.subtlest.default. |
 | `--text-on-dark-surface-accent-turquoise-subtlest-pressed` | color | #00ffef | = | `turquoise.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.turquoise.subtlest.default. |
-| `--text-on-dark-surface-accent-turquoise-subtle-default` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-turquoise-subtle-default` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | ok | Texte de l'accent turquoise secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-turquoise-subtle-hovered` | color | #00ffef | = | `turquoise.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.turquoise.subtle.default. |
 | `--text-on-dark-surface-accent-turquoise-subtle-pressed` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.turquoise.subtle.default. |
-| `--text-on-dark-surface-accent-turquoise-bold-default` | color | #00ffef | = | `turquoise.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-turquoise-bold-default` | color | #00ffef | = | `turquoise.400` | 0 / 0 | ok | Texte de l'accent turquoise de référence fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-turquoise-bold-hovered` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.turquoise.bold.default. |
 | `--text-on-dark-surface-accent-turquoise-bold-pressed` | color | #81fffb | = | `turquoise.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.turquoise.bold.default. |
-| `--text-on-dark-surface-accent-turquoise-boldest-default` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-turquoise-boldest-default` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | ok | Texte de l'accent turquoise le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thème… |
 | `--text-on-dark-surface-accent-turquoise-boldest-hovered` | color | #81fffb | = | `turquoise.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.turquoise.boldest.default. |
 | `--text-on-dark-surface-accent-turquoise-boldest-pressed` | color | #c0fffc | = | `turquoise.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.turquoise.boldest.default. |
-| `--text-on-dark-surface-accent-magenta-subtlest-default` | color | #c63c8a | = | `magenta.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-magenta-subtlest-default` | color | #c63c8a | = | `magenta.600` | 0 / 0 | ok | Texte de l'accent magenta tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-magenta-subtlest-hovered` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.magenta.subtlest.default. |
 | `--text-on-dark-surface-accent-magenta-subtlest-pressed` | color | #e581c1 | = | `magenta.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.magenta.subtlest.default. |
-| `--text-on-dark-surface-accent-magenta-subtle-default` | color | #da62ac | = | `magenta.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-magenta-subtle-default` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Texte de l'accent magenta secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-magenta-subtle-hovered` | color | #e581c1 | = | `magenta.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.magenta.subtle.default. |
 | `--text-on-dark-surface-accent-magenta-subtle-pressed` | color | #efb2da | = | `magenta.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.magenta.subtle.default. |
-| `--text-on-dark-surface-accent-magenta-bold-default` | color | #e581c1 | = | `magenta.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-magenta-bold-default` | color | #e581c1 | = | `magenta.400` | 0 / 0 | ok | Texte de l'accent magenta de référence fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-magenta-bold-hovered` | color | #efb2da | = | `magenta.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.magenta.bold.default. |
 | `--text-on-dark-surface-accent-magenta-bold-pressed` | color | #f6d4eb | = | `magenta.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.magenta.bold.default. |
-| `--text-on-dark-surface-accent-magenta-boldest-default` | color | #efb2da | = | `magenta.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-magenta-boldest-default` | color | #efb2da | = | `magenta.300` | 0 / 0 | ok | Texte de l'accent magenta le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-magenta-boldest-hovered` | color | #f6d4eb | = | `magenta.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.magenta.boldest.default. |
 | `--text-on-dark-surface-accent-magenta-boldest-pressed` | color | #f9eaf5 | = | `magenta.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.magenta.boldest.default. |
-| `--text-on-dark-surface-accent-blue-grey-subtlest-default` | color | #455d84 | = | `blue-grey.600` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-blue-grey-subtlest-default` | color | #455d84 | = | `blue-grey.600` | 0 / 0 | ok | Texte de l'accent blue-grey tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-blue-grey-subtlest-hovered` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.blue-grey.subtlest.default. |
 | `--text-on-dark-surface-accent-blue-grey-subtlest-pressed` | color | #7993b7 | = | `blue-grey.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.blue-grey.subtlest.default. |
-| `--text-on-dark-surface-accent-blue-grey-subtle-default` | color | #58759f | = | `blue-grey.500` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-blue-grey-subtle-default` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Texte de l'accent blue-grey secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-blue-grey-subtle-hovered` | color | #7993b7 | = | `blue-grey.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.blue-grey.subtle.default. |
 | `--text-on-dark-surface-accent-blue-grey-subtle-pressed` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.blue-grey.subtle.default. |
-| `--text-on-dark-surface-accent-blue-grey-bold-default` | color | #7993b7 | = | `blue-grey.400` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-blue-grey-bold-default` | color | #7993b7 | = | `blue-grey.400` | 0 / 0 | ok | Texte de l'accent blue-grey de référence fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `--text-on-dark-surface-accent-blue-grey-bold-hovered` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.blue-grey.bold.default. |
 | `--text-on-dark-surface-accent-blue-grey-bold-pressed` | color | #d1d9e6 | = | `blue-grey.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.blue-grey.bold.default. |
-| `--text-on-dark-surface-accent-blue-grey-boldest-default` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | absente |  |
+| `--text-on-dark-surface-accent-blue-grey-boldest-default` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | ok | Texte de l'accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thème… |
 | `--text-on-dark-surface-accent-blue-grey-boldest-hovered` | color | #d1d9e6 | = | `blue-grey.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.accent.blue-grey.boldest.default. |
 | `--text-on-dark-surface-accent-blue-grey-boldest-pressed` | color | #eaedf4 | = | `blue-grey.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.blue-grey.boldest.default. |
-| `--border-neutral` | color | #374043 | #f8f8f8 | `border.neutral.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.boldest. |
+| `--border-neutral` | color | #374043 | #f4f4f4 | `border.neutral.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.boldest. |
 | `--border-neutral-subtlest` | color | #eaedee | #3f4a4d | `cool-grey.100` | 7 / 19 | ok | Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. … |
 | `--border-neutral-subtle` | color | #d8dedf | #49585b | `cool-grey.200` | 19 / 46 | ok | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs,… |
 | `--border-neutral-bold` | color | #b5c1c4 | #6f8488 | `cool-grey.300` | 5 / 3 | ok | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas s… |
-| `--border-neutral-boldest` | color | #374043 | #f8f8f8 | `cool-grey.900` | 4 / 0 | ok | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
+| `--border-neutral-boldest` | color | #374043 | #f4f4f4 | `cool-grey.900` | 4 / 0 | ok | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
 | `--border-default` | color | #d8dedf | #49585b | `border.neutral.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtle. |
 | `--border-subtle` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtlest. |
 | `--border-bold` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.bold. |
@@ -458,29 +458,29 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-selected` | color | #2c7ee4 | #97d2f9 | `comete.blue.600` | 2 / 0 | ok | Icône de l'élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avata… |
 | `--icon-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
 | `--icon-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 3 / 0 | ok | Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Butt… |
-| `--icon-on-light-surface-comete` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-brand` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-warning` | color | #9c4f10 | = | `orange.800` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-critical` | color | #e12121 | = | `red.600` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-information` | color | #0076d8 | = | `blue.600` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-accent-purple` | color | #8270db | = | `purple.500` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-accent-teal` | color | #1f92bb | = | `teal.500` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-accent-turquoise` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | absente |  |
-| `--icon-on-light-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | absente |  |
+| `--icon-on-light-surface-comete` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surfa… |
+| `--icon-on-light-surface-brand` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Miroir de icon.on-light-surface.comete pour la charte du client, surchargé par BrandProvider. |
+| `--icon-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Icône succès fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surfa… |
+| `--icon-on-light-surface-warning` | color | #9c4f10 | = | `orange.800` | 0 / 0 | ok | Icône avertissement fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-ligh… |
+| `--icon-on-light-surface-critical` | color | #e12121 | = | `red.600` | 0 / 0 | ok | Icône critique fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-sur… |
+| `--icon-on-light-surface-information` | color | #0076d8 | = | `blue.600` | 0 / 0 | ok | Icône information fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-… |
+| `--icon-on-light-surface-accent-purple` | color | #8270db | = | `purple.500` | 0 / 0 | ok | Icône de l'accent purple fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on… |
+| `--icon-on-light-surface-accent-teal` | color | #1f92bb | = | `teal.500` | 0 / 0 | ok | Icône de l'accent teal fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-l… |
+| `--icon-on-light-surface-accent-turquoise` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | ok | Icône de l'accent turquoise fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text… |
+| `--icon-on-light-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Icône de l'accent magenta fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.o… |
+| `--icon-on-light-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Icône de l'accent blue-grey fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text… |
 | `--icon-on-dark-surface` | color | #ffffff | = | `white.100` | 3 / 0 | ok | Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button con… |
-| `--icon-on-dark-surface-comete` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-brand` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-success` | color | #2fd88e | = | `green.400` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-warning` | color | #ffd672 | = | `orange.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-critical` | color | #ffa2a2 | = | `red.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-information` | color | #71cdff | = | `blue.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-accent-purple` | color | #b5b8ec | = | `purple.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-accent-teal` | color | #79cee7 | = | `teal.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-accent-turquoise` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-accent-magenta` | color | #efb2da | = | `magenta.300` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface-accent-blue-grey` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | absente |  |
+| `--icon-on-dark-surface-comete` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surfac… |
+| `--icon-on-dark-surface-brand` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | Miroir de icon.on-dark-surface.comete pour la charte du client, surchargé par BrandProvider. |
+| `--icon-on-dark-surface-success` | color | #2fd88e | = | `green.400` | 0 / 0 | ok | Icône succès fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surfac… |
+| `--icon-on-dark-surface-warning` | color | #ffd672 | = | `orange.300` | 0 / 0 | ok | Icône avertissement fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark… |
+| `--icon-on-dark-surface-critical` | color | #ffa2a2 | = | `red.300` | 0 / 0 | ok | Icône critique fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surf… |
+| `--icon-on-dark-surface-information` | color | #71cdff | = | `blue.300` | 0 / 0 | ok | Icône information fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-s… |
+| `--icon-on-dark-surface-accent-purple` | color | #b5b8ec | = | `purple.300` | 0 / 0 | ok | Icône de l'accent purple fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on… |
+| `--icon-on-dark-surface-accent-teal` | color | #79cee7 | = | `teal.300` | 0 / 0 | ok | Icône de l'accent teal fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-d… |
+| `--icon-on-dark-surface-accent-turquoise` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | ok | Icône de l'accent turquoise fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text… |
+| `--icon-on-dark-surface-accent-magenta` | color | #efb2da | = | `magenta.300` | 0 / 0 | ok | Icône de l'accent magenta fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.o… |
+| `--icon-on-dark-surface-accent-blue-grey` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | ok | Icône de l'accent blue-grey fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text… |
 
 ## Lot B — sémantique de statut : success, warning, critical, information
 
@@ -488,126 +488,126 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--background-success-subtlest-default` | color | #d0fbe2 | #245041 | `green.100` | 6 / 3 | absente |  |
+| `--background-success-subtlest-default` | color | #d0fbe2 | #245041 | `green.100` | 6 / 3 | ok | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s'imposer. Exemples : Tag, Ico… |
 | `--background-success-subtlest-hovered` | color | #a4f6ca | #036240 | `green.200` | 3 / 0 | ok | État survolé de background.success.subtlest.default. |
 | `--background-success-subtlest-pressed` | color | #6aebae | #00784d | `green.300` | 3 / 0 | ok | État pressé de background.success.subtlest.default. |
-| `--background-success-subtle-default` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | absente |  |
+| `--background-success-subtle-default` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | ok | Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. T… |
 | `--background-success-subtle-hovered` | color | #6aebae | #00784d | `green.300` | 0 / 0 | ok | État survolé de background.success.subtle.default. |
 | `--background-success-subtle-pressed` | color | #2fd88e | #009b60 | `green.400` | 0 / 0 | ok | État pressé de background.success.subtle.default. |
-| `--background-success-bold-default` | color | #00784d | = | `green.700` | 8 / 2 | absente |  |
+| `--background-success-bold-default` | color | #00784d | = | `green.700` | 8 / 2 | ok | Fond succès plein, pour une réussite ou un statut validé qui doit ressortir. Exemples : Button contained succ… |
 | `--background-success-bold-hovered` | color | #036240 | #009b60 | `green.800` | 2 / 0 | ok | État survolé de background.success.bold.default. |
 | `--background-success-bold-pressed` | color | #245041 | #0abf76 | `green.900` | 2 / 0 | ok | État pressé de background.success.bold.default. |
 | `--background-success-boldest-default` | color | #036240 | #a4f6ca | `green.800` | 0 / 0 | ok | Fond succès le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Tex… |
 | `--background-success-boldest-hovered` | color | #245041 | #d0fbe2 | `green.900` | 0 / 0 | ok | État survolé de background.success.boldest.default. |
 | `--background-success-boldest-pressed` | color | #0e2d24 | #ebfef4 | `green.950` | 0 / 0 | ok | État pressé de background.success.boldest.default. |
-| `--background-warning-subtlest-default` | color | #fff6d4 | #7e4210 | `orange.100` | 7 / 3 | absente |  |
+| `--background-warning-subtlest-default` | color | #fff6d4 | #7e4210 | `orange.100` | 7 / 3 | ok | Fond avertissement le plus léger, pour signaler un point d'attention non bloquant sans s'imposer. Exemples : … |
 | `--background-warning-subtlest-hovered` | color | #ffe8a9 | #9c4f10 | `orange.200` | 3 / 0 | ok | État survolé de background.warning.subtlest.default. |
 | `--background-warning-subtlest-pressed` | color | #ffd672 | #c56509 | `orange.300` | 3 / 0 | ok | État pressé de background.warning.subtlest.default. |
-| `--background-warning-subtle-default` | color | #ffe8a9 | #9c4f10 | `orange.200` | 0 / 0 | absente |  |
+| `--background-warning-subtle-default` | color | #ffe8a9 | #9c4f10 | `orange.200` | 0 / 0 | ok | Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus vis… |
 | `--background-warning-subtle-hovered` | color | #ffd672 | #c56509 | `orange.300` | 0 / 0 | ok | État survolé de background.warning.subtle.default. |
 | `--background-warning-subtle-pressed` | color | #feb939 | #f68909 | `orange.400` | 0 / 0 | ok | État pressé de background.warning.subtle.default. |
-| `--background-warning-bold-default` | color | #feb939 | = | `orange.400` | 8 / 4 | absente |  |
+| `--background-warning-bold-default` | color | #feb939 | = | `orange.400` | 8 / 4 | ok | Fond avertissement plein, pour un point d'attention non bloquant qui doit ressortir. Exemples : Button contai… |
 | `--background-warning-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 2 / 0 | ok | État survolé de background.warning.bold.default. |
 | `--background-warning-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 2 / 0 | ok | État pressé de background.warning.bold.default. |
 | `--background-warning-boldest-default` | color | #9c4f10 | #ffe8a9 | `orange.800` | 0 / 0 | ok | Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bande… |
 | `--background-warning-boldest-hovered` | color | #7e4210 | #fff6d4 | `orange.900` | 0 / 0 | ok | État survolé de background.warning.boldest.default. |
 | `--background-warning-boldest-pressed` | color | #441f06 | #fffbed | `orange.950` | 0 / 0 | ok | État pressé de background.warning.boldest.default. |
-| `--background-critical-subtlest-default` | color | #ffe1e1 | #821a1a | `red.100` | 7 / 1 | absente |  |
+| `--background-critical-subtlest-default` | color | #ffe1e1 | #821a1a | `red.100` | 7 / 1 | ok | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s'imposer. E… |
 | `--background-critical-subtlest-hovered` | color | #ffc8c8 | #9d1717 | `red.200` | 5 / 0 | ok | État survolé de background.critical.subtlest.default. |
 | `--background-critical-subtlest-pressed` | color | #ffa2a2 | #be1717 | `red.300` | 5 / 0 | ok | État pressé de background.critical.subtlest.default. |
-| `--background-critical-subtle-default` | color | #ffc8c8 | #9d1717 | `red.200` | 0 / 0 | absente |  |
+| `--background-critical-subtle-default` | color | #ffc8c8 | #9d1717 | `red.200` | 0 / 0 | ok | Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible… |
 | `--background-critical-subtle-hovered` | color | #ffa2a2 | #be1717 | `red.300` | 0 / 0 | ok | État survolé de background.critical.subtle.default. |
 | `--background-critical-subtle-pressed` | color | #fc6d6d | #e12121 | `red.400` | 0 / 0 | ok | État pressé de background.critical.subtle.default. |
-| `--background-critical-bold-default` | color | #e12121 | = | `red.600` | 10 / 2 | absente |  |
+| `--background-critical-bold-default` | color | #e12121 | = | `red.600` | 10 / 2 | ok | Fond critique plein, pour une erreur, un danger ou une action destructrice qui doit ressortir. Exemples : But… |
 | `--background-critical-bold-hovered` | color | #be1717 | #f44040 | `red.700` | 4 / 0 | ok | État survolé de background.critical.bold.default. |
 | `--background-critical-bold-pressed` | color | #9d1717 | #fc6d6d | `red.800` | 4 / 0 | ok | État pressé de background.critical.bold.default. |
 | `--background-critical-boldest-default` | color | #9d1717 | #ffc8c8 | `red.800` | 0 / 0 | ok | Fond critique le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. T… |
 | `--background-critical-boldest-hovered` | color | #821a1a | #ffe1e1 | `red.900` | 0 / 0 | ok | État survolé de background.critical.boldest.default. |
 | `--background-critical-boldest-pressed` | color | #2e1717 | #fef2f2 | `red.950` | 0 / 0 | ok | État pressé de background.critical.boldest.default. |
-| `--background-information-subtlest-default` | color | #ddf1ff | #034477 | `blue.100` | 6 / 1 | absente |  |
+| `--background-information-subtlest-default` | color | #ddf1ff | #034477 | `blue.100` | 6 / 1 | ok | Fond information le plus léger, pour signaler une information neutre ou une aide sans s'imposer. Exemples : T… |
 | `--background-information-subtlest-hovered` | color | #b4e3ff | #005391 | `blue.200` | 5 / 0 | ok | État survolé de background.information.subtlest.default. |
 | `--background-information-subtlest-pressed` | color | #71cdff | #0060b0 | `blue.300` | 5 / 0 | ok | État pressé de background.information.subtlest.default. |
-| `--background-information-subtle-default` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | absente |  |
+| `--background-information-subtle-default` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | ok | Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus v… |
 | `--background-information-subtle-hovered` | color | #71cdff | #0060b0 | `blue.300` | 0 / 0 | ok | État survolé de background.information.subtle.default. |
 | `--background-information-subtle-pressed` | color | #26b5ff | #0076d8 | `blue.400` | 0 / 0 | ok | État pressé de background.information.subtle.default. |
-| `--background-information-bold-default` | color | #0076d8 | = | `blue.600` | 8 / 0 | absente |  |
+| `--background-information-bold-default` | color | #0076d8 | = | `blue.600` | 8 / 0 | ok | Fond information plein, pour une information neutre ou une aide qui doit ressortir. Exemples : Button contain… |
 | `--background-information-bold-hovered` | color | #0060b0 | #009bfe | `blue.700` | 4 / 0 | ok | État survolé de background.information.bold.default. |
 | `--background-information-bold-pressed` | color | #005391 | #26b5ff | `blue.800` | 4 / 0 | ok | État pressé de background.information.bold.default. |
 | `--background-information-boldest-default` | color | #005391 | #b4e3ff | `blue.800` | 0 / 0 | ok | Fond information le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau… |
 | `--background-information-boldest-hovered` | color | #034477 | #ddf1ff | `blue.900` | 0 / 0 | ok | État survolé de background.information.boldest.default. |
 | `--background-information-boldest-pressed` | color | #023059 | #eff8ff | `blue.950` | 0 / 0 | ok | État pressé de background.information.boldest.default. |
 | `--text-success-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.default. |
-| `--text-success-subtlest-default` | color | #0abf76 | #009b60 | `green.500` | 0 / 0 | absente |  |
+| `--text-success-subtlest-default` | color | #0abf76 | #009b60 | `green.500` | 0 / 0 | ok | Texte succès tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-success-subtlest-hovered` | color | #009b60 | #0abf76 | `green.600` | 0 / 0 | ok | État survolé de text.success.subtlest.default. |
 | `--text-success-subtlest-pressed` | color | #00784d | #2fd88e | `green.700` | 0 / 0 | ok | État pressé de text.success.subtlest.default. |
-| `--text-success-subtle-default` | color | #009b60 | #0abf76 | `green.600` | 0 / 0 | absente |  |
+| `--text-success-subtle-default` | color | #009b60 | #0abf76 | `green.600` | 0 / 0 | ok | Texte succès secondaire, aux côtés de text.success.bold.default. |
 | `--text-success-subtle-hovered` | color | #00784d | #2fd88e | `green.700` | 0 / 0 | ok | État survolé de text.success.subtle.default. |
 | `--text-success-subtle-pressed` | color | #036240 | #6aebae | `green.800` | 0 / 0 | ok | État pressé de text.success.subtle.default. |
-| `--text-success-bold-default` | color | #00784d | #2fd88e | `green.700` | 5 / 5 | absente |  |
+| `--text-success-bold-default` | color | #00784d | #2fd88e | `green.700` | 5 / 5 | ok | Texte de statut succès de référence, pour une réussite ou un statut validé. Exemples : texte d'un message suc… |
 | `--text-success-bold-hovered` | color | #036240 | #6aebae | `green.800` | 0 / 0 | ok | État survolé de text.success.bold.default. |
 | `--text-success-bold-pressed` | color | #245041 | #a4f6ca | `green.900` | 0 / 0 | ok | État pressé de text.success.bold.default. |
-| `--text-success-boldest-default` | color | #036240 | #6aebae | `green.800` | 0 / 0 | absente |  |
+| `--text-success-boldest-default` | color | #036240 | #6aebae | `green.800` | 0 / 0 | ok | Texte succès le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart success. |
 | `--text-success-boldest-hovered` | color | #245041 | #a4f6ca | `green.900` | 0 / 0 | ok | État survolé de text.success.boldest.default. |
 | `--text-success-boldest-pressed` | color | #0e2d24 | #d0fbe2 | `green.950` | 0 / 0 | ok | État pressé de text.success.boldest.default. |
 | `--text-success-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.hovered. |
 | `--text-success-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.pressed. |
 | `--text-warning-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.warning.bold.default. |
-| `--text-warning-subtlest-default` | color | #fca013 | #f68909 | `orange.500` | 0 / 0 | absente |  |
+| `--text-warning-subtlest-default` | color | #fca013 | #f68909 | `orange.500` | 0 / 0 | ok | Texte avertissement tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-warning-subtlest-hovered` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | ok | État survolé de text.warning.subtlest.default. |
 | `--text-warning-subtlest-pressed` | color | #c56509 | #feb939 | `orange.700` | 0 / 0 | ok | État pressé de text.warning.subtlest.default. |
-| `--text-warning-subtle-default` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | absente |  |
+| `--text-warning-subtle-default` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | ok | Texte avertissement secondaire, aux côtés de text.warning.bold.default. |
 | `--text-warning-subtle-hovered` | color | #c56509 | #feb939 | `orange.700` | 0 / 0 | ok | État survolé de text.warning.subtle.default. |
 | `--text-warning-subtle-pressed` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | ok | État pressé de text.warning.subtle.default. |
-| `--text-warning-bold-default` | color | #c56509 | #feb939 | `orange.700` | 3 / 3 | absente |  |
+| `--text-warning-bold-default` | color | #c56509 | #feb939 | `orange.700` | 3 / 3 | ok | Texte de statut avertissement de référence, pour un point d'attention non bloquant. Exemples : texte d'un mes… |
 | `--text-warning-bold-hovered` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | ok | État survolé de text.warning.bold.default. |
 | `--text-warning-bold-pressed` | color | #7e4210 | #ffe8a9 | `orange.900` | 0 / 0 | ok | État pressé de text.warning.bold.default. |
-| `--text-warning-boldest-default` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | absente |  |
+| `--text-warning-boldest-default` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | ok | Texte avertissement le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart warni… |
 | `--text-warning-boldest-hovered` | color | #7e4210 | #ffe8a9 | `orange.900` | 0 / 0 | ok | État survolé de text.warning.boldest.default. |
 | `--text-warning-boldest-pressed` | color | #441f06 | #fff6d4 | `orange.950` | 0 / 0 | ok | État pressé de text.warning.boldest.default. |
 | `--text-warning-hovered` | color | #9c4f10 | #ffd672 | `text.warning.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.warning.bold.hovered. |
 | `--text-warning-pressed` | color | #7e4210 | #ffe8a9 | `text.warning.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.warning.bold.pressed. |
 | `--text-critical-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.critical.bold.default. |
-| `--text-critical-subtlest-default` | color | #f44040 | #e12121 | `red.500` | 0 / 0 | absente |  |
+| `--text-critical-subtlest-default` | color | #f44040 | #e12121 | `red.500` | 0 / 0 | ok | Texte critique tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-critical-subtlest-hovered` | color | #e12121 | #f44040 | `red.600` | 0 / 0 | ok | État survolé de text.critical.subtlest.default. |
 | `--text-critical-subtlest-pressed` | color | #be1717 | #fc6d6d | `red.700` | 0 / 0 | ok | État pressé de text.critical.subtlest.default. |
-| `--text-critical-subtle-default` | color | #e12121 | #f44040 | `red.600` | 0 / 0 | absente |  |
+| `--text-critical-subtle-default` | color | #e12121 | #f44040 | `red.600` | 0 / 0 | ok | Texte critique secondaire, aux côtés de text.critical.bold.default. |
 | `--text-critical-subtle-hovered` | color | #be1717 | #fc6d6d | `red.700` | 0 / 0 | ok | État survolé de text.critical.subtle.default. |
 | `--text-critical-subtle-pressed` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | ok | État pressé de text.critical.subtle.default. |
-| `--text-critical-bold-default` | color | #be1717 | #fc6d6d | `red.700` | 16 / 2 | absente |  |
+| `--text-critical-bold-default` | color | #be1717 | #fc6d6d | `red.700` | 16 / 2 | ok | Texte de statut critique de référence, pour une erreur, un danger ou une action destructrice. Exemples : mess… |
 | `--text-critical-bold-hovered` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | ok | État survolé de text.critical.bold.default. |
 | `--text-critical-bold-pressed` | color | #821a1a | #ffc8c8 | `red.900` | 0 / 0 | ok | État pressé de text.critical.bold.default. |
-| `--text-critical-boldest-default` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | absente |  |
+| `--text-critical-boldest-default` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | ok | Texte critique le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart critical. |
 | `--text-critical-boldest-hovered` | color | #821a1a | #ffc8c8 | `red.900` | 0 / 0 | ok | État survolé de text.critical.boldest.default. |
 | `--text-critical-boldest-pressed` | color | #2e1717 | #ffe1e1 | `red.950` | 0 / 0 | ok | État pressé de text.critical.boldest.default. |
 | `--text-critical-hovered` | color | #9d1717 | #ffa2a2 | `text.critical.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.critical.bold.hovered. |
 | `--text-critical-pressed` | color | #821a1a | #ffc8c8 | `text.critical.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.critical.bold.pressed. |
 | `--text-information-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.information.bold.default. |
-| `--text-information-subtlest-default` | color | #009bfe | #0076d8 | `blue.500` | 0 / 0 | absente |  |
+| `--text-information-subtlest-default` | color | #009bfe | #0076d8 | `blue.500` | 0 / 0 | ok | Texte information tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-information-subtlest-hovered` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | ok | État survolé de text.information.subtlest.default. |
 | `--text-information-subtlest-pressed` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | ok | État pressé de text.information.subtlest.default. |
-| `--text-information-subtle-default` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | absente |  |
+| `--text-information-subtle-default` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | ok | Texte information secondaire, aux côtés de text.information.bold.default. |
 | `--text-information-subtle-hovered` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | ok | État survolé de text.information.subtle.default. |
 | `--text-information-subtle-pressed` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | ok | État pressé de text.information.subtle.default. |
-| `--text-information-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 13 / 7 | absente |  |
+| `--text-information-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 13 / 7 | ok | Texte de statut information de référence, pour une information neutre ou une aide. Exemples : texte d'un mess… |
 | `--text-information-bold-hovered` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | ok | État survolé de text.information.bold.default. |
 | `--text-information-bold-pressed` | color | #034477 | #b4e3ff | `blue.900` | 0 / 0 | ok | État pressé de text.information.bold.default. |
-| `--text-information-boldest-default` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | absente |  |
+| `--text-information-boldest-default` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | ok | Texte information le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart informa… |
 | `--text-information-boldest-hovered` | color | #034477 | #b4e3ff | `blue.900` | 0 / 0 | ok | État survolé de text.information.boldest.default. |
 | `--text-information-boldest-pressed` | color | #023059 | #ddf1ff | `blue.950` | 0 / 0 | ok | État pressé de text.information.boldest.default. |
 | `--text-information-hovered` | color | #005391 | #71cdff | `text.information.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.information.bold.hovered. |
 | `--text-information-pressed` | color | #034477 | #b4e3ff | `text.information.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.information.bold.pressed. |
-| `--border-success-subtle` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | absente |  |
-| `--border-success-bold` | color | #009b60 | #0abf76 | `green.600` | 3 / 2 | absente |  |
-| `--border-warning-subtle` | color | #ffe8a9 | #9c4f10 | `orange.200` | 0 / 0 | absente |  |
-| `--border-warning-bold` | color | #f68909 | #fca013 | `orange.600` | 3 / 1 | absente |  |
-| `--border-critical-subtle` | color | #ffc8c8 | #9d1717 | `red.200` | 0 / 0 | absente |  |
-| `--border-critical-bold` | color | #e12121 | #f44040 | `red.600` | 5 / 0 | absente |  |
-| `--border-information-subtle` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | absente |  |
-| `--border-information-bold` | color | #0076d8 | #009bfe | `blue.600` | 3 / 1 | absente |  |
-| `--icon-success` | color | #009b60 | #2fd88e | `green.600` | 1 / 0 | absente |  |
-| `--icon-warning` | color | #9c4f10 | #ffd672 | `orange.800` | 1 / 0 | absente |  |
-| `--icon-critical` | color | #e12121 | #ffa2a2 | `red.600` | 2 / 0 | absente |  |
-| `--icon-information` | color | #0076d8 | #71cdff | `blue.600` | 0 / 0 | absente |  |
+| `--border-success-subtle` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | ok | Bordure succès discrète, pour un conteneur teinté. Exemple : encart sur background.success.subtlest.default. … |
+| `--border-success-bold` | color | #009b60 | #0abf76 | `green.600` | 3 / 2 | ok | Bordure succès appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined succes… |
+| `--border-warning-subtle` | color | #ffe8a9 | #9c4f10 | `orange.200` | 0 / 0 | ok | Bordure avertissement discrète, pour un conteneur teinté. Exemple : encart sur background.warning.subtlest.de… |
+| `--border-warning-bold` | color | #f68909 | #fca013 | `orange.600` | 3 / 1 | ok | Bordure avertissement appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined… |
+| `--border-critical-subtle` | color | #ffc8c8 | #9d1717 | `red.200` | 0 / 0 | ok | Bordure critique discrète, pour un conteneur teinté. Exemple : encart sur background.critical.subtlest.defaul… |
+| `--border-critical-bold` | color | #e12121 | #f44040 | `red.600` | 5 / 0 | ok | Bordure critique appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemples : Button outlined cri… |
+| `--border-information-subtle` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | ok | Bordure information discrète, pour un conteneur teinté. Exemple : encart sur background.information.subtlest.… |
+| `--border-information-bold` | color | #0076d8 | #009bfe | `blue.600` | 3 / 1 | ok | Bordure information appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined i… |
+| `--icon-success` | color | #009b60 | #2fd88e | `green.600` | 1 / 0 | ok | Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success… |
+| `--icon-warning` | color | #9c4f10 | #ffd672 | `orange.800` | 1 / 0 | ok | Icône de statut avertissement, pour un point d'attention non bloquant. Exemples : Banner, SectionMessage, Tag… |
+| `--icon-critical` | color | #e12121 | #ffa2a2 | `red.600` | 2 / 0 | ok | Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMe… |
+| `--icon-information` | color | #0076d8 | #71cdff | `blue.600` | 0 / 0 | ok | Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag … |
 
 ## Lot C — marque : brand, comete, accent, cycle, logo
 
@@ -639,61 +639,61 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-brand-boldest-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 1 / 0 | ok | Miroir de background.comete.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : … |
 | `--background-brand-boldest-hovered` | color | #224986 | #dceefd | `comete.blue.900` | 1 / 0 | ok | État survolé de background.brand.boldest.default. |
 | `--background-brand-boldest-pressed` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 1 / 0 | ok | État pressé de background.brand.boldest.default. |
-| `--background-accent-purple-subtlest-default` | color | #e6e8f9 | #453d72 | `purple.100` | 6 / 0 | absente |  |
+| `--background-accent-purple-subtlest-default` | color | #e6e8f9 | #453d72 | `purple.100` | 6 / 0 | ok | Fond de l'accent purple le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exempl… |
 | `--background-accent-purple-subtlest-hovered` | color | #d1d4f4 | #51458e | `purple.200` | 3 / 0 | ok | État survolé de background.accent.purple.subtlest.default. |
 | `--background-accent-purple-subtlest-pressed` | color | #b5b8ec | #5e4db2 | `purple.300` | 3 / 0 | ok | État pressé de background.accent.purple.subtlest.default. |
-| `--background-accent-purple-subtle-default` | color | #d1d4f4 | #51458e | `purple.200` | 0 / 0 | absente |  |
+| `--background-accent-purple-subtle-default` | color | #d1d4f4 | #51458e | `purple.200` | 0 / 0 | ok | Fond de l'accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marqua… |
 | `--background-accent-purple-subtle-hovered` | color | #b5b8ec | #5e4db2 | `purple.300` | 0 / 0 | ok | État survolé de background.accent.purple.subtle.default. |
 | `--background-accent-purple-subtle-pressed` | color | #9897e2 | #6e5dc6 | `purple.400` | 0 / 0 | ok | État pressé de background.accent.purple.subtle.default. |
-| `--background-accent-purple-bold-default` | color | #6e5dc6 | = | `purple.600` | 6 / 1 | absente |  |
+| `--background-accent-purple-bold-default` | color | #6e5dc6 | = | `purple.600` | 6 / 1 | ok | Fond de l'accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner … |
 | `--background-accent-purple-bold-hovered` | color | #5e4db2 | #8270db | `purple.700` | 2 / 0 | ok | État survolé de background.accent.purple.bold.default. |
 | `--background-accent-purple-bold-pressed` | color | #453d72 | #9897e2 | `purple.900` | 2 / 0 | ok | État pressé de background.accent.purple.bold.default. |
 | `--background-accent-purple-boldest-default` | color | #51458e | #d1d4f4 | `purple.800` | 0 / 0 | ok | Fond de l'accent purple le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, … |
 | `--background-accent-purple-boldest-hovered` | color | #453d72 | #e6e8f9 | `purple.900` | 0 / 0 | ok | État survolé de background.accent.purple.boldest.default. |
 | `--background-accent-purple-boldest-pressed` | color | #292442 | #f3f0ff | `purple.950` | 0 / 0 | ok | État pressé de background.accent.purple.boldest.default. |
-| `--background-accent-teal-subtlest-default` | color | #d5f1f8 | #1f435a | `teal.100` | 6 / 0 | absente |  |
+| `--background-accent-teal-subtlest-default` | color | #d5f1f8 | #1f435a | `teal.100` | 6 / 0 | ok | Fond de l'accent teal le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples… |
 | `--background-accent-teal-subtlest-hovered` | color | #afe3f2 | #215069 | `teal.200` | 3 / 0 | ok | État survolé de background.accent.teal.subtlest.default. |
 | `--background-accent-teal-subtlest-pressed` | color | #79cee7 | #1e6080 | `teal.300` | 3 / 0 | ok | État pressé de background.accent.teal.subtlest.default. |
-| `--background-accent-teal-subtle-default` | color | #afe3f2 | #215069 | `teal.200` | 0 / 0 | absente |  |
+| `--background-accent-teal-subtle-default` | color | #afe3f2 | #215069 | `teal.200` | 0 / 0 | ok | Fond de l'accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage p… |
 | `--background-accent-teal-subtle-hovered` | color | #79cee7 | #1e6080 | `teal.300` | 0 / 0 | ok | État survolé de background.accent.teal.subtle.default. |
 | `--background-accent-teal-subtle-pressed` | color | #42b2d7 | #1c759e | `teal.400` | 0 / 0 | ok | État pressé de background.accent.teal.subtle.default. |
-| `--background-accent-teal-bold-default` | color | #1c759e | #1f92bb | `teal.600` | 4 / 0 | absente |  |
+| `--background-accent-teal-bold-default` | color | #1c759e | #1f92bb | `teal.600` | 4 / 0 | ok | Fond de l'accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et … |
 | `--background-accent-teal-bold-hovered` | color | #1e6080 | #42b2d7 | `teal.700` | 2 / 0 | ok | État survolé de background.accent.teal.bold.default. |
 | `--background-accent-teal-bold-pressed` | color | #215069 | #79cee7 | `teal.800` | 2 / 0 | ok | État pressé de background.accent.teal.bold.default. |
 | `--background-accent-teal-boldest-default` | color | #215069 | #afe3f2 | `teal.800` | 0 / 0 | ok | Fond de l'accent teal le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, ba… |
 | `--background-accent-teal-boldest-hovered` | color | #1f435a | #d5f1f8 | `teal.900` | 0 / 0 | ok | État survolé de background.accent.teal.boldest.default. |
 | `--background-accent-teal-boldest-pressed` | color | #0f2b3d | #eefafd | `teal.950` | 0 / 0 | ok | État pressé de background.accent.teal.boldest.default. |
-| `--background-accent-turquoise-subtlest-default` | color | #c0fffc | #045d5d | `turquoise.100` | 6 / 0 | absente |  |
+| `--background-accent-turquoise-subtlest-default` | color | #c0fffc | #045d5d | `turquoise.100` | 6 / 0 | ok | Fond de l'accent turquoise le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exe… |
 | `--background-accent-turquoise-subtlest-hovered` | color | #81fffb | #007271 | `turquoise.200` | 3 / 0 | ok | État survolé de background.accent.turquoise.subtlest.default. |
 | `--background-accent-turquoise-subtlest-pressed` | color | #3afff9 | #00918d | `turquoise.300` | 3 / 0 | ok | État pressé de background.accent.turquoise.subtlest.default. |
-| `--background-accent-turquoise-subtle-default` | color | #81fffb | #007271 | `turquoise.200` | 0 / 0 | absente |  |
+| `--background-accent-turquoise-subtle-default` | color | #81fffb | #007271 | `turquoise.200` | 0 / 0 | ok | Fond de l'accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un … |
 | `--background-accent-turquoise-subtle-hovered` | color | #3afff9 | #00918d | `turquoise.300` | 0 / 0 | ok | État survolé de background.accent.turquoise.subtle.default. |
 | `--background-accent-turquoise-subtle-pressed` | color | #00ffef | #00b7b1 | `turquoise.400` | 0 / 0 | ok | État pressé de background.accent.turquoise.subtle.default. |
-| `--background-accent-turquoise-bold-default` | color | #00b7b1 | = | `turquoise.600` | 4 / 0 | absente |  |
+| `--background-accent-turquoise-bold-default` | color | #00b7b1 | = | `turquoise.600` | 4 / 0 | ok | Fond de l'accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badg… |
 | `--background-accent-turquoise-bold-hovered` | color | #00918d | #00e2d5 | `turquoise.700` | 2 / 0 | ok | État survolé de background.accent.turquoise.bold.default. |
 | `--background-accent-turquoise-bold-pressed` | color | #007271 | #00ffef | `turquoise.800` | 2 / 0 | ok | État pressé de background.accent.turquoise.bold.default. |
 | `--background-accent-turquoise-boldest-default` | color | #007271 | #81fffb | `turquoise.800` | 0 / 0 | ok | Fond de l'accent turquoise le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bol… |
 | `--background-accent-turquoise-boldest-hovered` | color | #045d5d | #c0fffc | `turquoise.900` | 0 / 0 | ok | État survolé de background.accent.turquoise.boldest.default. |
 | `--background-accent-turquoise-boldest-pressed` | color | #00373a | #edfffd | `turquoise.950` | 0 / 0 | ok | État pressé de background.accent.turquoise.boldest.default. |
-| `--background-accent-magenta-subtlest-default` | color | #f9eaf5 | #762550 | `magenta.100` | 6 / 0 | absente |  |
+| `--background-accent-magenta-subtlest-default` | color | #f9eaf5 | #762550 | `magenta.100` | 6 / 0 | ok | Fond de l'accent magenta le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemp… |
 | `--background-accent-magenta-subtlest-hovered` | color | #f6d4eb | #8d275d | `magenta.200` | 3 / 0 | ok | État survolé de background.accent.magenta.subtlest.default. |
 | `--background-accent-magenta-subtlest-pressed` | color | #efb2da | #aa2c6f | `magenta.300` | 3 / 0 | ok | État pressé de background.accent.magenta.subtlest.default. |
-| `--background-accent-magenta-subtle-default` | color | #f6d4eb | #8d275d | `magenta.200` | 0 / 0 | absente |  |
+| `--background-accent-magenta-subtle-default` | color | #f6d4eb | #8d275d | `magenta.200` | 0 / 0 | ok | Fond de l'accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marq… |
 | `--background-accent-magenta-subtle-hovered` | color | #efb2da | #aa2c6f | `magenta.300` | 0 / 0 | ok | État survolé de background.accent.magenta.subtle.default. |
 | `--background-accent-magenta-subtle-pressed` | color | #e581c1 | #c63c8a | `magenta.400` | 0 / 0 | ok | État pressé de background.accent.magenta.subtle.default. |
-| `--background-accent-magenta-bold-default` | color | #c63c8a | = | `magenta.600` | 4 / 0 | absente |  |
+| `--background-accent-magenta-bold-default` | color | #c63c8a | = | `magenta.600` | 4 / 0 | ok | Fond de l'accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge … |
 | `--background-accent-magenta-bold-hovered` | color | #aa2c6f | #da62ac | `magenta.700` | 2 / 0 | ok | État survolé de background.accent.magenta.bold.default. |
 | `--background-accent-magenta-bold-pressed` | color | #8d275d | #e581c1 | `magenta.800` | 2 / 0 | ok | État pressé de background.accent.magenta.bold.default. |
 | `--background-accent-magenta-boldest-default` | color | #8d275d | #f6d4eb | `magenta.800` | 0 / 0 | ok | Fond de l'accent magenta le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold,… |
 | `--background-accent-magenta-boldest-hovered` | color | #762550 | #f9eaf5 | `magenta.900` | 0 / 0 | ok | État survolé de background.accent.magenta.boldest.default. |
 | `--background-accent-magenta-boldest-pressed` | color | #47102d | #fcf3f9 | `magenta.950` | 0 / 0 | ok | État pressé de background.accent.magenta.boldest.default. |
-| `--background-accent-blue-grey-subtlest-default` | color | #eaedf4 | #2c374b | `blue-grey.100` | 6 / 0 | absente |  |
+| `--background-accent-blue-grey-subtlest-default` | color | #eaedf4 | #2c374b | `blue-grey.100` | 6 / 0 | ok | Fond de l'accent blue-grey le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exe… |
 | `--background-accent-blue-grey-subtlest-hovered` | color | #d1d9e6 | #32415a | `blue-grey.200` | 3 / 0 | ok | État survolé de background.accent.blue-grey.subtlest.default. |
 | `--background-accent-blue-grey-subtlest-pressed` | color | #a8b9d1 | #384b6c | `blue-grey.300` | 3 / 0 | ok | État pressé de background.accent.blue-grey.subtlest.default. |
-| `--background-accent-blue-grey-subtle-default` | color | #d1d9e6 | #32415a | `blue-grey.200` | 0 / 0 | absente |  |
+| `--background-accent-blue-grey-subtle-default` | color | #d1d9e6 | #32415a | `blue-grey.200` | 0 / 0 | ok | Fond de l'accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un … |
 | `--background-accent-blue-grey-subtle-hovered` | color | #a8b9d1 | #384b6c | `blue-grey.300` | 0 / 0 | ok | État survolé de background.accent.blue-grey.subtle.default. |
 | `--background-accent-blue-grey-subtle-pressed` | color | #7993b7 | #455d84 | `blue-grey.400` | 0 / 0 | ok | État pressé de background.accent.blue-grey.subtle.default. |
-| `--background-accent-blue-grey-bold-default` | color | #455d84 | = | `blue-grey.600` | 4 / 0 | absente |  |
+| `--background-accent-blue-grey-bold-default` | color | #455d84 | = | `blue-grey.600` | 4 / 0 | ok | Fond de l'accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badg… |
 | `--background-accent-blue-grey-bold-hovered` | color | #384b6c | #58759f | `blue-grey.700` | 2 / 0 | ok | État survolé de background.accent.blue-grey.bold.default. |
 | `--background-accent-blue-grey-bold-pressed` | color | #32415a | #7993b7 | `blue-grey.800` | 2 / 0 | ok | État pressé de background.accent.blue-grey.bold.default. |
 | `--background-accent-blue-grey-boldest-default` | color | #32415a | #d1d9e6 | `blue-grey.800` | 0 / 0 | ok | Fond de l'accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bol… |
@@ -713,13 +713,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-cycle-day-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
 | `--surface-comete` | color | #1e3661 | = | `comete.blue.950` | 0 / 2 | ok | Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Text… |
 | `--text-comete-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.default. |
-| `--text-comete-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | absente |  |
+| `--text-comete-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | ok | Texte Comète tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-comete-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | État survolé de text.comete.subtlest.default. |
 | `--text-comete-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État pressé de text.comete.subtlest.default. |
-| `--text-comete-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | absente |  |
+| `--text-comete-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | Texte Comète secondaire, aux côtés de text.comete.bold.default. |
 | `--text-comete-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État survolé de text.comete.subtle.default. |
 | `--text-comete-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État pressé de text.comete.subtle.default. |
-| `--text-comete-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 3 / 0 | absente |  |
+| `--text-comete-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 3 / 0 | ok | Texte interactif Comète : lien, action textuelle. Exemple : Button link comete. Pour la charte du client, uti… |
 | `--text-comete-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.comete.bold.default. |
 | `--text-comete-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.comete.bold.default. |
 | `--text-comete-boldest` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.boldest.default. |
@@ -729,13 +729,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-comete-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.hovered. |
 | `--text-comete-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.pressed. |
 | `--text-brand-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.default. |
-| `--text-brand-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | absente |  |
+| `--text-brand-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | ok | Miroir de text.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | État survolé de text.brand.subtlest.default. |
 | `--text-brand-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État pressé de text.brand.subtlest.default. |
-| `--text-brand-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | absente |  |
+| `--text-brand-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | Miroir de text.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État survolé de text.brand.subtle.default. |
 | `--text-brand-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État pressé de text.brand.subtle.default. |
-| `--text-brand-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 1 / 7 | absente |  |
+| `--text-brand-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 1 / 7 | ok | Miroir de text.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.brand.bold.default. |
 | `--text-brand-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.brand.bold.default. |
 | `--text-brand-boldest` | color | #2354aa | #97d2f9 | `text.brand.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.boldest.default. |
@@ -745,96 +745,96 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-brand-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.hovered. |
 | `--text-brand-pressed` | color | #224986 | #c1e3fc | `text.brand.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.pressed. |
 | `--text-accent-purple-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.default. |
-| `--text-accent-purple-subtlest-default` | color | #8270db | #6e5dc6 | `purple.500` | 0 / 0 | absente |  |
+| `--text-accent-purple-subtlest-default` | color | #8270db | #6e5dc6 | `purple.500` | 0 / 0 | ok | Texte de l'accent purple tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-accent-purple-subtlest-hovered` | color | #6e5dc6 | #8270db | `purple.600` | 0 / 0 | ok | État survolé de text.accent.purple.subtlest.default. |
 | `--text-accent-purple-subtlest-pressed` | color | #5e4db2 | #9897e2 | `purple.700` | 0 / 0 | ok | État pressé de text.accent.purple.subtlest.default. |
-| `--text-accent-purple-subtle-default` | color | #6e5dc6 | #8270db | `purple.600` | 0 / 0 | absente |  |
+| `--text-accent-purple-subtle-default` | color | #6e5dc6 | #8270db | `purple.600` | 0 / 0 | ok | Texte de l'accent purple secondaire, aux côtés de text.accent.purple.bold.default. |
 | `--text-accent-purple-subtle-hovered` | color | #5e4db2 | #9897e2 | `purple.700` | 0 / 0 | ok | État survolé de text.accent.purple.subtle.default. |
 | `--text-accent-purple-subtle-pressed` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | ok | État pressé de text.accent.purple.subtle.default. |
-| `--text-accent-purple-bold-default` | color | #5e4db2 | #9897e2 | `purple.700` | 4 / 0 | absente |  |
+| `--text-accent-purple-bold-default` | color | #5e4db2 | #9897e2 | `purple.700` | 4 / 0 | ok | Texte de l'accent purple, catégoriel, sans sens de statut. Exemples : Tag purple, libellé d'une catégorie. |
 | `--text-accent-purple-bold-hovered` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | ok | État survolé de text.accent.purple.bold.default. |
 | `--text-accent-purple-bold-pressed` | color | #453d72 | #d1d4f4 | `purple.900` | 0 / 0 | ok | État pressé de text.accent.purple.bold.default. |
-| `--text-accent-purple-boldest-default` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | absente |  |
+| `--text-accent-purple-boldest-default` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | ok | Texte de l'accent purple le plus contrasté. Exemples : initiales de l'Avatar purple, titre d'un encart purple. |
 | `--text-accent-purple-boldest-hovered` | color | #453d72 | #d1d4f4 | `purple.900` | 0 / 0 | ok | État survolé de text.accent.purple.boldest.default. |
 | `--text-accent-purple-boldest-pressed` | color | #292442 | #e6e8f9 | `purple.950` | 0 / 0 | ok | État pressé de text.accent.purple.boldest.default. |
 | `--text-accent-purple-hovered` | color | #51458e | #b5b8ec | `text.accent.purple.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.hovered. |
 | `--text-accent-purple-pressed` | color | #453d72 | #d1d4f4 | `text.accent.purple.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.pressed. |
 | `--text-accent-teal-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.default. |
-| `--text-accent-teal-subtlest-default` | color | #1f92bb | #1c759e | `teal.500` | 0 / 0 | absente |  |
+| `--text-accent-teal-subtlest-default` | color | #1f92bb | #1c759e | `teal.500` | 0 / 0 | ok | Texte de l'accent teal tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-accent-teal-subtlest-hovered` | color | #1c759e | #1f92bb | `teal.600` | 0 / 0 | ok | État survolé de text.accent.teal.subtlest.default. |
 | `--text-accent-teal-subtlest-pressed` | color | #1e6080 | #42b2d7 | `teal.700` | 0 / 0 | ok | État pressé de text.accent.teal.subtlest.default. |
-| `--text-accent-teal-subtle-default` | color | #1c759e | #1f92bb | `teal.600` | 0 / 0 | absente |  |
+| `--text-accent-teal-subtle-default` | color | #1c759e | #1f92bb | `teal.600` | 0 / 0 | ok | Texte de l'accent teal secondaire, aux côtés de text.accent.teal.bold.default. |
 | `--text-accent-teal-subtle-hovered` | color | #1e6080 | #42b2d7 | `teal.700` | 0 / 0 | ok | État survolé de text.accent.teal.subtle.default. |
 | `--text-accent-teal-subtle-pressed` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | ok | État pressé de text.accent.teal.subtle.default. |
-| `--text-accent-teal-bold-default` | color | #1e6080 | #42b2d7 | `teal.700` | 4 / 0 | absente |  |
+| `--text-accent-teal-bold-default` | color | #1e6080 | #42b2d7 | `teal.700` | 4 / 0 | ok | Texte de l'accent teal, catégoriel, sans sens de statut. Exemples : Tag teal, libellé d'une catégorie. |
 | `--text-accent-teal-bold-hovered` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | ok | État survolé de text.accent.teal.bold.default. |
 | `--text-accent-teal-bold-pressed` | color | #1f435a | #afe3f2 | `teal.900` | 0 / 0 | ok | État pressé de text.accent.teal.bold.default. |
-| `--text-accent-teal-boldest-default` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | absente |  |
+| `--text-accent-teal-boldest-default` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | ok | Texte de l'accent teal le plus contrasté. Exemples : initiales de l'Avatar teal, titre d'un encart teal. |
 | `--text-accent-teal-boldest-hovered` | color | #1f435a | #afe3f2 | `teal.900` | 0 / 0 | ok | État survolé de text.accent.teal.boldest.default. |
 | `--text-accent-teal-boldest-pressed` | color | #0f2b3d | #d5f1f8 | `teal.950` | 0 / 0 | ok | État pressé de text.accent.teal.boldest.default. |
 | `--text-accent-teal-hovered` | color | #215069 | #79cee7 | `text.accent.teal.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.hovered. |
 | `--text-accent-teal-pressed` | color | #1f435a | #afe3f2 | `text.accent.teal.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.pressed. |
 | `--text-accent-turquoise-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.default. |
-| `--text-accent-turquoise-subtlest-default` | color | #00e2d5 | #00b7b1 | `turquoise.500` | 0 / 0 | absente |  |
+| `--text-accent-turquoise-subtlest-default` | color | #00e2d5 | #00b7b1 | `turquoise.500` | 0 / 0 | ok | Texte de l'accent turquoise tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-accent-turquoise-subtlest-hovered` | color | #00b7b1 | #00e2d5 | `turquoise.600` | 0 / 0 | ok | État survolé de text.accent.turquoise.subtlest.default. |
 | `--text-accent-turquoise-subtlest-pressed` | color | #00918d | #00ffef | `turquoise.700` | 0 / 0 | ok | État pressé de text.accent.turquoise.subtlest.default. |
-| `--text-accent-turquoise-subtle-default` | color | #00b7b1 | #00e2d5 | `turquoise.600` | 0 / 0 | absente |  |
+| `--text-accent-turquoise-subtle-default` | color | #00b7b1 | #00e2d5 | `turquoise.600` | 0 / 0 | ok | Texte de l'accent turquoise secondaire, aux côtés de text.accent.turquoise.bold.default. |
 | `--text-accent-turquoise-subtle-hovered` | color | #00918d | #00ffef | `turquoise.700` | 0 / 0 | ok | État survolé de text.accent.turquoise.subtle.default. |
 | `--text-accent-turquoise-subtle-pressed` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | ok | État pressé de text.accent.turquoise.subtle.default. |
-| `--text-accent-turquoise-bold-default` | color | #00918d | #00ffef | `turquoise.700` | 4 / 0 | absente |  |
+| `--text-accent-turquoise-bold-default` | color | #00918d | #00ffef | `turquoise.700` | 4 / 0 | ok | Texte de l'accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d'une catégor… |
 | `--text-accent-turquoise-bold-hovered` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | ok | État survolé de text.accent.turquoise.bold.default. |
 | `--text-accent-turquoise-bold-pressed` | color | #045d5d | #81fffb | `turquoise.900` | 0 / 0 | ok | État pressé de text.accent.turquoise.bold.default. |
-| `--text-accent-turquoise-boldest-default` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | absente |  |
+| `--text-accent-turquoise-boldest-default` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | ok | Texte de l'accent turquoise le plus contrasté. Exemples : initiales de l'Avatar turquoise, titre d'un encart … |
 | `--text-accent-turquoise-boldest-hovered` | color | #045d5d | #81fffb | `turquoise.900` | 0 / 0 | ok | État survolé de text.accent.turquoise.boldest.default. |
 | `--text-accent-turquoise-boldest-pressed` | color | #00373a | #c0fffc | `turquoise.950` | 0 / 0 | ok | État pressé de text.accent.turquoise.boldest.default. |
 | `--text-accent-turquoise-hovered` | color | #007271 | #3afff9 | `text.accent.turquoise.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.hovered. |
 | `--text-accent-turquoise-pressed` | color | #045d5d | #81fffb | `text.accent.turquoise.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.pressed. |
 | `--text-accent-magenta-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.default. |
-| `--text-accent-magenta-subtlest-default` | color | #da62ac | #c63c8a | `magenta.500` | 0 / 0 | absente |  |
+| `--text-accent-magenta-subtlest-default` | color | #da62ac | #c63c8a | `magenta.500` | 0 / 0 | ok | Texte de l'accent magenta tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-accent-magenta-subtlest-hovered` | color | #c63c8a | #da62ac | `magenta.600` | 0 / 0 | ok | État survolé de text.accent.magenta.subtlest.default. |
 | `--text-accent-magenta-subtlest-pressed` | color | #aa2c6f | #e581c1 | `magenta.700` | 0 / 0 | ok | État pressé de text.accent.magenta.subtlest.default. |
-| `--text-accent-magenta-subtle-default` | color | #c63c8a | #da62ac | `magenta.600` | 0 / 0 | absente |  |
+| `--text-accent-magenta-subtle-default` | color | #c63c8a | #da62ac | `magenta.600` | 0 / 0 | ok | Texte de l'accent magenta secondaire, aux côtés de text.accent.magenta.bold.default. |
 | `--text-accent-magenta-subtle-hovered` | color | #aa2c6f | #e581c1 | `magenta.700` | 0 / 0 | ok | État survolé de text.accent.magenta.subtle.default. |
 | `--text-accent-magenta-subtle-pressed` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | ok | État pressé de text.accent.magenta.subtle.default. |
-| `--text-accent-magenta-bold-default` | color | #aa2c6f | #e581c1 | `magenta.700` | 4 / 0 | absente |  |
+| `--text-accent-magenta-bold-default` | color | #aa2c6f | #e581c1 | `magenta.700` | 4 / 0 | ok | Texte de l'accent magenta, catégoriel, sans sens de statut. Exemples : Tag magenta, libellé d'une catégorie. |
 | `--text-accent-magenta-bold-hovered` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | ok | État survolé de text.accent.magenta.bold.default. |
 | `--text-accent-magenta-bold-pressed` | color | #762550 | #f6d4eb | `magenta.900` | 0 / 0 | ok | État pressé de text.accent.magenta.bold.default. |
-| `--text-accent-magenta-boldest-default` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | absente |  |
+| `--text-accent-magenta-boldest-default` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | ok | Texte de l'accent magenta le plus contrasté. Exemples : initiales de l'Avatar magenta, titre d'un encart mage… |
 | `--text-accent-magenta-boldest-hovered` | color | #762550 | #f6d4eb | `magenta.900` | 0 / 0 | ok | État survolé de text.accent.magenta.boldest.default. |
 | `--text-accent-magenta-boldest-pressed` | color | #47102d | #f9eaf5 | `magenta.950` | 0 / 0 | ok | État pressé de text.accent.magenta.boldest.default. |
 | `--text-accent-magenta-hovered` | color | #8d275d | #efb2da | `text.accent.magenta.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.hovered. |
 | `--text-accent-magenta-pressed` | color | #762550 | #f6d4eb | `text.accent.magenta.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.pressed. |
 | `--text-accent-blue-grey-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.default. |
-| `--text-accent-blue-grey-subtlest-default` | color | #58759f | #455d84 | `blue-grey.500` | 0 / 0 | absente |  |
+| `--text-accent-blue-grey-subtlest-default` | color | #58759f | #455d84 | `blue-grey.500` | 0 / 0 | ok | Texte de l'accent blue-grey tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `--text-accent-blue-grey-subtlest-hovered` | color | #455d84 | #58759f | `blue-grey.600` | 0 / 0 | ok | État survolé de text.accent.blue-grey.subtlest.default. |
 | `--text-accent-blue-grey-subtlest-pressed` | color | #384b6c | #7993b7 | `blue-grey.700` | 0 / 0 | ok | État pressé de text.accent.blue-grey.subtlest.default. |
-| `--text-accent-blue-grey-subtle-default` | color | #455d84 | #58759f | `blue-grey.600` | 0 / 0 | absente |  |
+| `--text-accent-blue-grey-subtle-default` | color | #455d84 | #58759f | `blue-grey.600` | 0 / 0 | ok | Texte de l'accent blue-grey secondaire, aux côtés de text.accent.blue-grey.bold.default. |
 | `--text-accent-blue-grey-subtle-hovered` | color | #384b6c | #7993b7 | `blue-grey.700` | 0 / 0 | ok | État survolé de text.accent.blue-grey.subtle.default. |
 | `--text-accent-blue-grey-subtle-pressed` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | ok | État pressé de text.accent.blue-grey.subtle.default. |
-| `--text-accent-blue-grey-bold-default` | color | #384b6c | #7993b7 | `blue-grey.700` | 4 / 0 | absente |  |
+| `--text-accent-blue-grey-bold-default` | color | #384b6c | #7993b7 | `blue-grey.700` | 4 / 0 | ok | Texte de l'accent blue-grey, catégoriel, sans sens de statut. Exemples : Tag blue-grey, libellé d'une catégor… |
 | `--text-accent-blue-grey-bold-hovered` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | ok | État survolé de text.accent.blue-grey.bold.default. |
 | `--text-accent-blue-grey-bold-pressed` | color | #2c374b | #d1d9e6 | `blue-grey.900` | 0 / 0 | ok | État pressé de text.accent.blue-grey.bold.default. |
-| `--text-accent-blue-grey-boldest-default` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | absente |  |
+| `--text-accent-blue-grey-boldest-default` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | ok | Texte de l'accent blue-grey le plus contrasté. Exemples : initiales de l'Avatar blue-grey, titre d'un encart … |
 | `--text-accent-blue-grey-boldest-hovered` | color | #2c374b | #d1d9e6 | `blue-grey.900` | 0 / 0 | ok | État survolé de text.accent.blue-grey.boldest.default. |
 | `--text-accent-blue-grey-boldest-pressed` | color | #1e2533 | #eaedf4 | `blue-grey.950` | 0 / 0 | ok | État pressé de text.accent.blue-grey.boldest.default. |
 | `--text-accent-blue-grey-hovered` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.hovered. |
 | `--text-accent-blue-grey-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.pressed. |
-| `--border-comete-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | absente |  |
-| `--border-comete-bold` | color | #224986 | #dceefd | `comete.blue.900` | 8 / 3 | absente |  |
+| `--border-comete-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.subtlest.default. D… |
+| `--border-comete-bold` | color | #224986 | #dceefd | `comete.blue.900` | 8 / 3 | ok | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete… |
 | `--border-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Bordure Comète la plus appuyée, pour un accent d'identité. Pas pour un contrôle (utiliser border.comete.bold). |
-| `--border-brand-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | absente |  |
-| `--border-brand-bold` | color | #224986 | #dceefd | `comete.blue.900` | 2 / 0 | absente |  |
+| `--border-brand-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Miroir de border.comete.subtle pour la charte du client, surchargé par BrandProvider. |
+| `--border-brand-bold` | color | #224986 | #dceefd | `comete.blue.900` | 2 / 0 | ok | Miroir de border.comete.bold pour la charte du client, surchargé par BrandProvider. |
 | `--border-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Miroir de border.comete.boldest pour la charte du client (BrandProvider). |
-| `--border-accent-purple-subtle` | color | #d1d4f4 | #51458e | `purple.200` | 0 / 0 | absente |  |
-| `--border-accent-purple-bold` | color | #8270db | = | `purple.500` | 3 / 0 | absente |  |
-| `--border-accent-teal-subtle` | color | #afe3f2 | #215069 | `teal.200` | 0 / 0 | absente |  |
-| `--border-accent-teal-bold` | color | #1f92bb | = | `teal.500` | 3 / 0 | absente |  |
-| `--border-accent-turquoise-subtle` | color | #81fffb | #007271 | `turquoise.200` | 0 / 0 | absente |  |
-| `--border-accent-turquoise-bold` | color | #00e2d5 | = | `turquoise.500` | 3 / 0 | absente |  |
-| `--border-accent-magenta-subtle` | color | #f6d4eb | #8d275d | `magenta.200` | 0 / 0 | absente |  |
-| `--border-accent-magenta-bold` | color | #da62ac | = | `magenta.500` | 3 / 0 | absente |  |
-| `--border-accent-blue-grey-subtle` | color | #d1d9e6 | #32415a | `blue-grey.200` | 0 / 0 | absente |  |
-| `--border-accent-blue-grey-bold` | color | #58759f | = | `blue-grey.500` | 3 / 0 | absente |  |
+| `--border-accent-purple-subtle` | color | #d1d4f4 | #51458e | `purple.200` | 0 / 0 | ok | Bordure de l'accent purple discrète, pour un conteneur teinté. Exemple : encart sur background.accent.purple.… |
+| `--border-accent-purple-bold` | color | #8270db | = | `purple.500` | 3 / 0 | ok | Bordure de l'accent purple appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de… |
+| `--border-accent-teal-subtle` | color | #afe3f2 | #215069 | `teal.200` | 0 / 0 | ok | Bordure de l'accent teal discrète, pour un conteneur teinté. Exemple : encart sur background.accent.teal.subt… |
+| `--border-accent-teal-bold` | color | #1f92bb | = | `teal.500` | 3 / 0 | ok | Bordure de l'accent teal appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de f… |
+| `--border-accent-turquoise-subtle` | color | #81fffb | #007271 | `turquoise.200` | 0 / 0 | ok | Bordure de l'accent turquoise discrète, pour un conteneur teinté. Exemple : encart sur background.accent.turq… |
+| `--border-accent-turquoise-bold` | color | #00e2d5 | = | `turquoise.500` | 3 / 0 | ok | Bordure de l'accent turquoise appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau… |
+| `--border-accent-magenta-subtle` | color | #f6d4eb | #8d275d | `magenta.200` | 0 / 0 | ok | Bordure de l'accent magenta discrète, pour un conteneur teinté. Exemple : encart sur background.accent.magent… |
+| `--border-accent-magenta-bold` | color | #da62ac | = | `magenta.500` | 3 / 0 | ok | Bordure de l'accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau d… |
+| `--border-accent-blue-grey-subtle` | color | #d1d9e6 | #32415a | `blue-grey.200` | 0 / 0 | ok | Bordure de l'accent blue-grey discrète, pour un conteneur teinté. Exemple : encart sur background.accent.blue… |
+| `--border-accent-blue-grey-bold` | color | #58759f | = | `blue-grey.500` | 3 / 0 | ok | Bordure de l'accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau… |
 | `--border-night-subtle` | color | #71cdff | #0060b0 | `blue.300` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--border-night-bold` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--border-day-subtle` | color | #fff6d4 | #7e4210 | `orange.100` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
@@ -845,20 +845,20 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-brand` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 1 | ok | Miroir de icon.comete pour la charte du client (BrandProvider). |
 | `--icon-brand-default` | color | #2354aa | #c1e3fc | `icon.brand.$root` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.brand. |
 | `--icon-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--icon-accent-purple` | color | #8270db | #b5b8ec | `purple.500` | 0 / 0 | absente |  |
-| `--icon-accent-teal` | color | #1f92bb | #79cee7 | `teal.500` | 0 / 0 | absente |  |
-| `--icon-accent-turquoise` | color | #00b7b1 | #3afff9 | `turquoise.600` | 0 / 0 | absente |  |
-| `--icon-accent-magenta` | color | #da62ac | #efb2da | `magenta.500` | 0 / 0 | absente |  |
-| `--icon-accent-blue-grey` | color | #58759f | #a8b9d1 | `blue-grey.500` | 0 / 0 | absente |  |
+| `--icon-accent-purple` | color | #8270db | #b5b8ec | `purple.500` | 0 / 0 | ok | Icône de l'accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. |
+| `--icon-accent-teal` | color | #1f92bb | #79cee7 | `teal.500` | 0 / 0 | ok | Icône de l'accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal. |
+| `--icon-accent-turquoise` | color | #00b7b1 | #3afff9 | `turquoise.600` | 0 / 0 | ok | Icône de l'accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise. |
+| `--icon-accent-magenta` | color | #da62ac | #efb2da | `magenta.500` | 0 / 0 | ok | Icône de l'accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta. |
+| `--icon-accent-blue-grey` | color | #58759f | #a8b9d1 | `blue-grey.500` | 0 / 0 | ok | Icône de l'accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey. |
 | `--icon-night` | color | #0076d8 | #26b5ff | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--icon-day` | color | #f68909 | #feb939 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--logo-comete-neutral` | color | #224986 | #f0f8fe | `comete.blue.900` | 0 / 0 | absente |  |
+| `--logo-comete-neutral` | color | #224986 | #f0f8fe | `comete.blue.900` | 0 / 0 | ok | Couleur du logo Comète en apparence neutral, monochrome, qui suit le thème. |
 | `--logo-comete-default` | color | #1e3661 | #ffffff | `comete.blue.950` | 0 / 0 | ok | Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.bo… |
-| `--logo-comete-subtle` | color | #596b70 | #d8dedf | `cool-grey.600` | 0 / 0 | absente |  |
-| `--logo-comete-inverted` | color | #f0f8fe | #1e3661 | `comete.blue.50` | 0 / 0 | absente |  |
-| `--logo-comete-subtle-inverted` | color | #b5c1c4 | #596b70 | `cool-grey.300` | 0 / 0 | absente |  |
-| `--logo-comete-gradient-dark` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | absente |  |
-| `--logo-comete-gradient-light` | color | #fff146 | = | `comete.yellow.300` | 0 / 0 | absente |  |
+| `--logo-comete-subtle` | color | #596b70 | #d8dedf | `cool-grey.600` | 0 / 0 | ok | Couleur du logo Comète en apparence subtle, effacée, pour une signature discrète. |
+| `--logo-comete-inverted` | color | #f0f8fe | #1e3661 | `comete.blue.50` | 0 / 0 | ok | Couleur du logo Comète en apparence inverted, sur surface.inverted ou un fond qui s'inverse avec le thème. |
+| `--logo-comete-subtle-inverted` | color | #b5c1c4 | #596b70 | `cool-grey.300` | 0 / 0 | ok | Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s'inverse avec le thème. |
+| `--logo-comete-gradient-dark` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | ok | Teinte foncée du dégradé du logo Comète (apparence gradient). |
+| `--logo-comete-gradient-light` | color | #fff146 | = | `comete.yellow.300` | 0 / 0 | ok | Teinte claire du dégradé du logo Comète (apparence gradient). |
 
 ## Lot D — primitives hors couleur : spacing, sizing, radius, typographie, control, ombres, animation, z-index, breakpoints, opacité
 
@@ -866,38 +866,38 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--duration-instant` | duration | 0ms | = |  | 2 / 0 | trop courte | No animation |
-| `--duration-fast` | duration | 100ms | = |  | 36 / 0 | ok | Micro-interactions (hover, focus) |
-| `--duration-normal` | duration | 200ms | = |  | 17 / 2 | trop courte | Standard transitions |
-| `--duration-slow` | duration | 300ms | = |  | 1 / 2 | ok | Larger transitions (modals, panels) |
-| `--duration-slower` | duration | 500ms | = |  | 0 / 1 | trop courte | Complex animations |
-| `--easing-default` | other | cubic-bezier(0.2, 0, 0.38, 0.9) | = |  | 48 / 4 | ok | Standard easing for most transitions |
-| `--easing-entrance` | other | cubic-bezier(0, 0, 0.38, 0.9) | = |  | 5 / 1 | ok | Elements entering the screen |
-| `--easing-exit` | other | cubic-bezier(0.2, 0, 1, 0.9) | = |  | 5 / 0 | ok | Elements leaving the screen |
-| `--easing-emphasized` | other | cubic-bezier(0.23, 1, 0.32, 1) | = |  | 3 / 0 | ok | Strong ease-out: fast start, long soft landing (selection indicators, state changes that must feel instant) |
-| `--easing-linear` | other | linear | = |  | 1 / 0 | ok | Constant speed (spinners, progress) |
+| `--duration-instant` | duration | 0ms | = |  | 2 / 0 | ok | Aucune animation, changement immédiat. |
+| `--duration-fast` | duration | 100ms | = |  | 36 / 0 | ok | Micro-interactions. Exemples : survol, focus. |
+| `--duration-normal` | duration | 200ms | = |  | 17 / 2 | ok | Transitions courantes d'un composant. |
+| `--duration-slow` | duration | 300ms | = |  | 1 / 2 | ok | Transitions plus amples. Exemples : ouverture d'une couche modale, d'un panneau. |
+| `--duration-slower` | duration | 500ms | = |  | 0 / 1 | ok | Animations complexes ou en plusieurs temps. |
+| `--easing-default` | other | cubic-bezier(0.2, 0, 0.38, 0.9) | = |  | 48 / 4 | ok | Courbe par défaut de la plupart des transitions. |
+| `--easing-entrance` | other | cubic-bezier(0, 0, 0.38, 0.9) | = |  | 5 / 1 | ok | Courbe des éléments qui entrent à l'écran. |
+| `--easing-exit` | other | cubic-bezier(0.2, 0, 1, 0.9) | = |  | 5 / 0 | ok | Courbe des éléments qui quittent l'écran. |
+| `--easing-emphasized` | other | cubic-bezier(0.23, 1, 0.32, 1) | = |  | 3 / 0 | ok | Décélération marquée : départ rapide, arrivée longue et douce. Pour un indicateur de sélection ou un changeme… |
+| `--easing-linear` | other | linear | = |  | 1 / 0 | ok | Vitesse constante. Exemples : Spinner, ProgressBar. |
 | `--breakpoint-watch` | dimension | 0px | = |  | 0 / 0 | ok | Montres connectées, à partir de ce seuil. Miroir de BREAKPOINTS.watch. |
 | `--breakpoint-mobile` | dimension | 280px | = |  | 0 / 0 | ok | Smartphones, écran externe des pliants compris, à partir de ce seuil. Miroir de BREAKPOINTS.mobile. |
 | `--breakpoint-tablet` | dimension | 600px | = |  | 0 / 0 | ok | Tablette et smartphone en paysage, à partir de ce seuil. Miroir de BREAKPOINTS.tablet : Grid tablet, Table hi… |
 | `--breakpoint-laptop` | dimension | 1200px | = |  | 0 / 0 | ok | Ordinateur portable, à partir de ce seuil. Miroir de BREAKPOINTS.laptop : Grid laptop, Table hideBelow laptop… |
 | `--breakpoint-desktop` | dimension | 1536px | = |  | 0 / 0 | ok | Ordinateur fixe, à partir du petit desktop. Miroir de BREAKPOINTS.desktop. |
 | `--breakpoint-tv` | dimension | 1920px | = |  | 0 / 0 | ok | TV et vidéoprojecteurs, démos et présentations, à partir de ce seuil. Les moniteurs de bureau en pleine HD l'… |
-| `--dark-grey-alpha-500-a` | color | #9bb4ca80 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-alpha-400-a` | color | #bfdbf847 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-alpha-300-a` | color | #a6c5e229 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-alpha-200-a` | color | #a1bdd914 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-alpha-100-a` | color | #bcd6f00a | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-50` | color | #18181a | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-100` | color | #1d1d1f | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-200` | color | #202124 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-300` | color | #303134 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-400` | color | #3d3f43 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-500` | color | #63666b | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-600` | color | #7e8188 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-700` | color | #96999e | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-800` | color | #a9abaf | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-900` | color | #bfc1c4 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-950` | color | #cecfd2 | = |  | 0 / 0 | absente |  |
+| `--dark-grey-alpha-500-a` | color | #9bb4ca80 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--dark-grey-alpha-400-a` | color | #bfdbf847 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--dark-grey-alpha-300-a` | color | #a6c5e229 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--dark-grey-alpha-200-a` | color | #a1bdd914 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--dark-grey-alpha-100-a` | color | #bcd6f00a | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--dark-grey-solid-50` | color | #18181a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-100` | color | #1d1d1f | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-200` | color | #202124 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-300` | color | #303134 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-400` | color | #3d3f43 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-500` | color | #63666b | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-600` | color | #7e8188 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-700` | color | #96999e | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-800` | color | #a9abaf | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-900` | color | #bfc1c4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--dark-grey-solid-950` | color | #cecfd2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
 | `--control-height-compact` | dimension | 24px | = | `Size300` | 1 / 0 | ok | Hauteur des contrôles en densité compact. Exemples : Button, champ, Select. |
 | `--control-height-default` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Hauteur des contrôles en densité default. Exemples : Button, champ, Select. |
 | `--control-height-touch` | dimension | 48px | = | `Size600` | 3 / 0 | ok | Hauteur des contrôles en densité touch. Exemples : Button, champ, Select. |
@@ -910,13 +910,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--control-icon-compact` | dimension | 16px | = | `Size200` | 0 / 0 | ok | Taille d'icône des contrôles en densité compact. Exemples : Button, champ, Select. |
 | `--control-icon-default` | dimension | 24px | = | `Size300` | 0 / 0 | ok | Taille d'icône des contrôles en densité default. Exemples : Button, champ, Select. |
 | `--control-icon-touch` | dimension | 32px | = | `Size400` | 0 / 0 | ok | Taille d'icône des contrôles en densité touch. Exemples : Button, champ, Select. |
-| `--opacity-0` | number | 0 | = |  | 0 / 0 | absente |  |
-| `--opacity-25` | number | 0.25 | = |  | 0 / 1 | absente |  |
-| `--opacity-50` | number | 0.5 | = |  | 0 / 3 | absente |  |
-| `--opacity-75` | number | 0.75 | = |  | 0 / 1 | absente |  |
-| `--opacity-100` | number | 1 | = |  | 1 / 0 | absente |  |
-| `--opacity-disabled` | number | 0.38 | = |  | 22 / 2 | absente |  |
-| `--opacity-overlay` | number | 0.5 | = |  | 0 / 0 | absente |  |
+| `--opacity-0` | number | 0 | = |  | 0 / 0 | ok | Pas de l'échelle d'opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
+| `--opacity-25` | number | 0.25 | = |  | 0 / 1 | ok | Pas de l'échelle d'opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
+| `--opacity-50` | number | 0.5 | = |  | 0 / 3 | ok | Pas de l'échelle d'opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
+| `--opacity-75` | number | 0.75 | = |  | 0 / 1 | ok | Pas de l'échelle d'opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
+| `--opacity-100` | number | 1 | = |  | 1 / 0 | ok | Pas de l'échelle d'opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
+| `--opacity-disabled` | number | 0.38 | = |  | 22 / 2 | ok | Opacité d'un élément désactivé, qui garde ses couleurs. Préférer le token de composant <composant>.opacity.di… |
+| `--opacity-overlay` | number | 0.5 | = |  | 0 / 0 | ok | Opacité d'un calque de recouvrement. |
 | `--radius0` | dimension | 0px | = | `Size0` | 0 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius0125` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius025` | dimension | 2px | = | `Size025` | 4 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
@@ -930,27 +930,27 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--radius200` | dimension | 16px | = | `Size200` | 1 / 11 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius300` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius-round` | dimension | 1024px | = | `Size12800` | 24 / 5 | ok | Arrondi complet, pour une forme de pilule ou de cercle. Exemples : Avatar, Badge, item du QuickActionsMenu. |
-| `--shadow-key-0` | shadow | {"offsetX":"0px","offsetY":"0px","blur":"0px","spread":"0px","color":"#00000000"} | = |  | 0 / 0 | absente |  |
-| `--shadow-key-1` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"2px","spread":"0px","color":"#1e36610d"} | = |  | 0 / 0 | absente |  |
-| `--shadow-key-2` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"2px","spread":"0px","color":"#1e366114"} | = |  | 0 / 0 | absente |  |
-| `--shadow-key-3` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"3px","spread":"0px","color":"#1e36611c"} | = |  | 0 / 0 | absente |  |
-| `--shadow-key-4` | shadow | {"offsetX":"0px","offsetY":"2px","blur":"3px","spread":"0px","color":"#1e36611f"} | = |  | 0 / 0 | absente |  |
-| `--shadow-key-5` | shadow | {"offsetX":"0px","offsetY":"2px","blur":"3px","spread":"0px","color":"#1e36611f"} | = |  | 0 / 0 | absente |  |
-| `--shadow-key-6` | shadow | {"offsetX":"0px","offsetY":"4px","blur":"4px","spread":"0px","color":"#1e366124"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-0` | shadow | {"offsetX":"0px","offsetY":"0px","blur":"0px","spread":"0px","color":"#00000000"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-1` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"3px","spread":"0px","color":"#1e36610d"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-2` | shadow | {"offsetX":"0px","offsetY":"2px","blur":"6px","spread":"2px","color":"#1e366114"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-3` | shadow | {"offsetX":"0px","offsetY":"4px","blur":"8px","spread":"3px","color":"#1e36611c"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-4` | shadow | {"offsetX":"0px","offsetY":"6px","blur":"10px","spread":"4px","color":"#1e36611f"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-5` | shadow | {"offsetX":"0px","offsetY":"6px","blur":"10px","spread":"4px","color":"#1e36611f"} | = |  | 0 / 0 | absente |  |
-| `--shadow-ambiant-6` | shadow | {"offsetX":"0px","offsetY":"8px","blur":"12px","spread":"6px","color":"#1e366124"} | = |  | 0 / 0 | absente |  |
-| `--elevation-none` | shadow | ["{shadow.key.0}","{shadow.ambiant.0}"] | = |  | 0 / 0 | absente |  |
-| `--elevation-xsmall` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = |  | 1 / 2 | absente |  |
-| `--elevation-small` | shadow | ["{shadow.key.2}","{shadow.ambiant.2}"] | = |  | 2 / 1 | absente |  |
-| `--elevation-medium` | shadow | ["{shadow.key.3}","{shadow.ambiant.3}"] | = |  | 1 / 1 | absente |  |
-| `--elevation-large` | shadow | ["{shadow.key.4}","{shadow.ambiant.4}"] | = |  | 7 / 0 | absente |  |
-| `--elevation-xlarge` | shadow | ["{shadow.key.5}","{shadow.ambiant.5}"] | = |  | 2 / 1 | absente |  |
-| `--elevation-xxlarge` | shadow | ["{shadow.key.6}","{shadow.ambiant.6}"] | = |  | 0 / 0 | absente |  |
+| `--shadow-key-0` | shadow | {"offsetX":"0px","offsetY":"0px","blur":"0px","spread":"0px","color":"#00000000"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-key-1` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"2px","spread":"0px","color":"#1e36610d"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-key-2` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"2px","spread":"0px","color":"#1e366114"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-key-3` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"3px","spread":"0px","color":"#1e36611c"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-key-4` | shadow | {"offsetX":"0px","offsetY":"2px","blur":"3px","spread":"0px","color":"#1e36611f"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-key-5` | shadow | {"offsetX":"0px","offsetY":"2px","blur":"3px","spread":"0px","color":"#1e36611f"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-key-6` | shadow | {"offsetX":"0px","offsetY":"4px","blur":"4px","spread":"0px","color":"#1e366124"} | = |  | 0 / 0 | ok | Ombre portée nette d'une élévation, combinée à l'ombre ambiante de même rang. Primitive : utiliser elevation.… |
+| `--shadow-ambiant-0` | shadow | {"offsetX":"0px","offsetY":"0px","blur":"0px","spread":"0px","color":"#00000000"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--shadow-ambiant-1` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"3px","spread":"0px","color":"#1e36610d"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--shadow-ambiant-2` | shadow | {"offsetX":"0px","offsetY":"2px","blur":"6px","spread":"2px","color":"#1e366114"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--shadow-ambiant-3` | shadow | {"offsetX":"0px","offsetY":"4px","blur":"8px","spread":"3px","color":"#1e36611c"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--shadow-ambiant-4` | shadow | {"offsetX":"0px","offsetY":"6px","blur":"10px","spread":"4px","color":"#1e36611f"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--shadow-ambiant-5` | shadow | {"offsetX":"0px","offsetY":"6px","blur":"10px","spread":"4px","color":"#1e36611f"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--shadow-ambiant-6` | shadow | {"offsetX":"0px","offsetY":"8px","blur":"12px","spread":"6px","color":"#1e366124"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d'une élévation, combinée à l'ombre portée de même rang. Primitive : utiliser elevatio… |
+| `--elevation-none` | shadow | ["{shadow.key.0}","{shadow.ambiant.0}"] | = |  | 0 / 0 | ok | Aucune élévation, élément posé à plat sur la surface. |
+| `--elevation-xsmall` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = |  | 1 / 2 | ok | Élévation la plus légère, pour un élément à peine détaché. |
+| `--elevation-small` | shadow | ["{shadow.key.2}","{shadow.ambiant.2}"] | = |  | 2 / 1 | ok | Élévation légère. Exemple : Card au repos. |
+| `--elevation-medium` | shadow | ["{shadow.key.3}","{shadow.ambiant.3}"] | = |  | 1 / 1 | ok | Élévation moyenne. Exemples : Card actionable survolée, item du QuickActionsMenu. |
+| `--elevation-large` | shadow | ["{shadow.key.4}","{shadow.ambiant.4}"] | = |  | 7 / 0 | ok | Élévation forte. Exemples : Popover, panneau de sélecteur. |
+| `--elevation-xlarge` | shadow | ["{shadow.key.5}","{shadow.ambiant.5}"] | = |  | 2 / 1 | ok | Élévation très forte, pour un calque flottant. |
+| `--elevation-xxlarge` | shadow | ["{shadow.key.6}","{shadow.ambiant.6}"] | = |  | 0 / 0 | ok | Élévation maximale. Exemples : ModalDialog, Drawer. |
 | `--size0` | dimension | 0px | = |  | 1 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
 | `--size0125` | dimension | 1px | = |  | 16 / 1 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
 | `--size025` | dimension | 2px | = |  | 21 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
@@ -998,31 +998,31 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--space1000` | dimension | 80px | = | `Size1000` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space1200` | dimension | 96px | = | `Size1200` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space1600` | dimension | 128px | = | `Size1600` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
-| `--font-family-code` | text | Noto Sans Mono | = | `font-family.noto-sans-mono` | 1 / 23 | absente |  |
-| `--font-family-primary` | text | Noto Sans | = | `font-family.noto-sans` | 107 / 55 | absente |  |
-| `--font-family-noto-sans` | text | Noto Sans | = |  | 0 / 1 | absente |  |
-| `--font-family-noto-sans-mono` | text | Noto Sans Mono | = |  | 0 / 1 | absente |  |
-| `--font-style-italic` | text | Italic | = |  | 0 / 0 | absente |  |
-| `--font-style-normal` | text | normal | = |  | 0 / 0 | absente |  |
+| `--font-family-code` | text | Noto Sans Mono | = | `font-family.noto-sans-mono` | 1 / 23 | ok | Police à chasse fixe du code et des valeurs techniques. Exemple : Code. |
+| `--font-family-primary` | text | Noto Sans | = | `font-family.noto-sans` | 107 / 55 | ok | Police de l'interface et du texte courant. Exemples : Text, Heading, Button. |
+| `--font-family-noto-sans` | text | Noto Sans | = |  | 0 / 1 | ok | Famille Noto Sans. Primitive : utiliser font-family.primary. |
+| `--font-family-noto-sans-mono` | text | Noto Sans Mono | = |  | 0 / 1 | ok | Famille Noto Sans Mono. Primitive : utiliser font-family.code. |
+| `--font-style-italic` | text | Italic | = |  | 0 / 0 | ok | Style italique, pour une citation ou un terme mis à part. |
+| `--font-style-normal` | text | normal | = |  | 0 / 0 | trop courte | Style droit, par défaut. |
 | `--font-weight-regular` | number | 400 | = |  | 29 / 4 | ok | Graisse du texte courant : paragraphes et textes des composants, qui contrastent ainsi avec les titres. |
 | `--font-weight-medium` | number | 500 | = |  | 36 / 1 | ok | Pour l'alignement avec l'iconographie. Utilisez cette épaisseur dans la plupart des composants et chaque fois… |
 | `--font-weight-semibold` | number | 600 | = |  | 23 / 12 | ok | Pour les titres ou pour souligner certains chiffres (widgets de métriques) |
 | `--font-weight-bold` | number | 700 | = |  | 9 / 2 | ok | Graisse d'emphase, pour un texte à différencier ou à mettre en valeur. À utiliser avec parcimonie. |
-| `--line-height-ui-xxl` | dimension | 40px | = |  | 3 / 1 | absente |  |
-| `--line-height-ui-xl` | dimension | 32px | = |  | 1 / 0 | absente |  |
-| `--line-height-ui-l` | dimension | 32px | = |  | 1 / 0 | absente |  |
-| `--line-height-ui-m` | dimension | 24px | = |  | 8 / 11 | absente |  |
-| `--line-height-ui-s` | dimension | 20px | = |  | 21 / 4 | absente |  |
-| `--line-height-ui-xs` | dimension | 18px | = |  | 45 / 6 | absente |  |
-| `--line-height-ui-xxs` | dimension | 16px | = |  | 22 / 1 | absente |  |
-| `--line-height-ui-xxxs` | dimension | 14px | = |  | 5 / 1 | absente |  |
-| `--line-height-hero-xxl` | dimension | 120px | = |  | 1 / 0 | absente |  |
-| `--line-height-hero-xl` | dimension | 96px | = |  | 1 / 0 | absente |  |
-| `--line-height-hero-l` | dimension | 80px | = |  | 1 / 0 | absente |  |
-| `--line-height-hero-m` | dimension | 72px | = |  | 1 / 0 | absente |  |
-| `--line-height-hero-s` | dimension | 64px | = |  | 1 / 0 | absente |  |
-| `--line-height-hero-xs` | dimension | 56px | = |  | 1 / 1 | absente |  |
-| `--line-height-hero-xxs` | dimension | 48px | = |  | 1 / 0 | absente |  |
+| `--line-height-ui-xxl` | dimension | 40px | = |  | 3 / 1 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-xl` | dimension | 32px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-l` | dimension | 32px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-m` | dimension | 24px | = |  | 8 / 11 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-s` | dimension | 20px | = |  | 21 / 4 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-xs` | dimension | 18px | = |  | 45 / 6 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-xxs` | dimension | 16px | = |  | 22 / 1 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-ui-xxxs` | dimension | 14px | = |  | 5 / 1 | ok | Hauteur de ligne de l'échelle d'interface, à associer à la taille font-size.ui de même rang. |
+| `--line-height-hero-xxl` | dimension | 120px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
+| `--line-height-hero-xl` | dimension | 96px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
+| `--line-height-hero-l` | dimension | 80px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
+| `--line-height-hero-m` | dimension | 72px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
+| `--line-height-hero-s` | dimension | 64px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
+| `--line-height-hero-xs` | dimension | 56px | = |  | 1 / 1 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
+| `--line-height-hero-xxs` | dimension | 48px | = |  | 1 / 0 | ok | Hauteur de ligne de l'échelle d'affichage, à associer à la taille font-size.hero de même rang. |
 | `--font-size-ui-xxl` | dimension | 32px | = |  | 4 / 1 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
 | `--font-size-ui-xl` | dimension | 28px | = |  | 2 / 0 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
 | `--font-size-ui-l` | dimension | 24px | = |  | 1 / 0 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
@@ -1038,11 +1038,11 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--font-size-hero-s` | dimension | 56px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
 | `--font-size-hero-xs` | dimension | 48px | = |  | 1 / 1 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
 | `--font-size-hero-xxs` | dimension | 40px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
-| `--letter-spacing-negative-tight` | dimension | -0.5px | = |  | 40 / 2 | absente |  |
-| `--letter-spacing-negative-extra-tight` | dimension | -1px | = |  | 4 / 2 | absente |  |
-| `--letter-spacing-normal` | dimension | 0px | = |  | 8 / 0 | absente |  |
-| `--letter-spacing-positive-extra-wide` | dimension | 0.5px | = |  | 0 / 1 | absente |  |
-| `--letter-spacing-positive-wide` | dimension | 0.2px | = |  | 0 / 0 | absente |  |
+| `--letter-spacing-negative-tight` | dimension | -0.5px | = |  | 40 / 2 | ok | Interlettrage resserré, pour le texte d'interface et les titres moyens. |
+| `--letter-spacing-negative-extra-tight` | dimension | -1px | = |  | 4 / 2 | ok | Interlettrage très resserré, pour les grands titres. |
+| `--letter-spacing-normal` | dimension | 0px | = |  | 8 / 0 | ok | Interlettrage par défaut du texte courant. |
+| `--letter-spacing-positive-extra-wide` | dimension | 0.5px | = |  | 0 / 1 | ok | Interlettrage très élargi, pour une surtitre ou un libellé en capitales. |
+| `--letter-spacing-positive-wide` | dimension | 0.2px | = |  | 0 / 0 | ok | Interlettrage élargi, pour un petit texte en capitales. |
 | `--paragraph-spacing-xxl` | dimension | 40px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
 | `--paragraph-spacing-xl` | dimension | 32px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
 | `--paragraph-spacing-l` | dimension | 24px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
@@ -1055,16 +1055,16 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--paragraph-indent-m` | dimension | 24px | = |  | 0 / 0 | ok | Retrait de la première ligne d'un paragraphe. |
 | `--paragraph-indent-s` | dimension | 16px | = |  | 0 / 0 | ok | Retrait de la première ligne d'un paragraphe. |
 | `--paragraph-indent-none` | dimension | 0px | = |  | 0 / 0 | ok | Aucun retrait de première ligne. |
-| `--z-index-hide` | number | -1 | = |  | 0 / 0 | absente |  |
-| `--z-index-base` | number | 0 | = |  | 0 / 0 | absente |  |
-| `--z-index-raised` | number | 1 | = |  | 1 / 0 | absente |  |
-| `--z-index-dropdown` | number | 100 | = |  | 0 / 0 | absente |  |
-| `--z-index-sticky` | number | 200 | = |  | 2 / 0 | absente |  |
-| `--z-index-overlay` | number | 300 | = |  | 6 / 0 | absente |  |
-| `--z-index-modal` | number | 400 | = |  | 5 / 0 | absente |  |
-| `--z-index-popover` | number | 500 | = |  | 0 / 0 | absente |  |
-| `--z-index-toast` | number | 600 | = |  | 0 / 0 | absente |  |
-| `--z-index-tooltip` | number | 700 | = |  | 0 / 0 | absente |  |
+| `--z-index-hide` | number | -1 | = |  | 0 / 0 | ok | Sous le flux, pour masquer un élément derrière la page. |
+| `--z-index-base` | number | 0 | = |  | 0 / 0 | ok | Niveau de la page, sans superposition. |
+| `--z-index-raised` | number | 1 | = |  | 1 / 0 | ok | Juste au-dessus de la page, pour un élément en relief. |
+| `--z-index-dropdown` | number | 100 | = |  | 0 / 0 | ok | Menus et listes déroulantes. Exemples : Menu, Select. |
+| `--z-index-sticky` | number | 200 | = |  | 2 / 0 | ok | Éléments collants au défilement. Exemples : en-tête de Table, PageBar. |
+| `--z-index-overlay` | number | 300 | = |  | 6 / 0 | ok | Voile plein écran. Exemple : Blanket. |
+| `--z-index-modal` | number | 400 | = |  | 5 / 0 | ok | Couches modales. Exemples : ModalDialog, Drawer. |
+| `--z-index-popover` | number | 500 | = |  | 0 / 0 | ok | Popover posé au-dessus d'une couche modale. |
+| `--z-index-toast` | number | 600 | = |  | 0 / 0 | ok | Notifications éphémères. Exemple : Snackbar. |
+| `--z-index-tooltip` | number | 700 | = |  | 0 / 0 | ok | Infobulles, au-dessus de tout. |
 
 ## Lot E — primitives couleur : palettes et comete
 
@@ -1072,195 +1072,195 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--red-50` | color | #fef2f2 | = |  | 0 / 0 | absente |  |
-| `--red-100` | color | #ffe1e1 | = |  | 0 / 0 | absente |  |
-| `--red-200` | color | #ffc8c8 | = |  | 0 / 0 | absente |  |
-| `--red-300` | color | #ffa2a2 | = |  | 0 / 0 | absente |  |
-| `--red-400` | color | #fc6d6d | = |  | 0 / 0 | absente |  |
-| `--red-500` | color | #f44040 | = |  | 0 / 0 | absente |  |
-| `--red-600` | color | #e12121 | = |  | 0 / 0 | absente |  |
-| `--red-700` | color | #be1717 | = |  | 0 / 0 | absente |  |
-| `--red-800` | color | #9d1717 | = |  | 0 / 0 | absente |  |
-| `--red-900` | color | #821a1a | = |  | 0 / 0 | absente |  |
-| `--red-950` | color | #2e1717 | = |  | 0 / 0 | absente |  |
-| `--green-50` | color | #ebfef4 | = |  | 0 / 0 | absente |  |
-| `--green-100` | color | #d0fbe2 | = |  | 0 / 0 | absente |  |
-| `--green-200` | color | #a4f6ca | = |  | 0 / 0 | absente |  |
-| `--green-300` | color | #6aebae | = |  | 0 / 0 | absente |  |
-| `--green-400` | color | #2fd88e | = |  | 0 / 0 | absente |  |
-| `--green-500` | color | #0abf76 | = |  | 0 / 0 | absente |  |
-| `--green-600` | color | #009b60 | = |  | 0 / 0 | absente |  |
-| `--green-700` | color | #00784d | = |  | 0 / 0 | absente |  |
-| `--green-800` | color | #036240 | = |  | 0 / 0 | absente |  |
-| `--green-900` | color | #245041 | = |  | 0 / 0 | absente |  |
-| `--green-950` | color | #0e2d24 | = |  | 0 / 0 | absente |  |
-| `--grey-alpha-500-a` | color | #050c1f7d | = |  | 0 / 0 | absente |  |
-| `--grey-alpha-400-a` | color | #080f214f | = |  | 0 / 0 | absente |  |
-| `--grey-alpha-300-a` | color | #0b120e24 | = |  | 0 / 0 | absente |  |
-| `--grey-alpha-200-a` | color | #0515240f | = |  | 0 / 0 | absente |  |
-| `--grey-alpha-100-a` | color | #17171708 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-50` | color | #f6f6f6 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-100` | color | #f8f8f8 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-200` | color | #f0f1f2 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-300` | color | #dddee1 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-400` | color | #b7b9be | = |  | 0 / 0 | absente |  |
-| `--grey-solid-500` | color | #8c8f97 | = |  | 1 / 0 | absente |  |
-| `--grey-solid-600` | color | #7d818a | = |  | 0 / 0 | absente |  |
-| `--grey-solid-700` | color | #6b6e76 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-800` | color | #505258 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-900` | color | #3b3d42 | = |  | 0 / 0 | absente |  |
-| `--grey-solid-950` | color | #292a2e | = |  | 0 / 0 | absente |  |
-| `--white-0` | color | #ffffff00 | = |  | 0 / 0 | absente |  |
-| `--white-2` | color | #ffffff05 | = |  | 0 / 0 | absente |  |
-| `--white-4` | color | #ffffff0a | = |  | 0 / 0 | absente |  |
-| `--white-6` | color | #ffffff0f | = |  | 0 / 0 | absente |  |
-| `--white-8` | color | #ffffff14 | = |  | 2 / 0 | absente |  |
-| `--white-10` | color | #ffffff1a | = |  | 0 / 0 | absente |  |
-| `--white-20` | color | #ffffff33 | = |  | 0 / 0 | absente |  |
-| `--white-30` | color | #ffffff4d | = |  | 0 / 0 | absente |  |
-| `--white-40` | color | #ffffff66 | = |  | 0 / 0 | absente |  |
-| `--white-50` | color | #ffffff80 | = |  | 0 / 0 | absente |  |
-| `--white-60` | color | #ffffff99 | = |  | 0 / 0 | absente |  |
-| `--white-70` | color | #ffffffb3 | = |  | 0 / 0 | absente |  |
-| `--white-80` | color | #ffffffcc | = |  | 0 / 0 | absente |  |
-| `--white-90` | color | #ffffffe6 | = |  | 0 / 0 | absente |  |
-| `--white-100` | color | #ffffff | = |  | 0 / 0 | absente |  |
-| `--black-0` | color | #09090b00 | = |  | 0 / 0 | absente |  |
-| `--black-2` | color | #09090b05 | = |  | 0 / 0 | absente |  |
-| `--black-4` | color | #09090b0a | = |  | 0 / 0 | absente |  |
-| `--black-6` | color | #09090b0f | = |  | 0 / 0 | absente |  |
-| `--black-8` | color | #09090b14 | = |  | 1 / 0 | absente |  |
-| `--black-10` | color | #09090b1a | = |  | 0 / 0 | absente |  |
-| `--black-20` | color | #09090b33 | = |  | 0 / 0 | absente |  |
-| `--black-30` | color | #09090b4d | = |  | 0 / 0 | absente |  |
-| `--black-40` | color | #09090b66 | = |  | 0 / 0 | absente |  |
-| `--black-50` | color | #09090b80 | = |  | 0 / 0 | absente |  |
-| `--black-60` | color | #09090b99 | = |  | 0 / 0 | absente |  |
-| `--black-70` | color | #09090bb3 | = |  | 0 / 0 | absente |  |
-| `--black-80` | color | #09090bcc | = |  | 0 / 0 | absente |  |
-| `--black-90` | color | #09090be6 | = |  | 0 / 0 | absente |  |
-| `--black-100` | color | #09090b | = |  | 0 / 0 | absente |  |
-| `--purple-50` | color | #f3f0ff | = |  | 0 / 0 | absente |  |
-| `--purple-100` | color | #e6e8f9 | = |  | 0 / 0 | absente |  |
-| `--purple-200` | color | #d1d4f4 | = |  | 0 / 0 | absente |  |
-| `--purple-300` | color | #b5b8ec | = |  | 0 / 0 | absente |  |
-| `--purple-400` | color | #9897e2 | = |  | 0 / 0 | absente |  |
-| `--purple-500` | color | #8270db | = |  | 0 / 0 | absente |  |
-| `--purple-600` | color | #6e5dc6 | = |  | 0 / 0 | absente |  |
-| `--purple-700` | color | #5e4db2 | = |  | 0 / 0 | absente |  |
-| `--purple-800` | color | #51458e | = |  | 0 / 0 | absente |  |
-| `--purple-900` | color | #453d72 | = |  | 0 / 0 | absente |  |
-| `--purple-950` | color | #292442 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-50` | color | #f7f8f8 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-100` | color | #eaedee | = |  | 0 / 0 | absente |  |
-| `--cool-grey-200` | color | #d8dedf | = |  | 0 / 0 | absente |  |
-| `--cool-grey-300` | color | #b5c1c4 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-400` | color | #8d9fa3 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-500` | color | #6f8488 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-600` | color | #596b70 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-700` | color | #49585b | = |  | 0 / 0 | absente |  |
-| `--cool-grey-800` | color | #3f4a4d | = |  | 0 / 0 | absente |  |
-| `--cool-grey-900` | color | #374043 | = |  | 0 / 0 | absente |  |
-| `--cool-grey-950` | color | #252a2c | = |  | 0 / 0 | absente |  |
-| `--blue-50` | color | #eff8ff | = |  | 0 / 0 | absente |  |
-| `--blue-100` | color | #ddf1ff | = |  | 0 / 0 | absente |  |
-| `--blue-200` | color | #b4e3ff | = |  | 0 / 0 | absente |  |
-| `--blue-300` | color | #71cdff | = |  | 0 / 0 | absente |  |
-| `--blue-400` | color | #26b5ff | = |  | 0 / 0 | absente |  |
-| `--blue-500` | color | #009bfe | = |  | 0 / 0 | absente |  |
-| `--blue-600` | color | #0076d8 | = |  | 0 / 0 | absente |  |
-| `--blue-700` | color | #0060b0 | = |  | 0 / 0 | absente |  |
-| `--blue-800` | color | #005391 | = |  | 0 / 0 | absente |  |
-| `--blue-900` | color | #034477 | = |  | 0 / 0 | absente |  |
-| `--blue-950` | color | #023059 | = |  | 0 / 0 | absente |  |
-| `--orange-50` | color | #fffbed | = |  | 0 / 0 | absente |  |
-| `--orange-100` | color | #fff6d4 | = |  | 0 / 0 | absente |  |
-| `--orange-200` | color | #ffe8a9 | = |  | 0 / 0 | absente |  |
-| `--orange-300` | color | #ffd672 | = |  | 0 / 0 | absente |  |
-| `--orange-400` | color | #feb939 | = |  | 0 / 0 | absente |  |
-| `--orange-500` | color | #fca013 | = |  | 0 / 0 | absente |  |
-| `--orange-600` | color | #f68909 | = |  | 0 / 0 | absente |  |
-| `--orange-700` | color | #c56509 | = |  | 0 / 0 | absente |  |
-| `--orange-800` | color | #9c4f10 | = |  | 0 / 0 | absente |  |
-| `--orange-900` | color | #7e4210 | = |  | 0 / 0 | absente |  |
-| `--orange-950` | color | #441f06 | = |  | 0 / 0 | absente |  |
-| `--lime-50` | color | #f6faeb | = |  | 0 / 0 | absente |  |
-| `--lime-100` | color | #e9f4d3 | = |  | 0 / 0 | absente |  |
-| `--lime-200` | color | #d4eaac | = |  | 0 / 0 | absente |  |
-| `--lime-300` | color | #b7db7b | = |  | 0 / 0 | absente |  |
-| `--lime-400` | color | #9bc952 | = |  | 0 / 0 | absente |  |
-| `--lime-500` | color | #82b536 | = |  | 0 / 0 | absente |  |
-| `--lime-600` | color | #608a26 | = |  | 0 / 0 | absente |  |
-| `--lime-700` | color | #4b6a21 | = |  | 0 / 0 | absente |  |
-| `--lime-800` | color | #3d551f | = |  | 0 / 0 | absente |  |
-| `--lime-900` | color | #35491e | = |  | 0 / 0 | absente |  |
-| `--lime-950` | color | #1a270c | = |  | 0 / 0 | absente |  |
-| `--magenta-50` | color | #fcf3f9 | = |  | 0 / 0 | absente |  |
-| `--magenta-100` | color | #f9eaf5 | = |  | 0 / 0 | absente |  |
-| `--magenta-200` | color | #f6d4eb | = |  | 0 / 0 | absente |  |
-| `--magenta-300` | color | #efb2da | = |  | 0 / 0 | absente |  |
-| `--magenta-400` | color | #e581c1 | = |  | 0 / 0 | absente |  |
-| `--magenta-500` | color | #da62ac | = |  | 0 / 0 | absente |  |
-| `--magenta-600` | color | #c63c8a | = |  | 0 / 0 | absente |  |
-| `--magenta-700` | color | #aa2c6f | = |  | 0 / 0 | absente |  |
-| `--magenta-800` | color | #8d275d | = |  | 0 / 0 | absente |  |
-| `--magenta-900` | color | #762550 | = |  | 0 / 0 | absente |  |
-| `--magenta-950` | color | #47102d | = |  | 0 / 0 | absente |  |
-| `--teal-50` | color | #eefafd | = |  | 0 / 0 | absente |  |
-| `--teal-100` | color | #d5f1f8 | = |  | 0 / 0 | absente |  |
-| `--teal-200` | color | #afe3f2 | = |  | 0 / 0 | absente |  |
-| `--teal-300` | color | #79cee7 | = |  | 0 / 0 | absente |  |
-| `--teal-400` | color | #42b2d7 | = |  | 0 / 0 | absente |  |
-| `--teal-500` | color | #1f92bb | = |  | 0 / 0 | absente |  |
-| `--teal-600` | color | #1c759e | = |  | 0 / 0 | absente |  |
-| `--teal-700` | color | #1e6080 | = |  | 0 / 0 | absente |  |
-| `--teal-800` | color | #215069 | = |  | 0 / 0 | absente |  |
-| `--teal-900` | color | #1f435a | = |  | 0 / 0 | absente |  |
-| `--teal-950` | color | #0f2b3d | = |  | 0 / 0 | absente |  |
-| `--turquoise-50` | color | #edfffd | = |  | 0 / 0 | absente |  |
-| `--turquoise-100` | color | #c0fffc | = |  | 0 / 0 | absente |  |
-| `--turquoise-200` | color | #81fffb | = |  | 0 / 0 | absente |  |
-| `--turquoise-300` | color | #3afff9 | = |  | 0 / 0 | absente |  |
-| `--turquoise-400` | color | #00ffef | = |  | 0 / 0 | absente |  |
-| `--turquoise-500` | color | #00e2d5 | = |  | 0 / 0 | absente |  |
-| `--turquoise-600` | color | #00b7b1 | = |  | 0 / 0 | absente |  |
-| `--turquoise-700` | color | #00918d | = |  | 0 / 0 | absente |  |
-| `--turquoise-800` | color | #007271 | = |  | 0 / 0 | absente |  |
-| `--turquoise-900` | color | #045d5d | = |  | 0 / 0 | absente |  |
-| `--turquoise-950` | color | #00373a | = |  | 0 / 0 | absente |  |
-| `--blue-grey-50` | color | #f5f7fa | = |  | 0 / 0 | absente |  |
-| `--blue-grey-100` | color | #eaedf4 | = |  | 0 / 0 | absente |  |
-| `--blue-grey-200` | color | #d1d9e6 | = |  | 0 / 0 | absente |  |
-| `--blue-grey-300` | color | #a8b9d1 | = |  | 0 / 0 | absente |  |
-| `--blue-grey-400` | color | #7993b7 | = |  | 0 / 0 | absente |  |
-| `--blue-grey-500` | color | #58759f | = |  | 0 / 0 | absente |  |
-| `--blue-grey-600` | color | #455d84 | = |  | 0 / 0 | absente |  |
-| `--blue-grey-700` | color | #384b6c | = |  | 0 / 0 | absente |  |
-| `--blue-grey-800` | color | #32415a | = |  | 0 / 0 | absente |  |
-| `--blue-grey-900` | color | #2c374b | = |  | 0 / 0 | absente |  |
-| `--blue-grey-950` | color | #1e2533 | = |  | 0 / 0 | absente |  |
-| `--comete-blue-50` | color | #f0f8fe | = |  | 0 / 0 | absente |  |
-| `--comete-blue-100` | color | #dceefd | = |  | 0 / 0 | absente |  |
-| `--comete-blue-200` | color | #c1e3fc | = |  | 0 / 0 | absente |  |
-| `--comete-blue-300` | color | #97d2f9 | = |  | 0 / 0 | absente |  |
-| `--comete-blue-400` | color | #66b8f4 | = |  | 0 / 0 | absente |  |
-| `--comete-blue-500` | color | #429aef | = |  | 0 / 0 | absente |  |
-| `--comete-blue-600` | color | #2c7ee4 | = |  | 0 / 0 | absente |  |
-| `--comete-blue-700` | color | #2467d1 | = |  | 0 / 0 | absente |  |
-| `--comete-blue-800` | color | #2354aa | = |  | 0 / 0 | absente |  |
-| `--comete-blue-900` | color | #224986 | = |  | 0 / 0 | absente |  |
-| `--comete-blue-950` | color | #1e3661 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-50` | color | #fffeea | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-100` | color | #fffcc5 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-200` | color | #fffa86 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-300` | color | #fff146 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-400` | color | #ffe31c | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-500` | color | #f8bf01 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-600` | color | #e19800 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-700` | color | #bb6c02 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-800` | color | #975309 | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-900` | color | #7c440b | = |  | 0 / 0 | absente |  |
-| `--comete-yellow-950` | color | #482300 | = |  | 0 / 0 | absente |  |
+| `--red-50` | color | #fef2f2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-100` | color | #ffe1e1 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-200` | color | #ffc8c8 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-300` | color | #ffa2a2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-400` | color | #fc6d6d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-500` | color | #f44040 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-600` | color | #e12121 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-700` | color | #be1717 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-800` | color | #9d1717 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-900` | color | #821a1a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--red-950` | color | #2e1717 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-50` | color | #ebfef4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-100` | color | #d0fbe2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-200` | color | #a4f6ca | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-300` | color | #6aebae | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-400` | color | #2fd88e | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-500` | color | #0abf76 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-600` | color | #009b60 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-700` | color | #00784d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-800` | color | #036240 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-900` | color | #245041 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--green-950` | color | #0e2d24 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-alpha-500-a` | color | #050c1f7d | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--grey-alpha-400-a` | color | #080f214f | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--grey-alpha-300-a` | color | #0b120e24 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--grey-alpha-200-a` | color | #0515240f | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--grey-alpha-100-a` | color | #17171708 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--grey-solid-50` | color | #f8f8f8 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-100` | color | #f4f4f4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-200` | color | #f0f1f2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-300` | color | #dddee1 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-400` | color | #b7b9be | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-500` | color | #8c8f97 | = |  | 1 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-600` | color | #7d818a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-700` | color | #6b6e76 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-800` | color | #505258 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-900` | color | #3b3d42 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--grey-solid-950` | color | #292a2e | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--white-0` | color | #ffffff00 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-2` | color | #ffffff05 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-4` | color | #ffffff0a | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-6` | color | #ffffff0f | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-8` | color | #ffffff14 | = |  | 2 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-10` | color | #ffffff1a | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-20` | color | #ffffff33 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-30` | color | #ffffff4d | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-40` | color | #ffffff66 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-50` | color | #ffffff80 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-60` | color | #ffffff99 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-70` | color | #ffffffb3 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-80` | color | #ffffffcc | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-90` | color | #ffffffe6 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--white-100` | color | #ffffff | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-0` | color | #09090b00 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-2` | color | #09090b05 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-4` | color | #09090b0a | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-6` | color | #09090b0f | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-8` | color | #09090b14 | = |  | 1 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-10` | color | #09090b1a | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-20` | color | #09090b33 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-30` | color | #09090b4d | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-40` | color | #09090b66 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-50` | color | #09090b80 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-60` | color | #09090b99 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-70` | color | #09090bb3 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-80` | color | #09090bcc | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-90` | color | #09090be6 | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--black-100` | color | #09090b | = |  | 0 / 0 | ok | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (… |
+| `--purple-50` | color | #f3f0ff | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-100` | color | #e6e8f9 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-200` | color | #d1d4f4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-300` | color | #b5b8ec | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-400` | color | #9897e2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-500` | color | #8270db | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-600` | color | #6e5dc6 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-700` | color | #5e4db2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-800` | color | #51458e | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-900` | color | #453d72 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--purple-950` | color | #292442 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-50` | color | #f7f8f8 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-100` | color | #eaedee | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-200` | color | #d8dedf | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-300` | color | #b5c1c4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-400` | color | #8d9fa3 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-500` | color | #6f8488 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-600` | color | #596b70 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-700` | color | #49585b | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-800` | color | #3f4a4d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-900` | color | #374043 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--cool-grey-950` | color | #252a2c | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-50` | color | #eff8ff | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-100` | color | #ddf1ff | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-200` | color | #b4e3ff | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-300` | color | #71cdff | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-400` | color | #26b5ff | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-500` | color | #009bfe | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-600` | color | #0076d8 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-700` | color | #0060b0 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-800` | color | #005391 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-900` | color | #034477 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-950` | color | #023059 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-50` | color | #fffbed | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-100` | color | #fff6d4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-200` | color | #ffe8a9 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-300` | color | #ffd672 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-400` | color | #feb939 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-500` | color | #fca013 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-600` | color | #f68909 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-700` | color | #c56509 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-800` | color | #9c4f10 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-900` | color | #7e4210 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--orange-950` | color | #441f06 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-50` | color | #f6faeb | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-100` | color | #e9f4d3 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-200` | color | #d4eaac | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-300` | color | #b7db7b | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-400` | color | #9bc952 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-500` | color | #82b536 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-600` | color | #608a26 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-700` | color | #4b6a21 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-800` | color | #3d551f | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-900` | color | #35491e | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--lime-950` | color | #1a270c | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-50` | color | #fcf3f9 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-100` | color | #f9eaf5 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-200` | color | #f6d4eb | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-300` | color | #efb2da | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-400` | color | #e581c1 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-500` | color | #da62ac | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-600` | color | #c63c8a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-700` | color | #aa2c6f | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-800` | color | #8d275d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-900` | color | #762550 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--magenta-950` | color | #47102d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-50` | color | #eefafd | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-100` | color | #d5f1f8 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-200` | color | #afe3f2 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-300` | color | #79cee7 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-400` | color | #42b2d7 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-500` | color | #1f92bb | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-600` | color | #1c759e | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-700` | color | #1e6080 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-800` | color | #215069 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-900` | color | #1f435a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--teal-950` | color | #0f2b3d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-50` | color | #edfffd | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-100` | color | #c0fffc | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-200` | color | #81fffb | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-300` | color | #3afff9 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-400` | color | #00ffef | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-500` | color | #00e2d5 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-600` | color | #00b7b1 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-700` | color | #00918d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-800` | color | #007271 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-900` | color | #045d5d | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--turquoise-950` | color | #00373a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-50` | color | #f5f7fa | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-100` | color | #eaedf4 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-200` | color | #d1d9e6 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-300` | color | #a8b9d1 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-400` | color | #7993b7 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-500` | color | #58759f | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-600` | color | #455d84 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-700` | color | #384b6c | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-800` | color | #32415a | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-900` | color | #2c374b | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--blue-grey-950` | color | #1e2533 | = |  | 0 / 0 | ok | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de text… |
+| `--comete-blue-50` | color | #f0f8fe | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-100` | color | #dceefd | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-200` | color | #c1e3fc | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-300` | color | #97d2f9 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-400` | color | #66b8f4 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-500` | color | #429aef | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-600` | color | #2c7ee4 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-700` | color | #2467d1 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-800` | color | #2354aa | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-900` | color | #224986 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-blue-950` | color | #1e3661 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-50` | color | #fffeea | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-100` | color | #fffcc5 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-200` | color | #fffa86 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-300` | color | #fff146 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-400` | color | #ffe31c | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-500` | color | #f8bf01 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-600` | color | #e19800 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-700` | color | #bb6c02 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-800` | color | #975309 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-900` | color | #7c440b | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
+| `--comete-yellow-950` | color | #482300 | = |  | 0 / 0 | ok | Teinte de la palette de marque Comète. Primitive à ne pas appliquer directement : passer par un token comete … |
 
 ## Lot F — tokens de composants
 
@@ -1275,39 +1275,39 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--autosave-indicator-color-critical-text` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 0 / 0 | ok | Libellé de l'état critical |
 | `--autosave-indicator-color-critical-icon` | color | #e12121 | #ffa2a2 | `icon.critical` | 0 / 0 | ok | Icône ou spinner de l'état critical |
 | `--autosave-indicator-spacing-gap` | dimension | 2px | = | `Space025` | 0 / 0 | ok | Espace entre l'icône et le libellé |
-| `--avatar-color-neutral-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 2 / 0 | absente |  |
-| `--avatar-color-neutral-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 2 / 0 | absente |  |
-| `--avatar-color-neutral-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 2 / 0 | absente |  |
+| `--avatar-color-neutral-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 2 / 0 | ok | Fond de l'avatar neutral. Texte en avatar.color.neutral.text, icône en avatar.color.neutral.icon. |
+| `--avatar-color-neutral-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 2 / 0 | ok | État survolé de avatar.color.neutral.background.default. |
+| `--avatar-color-neutral-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 2 / 0 | ok | État pressé de avatar.color.neutral.background.default. |
 | `--avatar-color-neutral-text` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 2 / 0 | ok | Initiales de l'avatar neutral |
 | `--avatar-color-neutral-icon` | color | #49585b | #eaedee | `icon.neutral.bold` | 1 / 0 | ok | Icône de l'avatar neutral |
-| `--avatar-color-comete-background-default` | color | #dceefd | #224986 | `background.comete.subtlest.default` | 1 / 0 | absente |  |
-| `--avatar-color-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | absente |  |
-| `--avatar-color-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | absente |  |
+| `--avatar-color-comete-background-default` | color | #dceefd | #224986 | `background.comete.subtlest.default` | 1 / 0 | ok | Fond de l'avatar comete. Texte en avatar.color.comete.text, icône en avatar.color.comete.icon. |
+| `--avatar-color-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.comete.background.default. |
+| `--avatar-color-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.comete.background.default. |
 | `--avatar-color-comete-text` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 1 / 0 | ok | Initiales de l'avatar comete |
 | `--avatar-color-comete-icon` | color | #2354aa | #c1e3fc | `icon.comete.$root` | 1 / 0 | trop courte | Icône de l'avatar comete |
-| `--avatar-color-accent-purple-background-default` | color | #e6e8f9 | #453d72 | `background.accent.purple.subtlest.default` | 1 / 0 | absente |  |
-| `--avatar-color-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | absente |  |
-| `--avatar-color-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | absente |  |
+| `--avatar-color-accent-purple-background-default` | color | #e6e8f9 | #453d72 | `background.accent.purple.subtlest.default` | 1 / 0 | ok | Fond de l'avatar accent-purple. Texte en avatar.color.accent-purple.text, icône en avatar.color.accent-purple… |
+| `--avatar-color-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.accent-purple.background.default. |
+| `--avatar-color-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.accent-purple.background.default. |
 | `--avatar-color-accent-purple-text` | color | #51458e | #b5b8ec | `text.accent.purple.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-purple |
 | `--avatar-color-accent-purple-icon` | color | #8270db | #b5b8ec | `icon.accent.purple` | 1 / 0 | ok | Icône de l'avatar accent-purple |
-| `--avatar-color-accent-teal-background-default` | color | #d5f1f8 | #1f435a | `background.accent.teal.subtlest.default` | 1 / 0 | absente |  |
-| `--avatar-color-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | absente |  |
-| `--avatar-color-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | absente |  |
+| `--avatar-color-accent-teal-background-default` | color | #d5f1f8 | #1f435a | `background.accent.teal.subtlest.default` | 1 / 0 | ok | Fond de l'avatar accent-teal. Texte en avatar.color.accent-teal.text, icône en avatar.color.accent-teal.icon. |
+| `--avatar-color-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.accent-teal.background.default. |
+| `--avatar-color-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.accent-teal.background.default. |
 | `--avatar-color-accent-teal-text` | color | #215069 | #79cee7 | `text.accent.teal.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-teal |
 | `--avatar-color-accent-teal-icon` | color | #1f92bb | #79cee7 | `icon.accent.teal` | 1 / 0 | ok | Icône de l'avatar accent-teal |
-| `--avatar-color-accent-turquoise-background-default` | color | #c0fffc | #045d5d | `background.accent.turquoise.subtlest.default` | 1 / 0 | absente |  |
-| `--avatar-color-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | absente |  |
-| `--avatar-color-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | absente |  |
+| `--avatar-color-accent-turquoise-background-default` | color | #c0fffc | #045d5d | `background.accent.turquoise.subtlest.default` | 1 / 0 | ok | Fond de l'avatar accent-turquoise. Texte en avatar.color.accent-turquoise.text, icône en avatar.color.accent-… |
+| `--avatar-color-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.accent-turquoise.background.default. |
+| `--avatar-color-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.accent-turquoise.background.default. |
 | `--avatar-color-accent-turquoise-text` | color | #007271 | #3afff9 | `text.accent.turquoise.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-turquoise |
 | `--avatar-color-accent-turquoise-icon` | color | #00b7b1 | #3afff9 | `icon.accent.turquoise` | 1 / 0 | ok | Icône de l'avatar accent-turquoise |
-| `--avatar-color-accent-magenta-background-default` | color | #f9eaf5 | #762550 | `background.accent.magenta.subtlest.default` | 1 / 0 | absente |  |
-| `--avatar-color-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | absente |  |
-| `--avatar-color-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | absente |  |
+| `--avatar-color-accent-magenta-background-default` | color | #f9eaf5 | #762550 | `background.accent.magenta.subtlest.default` | 1 / 0 | ok | Fond de l'avatar accent-magenta. Texte en avatar.color.accent-magenta.text, icône en avatar.color.accent-mage… |
+| `--avatar-color-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.accent-magenta.background.default. |
+| `--avatar-color-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.accent-magenta.background.default. |
 | `--avatar-color-accent-magenta-text` | color | #8d275d | #efb2da | `text.accent.magenta.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-magenta |
 | `--avatar-color-accent-magenta-icon` | color | #da62ac | #efb2da | `icon.accent.magenta` | 1 / 0 | ok | Icône de l'avatar accent-magenta |
-| `--avatar-color-accent-blue-grey-background-default` | color | #eaedf4 | #2c374b | `background.accent.blue-grey.subtlest.default` | 1 / 0 | absente |  |
-| `--avatar-color-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | absente |  |
-| `--avatar-color-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | absente |  |
+| `--avatar-color-accent-blue-grey-background-default` | color | #eaedf4 | #2c374b | `background.accent.blue-grey.subtlest.default` | 1 / 0 | ok | Fond de l'avatar accent-blue-grey. Texte en avatar.color.accent-blue-grey.text, icône en avatar.color.accent-… |
+| `--avatar-color-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.accent-blue-grey.background.default. |
+| `--avatar-color-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.accent-blue-grey.background.default. |
 | `--avatar-color-accent-blue-grey-text` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-blue-grey |
 | `--avatar-color-accent-blue-grey-icon` | color | #58759f | #a8b9d1 | `icon.accent.blue-grey` | 1 / 0 | ok | Icône de l'avatar accent-blue-grey |
 | `--avatar-color-selected-background` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Fond de l'avatar sélectionné, prime sur la couleur et les états |
@@ -1390,284 +1390,284 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--bottom-nav-radius-item-selected` | dimension | 1024px | = | `RadiusRound` | 0 / 0 | ok | Pastille d'un item sélectionné ou ouvert |
 | `--bottom-nav-radius-action` | dimension | 1024px | = | `RadiusRound` | 2 / 0 | ok | Bouton d'action central et son anneau |
 | `--bottom-nav-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité d'un item désactivé |
-| `--button-color-contained-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-neutral-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-contained-neutral-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-neutral-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-inverted-background-default` | color | #ffffff1a | #0515240f | `background.inverted.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-contained-inverted-background-hovered` | color | #ffffff33 | #0b120e24 | `background.inverted.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-inverted-background-pressed` | color | #ffffff4d | #080f214f | `background.inverted.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | absente |  |
+| `--button-color-contained-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained neutral. |
+| `--button-color-contained-neutral-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained neutral. Texte en button.color.contained.neutral.text.default. |
+| `--button-color-contained-neutral-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.contained.neutral.background.default. |
+| `--button-color-contained-neutral-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.contained.neutral.background.default. |
+| `--button-color-contained-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained inverted. |
+| `--button-color-contained-inverted-background-default` | color | #ffffff1a | #0515240f | `background.inverted.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained inverted. Texte en button.color.contained.inverted.text.default. |
+| `--button-color-contained-inverted-background-hovered` | color | #ffffff33 | #0b120e24 | `background.inverted.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.contained.inverted.background.default. |
+| `--button-color-contained-inverted-background-pressed` | color | #ffffff4d | #080f214f | `background.inverted.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.contained.inverted.background.default. |
+| `--button-color-contained-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Texte au repos du bouton contained subtle. |
 | `--button-color-contained-subtle-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtle. Même fond que contained neutral, seul le texte diffère. |
-| `--button-color-contained-subtle-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-subtle-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-subtle-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.contained.subtle.background.default. |
+| `--button-color-contained-subtle-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.contained.subtle.background.default. |
+| `--button-color-contained-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Texte au repos du bouton contained subtlest. |
 | `--button-color-contained-subtlest-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtlest. Même fond que contained neutral, seul le texte diffère. |
-| `--button-color-contained-subtlest-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-subtlest-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-comete-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-comete-background-default` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-comete-background-hovered` | color | #2467d1 | #429aef | `background.comete.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-comete-background-pressed` | color | #2354aa | #66b8f4 | `background.comete.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-success-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-success-background-default` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-success-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-success-background-pressed` | color | #245041 | #0abf76 | `background.success.bold.pressed` | 1 / 0 | absente |  |
+| `--button-color-contained-subtlest-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.contained.subtlest.background.default. |
+| `--button-color-contained-subtlest-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.contained.subtlest.background.default. |
+| `--button-color-contained-comete-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained comete. |
+| `--button-color-contained-comete-background-default` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default. |
+| `--button-color-contained-comete-background-hovered` | color | #2467d1 | #429aef | `background.comete.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.comete.background.default. |
+| `--button-color-contained-comete-background-pressed` | color | #2354aa | #66b8f4 | `background.comete.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.comete.background.default. |
+| `--button-color-contained-success-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained success. |
+| `--button-color-contained-success-background-default` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained success. Texte en button.color.contained.success.text.default. |
+| `--button-color-contained-success-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.success.background.default. |
+| `--button-color-contained-success-background-pressed` | color | #245041 | #0abf76 | `background.success.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.success.background.default. |
 | `--button-color-contained-critical-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte du bouton contained critical, blanc fixe sur le fond critique dans les deux thèmes. |
-| `--button-color-contained-critical-background-default` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-critical-background-hovered` | color | #be1717 | #f44040 | `background.critical.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-critical-background-pressed` | color | #9d1717 | #fc6d6d | `background.critical.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-warning-text-default` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-warning-background-default` | color | #feb939 | = | `background.warning.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-warning-background-hovered` | color | #fca013 | #ffd672 | `background.warning.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-warning-background-pressed` | color | #f68909 | #ffe8a9 | `background.warning.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-information-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-information-background-default` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-information-background-hovered` | color | #0060b0 | #009bfe | `background.information.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-information-background-pressed` | color | #005391 | #26b5ff | `background.information.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-brand-background-default` | color | #2467d1 | #2c7ee4 | `background.brand.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-brand-background-hovered` | color | #2354aa | #429aef | `background.brand.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-brand-background-pressed` | color | #224986 | #66b8f4 | `background.brand.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-brand-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-purple-background-default` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-purple-background-hovered` | color | #5e4db2 | #8270db | `background.accent.purple.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-purple-background-pressed` | color | #453d72 | #9897e2 | `background.accent.purple.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-purple-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-teal-background-default` | color | #1c759e | #1f92bb | `background.accent.teal.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-teal-background-hovered` | color | #1e6080 | #42b2d7 | `background.accent.teal.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-teal-background-pressed` | color | #215069 | #79cee7 | `background.accent.teal.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-teal-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-turquoise-background-default` | color | #00b7b1 | = | `background.accent.turquoise.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-turquoise-background-hovered` | color | #00918d | #00e2d5 | `background.accent.turquoise.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-turquoise-background-pressed` | color | #007271 | #00ffef | `background.accent.turquoise.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-turquoise-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-magenta-background-default` | color | #c63c8a | = | `background.accent.magenta.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-magenta-background-hovered` | color | #aa2c6f | #da62ac | `background.accent.magenta.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-magenta-background-pressed` | color | #8d275d | #e581c1 | `background.accent.magenta.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-magenta-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-blue-grey-background-default` | color | #455d84 | = | `background.accent.blue-grey.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-blue-grey-background-hovered` | color | #384b6c | #58759f | `background.accent.blue-grey.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-blue-grey-background-pressed` | color | #32415a | #7993b7 | `background.accent.blue-grey.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-blue-grey-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-neutral-border-default` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-neutral-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-neutral-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-inverted-border-default` | color | #ffffff | #252a2c | `border.inverted` | 1 / 0 | absente |  |
-| `--button-color-outlined-inverted-background-hovered` | color | #ffffff1a | #0515240f | `background.inverted.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-inverted-background-pressed` | color | #ffffff33 | #0b120e24 | `background.inverted.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtle-border-default` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtle-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtle-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtlest-border-default` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtlest-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-subtlest-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-comete-border-default` | color | #224986 | #dceefd | `border.comete.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-success-border-default` | color | #009b60 | #0abf76 | `border.success.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-success-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-success-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-critical-border-default` | color | #e12121 | #f44040 | `border.critical.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-critical-background-hovered` | color | #ffc8c8 | #9d1717 | `background.critical.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-critical-background-pressed` | color | #ffa2a2 | #be1717 | `background.critical.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-warning-border-default` | color | #f68909 | #fca013 | `border.warning.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-warning-background-hovered` | color | #ffe8a9 | #9c4f10 | `background.warning.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-warning-background-pressed` | color | #ffd672 | #c56509 | `background.warning.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-information-border-default` | color | #0076d8 | #009bfe | `border.information.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-information-background-hovered` | color | #b4e3ff | #005391 | `background.information.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-information-background-pressed` | color | #71cdff | #0060b0 | `background.information.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-brand-border-default` | color | #224986 | #dceefd | `border.brand.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-brand-background-hovered` | color | #c1e3fc | #2354aa | `background.brand.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-brand-background-pressed` | color | #97d2f9 | #2467d1 | `background.brand.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-purple-border-default` | color | #8270db | = | `border.accent.purple.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-teal-border-default` | color | #1f92bb | = | `border.accent.teal.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-turquoise-border-default` | color | #00e2d5 | = | `border.accent.turquoise.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-magenta-border-default` | color | #da62ac | = | `border.accent.magenta.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-blue-grey-border-default` | color | #58759f | = | `border.accent.blue-grey.bold` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-outlined-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-neutral-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-neutral-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-inverted-background-hovered` | color | #ffffff1a | #0515240f | `background.inverted.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-inverted-background-pressed` | color | #ffffff33 | #0b120e24 | `background.inverted.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-subtle-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-subtle-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-subtlest-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-subtlest-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-success-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-success-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-critical-background-hovered` | color | #ffc8c8 | #9d1717 | `background.critical.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-critical-background-pressed` | color | #ffa2a2 | #be1717 | `background.critical.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-warning-background-hovered` | color | #ffe8a9 | #9c4f10 | `background.warning.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-warning-background-pressed` | color | #ffd672 | #c56509 | `background.warning.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-information-background-hovered` | color | #b4e3ff | #005391 | `background.information.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-information-background-pressed` | color | #71cdff | #0060b0 | `background.information.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-brand-background-hovered` | color | #c1e3fc | #2354aa | `background.brand.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-brand-background-pressed` | color | #97d2f9 | #2467d1 | `background.brand.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-subtle-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-link-neutral-text-hovered` | color | #374043 | #eaedee | `text.default.boldest.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-neutral-text-pressed` | color | #3f4a4d | #d8dedf | `text.default.boldest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-link-inverted-text-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-inverted-text-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-success-text-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-success-text-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-critical-text-hovered` | color | #9d1717 | #ffa2a2 | `text.critical.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-critical-text-pressed` | color | #821a1a | #ffc8c8 | `text.critical.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-warning-text-hovered` | color | #9c4f10 | #ffd672 | `text.warning.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-warning-text-pressed` | color | #7e4210 | #ffe8a9 | `text.warning.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-information-text-hovered` | color | #005391 | #71cdff | `text.information.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-information-text-pressed` | color | #034477 | #b4e3ff | `text.information.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-text-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-text-pressed` | color | #374043 | #eaedee | `text.default.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtlest-text-hovered` | color | #596b70 | #8d9fa3 | `text.default.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtlest-text-pressed` | color | #49585b | #b5c1c4 | `text.default.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-brand-text-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-brand-text-pressed` | color | #224986 | #c1e3fc | `text.brand.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-accent-purple-text-hovered` | color | #51458e | #b5b8ec | `text.accent.purple.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-accent-purple-text-pressed` | color | #453d72 | #d1d4f4 | `text.accent.purple.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-accent-teal-text-hovered` | color | #215069 | #79cee7 | `text.accent.teal.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-accent-teal-text-pressed` | color | #1f435a | #afe3f2 | `text.accent.teal.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-accent-turquoise-text-hovered` | color | #007271 | #3afff9 | `text.accent.turquoise.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-accent-turquoise-text-pressed` | color | #045d5d | #81fffb | `text.accent.turquoise.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-accent-magenta-text-hovered` | color | #8d275d | #efb2da | `text.accent.magenta.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-accent-magenta-text-pressed` | color | #762550 | #f6d4eb | `text.accent.magenta.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-accent-blue-grey-text-hovered` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-accent-blue-grey-text-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-neutral-text-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-neutral-text-pressed` | color | #3f4a4d | #d8dedf | `text.default.boldest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-inverted-text-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-inverted-text-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-success-text-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-success-text-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-critical-text-hovered` | color | #9d1717 | #ffa2a2 | `text.critical.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-critical-text-pressed` | color | #821a1a | #ffc8c8 | `text.critical.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-warning-text-hovered` | color | #9c4f10 | #ffd672 | `text.warning.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-warning-text-pressed` | color | #7e4210 | #ffe8a9 | `text.warning.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-information-text-hovered` | color | #005391 | #71cdff | `text.information.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-information-text-pressed` | color | #034477 | #b4e3ff | `text.information.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-subtle-text-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-subtle-text-pressed` | color | #374043 | #eaedee | `text.default.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-subtlest-text-hovered` | color | #596b70 | #8d9fa3 | `text.default.subtlest.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-subtlest-text-pressed` | color | #49585b | #b5c1c4 | `text.default.subtlest.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-brand-text-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-brand-text-pressed` | color | #224986 | #c1e3fc | `text.brand.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-purple-text-hovered` | color | #51458e | #b5b8ec | `text.accent.purple.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-purple-text-pressed` | color | #453d72 | #d1d4f4 | `text.accent.purple.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-teal-text-hovered` | color | #215069 | #79cee7 | `text.accent.teal.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-teal-text-pressed` | color | #1f435a | #afe3f2 | `text.accent.teal.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-turquoise-text-hovered` | color | #007271 | #3afff9 | `text.accent.turquoise.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-turquoise-text-pressed` | color | #045d5d | #81fffb | `text.accent.turquoise.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-magenta-text-hovered` | color | #8d275d | #efb2da | `text.accent.magenta.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-magenta-text-pressed` | color | #762550 | #f6d4eb | `text.accent.magenta.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-blue-grey-text-hovered` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-link-subtle-accent-blue-grey-text-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-selected-background-default` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-selected-background-hovered` | color | #c1e3fc | #224986 | `background.selected.subtle.hovered` | 1 / 0 | absente |  |
-| `--button-color-selected-background-pressed` | color | #97d2f9 | #2354aa | `background.selected.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-selected-text-default` | color | #2354aa | #c1e3fc | `text.selected.default` | 3 / 0 | absente |  |
-| `--button-color-focus-border` | color | #429aef | #66b8f4 | `border.focused.default` | 1 / 0 | absente |  |
+| `--button-color-contained-critical-background-default` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained critical. Texte en button.color.contained.critical.text.default. |
+| `--button-color-contained-critical-background-hovered` | color | #be1717 | #f44040 | `background.critical.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.critical.background.default. |
+| `--button-color-contained-critical-background-pressed` | color | #9d1717 | #fc6d6d | `background.critical.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.critical.background.default. |
+| `--button-color-contained-warning-text-default` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained warning. |
+| `--button-color-contained-warning-background-default` | color | #feb939 | = | `background.warning.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained warning. Texte en button.color.contained.warning.text.default. |
+| `--button-color-contained-warning-background-hovered` | color | #fca013 | #ffd672 | `background.warning.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.warning.background.default. |
+| `--button-color-contained-warning-background-pressed` | color | #f68909 | #ffe8a9 | `background.warning.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.warning.background.default. |
+| `--button-color-contained-information-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained information. |
+| `--button-color-contained-information-background-default` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained information. Texte en button.color.contained.information.text.default. |
+| `--button-color-contained-information-background-hovered` | color | #0060b0 | #009bfe | `background.information.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.information.background.default. |
+| `--button-color-contained-information-background-pressed` | color | #005391 | #26b5ff | `background.information.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.information.background.default. |
+| `--button-color-contained-brand-background-default` | color | #2467d1 | #2c7ee4 | `background.brand.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained brand. Texte en button.color.contained.brand.text.default. |
+| `--button-color-contained-brand-background-hovered` | color | #2354aa | #429aef | `background.brand.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.brand.background.default. |
+| `--button-color-contained-brand-background-pressed` | color | #224986 | #66b8f4 | `background.brand.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.brand.background.default. |
+| `--button-color-contained-brand-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained brand. |
+| `--button-color-contained-accent-purple-background-default` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained accent-purple. Texte en button.color.contained.accent-purple.text.default. |
+| `--button-color-contained-accent-purple-background-hovered` | color | #5e4db2 | #8270db | `background.accent.purple.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.accent-purple.background.default. |
+| `--button-color-contained-accent-purple-background-pressed` | color | #453d72 | #9897e2 | `background.accent.purple.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.accent-purple.background.default. |
+| `--button-color-contained-accent-purple-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained accent-purple. |
+| `--button-color-contained-accent-teal-background-default` | color | #1c759e | #1f92bb | `background.accent.teal.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained accent-teal. Texte en button.color.contained.accent-teal.text.default. |
+| `--button-color-contained-accent-teal-background-hovered` | color | #1e6080 | #42b2d7 | `background.accent.teal.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.accent-teal.background.default. |
+| `--button-color-contained-accent-teal-background-pressed` | color | #215069 | #79cee7 | `background.accent.teal.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.accent-teal.background.default. |
+| `--button-color-contained-accent-teal-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained accent-teal. |
+| `--button-color-contained-accent-turquoise-background-default` | color | #00b7b1 | = | `background.accent.turquoise.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained accent-turquoise. Texte en button.color.contained.accent-turquoise.text.def… |
+| `--button-color-contained-accent-turquoise-background-hovered` | color | #00918d | #00e2d5 | `background.accent.turquoise.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.accent-turquoise.background.default. |
+| `--button-color-contained-accent-turquoise-background-pressed` | color | #007271 | #00ffef | `background.accent.turquoise.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.accent-turquoise.background.default. |
+| `--button-color-contained-accent-turquoise-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained accent-turquoise. |
+| `--button-color-contained-accent-magenta-background-default` | color | #c63c8a | = | `background.accent.magenta.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained accent-magenta. Texte en button.color.contained.accent-magenta.text.default. |
+| `--button-color-contained-accent-magenta-background-hovered` | color | #aa2c6f | #da62ac | `background.accent.magenta.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.accent-magenta.background.default. |
+| `--button-color-contained-accent-magenta-background-pressed` | color | #8d275d | #e581c1 | `background.accent.magenta.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.accent-magenta.background.default. |
+| `--button-color-contained-accent-magenta-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained accent-magenta. |
+| `--button-color-contained-accent-blue-grey-background-default` | color | #455d84 | = | `background.accent.blue-grey.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained accent-blue-grey. Texte en button.color.contained.accent-blue-grey.text.def… |
+| `--button-color-contained-accent-blue-grey-background-hovered` | color | #384b6c | #58759f | `background.accent.blue-grey.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.accent-blue-grey.background.default. |
+| `--button-color-contained-accent-blue-grey-background-pressed` | color | #32415a | #7993b7 | `background.accent.blue-grey.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.accent-blue-grey.background.default. |
+| `--button-color-contained-accent-blue-grey-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained accent-blue-grey. |
+| `--button-color-outlined-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Texte au repos du bouton outlined neutral. |
+| `--button-color-outlined-neutral-border-default` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined neutral. |
+| `--button-color-outlined-neutral-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined neutral au survol. Transparent au repos. |
+| `--button-color-outlined-neutral-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined neutral à l'appui. Transparent au repos. |
+| `--button-color-outlined-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton outlined inverted. |
+| `--button-color-outlined-inverted-border-default` | color | #ffffff | #252a2c | `border.inverted` | 1 / 0 | ok | Bordure au repos du bouton outlined inverted. |
+| `--button-color-outlined-inverted-background-hovered` | color | #ffffff1a | #0515240f | `background.inverted.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined inverted au survol. Transparent au repos. |
+| `--button-color-outlined-inverted-background-pressed` | color | #ffffff33 | #0b120e24 | `background.inverted.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined inverted à l'appui. Transparent au repos. |
+| `--button-color-outlined-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Texte au repos du bouton outlined subtle. |
+| `--button-color-outlined-subtle-border-default` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined subtle. |
+| `--button-color-outlined-subtle-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined subtle au survol. Transparent au repos. |
+| `--button-color-outlined-subtle-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined subtle à l'appui. Transparent au repos. |
+| `--button-color-outlined-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Texte au repos du bouton outlined subtlest. |
+| `--button-color-outlined-subtlest-border-default` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 1 / 0 | ok | Bordure au repos du bouton outlined subtlest. |
+| `--button-color-outlined-subtlest-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined subtlest au survol. Transparent au repos. |
+| `--button-color-outlined-subtlest-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined subtlest à l'appui. Transparent au repos. |
+| `--button-color-outlined-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined comete. |
+| `--button-color-outlined-comete-border-default` | color | #224986 | #dceefd | `border.comete.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined comete. |
+| `--button-color-outlined-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined comete au survol. Transparent au repos. |
+| `--button-color-outlined-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined comete à l'appui. Transparent au repos. |
+| `--button-color-outlined-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined success. |
+| `--button-color-outlined-success-border-default` | color | #009b60 | #0abf76 | `border.success.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined success. |
+| `--button-color-outlined-success-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined success au survol. Transparent au repos. |
+| `--button-color-outlined-success-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined success à l'appui. Transparent au repos. |
+| `--button-color-outlined-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined critical. |
+| `--button-color-outlined-critical-border-default` | color | #e12121 | #f44040 | `border.critical.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined critical. |
+| `--button-color-outlined-critical-background-hovered` | color | #ffc8c8 | #9d1717 | `background.critical.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined critical au survol. Transparent au repos. |
+| `--button-color-outlined-critical-background-pressed` | color | #ffa2a2 | #be1717 | `background.critical.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined critical à l'appui. Transparent au repos. |
+| `--button-color-outlined-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined warning. |
+| `--button-color-outlined-warning-border-default` | color | #f68909 | #fca013 | `border.warning.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined warning. |
+| `--button-color-outlined-warning-background-hovered` | color | #ffe8a9 | #9c4f10 | `background.warning.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined warning au survol. Transparent au repos. |
+| `--button-color-outlined-warning-background-pressed` | color | #ffd672 | #c56509 | `background.warning.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined warning à l'appui. Transparent au repos. |
+| `--button-color-outlined-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined information. |
+| `--button-color-outlined-information-border-default` | color | #0076d8 | #009bfe | `border.information.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined information. |
+| `--button-color-outlined-information-background-hovered` | color | #b4e3ff | #005391 | `background.information.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined information au survol. Transparent au repos. |
+| `--button-color-outlined-information-background-pressed` | color | #71cdff | #0060b0 | `background.information.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined information à l'appui. Transparent au repos. |
+| `--button-color-outlined-brand-border-default` | color | #224986 | #dceefd | `border.brand.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined brand. |
+| `--button-color-outlined-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined brand. |
+| `--button-color-outlined-brand-background-hovered` | color | #c1e3fc | #2354aa | `background.brand.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined brand au survol. Transparent au repos. |
+| `--button-color-outlined-brand-background-pressed` | color | #97d2f9 | #2467d1 | `background.brand.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined brand à l'appui. Transparent au repos. |
+| `--button-color-outlined-accent-purple-border-default` | color | #8270db | = | `border.accent.purple.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined accent-purple. |
+| `--button-color-outlined-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined accent-purple. |
+| `--button-color-outlined-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined accent-purple au survol. Transparent au repos. |
+| `--button-color-outlined-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined accent-purple à l'appui. Transparent au repos. |
+| `--button-color-outlined-accent-teal-border-default` | color | #1f92bb | = | `border.accent.teal.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined accent-teal. |
+| `--button-color-outlined-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined accent-teal. |
+| `--button-color-outlined-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined accent-teal au survol. Transparent au repos. |
+| `--button-color-outlined-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined accent-teal à l'appui. Transparent au repos. |
+| `--button-color-outlined-accent-turquoise-border-default` | color | #00e2d5 | = | `border.accent.turquoise.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined accent-turquoise. |
+| `--button-color-outlined-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined accent-turquoise. |
+| `--button-color-outlined-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined accent-turquoise au survol. Transparent au repos. |
+| `--button-color-outlined-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined accent-turquoise à l'appui. Transparent au repos. |
+| `--button-color-outlined-accent-magenta-border-default` | color | #da62ac | = | `border.accent.magenta.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined accent-magenta. |
+| `--button-color-outlined-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined accent-magenta. |
+| `--button-color-outlined-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined accent-magenta au survol. Transparent au repos. |
+| `--button-color-outlined-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined accent-magenta à l'appui. Transparent au repos. |
+| `--button-color-outlined-accent-blue-grey-border-default` | color | #58759f | = | `border.accent.blue-grey.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined accent-blue-grey. |
+| `--button-color-outlined-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined accent-blue-grey. |
+| `--button-color-outlined-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined accent-blue-grey au survol. Transparent au repos. |
+| `--button-color-outlined-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined accent-blue-grey à l'appui. Transparent au repos. |
+| `--button-color-subtle-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Texte au repos du bouton subtle neutral. |
+| `--button-color-subtle-neutral-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle neutral au survol. Transparent au repos. |
+| `--button-color-subtle-neutral-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle neutral à l'appui. Transparent au repos. |
+| `--button-color-subtle-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton subtle inverted. |
+| `--button-color-subtle-inverted-background-hovered` | color | #ffffff1a | #0515240f | `background.inverted.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle inverted au survol. Transparent au repos. |
+| `--button-color-subtle-inverted-background-pressed` | color | #ffffff33 | #0b120e24 | `background.inverted.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle inverted à l'appui. Transparent au repos. |
+| `--button-color-subtle-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Texte au repos du bouton subtle subtle. |
+| `--button-color-subtle-subtle-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle subtle au survol. Transparent au repos. |
+| `--button-color-subtle-subtle-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle subtle à l'appui. Transparent au repos. |
+| `--button-color-subtle-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Texte au repos du bouton subtle subtlest. |
+| `--button-color-subtle-subtlest-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle subtlest au survol. Transparent au repos. |
+| `--button-color-subtle-subtlest-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle subtlest à l'appui. Transparent au repos. |
+| `--button-color-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle comete. |
+| `--button-color-subtle-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle comete au survol. Transparent au repos. |
+| `--button-color-subtle-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle comete à l'appui. Transparent au repos. |
+| `--button-color-subtle-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle success. |
+| `--button-color-subtle-success-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle success au survol. Transparent au repos. |
+| `--button-color-subtle-success-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle success à l'appui. Transparent au repos. |
+| `--button-color-subtle-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle critical. |
+| `--button-color-subtle-critical-background-hovered` | color | #ffc8c8 | #9d1717 | `background.critical.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle critical au survol. Transparent au repos. |
+| `--button-color-subtle-critical-background-pressed` | color | #ffa2a2 | #be1717 | `background.critical.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle critical à l'appui. Transparent au repos. |
+| `--button-color-subtle-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle warning. |
+| `--button-color-subtle-warning-background-hovered` | color | #ffe8a9 | #9c4f10 | `background.warning.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle warning au survol. Transparent au repos. |
+| `--button-color-subtle-warning-background-pressed` | color | #ffd672 | #c56509 | `background.warning.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle warning à l'appui. Transparent au repos. |
+| `--button-color-subtle-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle information. |
+| `--button-color-subtle-information-background-hovered` | color | #b4e3ff | #005391 | `background.information.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle information au survol. Transparent au repos. |
+| `--button-color-subtle-information-background-pressed` | color | #71cdff | #0060b0 | `background.information.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle information à l'appui. Transparent au repos. |
+| `--button-color-subtle-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle brand. |
+| `--button-color-subtle-brand-background-hovered` | color | #c1e3fc | #2354aa | `background.brand.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle brand au survol. Transparent au repos. |
+| `--button-color-subtle-brand-background-pressed` | color | #97d2f9 | #2467d1 | `background.brand.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle brand à l'appui. Transparent au repos. |
+| `--button-color-subtle-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle accent-purple. |
+| `--button-color-subtle-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle accent-purple au survol. Transparent au repos. |
+| `--button-color-subtle-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle accent-purple à l'appui. Transparent au repos. |
+| `--button-color-subtle-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle accent-teal. |
+| `--button-color-subtle-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle accent-teal au survol. Transparent au repos. |
+| `--button-color-subtle-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle accent-teal à l'appui. Transparent au repos. |
+| `--button-color-subtle-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle accent-turquoise. |
+| `--button-color-subtle-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle accent-turquoise au survol. Transparent au repos. |
+| `--button-color-subtle-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle accent-turquoise à l'appui. Transparent au repos. |
+| `--button-color-subtle-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle accent-magenta. |
+| `--button-color-subtle-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle accent-magenta au survol. Transparent au repos. |
+| `--button-color-subtle-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle accent-magenta à l'appui. Transparent au repos. |
+| `--button-color-subtle-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle accent-blue-grey. |
+| `--button-color-subtle-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle accent-blue-grey au survol. Transparent au repos. |
+| `--button-color-subtle-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle accent-blue-grey à l'appui. Transparent au repos. |
+| `--button-color-link-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Texte au repos du bouton link neutral. |
+| `--button-color-link-neutral-text-hovered` | color | #374043 | #eaedee | `text.default.boldest.hovered` | 1 / 0 | ok | État survolé de button.color.link.neutral.text.default. |
+| `--button-color-link-neutral-text-pressed` | color | #3f4a4d | #d8dedf | `text.default.boldest.pressed` | 1 / 0 | ok | État pressé de button.color.link.neutral.text.default. |
+| `--button-color-link-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton link inverted. |
+| `--button-color-link-inverted-text-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 1 / 0 | ok | État survolé de button.color.link.inverted.text.default. |
+| `--button-color-link-inverted-text-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 1 / 0 | ok | État pressé de button.color.link.inverted.text.default. |
+| `--button-color-link-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton link comete. |
+| `--button-color-link-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.comete.text.default. |
+| `--button-color-link-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.comete.text.default. |
+| `--button-color-link-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton link success. |
+| `--button-color-link-success-text-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.success.text.default. |
+| `--button-color-link-success-text-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.success.text.default. |
+| `--button-color-link-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | ok | Texte au repos du bouton link critical. |
+| `--button-color-link-critical-text-hovered` | color | #9d1717 | #ffa2a2 | `text.critical.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.critical.text.default. |
+| `--button-color-link-critical-text-pressed` | color | #821a1a | #ffc8c8 | `text.critical.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.critical.text.default. |
+| `--button-color-link-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | ok | Texte au repos du bouton link warning. |
+| `--button-color-link-warning-text-hovered` | color | #9c4f10 | #ffd672 | `text.warning.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.warning.text.default. |
+| `--button-color-link-warning-text-pressed` | color | #7e4210 | #ffe8a9 | `text.warning.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.warning.text.default. |
+| `--button-color-link-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | ok | Texte au repos du bouton link information. |
+| `--button-color-link-information-text-hovered` | color | #005391 | #71cdff | `text.information.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.information.text.default. |
+| `--button-color-link-information-text-pressed` | color | #034477 | #b4e3ff | `text.information.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.information.text.default. |
+| `--button-color-link-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Texte au repos du bouton link subtle. |
+| `--button-color-link-subtle-text-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.link.subtle.text.default. |
+| `--button-color-link-subtle-text-pressed` | color | #374043 | #eaedee | `text.default.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.link.subtle.text.default. |
+| `--button-color-link-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Texte au repos du bouton link subtlest. |
+| `--button-color-link-subtlest-text-hovered` | color | #596b70 | #8d9fa3 | `text.default.subtlest.hovered` | 1 / 0 | ok | État survolé de button.color.link.subtlest.text.default. |
+| `--button-color-link-subtlest-text-pressed` | color | #49585b | #b5c1c4 | `text.default.subtlest.pressed` | 1 / 0 | ok | État pressé de button.color.link.subtlest.text.default. |
+| `--button-color-link-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | ok | Texte au repos du bouton link brand. |
+| `--button-color-link-brand-text-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.brand.text.default. |
+| `--button-color-link-brand-text-pressed` | color | #224986 | #c1e3fc | `text.brand.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.brand.text.default. |
+| `--button-color-link-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | ok | Texte au repos du bouton link accent-purple. |
+| `--button-color-link-accent-purple-text-hovered` | color | #51458e | #b5b8ec | `text.accent.purple.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.accent-purple.text.default. |
+| `--button-color-link-accent-purple-text-pressed` | color | #453d72 | #d1d4f4 | `text.accent.purple.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.accent-purple.text.default. |
+| `--button-color-link-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | ok | Texte au repos du bouton link accent-teal. |
+| `--button-color-link-accent-teal-text-hovered` | color | #215069 | #79cee7 | `text.accent.teal.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.accent-teal.text.default. |
+| `--button-color-link-accent-teal-text-pressed` | color | #1f435a | #afe3f2 | `text.accent.teal.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.accent-teal.text.default. |
+| `--button-color-link-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | ok | Texte au repos du bouton link accent-turquoise. |
+| `--button-color-link-accent-turquoise-text-hovered` | color | #007271 | #3afff9 | `text.accent.turquoise.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.accent-turquoise.text.default. |
+| `--button-color-link-accent-turquoise-text-pressed` | color | #045d5d | #81fffb | `text.accent.turquoise.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.accent-turquoise.text.default. |
+| `--button-color-link-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | ok | Texte au repos du bouton link accent-magenta. |
+| `--button-color-link-accent-magenta-text-hovered` | color | #8d275d | #efb2da | `text.accent.magenta.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.accent-magenta.text.default. |
+| `--button-color-link-accent-magenta-text-pressed` | color | #762550 | #f6d4eb | `text.accent.magenta.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.accent-magenta.text.default. |
+| `--button-color-link-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | ok | Texte au repos du bouton link accent-blue-grey. |
+| `--button-color-link-accent-blue-grey-text-hovered` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.accent-blue-grey.text.default. |
+| `--button-color-link-accent-blue-grey-text-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.accent-blue-grey.text.default. |
+| `--button-color-link-subtle-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle neutral. |
+| `--button-color-link-subtle-neutral-text-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.neutral.text.default. |
+| `--button-color-link-subtle-neutral-text-pressed` | color | #3f4a4d | #d8dedf | `text.default.boldest.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.neutral.text.default. |
+| `--button-color-link-subtle-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle inverted. |
+| `--button-color-link-subtle-inverted-text-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.inverted.text.default. |
+| `--button-color-link-subtle-inverted-text-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.inverted.text.default. |
+| `--button-color-link-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle comete. |
+| `--button-color-link-subtle-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.comete.text.default. |
+| `--button-color-link-subtle-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.comete.text.default. |
+| `--button-color-link-subtle-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle success. |
+| `--button-color-link-subtle-success-text-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.success.text.default. |
+| `--button-color-link-subtle-success-text-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.success.text.default. |
+| `--button-color-link-subtle-critical-text-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle critical. |
+| `--button-color-link-subtle-critical-text-hovered` | color | #9d1717 | #ffa2a2 | `text.critical.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.critical.text.default. |
+| `--button-color-link-subtle-critical-text-pressed` | color | #821a1a | #ffc8c8 | `text.critical.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.critical.text.default. |
+| `--button-color-link-subtle-warning-text-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle warning. |
+| `--button-color-link-subtle-warning-text-hovered` | color | #9c4f10 | #ffd672 | `text.warning.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.warning.text.default. |
+| `--button-color-link-subtle-warning-text-pressed` | color | #7e4210 | #ffe8a9 | `text.warning.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.warning.text.default. |
+| `--button-color-link-subtle-information-text-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle information. |
+| `--button-color-link-subtle-information-text-hovered` | color | #005391 | #71cdff | `text.information.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.information.text.default. |
+| `--button-color-link-subtle-information-text-pressed` | color | #034477 | #b4e3ff | `text.information.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.information.text.default. |
+| `--button-color-link-subtle-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle subtle. |
+| `--button-color-link-subtle-subtle-text-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.subtle.text.default. |
+| `--button-color-link-subtle-subtle-text-pressed` | color | #374043 | #eaedee | `text.default.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.subtle.text.default. |
+| `--button-color-link-subtle-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle subtlest. |
+| `--button-color-link-subtle-subtlest-text-hovered` | color | #596b70 | #8d9fa3 | `text.default.subtlest.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.subtlest.text.default. |
+| `--button-color-link-subtle-subtlest-text-pressed` | color | #49585b | #b5c1c4 | `text.default.subtlest.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.subtlest.text.default. |
+| `--button-color-link-subtle-brand-text-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle brand. |
+| `--button-color-link-subtle-brand-text-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.brand.text.default. |
+| `--button-color-link-subtle-brand-text-pressed` | color | #224986 | #c1e3fc | `text.brand.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.brand.text.default. |
+| `--button-color-link-subtle-accent-purple-text-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle accent-purple. |
+| `--button-color-link-subtle-accent-purple-text-hovered` | color | #51458e | #b5b8ec | `text.accent.purple.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.accent-purple.text.default. |
+| `--button-color-link-subtle-accent-purple-text-pressed` | color | #453d72 | #d1d4f4 | `text.accent.purple.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.accent-purple.text.default. |
+| `--button-color-link-subtle-accent-teal-text-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle accent-teal. |
+| `--button-color-link-subtle-accent-teal-text-hovered` | color | #215069 | #79cee7 | `text.accent.teal.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.accent-teal.text.default. |
+| `--button-color-link-subtle-accent-teal-text-pressed` | color | #1f435a | #afe3f2 | `text.accent.teal.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.accent-teal.text.default. |
+| `--button-color-link-subtle-accent-turquoise-text-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle accent-turquoise. |
+| `--button-color-link-subtle-accent-turquoise-text-hovered` | color | #007271 | #3afff9 | `text.accent.turquoise.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.accent-turquoise.text.default. |
+| `--button-color-link-subtle-accent-turquoise-text-pressed` | color | #045d5d | #81fffb | `text.accent.turquoise.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.accent-turquoise.text.default. |
+| `--button-color-link-subtle-accent-magenta-text-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle accent-magenta. |
+| `--button-color-link-subtle-accent-magenta-text-hovered` | color | #8d275d | #efb2da | `text.accent.magenta.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.accent-magenta.text.default. |
+| `--button-color-link-subtle-accent-magenta-text-pressed` | color | #762550 | #f6d4eb | `text.accent.magenta.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.accent-magenta.text.default. |
+| `--button-color-link-subtle-accent-blue-grey-text-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle accent-blue-grey. |
+| `--button-color-link-subtle-accent-blue-grey-text-hovered` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.accent-blue-grey.text.default. |
+| `--button-color-link-subtle-accent-blue-grey-text-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.accent-blue-grey.text.default. |
+| `--button-color-selected-background-default` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 1 / 0 | ok | Fond d'un bouton sélectionné (toggle). Texte en button.color.selected.text.default. |
+| `--button-color-selected-background-hovered` | color | #c1e3fc | #224986 | `background.selected.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.selected.background.default. |
+| `--button-color-selected-background-pressed` | color | #97d2f9 | #2354aa | `background.selected.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.selected.background.default. |
+| `--button-color-selected-text-default` | color | #2354aa | #c1e3fc | `text.selected.default` | 3 / 0 | ok | Texte d'un bouton sélectionné (toggle), sur button.color.selected.background.default. |
+| `--button-color-focus-border` | color | #429aef | #66b8f4 | `border.focused.default` | 1 / 0 | ok | Anneau de focus clavier du bouton. Sur fond bold ou inversé, utiliser button.color.focus.border-inverted. |
 | `--button-color-focus-border-inverted` | color | #dceefd | #224986 | `border.focused.inverted` | 1 / 0 | ok | Anneau de focus du Button inverted, lisible sur surface.inverted. |
-| `--button-size-compact-height` | dimension | 24px | = | `Control.Height.Compact` | 2 / 0 | absente |  |
-| `--button-size-compact-icon` | dimension | 16px | = | `Control.Icon.Compact` | 1 / 0 | absente |  |
-| `--button-size-default-height` | dimension | 32px | = | `Control.Height.Default` | 4 / 0 | absente |  |
-| `--button-size-default-icon` | dimension | 24px | = | `Control.Icon.Default` | 1 / 0 | absente |  |
-| `--button-size-touch-height` | dimension | 48px | = | `Control.Height.Touch` | 2 / 0 | absente |  |
-| `--button-size-touch-icon` | dimension | 32px | = | `Control.Icon.Touch` | 1 / 0 | absente |  |
-| `--button-spacing-compact-gap` | dimension | 4px | = | `Space050` | 1 / 0 | absente |  |
-| `--button-spacing-compact-padding-x` | dimension | 4px | = | `Control.PaddingX.Compact` | 1 / 0 | absente |  |
-| `--button-spacing-default-gap` | dimension | 4px | = | `Space050` | 2 / 0 | absente |  |
-| `--button-spacing-default-padding-x` | dimension | 8px | = | `Control.PaddingX.Default` | 1 / 0 | absente |  |
-| `--button-spacing-default-padding-y` | dimension | 4px | = | `Space050` | 1 / 0 | absente |  |
-| `--button-spacing-touch-gap` | dimension | 4px | = | `Space050` | 1 / 0 | absente |  |
-| `--button-spacing-touch-padding-x` | dimension | 16px | = | `Control.PaddingX.Touch` | 1 / 0 | absente |  |
-| `--button-spacing-touch-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | absente |  |
-| `--button-radius-compact` | dimension | 4px | = | `Control.Radius.Compact` | 2 / 0 | absente |  |
-| `--button-radius-default` | dimension | 6px | = | `Control.Radius.Default` | 3 / 0 | absente |  |
-| `--button-radius-touch` | dimension | 8px | = | `Control.Radius.Touch` | 2 / 0 | absente |  |
+| `--button-size-compact-height` | dimension | 24px | = | `Control.Height.Compact` | 2 / 0 | ok | Hauteur du bouton en densité compact. |
+| `--button-size-compact-icon` | dimension | 16px | = | `Control.Icon.Compact` | 1 / 0 | ok | Taille de l'icône du bouton en densité compact. |
+| `--button-size-default-height` | dimension | 32px | = | `Control.Height.Default` | 4 / 0 | ok | Hauteur du bouton en densité default. |
+| `--button-size-default-icon` | dimension | 24px | = | `Control.Icon.Default` | 1 / 0 | ok | Taille de l'icône du bouton en densité default. |
+| `--button-size-touch-height` | dimension | 48px | = | `Control.Height.Touch` | 2 / 0 | ok | Hauteur du bouton en densité touch. |
+| `--button-size-touch-icon` | dimension | 32px | = | `Control.Icon.Touch` | 1 / 0 | ok | Taille de l'icône du bouton en densité touch. |
+| `--button-spacing-compact-gap` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Espace entre l'icône et le libellé du bouton en densité compact. |
+| `--button-spacing-compact-padding-x` | dimension | 4px | = | `Control.PaddingX.Compact` | 1 / 0 | ok | Marge intérieure horizontale du bouton en densité compact. |
+| `--button-spacing-default-gap` | dimension | 4px | = | `Space050` | 2 / 0 | ok | Espace entre l'icône et le libellé du bouton en densité default. |
+| `--button-spacing-default-padding-x` | dimension | 8px | = | `Control.PaddingX.Default` | 1 / 0 | ok | Marge intérieure horizontale du bouton en densité default. |
+| `--button-spacing-default-padding-y` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Marge intérieure verticale du bouton en densité default. |
+| `--button-spacing-touch-gap` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Espace entre l'icône et le libellé du bouton en densité touch. |
+| `--button-spacing-touch-padding-x` | dimension | 16px | = | `Control.PaddingX.Touch` | 1 / 0 | ok | Marge intérieure horizontale du bouton en densité touch. |
+| `--button-spacing-touch-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge intérieure verticale du bouton en densité touch. |
+| `--button-radius-compact` | dimension | 4px | = | `Control.Radius.Compact` | 2 / 0 | ok | Rayon des coins du bouton en densité compact. |
+| `--button-radius-default` | dimension | 6px | = | `Control.Radius.Default` | 3 / 0 | ok | Rayon des coins du bouton en densité default. |
+| `--button-radius-touch` | dimension | 8px | = | `Control.Radius.Touch` | 2 / 0 | ok | Rayon des coins du bouton en densité touch. |
 | `--button-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité du bouton désactivé (couleur conservée, estompée) |
 | `--page-spacing-gutter-mobile` | dimension | 12px | = | `Space150` | 1 / 1 | ok | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et… |
 | `--page-spacing-gutter-laptop` | dimension | 24px | = | `Space300` | 1 / 1 | ok | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body |

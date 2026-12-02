@@ -58,8 +58,8 @@
   --grey-alpha-300-a: rgba(11, 18, 14, 0.14); /** Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (surface.mask, blanket, background.inverted). */
   --grey-alpha-200-a: rgba(5, 21, 36, 0.06); /** Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (surface.mask, blanket, background.inverted). */
   --grey-alpha-100-a: rgba(23, 23, 23, 0.03); /** Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (surface.mask, blanket, background.inverted). */
-  --grey-solid-50: #f6f6f6; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
-  --grey-solid-100: #f8f8f8; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
+  --grey-solid-50: #f8f8f8; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
+  --grey-solid-100: #f4f4f4; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
   --grey-solid-200: #f0f1f2; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
   --grey-solid-300: #dddee1; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
   --grey-solid-400: #b7b9be; /** Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d'icône. */
@@ -582,22 +582,22 @@
   --surface-default: #ffffff; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
   --surface-inverted: #252a2c; /** Surface inversée par rapport au thème, pour un bloc qui s'oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
   --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --surface-sunken-default: #f7f8f8; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
-  --surface-sunken-hovered: #eaedee; /** État survolé de surface.sunken.default. */
-  --surface-sunken-pressed: #d8dedf; /** État pressé de surface.sunken.default. */
-  --surface-raise-default: #f6f6f6; /** Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d'heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default). */
+  --surface-sunken-default: #f4f4f4; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
+  --surface-sunken-hovered: #f0f1f2; /** État survolé de surface.sunken.default. */
+  --surface-sunken-pressed: #dddee1; /** État pressé de surface.sunken.default. */
+  --surface-raise-default: #ffffff; /** Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d'heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default). */
   --surface-raise-hovered: #f8f8f8; /** État survolé de surface.raise.default. */
-  --surface-raise-pressed: #f0f1f2; /** État pressé de surface.raise.default. */
+  --surface-raise-pressed: #f4f4f4; /** État pressé de surface.raise.default. */
   --surface-overlay-default: #ffffff; /** Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. */
-  --surface-overlay-success: #ebfef4; /** Surface teintée succès pour une couche modale ou un encart de confirmation. Texte en text.success.bold.default ou text.default.boldest.default. */
-  --surface-overlay-warning: #fffbed; /** Surface teintée avertissement pour une couche modale ou un encart d'alerte. Texte en text.default.boldest.default. */
-  --surface-overlay-critical: #fef2f2; /** Surface teintée erreur pour une couche modale ou un encart d'erreur. Texte en text.critical.bold.default ou text.default.boldest.default. */
-  --surface-overlay-information: #eff8ff; /** Surface teintée information pour une couche modale ou un encart informatif. Texte en text.information.bold.default ou text.default.boldest.default. */
-  --surface-overlay-accent-purple: #f3f0ff; /** Surface teintée de l'accent purple pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-teal: #eefafd; /** Surface teintée de l'accent teal pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-turquoise: #edfffd; /** Surface teintée de l'accent turquoise pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-magenta: #fcf3f9; /** Surface teintée de l'accent magenta pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-blue-grey: #f5f7fa; /** Surface teintée de l'accent blue-grey pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
+  --surface-overlay-success: #ebfef4; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-warning: #fffbed; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-critical: #fef2f2; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-information: #eff8ff; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-purple: #f3f0ff; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-teal: #eefafd; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-turquoise: #edfffd; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-magenta: #fcf3f9; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-blue-grey: #f5f7fa; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-mask-default: rgba(5, 12, 31, 0.49); /** Voile local posé sur un élément, pas sur l'écran : chargement d'une table ou d'une liste, média en cours d'envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
   --surface-mask-hovered: rgba(8, 15, 33, 0.31); /** État survolé de surface.mask.default (média cliquable). */
   --surface-mask-pressed: rgba(11, 18, 14, 0.14); /** État pressé de surface.mask.default (média cliquable). */
@@ -1419,15 +1419,15 @@
   --surface-raise-hovered: #3d3f43; /** État survolé de surface.raise.default. */
   --surface-raise-pressed: #63666b; /** État pressé de surface.raise.default. */
   --surface-overlay-default: #303134; /** Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. */
-  --surface-overlay-success: #0e2d24; /** Surface teintée succès pour une couche modale ou un encart de confirmation. Texte en text.success.bold.default ou text.default.boldest.default. */
-  --surface-overlay-warning: #441f06; /** Surface teintée avertissement pour une couche modale ou un encart d'alerte. Texte en text.default.boldest.default. */
-  --surface-overlay-critical: #2e1717; /** Surface teintée erreur pour une couche modale ou un encart d'erreur. Texte en text.critical.bold.default ou text.default.boldest.default. */
-  --surface-overlay-information: #023059; /** Surface teintée information pour une couche modale ou un encart informatif. Texte en text.information.bold.default ou text.default.boldest.default. */
-  --surface-overlay-accent-purple: #292442; /** Surface teintée de l'accent purple pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-teal: #0f2b3d; /** Surface teintée de l'accent teal pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-turquoise: #00373a; /** Surface teintée de l'accent turquoise pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-magenta: #47102d; /** Surface teintée de l'accent magenta pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-  --surface-overlay-accent-blue-grey: #1e2533; /** Surface teintée de l'accent blue-grey pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
+  --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-information: #023059; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-purple: #292442; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-teal: #0f2b3d; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-turquoise: #00373a; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-magenta: #47102d; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+  --surface-overlay-accent-blue-grey: #1e2533; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-mask-default: rgba(5, 12, 31, 0.49); /** Voile local posé sur un élément, pas sur l'écran : chargement d'une table ou d'une liste, média en cours d'envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
   --surface-mask-hovered: rgba(8, 15, 33, 0.31); /** État survolé de surface.mask.default (média cliquable). */
   --surface-mask-pressed: rgba(11, 18, 14, 0.14); /** État pressé de surface.mask.default (média cliquable). */
@@ -1931,11 +1931,11 @@
   --text-on-dark-surface-accent-blue-grey-boldest-default: #a8b9d1; /** Texte de l'accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes. */
   --text-on-dark-surface-accent-blue-grey-boldest-hovered: #d1d9e6; /** État survolé de text.on-dark-surface.accent.blue-grey.boldest.default. */
   --text-on-dark-surface-accent-blue-grey-boldest-pressed: #eaedf4; /** État pressé de text.on-dark-surface.accent.blue-grey.boldest.default. */
-  --border-neutral: #f8f8f8; /** DEPRECATED : utiliser border.neutral.boldest. */
+  --border-neutral: #f4f4f4; /** DEPRECATED : utiliser border.neutral.boldest. */
   --border-neutral-subtlest: #3f4a4d; /** Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. Pour la bordure d'un contrôle, utiliser border.neutral.subtle. */
   --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
-  --border-neutral-boldest: #f8f8f8; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
+  --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
   --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -2247,15 +2247,15 @@
     --surface-raise-hovered: #3d3f43; /** État survolé de surface.raise.default. */
     --surface-raise-pressed: #63666b; /** État pressé de surface.raise.default. */
     --surface-overlay-default: #303134; /** Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. */
-    --surface-overlay-success: #0e2d24; /** Surface teintée succès pour une couche modale ou un encart de confirmation. Texte en text.success.bold.default ou text.default.boldest.default. */
-    --surface-overlay-warning: #441f06; /** Surface teintée avertissement pour une couche modale ou un encart d'alerte. Texte en text.default.boldest.default. */
-    --surface-overlay-critical: #2e1717; /** Surface teintée erreur pour une couche modale ou un encart d'erreur. Texte en text.critical.bold.default ou text.default.boldest.default. */
-    --surface-overlay-information: #023059; /** Surface teintée information pour une couche modale ou un encart informatif. Texte en text.information.bold.default ou text.default.boldest.default. */
-    --surface-overlay-accent-purple: #292442; /** Surface teintée de l'accent purple pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-    --surface-overlay-accent-teal: #0f2b3d; /** Surface teintée de l'accent teal pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-    --surface-overlay-accent-turquoise: #00373a; /** Surface teintée de l'accent turquoise pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-    --surface-overlay-accent-magenta: #47102d; /** Surface teintée de l'accent magenta pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
-    --surface-overlay-accent-blue-grey: #1e2533; /** Surface teintée de l'accent blue-grey pour un encart décoratif ou catégoriel, sans sens de statut. Texte en text.default.boldest.default. */
+    --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-information: #023059; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-accent-purple: #292442; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-accent-teal: #0f2b3d; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-accent-turquoise: #00373a; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-accent-magenta: #47102d; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
+    --surface-overlay-accent-blue-grey: #1e2533; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-mask-default: rgba(5, 12, 31, 0.49); /** Voile local posé sur un élément, pas sur l'écran : chargement d'une table ou d'une liste, média en cours d'envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
     --surface-mask-hovered: rgba(8, 15, 33, 0.31); /** État survolé de surface.mask.default (média cliquable). */
     --surface-mask-pressed: rgba(11, 18, 14, 0.14); /** État pressé de surface.mask.default (média cliquable). */
@@ -2759,11 +2759,11 @@
     --text-on-dark-surface-accent-blue-grey-boldest-default: #a8b9d1; /** Texte de l'accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes. */
     --text-on-dark-surface-accent-blue-grey-boldest-hovered: #d1d9e6; /** État survolé de text.on-dark-surface.accent.blue-grey.boldest.default. */
     --text-on-dark-surface-accent-blue-grey-boldest-pressed: #eaedf4; /** État pressé de text.on-dark-surface.accent.blue-grey.boldest.default. */
-    --border-neutral: #f8f8f8; /** DEPRECATED : utiliser border.neutral.boldest. */
+    --border-neutral: #f4f4f4; /** DEPRECATED : utiliser border.neutral.boldest. */
     --border-neutral-subtlest: #3f4a4d; /** Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. Pour la bordure d'un contrôle, utiliser border.neutral.subtle. */
     --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
     --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
-    --border-neutral-boldest: #f8f8f8; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
+    --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
     --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
     --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
     --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */

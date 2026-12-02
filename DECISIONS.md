@@ -2,6 +2,14 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Surfaces : états, `raise` et `sunken` en clair, overlays colorés dépréciés (0.58.0)
+
+- **Doctrine amendée** (Axel, audit des Card de 11 DS) : une surface peut porter un état d'interaction quand le contenant entier est la cible (carte, tuile). C'est le modèle d'Atlassian (`elevation.surface.raised.hovered`), de Polaris, de Fluent et de Carbon. Le mélange d'une surface au repos et d'un background en état reste proscrit.
+- **Primitives** (Figma fait foi) : `grey.solid.50` passe à `#f8f8f8` et `grey.solid.100` à `#f4f4f4`. Le 50 était plus foncé que le 100, si bien que `surface.raise.hovered` éclaircissait au lieu d'assombrir. `border.neutral.boldest` sombre suit (`grey.solid.100`).
+- **`surface.raise` clair** : `white.100`, puis `grey.solid.50` et `grey.solid.100`. La carte surélevée se distingue de la page par son ombre, comme chez Atlassian.
+- **`surface.sunken` clair** : `grey.solid.100`, `200` et `300` (était `cool-grey` 50, 100 et 200), comme Figma.
+- **`surface.overlay.{success,warning,critical,information,accent.*}` dépréciées** (Figma les a dépréciées) : une surface ne porte pas de sens. Aucun consommateur dans le DS. Le statut passe par un background ou un SectionMessage posé sur `surface.overlay.default`.
+
 ## 2026-12-02 — Descriptions du lot A réécrites selon la règle (PR #9)
 
 - **Décision** (Axel) : « refais une passe sur la PR #9 avec ces règles ». Les 73 descriptions du lot A (rédigées le 2026-11-25 avec l'ancienne règle) sont réécrites sur les noms actuels (0.52.0 et suivants) : 66 tokens par défaut des familles neutres, Comète, brand, sélection, focus, champ, surfaces, textes et icônes neutres, inversés et on-surface, bordures.

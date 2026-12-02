@@ -2,13 +2,16 @@
 
 > Failles, faiblesses et pistes d'amélioration signalées au fil des échanges.
 
-## Descriptions des tokens, audit du 2026-12-02 (règle de rédaction proposée à Axel)
+## Descriptions des tokens, audit du 2026-12-02 (règle validée, README)
+
+- **Écarts figés à résorber** : 171 valeurs en px (surtout espacements, rayons, tailles), 18 valeurs par thème, 2 descriptions trop longues. Voir `tests/descriptions.baseline.json`, à vider par lots.
+- **Couverture** : la garde ne rend pas la description obligatoire. À ajouter quand les lots de rédaction auront rattrapé le retard (sémantiques d'abord).
 
 - **Valeurs dans les descriptions** : espacements et rayons répètent la valeur (« Spacing 025 (2 px) », « Radius0 (0 px) »), plusieurs sémantiques citent leurs paliers par thème (« 950 en clair, 200 en sombre »). Elles dériveront au prochain réglage.
 - **Historique dans les descriptions** : certains tokens de Button racontent un choix (« Aligné sur le rendu réel… »). Sa place est dans CHANGELOG ou DECISIONS.
 - **Couverture** : 165 descriptions sémantiques sur 808, 5 sur 279 pour Button, 0 sur 183 primitives de couleur.
 - **Dépréciés** : `$deprecated` et `$description` répètent la même information sous deux formes (166 tokens).
-- **Garde à prévoir** : refuser `#hex`, `\d+ px` et « en clair / en sombre » dans `$description`, et un texte identique au nom. Vérifier la qualité, pas seulement la présence (Carbon a 100 descriptions vides sur 235 malgré une description obligatoire).
+- ~~**Garde à prévoir**~~ : FAIT (`tests/descriptions.test.ts`, 191 écarts figés à résorber). Pour mémoire : refuser `#hex`, `\d+ px` et « en clair / en sombre » dans `$description`, et un texte identique au nom. Vérifier la qualité, pas seulement la présence (Carbon a 100 descriptions vides sur 235 malgré une description obligatoire).
 
 ## Audit code ↔ Figma après 0.53.0 (2026-12-02)
 

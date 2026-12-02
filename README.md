@@ -168,6 +168,41 @@ Exemples :
 | `button.contained.critical.color.background.hovered` | variantes (apparence, couleur) puis catégorie |
 | `avatar.xsmall.size.container` | variante de taille |
 
+### Descriptions des tokens (règle)
+
+Règle validée par Axel le 2026-12-02, après un audit de 11 design systems (Atlassian, Primer, Polaris, Carbon, SLDS 2, Spectrum, Material 3, Fluent 2, DSFR, Codex, spécification DTCG). Elle vaut pour le `$description` des fichiers `tokens/**` et pour la description des variables Figma, qui doivent rester identiques. Le test `tests/descriptions.test.ts` la vérifie.
+
+**Pour tous les tokens**
+
+- En français, au présent. 1 à 3 phrases courtes, **240 caractères au plus** (lisible dans l'Inspect de Figma). Sans tiret cadratin ni point-virgule.
+- Les autres tokens sont cités en notation à points : `text.inverted.boldest.default`.
+- Ordre fixe, une phrase par partie :
+  1. **Rôle et usage** : où et pour quoi employer le token, jamais à quoi il ressemble.
+  2. **Exemples** : « Exemples : carte, tuile. » avec de vrais composants du DS.
+  3. **Appariement**, s'il existe : « Texte en text.on-dark-surface.neutral.boldest.default. », « À combiner avec une élévation. »
+  4. **Exclusion**, seulement si une confusion est probable : « Pas pour … (utiliser …). »
+- **Ne jamais écrire** :
+  - la valeur : hex, px, palier de primitive, « X en clair, Y en sombre ». La valeur change, la description resterait fausse ;
+  - l'historique ou la justification d'un choix (« aligné sur… », « était… », numéro de version) : c'est le rôle du CHANGELOG et de `DECISIONS.md` ;
+  - une simple reprise du nom (« Texte subtlest »).
+
+**Par niveau**
+
+| Niveau | Contenu | Exemple |
+|---|---|---|
+| Primitive (`base/*`) | Une phrase commune à la famille, qui renvoie vers les sémantiques. Le contexte va dans la `$description` du groupe. | `cool-grey.500` : « Gris froid de la palette Comète. Primitive à ne pas appliquer directement : passer par un token de texte, de fond ou de bordure. » |
+| Sémantique, état `default` | Les quatre parties dans l'ordre. | `surface.raise.default` : « Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). » |
+| Sémantique, états `hovered` et `pressed` | Une phrase type. | « État survolé de background.comete.bold.default. » |
+| Composant | Composant, variante et état, puis seulement ce qui s'ajoute à l'alias. Ne pas recopier la description de l'alias. | `button.color.contained.comete.background.default` : « Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default. » |
+| Déprécié | `$description` commence par `DEPRECATED : ` (marqueur lu par les gardes du DS dans le commentaire CSS), puis l'action : « utiliser X. » ou « sans remplaçant direct, … ». `$deprecated` donne la raison. | « DEPRECATED : utiliser text.default.subtle.default. » |
+
+Autres exemples :
+
+- `text.default.subtlest.default` : « Texte tertiaire. Exemples : métadonnées, horodatage, aide sous un champ, placeholder. Pas pour un texte essentiel ni pour un texte désactivé. »
+- `border.focused.default` : « Anneau de focus clavier des éléments interactifs. Pas pour indiquer une sélection ou un survol seul. Sur fond sombre ou inversé, utiliser border.focused.inverted. »
+
+**Ce que le test vérifie** : pas de hex, pas de valeur en px, pas de « en clair » ni « en sombre », pas de numéro de version, 240 caractères au plus, pas de texte identique au nom, préfixe `DEPRECATED : ` exactement sur les tokens dépréciés, et un remplaçant cité qui existe et n'est pas lui-même déprécié. Les écarts antérieurs à la règle sont figés dans `tests/descriptions.baseline.json` : la liste ne peut que diminuer. Une description corrigée doit être retirée de la liste, sinon le test échoue aussi.
+
 ## Architecture
 
 ```
@@ -251,8 +286,9 @@ Le même workflow crée la **GitHub Release** du tag et y attache `comete-tokens
 2. Un token sémantique doit référencer une primitive (`"$value": "{Comete.blue.500}"`), jamais une valeur littérale
 3. Toute modification sémantique doit être faite **dans les deux thèmes**
 4. Un token de composant (`tokens/component/<composant>/tokens.json`) suit la règle de nommage ci-dessus, et le composant est ajouté à `COMPONENTS` dans `build.ts`
-5. `pnpm build && pnpm test`
-6. Committer les sources **et** `build/css/comete-tokens.css`
+5. Toute `$description` créée ou modifiée suit la règle « Descriptions des tokens » ci-dessus, et la description de la variable Figma reçoit le même texte
+6. `pnpm build && pnpm test`
+7. Committer les sources **et** `build/css/comete-tokens.css`
 
 ## Stack
 

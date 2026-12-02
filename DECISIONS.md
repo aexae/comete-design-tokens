@@ -2,6 +2,14 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Règle de rédaction des descriptions de tokens
+
+- **Décision** (Axel) : « valide la règle, consigne-la et ajoute le test ». La règle est dans le README, section « Descriptions des tokens (règle) ». Elle vaut aussi pour les descriptions des variables Figma, qui doivent porter le même texte.
+- **Contexte** : audit de 11 design systems (Atlassian, Primer, Polaris, Carbon, SLDS 2, Spectrum, Material 3, Fluent 2, DSFR, Codex, spécification DTCG). Tous décrivent l'usage plutôt que l'apparence, avec des exemples concrets, et aucun des meilleurs n'écrit la valeur. Les descriptions de Comète répétaient des valeurs (« Spacing 025 (2 px) », paliers par thème), qui dérivent à chaque réglage.
+- **Écart à l'audit** : les dépréciés gardent le préfixe `DEPRECATED : ` au lieu de « Déprécié. », car les gardes du DS repèrent les tokens dépréciés à ce marqueur dans le commentaire CSS.
+- **Garde** : `tests/descriptions.test.ts` (hex, px, « en clair / en sombre », version, 240 caractères, reprise du nom, préfixe des dépréciés, remplaçant existant, même texte dans les deux thèmes). Les 191 écarts existants sont figés dans `tests/descriptions.baseline.json`, une liste qui ne peut que diminuer. La garde vérifie le contenu, pas la seule présence : Carbon a rendu la description obligatoire et se retrouve avec 100 descriptions vides sur 235.
+- **Assistants IA** : `AGENTS.md` (lu par la plupart des outils) résume la règle, `CLAUDE.md` l'importe. Le DS renvoie vers ce fichier depuis ses propres instructions.
+
 ## 2026-12-02 — Contrastes : libellés de nav, sélection, success sombre (0.57.0)
 
 - **Décision** (Axel, après l'audit Figma ↔ 0.54.0) :

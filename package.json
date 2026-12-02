@@ -25,7 +25,8 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
-    "inventory": "tsx scripts/inventory.ts"
+    "inventory": "tsx scripts/inventory.ts",
+    "descriptions:baseline": "tsx scripts/descriptions-baseline.ts"
   },
   "devDependencies": {
     "@types/node": "^25.0.3",

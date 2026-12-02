@@ -432,9 +432,9 @@
   --background-comete-subtle-default: #c1e3fc; /** Fond Comète léger, un cran au-dessus de background.comete.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default. */
   --background-comete-subtle-hovered: #97d2f9; /** État survolé de background.comete.subtle.default. */
   --background-comete-subtle-pressed: #66b8f4; /** État pressé de background.comete.subtle.default. */
-  --background-comete-bold-default: #2c7ee4; /** Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --background-comete-bold-hovered: #2467d1; /** État survolé de background.comete.bold.default. */
-  --background-comete-bold-pressed: #2354aa; /** État pressé de background.comete.bold.default. */
+  --background-comete-bold-default: #2467d1; /** Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-comete-bold-hovered: #2354aa; /** État survolé de background.comete.bold.default. */
+  --background-comete-bold-pressed: #224986; /** État pressé de background.comete.bold.default. */
   --background-comete-boldest-default: #2354aa; /** Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete. */
   --background-comete-boldest-hovered: #224986; /** État survolé de background.comete.boldest.default. */
   --background-comete-boldest-pressed: #1e3661; /** État pressé de background.comete.boldest.default. */
@@ -566,18 +566,18 @@
   --background-accent-blue-grey-boldest-pressed: #1e2533; /** État pressé de background.accent.blue-grey.boldest.default. */
   --background-disabled-default: rgba(9, 9, 11, 0.1); /** DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). */
   --background-field-default: #ffffff; /** Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default. */
-  --background-cycle-night-subtle-default: #eff8ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-subtle-hovered: #ddf1ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-subtle-pressed: #b4e3ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-bold-default: #0060b0; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-bold-hovered: #005391; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-bold-pressed: #034477; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-subtle-default: #fffbed; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-subtle-hovered: #fff6d4; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-subtle-pressed: #ffe8a9; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-bold-default: #feb939; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-bold-hovered: #fca013; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-bold-pressed: #f68909; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
+  --background-cycle-night-subtle-default: #eff8ff; /** Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default. */
+  --background-cycle-night-subtle-hovered: #ddf1ff; /** État survolé de background.cycle.night.subtle.default. */
+  --background-cycle-night-subtle-pressed: #b4e3ff; /** État pressé de background.cycle.night.subtle.default. */
+  --background-cycle-night-bold-default: #0060b0; /** Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-cycle-night-bold-hovered: #005391; /** État survolé de background.cycle.night.bold.default. */
+  --background-cycle-night-bold-pressed: #034477; /** État pressé de background.cycle.night.bold.default. */
+  --background-cycle-day-subtle-default: #fffbed; /** Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default. */
+  --background-cycle-day-subtle-hovered: #fff6d4; /** État survolé de background.cycle.day.subtle.default. */
+  --background-cycle-day-subtle-pressed: #ffe8a9; /** État pressé de background.cycle.day.subtle.default. */
+  --background-cycle-day-bold-default: #feb939; /** Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default. */
+  --background-cycle-day-bold-hovered: #fca013; /** État survolé de background.cycle.day.bold.default. */
+  --background-cycle-day-bold-pressed: #f68909; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #429aef; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
   --surface-default: #ffffff; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
   --surface-inverted: #252a2c; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
@@ -1263,9 +1263,9 @@
   --background-comete-subtle-default: #2354aa; /** Fond Comète léger, un cran au-dessus de background.comete.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default. */
   --background-comete-subtle-hovered: #2467d1; /** État survolé de background.comete.subtle.default. */
   --background-comete-subtle-pressed: #2c7ee4; /** État pressé de background.comete.subtle.default. */
-  --background-comete-bold-default: #2c7ee4; /** Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --background-comete-bold-hovered: #429aef; /** État survolé de background.comete.bold.default. */
-  --background-comete-bold-pressed: #66b8f4; /** État pressé de background.comete.bold.default. */
+  --background-comete-bold-default: #2467d1; /** Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-comete-bold-hovered: #2c7ee4; /** État survolé de background.comete.bold.default. */
+  --background-comete-bold-pressed: #429aef; /** État pressé de background.comete.bold.default. */
   --background-comete-boldest-default: #c1e3fc; /** Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete. */
   --background-comete-boldest-hovered: #dceefd; /** État survolé de background.comete.boldest.default. */
   --background-comete-boldest-pressed: #f0f8fe; /** État pressé de background.comete.boldest.default. */
@@ -1397,18 +1397,18 @@
   --background-accent-blue-grey-boldest-pressed: #f5f7fa; /** État pressé de background.accent.blue-grey.boldest.default. */
   --background-disabled-default: rgba(255, 255, 255, 0.1); /** DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). */
   --background-field-default: #252a2c; /** Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default. */
-  --background-cycle-night-subtle-default: #023059; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-subtle-hovered: #034477; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-subtle-pressed: #005391; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-bold-default: #26b5ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-bold-hovered: #71cdff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-night-bold-pressed: #b4e3ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-subtle-default: #7e4210; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-subtle-hovered: #9c4f10; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-subtle-pressed: #c56509; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-bold-default: #feb939; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-bold-hovered: #ffd672; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-  --background-cycle-day-bold-pressed: #ffe8a9; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
+  --background-cycle-night-subtle-default: #023059; /** Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default. */
+  --background-cycle-night-subtle-hovered: #034477; /** État survolé de background.cycle.night.subtle.default. */
+  --background-cycle-night-subtle-pressed: #005391; /** État pressé de background.cycle.night.subtle.default. */
+  --background-cycle-night-bold-default: #26b5ff; /** Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-cycle-night-bold-hovered: #71cdff; /** État survolé de background.cycle.night.bold.default. */
+  --background-cycle-night-bold-pressed: #b4e3ff; /** État pressé de background.cycle.night.bold.default. */
+  --background-cycle-day-subtle-default: #7e4210; /** Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default. */
+  --background-cycle-day-subtle-hovered: #9c4f10; /** État survolé de background.cycle.day.subtle.default. */
+  --background-cycle-day-subtle-pressed: #c56509; /** État pressé de background.cycle.day.subtle.default. */
+  --background-cycle-day-bold-default: #feb939; /** Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default. */
+  --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
+  --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
   --surface-default: #1d1d1f; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
   --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
@@ -2092,9 +2092,9 @@
     --background-comete-subtle-default: #2354aa; /** Fond Comète léger, un cran au-dessus de background.comete.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default. */
     --background-comete-subtle-hovered: #2467d1; /** État survolé de background.comete.subtle.default. */
     --background-comete-subtle-pressed: #2c7ee4; /** État pressé de background.comete.subtle.default. */
-    --background-comete-bold-default: #2c7ee4; /** Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. */
-    --background-comete-bold-hovered: #429aef; /** État survolé de background.comete.bold.default. */
-    --background-comete-bold-pressed: #66b8f4; /** État pressé de background.comete.bold.default. */
+    --background-comete-bold-default: #2467d1; /** Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. */
+    --background-comete-bold-hovered: #2c7ee4; /** État survolé de background.comete.bold.default. */
+    --background-comete-bold-pressed: #429aef; /** État pressé de background.comete.bold.default. */
     --background-comete-boldest-default: #c1e3fc; /** Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete. */
     --background-comete-boldest-hovered: #dceefd; /** État survolé de background.comete.boldest.default. */
     --background-comete-boldest-pressed: #f0f8fe; /** État pressé de background.comete.boldest.default. */
@@ -2226,18 +2226,18 @@
     --background-accent-blue-grey-boldest-pressed: #f5f7fa; /** État pressé de background.accent.blue-grey.boldest.default. */
     --background-disabled-default: rgba(255, 255, 255, 0.1); /** DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). */
     --background-field-default: #252a2c; /** Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default. */
-    --background-cycle-night-subtle-default: #023059; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-night-subtle-hovered: #034477; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-night-subtle-pressed: #005391; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-night-bold-default: #26b5ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-night-bold-hovered: #71cdff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-night-bold-pressed: #b4e3ff; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-day-subtle-default: #7e4210; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-day-subtle-hovered: #9c4f10; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-day-subtle-pressed: #c56509; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-day-bold-default: #feb939; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-day-bold-hovered: #ffd672; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
-    --background-cycle-day-bold-pressed: #ffe8a9; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
+    --background-cycle-night-subtle-default: #023059; /** Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default. */
+    --background-cycle-night-subtle-hovered: #034477; /** État survolé de background.cycle.night.subtle.default. */
+    --background-cycle-night-subtle-pressed: #005391; /** État pressé de background.cycle.night.subtle.default. */
+    --background-cycle-night-bold-default: #26b5ff; /** Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default. */
+    --background-cycle-night-bold-hovered: #71cdff; /** État survolé de background.cycle.night.bold.default. */
+    --background-cycle-night-bold-pressed: #b4e3ff; /** État pressé de background.cycle.night.bold.default. */
+    --background-cycle-day-subtle-default: #7e4210; /** Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default. */
+    --background-cycle-day-subtle-hovered: #9c4f10; /** État survolé de background.cycle.day.subtle.default. */
+    --background-cycle-day-subtle-pressed: #c56509; /** État pressé de background.cycle.day.subtle.default. */
+    --background-cycle-day-bold-default: #feb939; /** Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default. */
+    --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
+    --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
     --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
     --surface-default: #1d1d1f; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
     --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */

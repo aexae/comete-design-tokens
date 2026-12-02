@@ -2,6 +2,16 @@
 
 > Failles, faiblesses et pistes d'amélioration signalées au fil des échanges.
 
+
+## comete.bold en 700 et cycle réactivé, 0.61.0 (2026-12-02)
+
+- **Design system non recalé** : `@aexae/comete-design-system` n’a pas encore monté les tokens en 0.61.0. Le Button contained comete, la Card bold comete et l’action de la BottomNav changeront de bleu au bump (`#2c7ee4` vers `#2467d1`). À vérifier dans Storybook, thème sombre compris.
+- **`background.comete.bold` et `background.brand.bold` identiques en clair** (`700` / `800` / `900`) : attendu tant qu’aucune marque client n’est chargée, mais plus rien ne distingue les deux familles à l’écran par défaut.
+- **Sombre, contraste du texte sur `comete.bold`** : `blue.700` sous du texte blanc passe AA (5,34:1), mais les états survolé et pressé s’éclaircissent (`600`, `500`) et repassent sous 4,5:1.
+- **`docs/inventaire-tokens.md`** : les 12 lignes `cycle` y sont encore marquées dépréciées, inventaire à régénérer (`pnpm inventory`).
+- **`cycle` sans bordure ni texte dédiés** : seuls les fonds existent. Les applications prennent bordure et texte dans `warning` et `information`.
+- **Renommage `comete` vers `comete.primary`** : 103 variables CSS, 31 tokens de composant, 20 fichiers du DS, et la clé Omnis `borderCometeBold` lue par Comète SQL (alias obligatoire).
+
 ## Après la synchro des descriptions vers Figma (2026-12-02)
 
 - ~~**`logo/placeholder/default`**~~ : créé dans le code en 0.60.0.

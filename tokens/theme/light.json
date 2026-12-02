@@ -144,17 +144,17 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.600}",
+          "$value": "{comete.blue.700}",
           "$description": "Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
-          "$value": "{comete.blue.700}",
+          "$value": "{comete.blue.800}",
           "$description": "État survolé de background.comete.bold.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{comete.blue.800}",
+          "$value": "{comete.blue.900}",
           "$description": "État pressé de background.comete.bold.default."
         }
       },
@@ -935,40 +935,34 @@
           "default": {
             "$type": "color",
             "$value": "{blue.50}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
             "$value": "{blue.100}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État survolé de background.cycle.night.subtle.default."
           },
           "pressed": {
             "$type": "color",
             "$value": "{blue.200}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État pressé de background.cycle.night.subtle.default."
           }
         },
         "bold": {
           "default": {
             "$type": "color",
             "$value": "{blue.700}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
             "$value": "{blue.800}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État survolé de background.cycle.night.bold.default."
           },
           "pressed": {
             "$type": "color",
             "$value": "{blue.900}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État pressé de background.cycle.night.bold.default."
           }
         }
       },
@@ -977,40 +971,34 @@
           "default": {
             "$type": "color",
             "$value": "{orange.50}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
             "$value": "{orange.100}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État survolé de background.cycle.day.subtle.default."
           },
           "pressed": {
             "$type": "color",
             "$value": "{orange.200}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État pressé de background.cycle.day.subtle.default."
           }
         },
         "bold": {
           "default": {
             "$type": "color",
             "$value": "{orange.400}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
             "$value": "{orange.500}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État survolé de background.cycle.day.bold.default."
           },
           "pressed": {
             "$type": "color",
             "$value": "{orange.600}",
-            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-            "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
+            "$description": "État pressé de background.cycle.day.bold.default."
           }
         }
       }

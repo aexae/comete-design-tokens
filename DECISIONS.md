@@ -2,6 +2,13 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — background.comete.bold en 700, cycle réactivé (0.61.0)
+
+- **Décision** (Axel) : « je passe background.comete en 700 sur Figma, reporte-le dans le code ». `background.comete.bold` passe à `comete.blue.700` / `800` / `900` en clair et `700` / `600` / `500` en sombre. Raison : c’est le « Bleu action » de la planche de marque (Figma 18448:410) et du texte blanc dessus atteint 5,34:1, contre 4,03:1 avec `blue.600`. Doctrine rappelée par Axel : une surface inerte prend `surface.comete`, un élément cliquable prend `background.comete.bold`.
+- **Écart constaté** : au moment du report, Figma portait `700` en sombre mais encore `600` en clair. Le mode clair a été aligné dans Figma par Claude (`700` / `800` / `900`), à confirmer par Axel.
+- **Décision** (Axel) : `background.cycle.day` et `background.cycle.night` reviennent dans les familles actives (« je les avais mis en deprecated sur Figma mais ok, remets-les »). Raison : `comete_webapp` en a besoin pour les vacations de jour et de nuit du planning, et Comète SQL lit déjà `backgroundCycleDayBoldDefault` et `backgroundCycleNightBoldDefault`. Le marqueur `$deprecated` est retiré des 12 tokens, descriptions réécrites, préfixe `DEPRECATED-` retiré des 12 variables Figma.
+- **En attente** : renommage `comete.*` en `comete.primary.*` et création de `comete.secondary.*` (jaune), demandé par Axel le même jour, valeurs du jaune à valider.
+
 ## 2026-12-02 — logo.placeholder.default (0.60.0)
 
 - **Décision** (Axel) : « logo/placeholder/default : crée-le dans le code ». Le token reprend la variable Figma : `cool-grey.600` en clair, `cool-grey.200` en sombre. Il colore le logo client neutre des bases de démo (28 nœuds du composant Logo dans Figma). Description réécrite selon la règle et recopiée dans Figma.

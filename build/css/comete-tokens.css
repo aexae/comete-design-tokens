@@ -15,16 +15,16 @@
  */
 
 :root {
-  --duration-instant: 0ms; /** No animation */
-  --duration-fast: 100ms; /** Micro-interactions (hover, focus) */
-  --duration-normal: 200ms; /** Standard transitions */
-  --duration-slow: 300ms; /** Larger transitions (modals, panels) */
-  --duration-slower: 500ms; /** Complex animations */
-  --easing-default: cubic-bezier(0.2, 0, 0.38, 0.9); /** Standard easing for most transitions */
-  --easing-entrance: cubic-bezier(0, 0, 0.38, 0.9); /** Elements entering the screen */
-  --easing-exit: cubic-bezier(0.2, 0, 1, 0.9); /** Elements leaving the screen */
-  --easing-emphasized: cubic-bezier(0.23, 1, 0.32, 1); /** Strong ease-out: fast start, long soft landing (selection indicators, state changes that must feel instant) */
-  --easing-linear: linear; /** Constant speed (spinners, progress) */
+  --duration-instant: 0ms; /** Aucune animation, changement immédiat. */
+  --duration-fast: 100ms; /** Micro-interactions. Exemples : survol, focus. */
+  --duration-normal: 200ms; /** Transitions courantes d'un composant. */
+  --duration-slow: 300ms; /** Transitions plus amples. Exemples : ouverture d'une couche modale, d'un panneau. */
+  --duration-slower: 500ms; /** Animations complexes ou en plusieurs temps. */
+  --easing-default: cubic-bezier(0.2, 0, 0.38, 0.9); /** Courbe par défaut de la plupart des transitions. */
+  --easing-entrance: cubic-bezier(0, 0, 0.38, 0.9); /** Courbe des éléments qui entrent à l'écran. */
+  --easing-exit: cubic-bezier(0.2, 0, 1, 0.9); /** Courbe des éléments qui quittent l'écran. */
+  --easing-emphasized: cubic-bezier(0.23, 1, 0.32, 1); /** Décélération marquée : départ rapide, arrivée longue et douce. Pour un indicateur de sélection ou un changement d'état qui doit paraître immédiat. Exemple : indicateur de la SideNav. */
+  --easing-linear: linear; /** Vitesse constante. Exemples : Spinner, ProgressBar. */
   --breakpoint-watch: 0px; /** Montres connectées, à partir de ce seuil. Miroir de BREAKPOINTS.watch. */
   --breakpoint-mobile: 280px; /** Smartphones, écran externe des pliants compris, à partir de ce seuil. Miroir de BREAKPOINTS.mobile. */
   --breakpoint-tablet: 600px; /** Tablette et smartphone en paysage, à partir de ce seuil. Miroir de BREAKPOINTS.tablet : Grid tablet, Table hideBelow tablet. En dessous : Page.Bar compacte, Button collapseLabel, BottomNav. */

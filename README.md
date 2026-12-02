@@ -62,13 +62,13 @@ Trois niveaux de résolution :
 
 ## Contenu
 
-Un fichier CSS — `build/css/comete-tokens.css` — contenant **640 custom properties** : 396 primitives et 244 tokens sémantiques (déclinés light + dark).
+Un fichier CSS — `build/css/comete-tokens.css` — contenant **629 custom properties** : 385 primitives et 244 tokens sémantiques (déclinés light + dark).
 
 ### Primitives
 
 | Groupe | Contenu |
 |---|---|
-| Couleur | 16 palettes chromatiques : `comete-blue`, `comete-yellow`, `blue`, `blue-grey`, `cool-grey`, `green`, `lime`, `magenta`, `orange`, `purple`, `red`, `teal`, `turquoise`, `yellow`, `grey-solid`, `dark-grey-solid` — échelle 50 → 950 ; plus `black` et `white` en échelle d'opacité (0 → 100) |
+| Couleur | 15 palettes chromatiques : `comete-blue`, `comete-yellow`, `blue`, `blue-grey`, `cool-grey`, `green`, `lime`, `magenta`, `orange`, `purple`, `red`, `teal`, `turquoise`, `grey-solid`, `dark-grey-solid` — échelle 50 → 950 ; plus `black` et `white` en échelle d'opacité (0 → 100) |
 | Typographie | 2 familles (`--font-family-primary` = Noto Sans, `--font-family-code` = Noto Sans Mono), 4 graisses, 2 échelles de taille (`ui-*` et `hero-*`), line-heights, letter-spacings, paragraph spacing / indent |
 | Espacement | `--space0` → `--space1600` |
 | Sizing | `--size0` → `--size12800` |
@@ -97,7 +97,7 @@ Base : `--space100` vaut **8 px**. Chaque cran suit la formule `(numéro / 100) 
 
 ### Sémantiques
 
-Sept familles (plus `surface`), déclinées par **intention**, puis par **niveau** (`subtlest`, `subtle`, `bold`, `boldest`), puis par **état** (`default`, `hovered`, `pressed`). Les noms suivent les variables Figma de la collection `semantics`. Les compteurs excluent les tokens dépréciés, gardés comme alias le temps de la migration :
+Six familles (plus `surface`), déclinées par **intention**, puis par **niveau** (`subtlest`, `subtle`, `bold`, `boldest`), puis par **état** (`default`, `hovered`, `pressed`). Les noms suivent les variables Figma de la collection `semantics`. Les compteurs excluent les tokens dépréciés, gardés comme alias le temps de la migration :
 
 | Famille | Intentions |
 |---|---|
@@ -107,7 +107,6 @@ Sept familles (plus `surface`), déclinées par **intention**, puis par **niveau
 | `--text-*` (445) | `default`, `inverted`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, chacun en `subtlest` / `subtle` / `bold` / `boldest` × état. `on-dark-surface` et `on-light-surface` reprennent la même grille pour `neutral` et chaque couleur. `selected`, `link` (déprécié) |
 | `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
 | `--logo-*` (7) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark` |
-| `--blanket-*` (1) | voile plein écran des couches modales (le voile local est `--surface-mask-*`) |
 
 #### `comete-*` vs `brand-*`
 

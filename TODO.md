@@ -6,17 +6,17 @@
 
 Comparaison des 2 470 variables Figma (hors `DEPRECATED-components`) avec `build/css/comete-tokens.css` 0.53.0 : valeurs résolues en clair et en sombre pour le sémantique, cible d'alias pour les composants. Tout le reste est aligné.
 
-- **`dark-grey.solid` 50, 100 et 200** : Figma `#18181a`, `#1d1d1f`, `#202124`, code `#1f1f21`, `#242528`, `#2b2c2f`. Fonce en sombre `surface.default`, `raise`, `overlay` et `sunken`. Valeurs modifiées dans Figma, à reporter (Figma fait foi).
-- **`bottom-nav.spacing.padding-x`** : Figma `space150` (12 px), code `Space050` (4 px). Le TODO DS notait 4 px dans Figma en 0.33.0 : changement côté Figma à confirmer puis reporter.
-- **4 tokens disabled dépréciés** (`background-disabled-default`, `border-disabled`, `text-disabled`, `icon-disabled`) : Figma en gris pleins (`grey.solid` / `dark-grey.solid`), code en alpha noir ou blanc. Dépréciés des deux côtés, encore lus par 24 composants du DS. Aligner la valeur sur Figma ou attendre leur suppression : arbitrage Axel.
-- **Breakpoints** : Figma `watch` → `tv`, code 0.53.0 encore `sm` / `md` / `lg`. Couvert par la PR #11 (à publier en 0.54.0).
-- **Absents de Figma** : la palette `yellow` (11 primitives, supprimée de Figma le 2026-11-20, plus aucun alias dans le code) et `easing.emphasized`. Proposer leur dépréciation, ou créer `easing/emphasized` dans Figma.
+- ~~**`dark-grey.solid` 50, 100 et 200**~~ : FAIT en 0.54.0.
+- ~~**`bottom-nav.spacing.padding-x`**~~ : FAIT en 0.54.0.
+- **4 tokens disabled dépréciés** : le DS passe à l'opacité (0.54.0, demande d'Axel). Les tokens restent tant que Comète SQL lit `textDisabled` et `backgroundDisabledDefault`. Dans Figma, Checkbox, TextField, Tabs (et sans doute d'autres) lient encore leur disabled aux variables `DEPRECATED-*` : à repasser en opacité pour que Figma et le code rendent pareil.
+- **Breakpoints** : Figma `watch` → `tv`, code 0.53.0 encore `sm` / `md` / `lg`. Couvert par la PR #11 (à publier en 0.55.0, 0.54.0 étant prise).
+- **Absent de Figma** : `easing.emphasized`. À créer dans Figma ou à déprécier. ~~Palette `yellow`~~ supprimée en 0.54.0.
 - **Figma, code syntax manquante** : `base/typography/font-family/noto-sans-mono` n'a pas de syntaxe WEB (`var(--font-family-noto-sans-mono)`), alors que `font-family/code` l'aliase.
-- **Attendus, rien à faire** : 71 alias dépréciés de migration n'existent que dans le code. `quick-actions-menu.item.elevation` n'existe que dans le code (l'élévation fait exception, le code fait foi). `blanket.*` est dans la collection `component` de Figma et dans le thème côté code, avec les mêmes valeurs.
+- **Attendus, rien à faire** : 71 alias dépréciés de migration n'existent que dans le code. `quick-actions-menu.item.elevation` n'existe que dans le code (l'élévation fait exception, le code fait foi). ~~`blanket.*` dans le thème~~ : passé en token de composant en 0.54.0.
 
 ## Suites du calage textes, icônes et bordures sur Figma (0.52.0, 2026-12-01)
 
-- **PR #11 (breakpoints)** : elle s'annonce en 0.52.0, numéro déjà pris par le calage Figma, puis 0.53.0 par les bordures on-surface. À renuméroter en 0.54.0 au merge.
+- **PR #11 (breakpoints)** : elle s'annonce en 0.52.0, numéro déjà pris. 0.53.0 et 0.54.0 sont publiées aussi : à renuméroter en 0.55.0 au merge.
 
 - **Texte blanc des boutons contained sur bold, sous AA au repos** (0.53.0) : comete 4,0:1 dans les deux thèmes (comete.bold à 600), brand 4,0:1 en sombre, success et teal 3,6:1 en sombre, turquoise 2,5:1 partout. Libellé de 14 px, donc 4,5:1 requis. Pistes : comete.bold clair à 700 (comme brand), success et teal sombres à 700/600, turquoise en texte foncé (`on-light-surface`, 5,8:1 en sombre). Arbitrage Axel.
 - **Textes subtlest et subtle sous AA** : au niveau bold, warning (4,0) et turquoise (3,9) en clair, critical (4,3) et blue-grey (3,8) en on-dark-surface. subtlest et subtle sont sous 4,5 dans la plupart des familles, attendu pour des niveaux secondaires mais à documenter.

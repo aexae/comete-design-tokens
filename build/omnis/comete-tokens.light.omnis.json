@@ -97,17 +97,6 @@
   "coolGrey800": 5065279,
   "coolGrey900": 4407351,
   "coolGrey950": 2894373,
-  "yellow50": 15269629,
-  "yellow100": 12841726,
-  "yellow200": 9103358,
-  "yellow300": 4708605,
-  "yellow400": 1428730,
-  "yellow500": 572906,
-  "yellow600": 303818,
-  "yellow700": 492193,
-  "yellow800": 945541,
-  "yellow900": 1203825,
-  "yellow950": 1057833,
   "blue50": 16775407,
   "blue100": 16773597,
   "blue200": 16769972,
@@ -179,9 +168,9 @@
   "darkGreyAlpha300A": 16447217,
   "darkGreyAlpha200A": 16579320,
   "darkGreyAlpha100A": 16711164,
-  "darkGreySolid50": 2170655,
-  "darkGreySolid100": 2630948,
-  "darkGreySolid200": 3091499,
+  "darkGreySolid50": 1710104,
+  "darkGreySolid100": 2039069,
+  "darkGreySolid200": 2367776,
   "darkGreySolid300": 3420464,
   "darkGreySolid400": 4407101,
   "darkGreySolid500": 7038563,
@@ -1179,9 +1168,6 @@
   "logoCometeSubtleInverted": 12894645,
   "logoCometeGradientDark": 114680,
   "logoCometeGradientLight": 4649471,
-  "blanketDefault": 9537668,
-  "blanketHovered": 12236210,
-  "blanketPressed": 14540509,
   "autosaveIndicatorColorDefaultText": 2894373,
   "autosaveIndicatorColorDefaultIcon": 5986377,
   "autosaveIndicatorColorSuccessText": 5076992,
@@ -1275,6 +1261,9 @@
   "bannerSpacingGap": 12,
   "bannerSpacingPadding": 12,
   "bannerSizeIcon": 24,
+  "blanketDefault": 9537668,
+  "blanketHovered": 12236210,
+  "blanketPressed": 14540509,
   "bottomNavColorBackground": 16777215,
   "bottomNavColorItemLabelDefault": 8946799,
   "bottomNavColorItemLabelSelected": 13723428,
@@ -1290,7 +1279,7 @@
   "bottomNavSizeActionOffset": 14,
   "bottomNavSizeActionCradleRing": 6,
   "bottomNavSpacingPaddingTop": 4,
-  "bottomNavSpacingPaddingX": 4,
+  "bottomNavSpacingPaddingX": 12,
   "bottomNavSpacingPaddingBottom": 24,
   "bottomNavSpacingItemPaddingY": 8,
   "bottomNavSpacingItemContentPaddingY": 8,
@@ -1604,7 +1593,7 @@
   "quickActionsMenuListSpacingPadding": 16,
   "quickActionsMenuListSpacingPaddingBottom": 128,
   "quickActionsMenuListSpacingGap": 12,
-  "quickActionsMenuItemColorBackgroundDefault": 16777215,
+  "quickActionsMenuItemColorBackgroundDefault": 16316663,
   "quickActionsMenuItemColorBackgroundHovered": 15658474,
   "quickActionsMenuItemColorBackgroundPressed": 14671576,
   "quickActionsMenuItemColorText": 2894373,
@@ -2230,61 +2219,6 @@
   },
   {
    "name": "coolGrey950",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow50",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow100",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow200",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow300",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow400",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow500",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow600",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow700",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow800",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow900",
-   "type": "color",
-   "tier": "base"
-  },
-  {
-   "name": "yellow950",
    "type": "color",
    "tier": "base"
   },
@@ -7644,21 +7578,6 @@
    "tier": "theme"
   },
   {
-   "name": "blanketDefault",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "blanketHovered",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
-   "name": "blanketPressed",
-   "type": "color",
-   "tier": "theme"
-  },
-  {
    "name": "autosaveIndicatorColorDefaultText",
    "type": "color",
    "tier": "component"
@@ -8121,6 +8040,21 @@
   {
    "name": "bannerSizeIcon",
    "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "blanketDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "blanketHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "blanketPressed",
+   "type": "color",
    "tier": "component"
   },
   {

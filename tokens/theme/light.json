@@ -4170,22 +4170,5 @@
         "$value": "{comete.yellow.300}"
       }
     }
-  },
-  "blanket": {
-    "default": {
-      "$type": "color",
-      "$value": "{surface.mask.default}",
-      "$description": "Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask."
-    },
-    "hovered": {
-      "$type": "color",
-      "$value": "{surface.mask.hovered}",
-      "$description": "État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche)."
-    },
-    "pressed": {
-      "$type": "color",
-      "$value": "{surface.mask.pressed}",
-      "$description": "État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche)."
-    }
   }
 }

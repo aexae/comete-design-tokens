@@ -129,7 +129,7 @@ const lotOf = (layer: Layer, p: string[]): Lot => {
   if (layer === "component") return "F";
   if (layer === "primitive") {
     const head = p[0] ?? "";
-    const isColor = /^(comete|black|white|grey|blue|blue-grey|cool-grey|green|lime|magenta|orange|purple|red|teal|turquoise|yellow|dark-grey-solid|grey-solid)$/.test(
+    const isColor = /^(comete|black|white|grey|blue|blue-grey|cool-grey|green|lime|magenta|orange|purple|red|teal|turquoise|dark-grey-solid|grey-solid)$/.test(
       head
     );
     return isColor ? "E" : "D";

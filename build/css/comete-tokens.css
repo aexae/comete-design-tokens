@@ -118,17 +118,6 @@
   --cool-grey-800: #3f4a4d;
   --cool-grey-900: #374043;
   --cool-grey-950: #252a2c;
-  --yellow-50: #fdfee8;
-  --yellow-100: #fef2c3;
-  --yellow-200: #fee78a;
-  --yellow-300: #fdd847;
-  --yellow-400: #facc15;
-  --yellow-500: #eabd08;
-  --yellow-600: #caa204;
-  --yellow-700: #a18207;
-  --yellow-800: #856d0e;
-  --yellow-900: #715e12;
-  --yellow-950: #292410;
   --blue-50: #eff8ff;
   --blue-100: #ddf1ff;
   --blue-200: #b4e3ff;
@@ -200,9 +189,9 @@
   --dark-grey-alpha-300-a: rgba(166, 197, 226, 0.16);
   --dark-grey-alpha-200-a: rgba(161, 189, 217, 0.08);
   --dark-grey-alpha-100-a: rgba(188, 214, 240, 0.04);
-  --dark-grey-solid-50: #1f1f21;
-  --dark-grey-solid-100: #242528;
-  --dark-grey-solid-200: #2b2c2f;
+  --dark-grey-solid-50: #18181a;
+  --dark-grey-solid-100: #1d1d1f;
+  --dark-grey-solid-200: #202124;
   --dark-grey-solid-300: #303134;
   --dark-grey-solid-400: #3d3f43;
   --dark-grey-solid-500: #63666b;
@@ -1236,9 +1225,6 @@
   --logo-comete-subtle-inverted: #b5c1c4;
   --logo-comete-gradient-dark: #f8bf01;
   --logo-comete-gradient-light: #fff146;
-  --blanket-default: rgba(5, 12, 31, 0.49); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
-  --blanket-hovered: rgba(8, 15, 33, 0.31); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
-  --blanket-pressed: rgba(11, 18, 14, 0.14); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
 }
 
 /* ── Semantic (dark) ─────────────────────────────────────────── */
@@ -1418,14 +1404,14 @@
   --background-cycle-day-bold-hovered: #ffd672; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
   --background-cycle-day-bold-pressed: #ffe8a9; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
   --background-focused-default: #66b8f4;
-  --surface-default: #242528;
+  --surface-default: #1d1d1f;
   --surface-inverted: #ffffff; /** Surface inversée par rapport au thème (encre en clair, blanc en sombre) pour un bloc qui s'oppose à la page : démonstration d'un logo inversé, encart contrasté. Texte en text.inverted.boldest. Pas une surface navy (surface.comete) ni un fond de statut. */
   --surface-comete: #1e3661; /** Surface navy Comète, identique en clair et en sombre : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default, jamais text.inverted.boldest. */
-  --surface-sunken-default: #1f1f21;
-  --surface-sunken-hovered: #242528;
-  --surface-sunken-pressed: #2b2c2f;
-  --surface-raise-default: #242528;
-  --surface-overlay-default: #242528;
+  --surface-sunken-default: #18181a;
+  --surface-sunken-hovered: #1d1d1f;
+  --surface-sunken-pressed: #202124;
+  --surface-raise-default: #1d1d1f;
+  --surface-overlay-default: #1d1d1f;
   --surface-overlay-success: #0e2d24;
   --surface-overlay-warning: #441f06;
   --surface-overlay-critical: #2e1717;
@@ -2067,9 +2053,6 @@
   --logo-comete-subtle-inverted: #596b70;
   --logo-comete-gradient-dark: #f8bf01;
   --logo-comete-gradient-light: #fff146;
-  --blanket-default: rgba(5, 12, 31, 0.49); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
-  --blanket-hovered: rgba(8, 15, 33, 0.31); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
-  --blanket-pressed: rgba(11, 18, 14, 0.14); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
 }
 
 
@@ -2247,14 +2230,14 @@
     --background-cycle-day-bold-hovered: #ffd672; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
     --background-cycle-day-bold-pressed: #ffe8a9; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
     --background-focused-default: #66b8f4;
-    --surface-default: #242528;
+    --surface-default: #1d1d1f;
     --surface-inverted: #ffffff; /** Surface inversée par rapport au thème (encre en clair, blanc en sombre) pour un bloc qui s'oppose à la page : démonstration d'un logo inversé, encart contrasté. Texte en text.inverted.boldest. Pas une surface navy (surface.comete) ni un fond de statut. */
     --surface-comete: #1e3661; /** Surface navy Comète, identique en clair et en sombre : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default, jamais text.inverted.boldest. */
-    --surface-sunken-default: #1f1f21;
-    --surface-sunken-hovered: #242528;
-    --surface-sunken-pressed: #2b2c2f;
-    --surface-raise-default: #242528;
-    --surface-overlay-default: #242528;
+    --surface-sunken-default: #18181a;
+    --surface-sunken-hovered: #1d1d1f;
+    --surface-sunken-pressed: #202124;
+    --surface-raise-default: #1d1d1f;
+    --surface-overlay-default: #1d1d1f;
     --surface-overlay-success: #0e2d24;
     --surface-overlay-warning: #441f06;
     --surface-overlay-critical: #2e1717;
@@ -2896,9 +2879,6 @@
     --logo-comete-subtle-inverted: #596b70;
     --logo-comete-gradient-dark: #f8bf01;
     --logo-comete-gradient-light: #fff146;
-    --blanket-default: rgba(5, 12, 31, 0.49); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
-    --blanket-hovered: rgba(8, 15, 33, 0.31); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
-    --blanket-pressed: rgba(11, 18, 14, 0.14); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   }
 }
 
@@ -3026,6 +3006,9 @@
   --banner-color-information-icon: var(--icon-inverted); /** Icône contextuelle du bandeau information */
   --banner-spacing-gap: var(--space150); /** Espace entre l'icône et le message (12 px) */
   --banner-spacing-padding: var(--space150); /** Marge intérieure du bandeau sur les quatre côtés (12 px) */
+  --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
+  --blanket-hovered: var(--surface-mask-hovered); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
+  --blanket-pressed: var(--surface-mask-pressed); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --bottom-nav-color-background: var(--surface-default); /** Fond de la barre */
   --bottom-nav-color-item-label-default: var(--text-default-subtlest-default); /** Libellé d'un item au repos */
   --bottom-nav-color-item-label-selected: var(--text-selected-default); /** Libellé d'un item sélectionné ou ouvert */
@@ -3035,7 +3018,7 @@
   --bottom-nav-color-action-background: var(--background-comete-bold-default); /** Fond du bouton d'action central (FAB). Bleu action Comète fixe, jamais la charte client */
   --bottom-nav-color-action-icon: var(--icon-inverted); /** Icône du bouton d'action central */
   --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre (4 px) */
-  --bottom-nav-spacing-padding-x: var(--space050); /** Marges intérieures gauche et droite de la barre (4 px) */
+  --bottom-nav-spacing-padding-x: var(--space150); /** Marges intérieures gauche et droite de la barre (12 px) */
   --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS (24 px) */
   --bottom-nav-spacing-item-padding-y: var(--space100); /** Marge verticale de la cellule d'un item (8 px) */
   --bottom-nav-spacing-item-content-padding-y: var(--space100); /** Marge verticale de la pastille (icône et libellé) d'un item (8 px) */
@@ -3336,7 +3319,7 @@
   --quick-actions-menu-list-spacing-padding: var(--space200); /** Marge intérieure de la liste, en haut et sur les côtés (16 px) */
   --quick-actions-menu-list-spacing-padding-bottom: var(--space1600); /** Place réservée en bas de la liste au bouton d'action et à la barre (128 px), hors zone de sécurité */
   --quick-actions-menu-list-spacing-gap: var(--space150); /** Écart entre deux items (12 px) */
-  --quick-actions-menu-item-color-background-default: var(--surface-default); /** Fond d'un item. Toujours neutre : le ton de l'action ne va que sur la pastille d'icône (IconTile) */
+  --quick-actions-menu-item-color-background-default: var(--background-neutral-subtlest-default); /** Fond d'un item. Toujours neutre : le ton de l'action ne va que sur la pastille d'icône (IconTile) */
   --quick-actions-menu-item-color-background-hovered: var(--background-neutral-subtlest-hovered); /** Fond d'un item survolé */
   --quick-actions-menu-item-color-background-pressed: var(--background-neutral-subtlest-pressed); /** Fond d'un item pressé */
   --quick-actions-menu-item-color-text: var(--text-default-boldest-default); /** Libellé d'un item */

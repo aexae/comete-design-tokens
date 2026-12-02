@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Audit code ↔ Figma, gris sombres, blanket en composant (0.54.0)
+
+- **Gris sombres** (Axel) : « met à jour les trois gris sombres dans le code ». `dark-grey.solid.50/100/200` passent à `#18181a`, `#1d1d1f`, `#202124` comme dans Figma (étaient `#1f1f21`, `#242528`, `#2b2c2f`). Les surfaces sombres (`default`, `raise`, `overlay`, `sunken`) foncent.
+- **Bottom nav** (Axel) : `bottom-nav.spacing.padding-x` passe de `Space050` (4 px) à `Space150` (12 px), changé dans Figma.
+- **QuickActionsMenu** (Axel) : `quick-actions-menu.item.color.background.default` aliase `background.neutral.subtlest.default` (était `surface.default`), comme hovered et pressed. L'élévation de l'item reste `elevation.medium` : Figma l'applique par le style d'effet `elevation/elevation-3`, identique, pas par une variable.
+- **Palette `yellow` supprimée** (Axel) : 11 primitives absentes de Figma depuis le 2026-11-20, plus aliasées par aucun token ni lues par le DS, les icônes ou Comète SQL. Cassant pour un éventuel lecteur direct de `--yellow-*`.
+- **Blanket aligné sur Figma** (Axel) : `blanket.default/hovered/pressed` quittent `theme/{light,dark}.json` pour `tokens/component/blanket/`, comme la variable Figma `component/blanket/*`. Mêmes noms CSS et Omnis, mêmes valeurs (alias de `surface.mask.*`, déclarés en `var()` dans le bloc composants).
+- **Tokens disabled dépréciés** : gardés tels quels (Comète SQL lit encore `textDisabled` et `backgroundDisabledDefault`). Le DS passe à l'opacité, leur remplacement documenté.
+
 ## 2026-12-02 — Bordures on-surface, texte blanc des boutons pleins (0.53.0)
 
 - **Bordures on-surface** (Axel) : « il nous faut les tokens border on-dark-surface et on-light-surface, recréé-les comme pour icon ». Créés dans Figma puis dans le code : `border.on-dark-surface` (blanc) et `border.on-light-surface` (cool-grey.950), plus une variante par couleur (comete, brand, statuts, 5 accents). La variante on-dark prend la valeur sombre de `border.<couleur>.bold`, on-light sa valeur claire, fixes dans les deux thèmes. `border.on-dark-surface` n'est plus déprécié.

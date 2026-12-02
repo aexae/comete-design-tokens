@@ -14,6 +14,16 @@ Comparaison des 2 470 variables Figma (hors `DEPRECATED-components`) avec `build
 - **Figma, code syntax manquante** : `base/typography/font-family/noto-sans-mono` n'a pas de syntaxe WEB (`var(--font-family-noto-sans-mono)`), alors que `font-family/code` l'aliase.
 - **Attendus, rien à faire** : 71 alias dépréciés de migration n'existent que dans le code. `quick-actions-menu.item.elevation` n'existe que dans le code (l'élévation fait exception, le code fait foi). ~~`blanket.*` dans le thème~~ : passé en token de composant en 0.54.0.
 
+## Audit Figma ↔ 0.54.0 et contrastes (2026-12-02, session remap-comete-button-colors)
+
+- **Banner, Figma modifié après 0.54.0** : `banner.color.{announcement,success,information}.{text,icon}` pointent dans Figma sur `text.on-dark-surface.neutral.boldest.default` et `icon.on-dark-surface` (blanc fixe), le code sur `text.inverted.boldest.default` et `icon.inverted`. À reporter. Banner success en sombre : blanc sur `#009b60` à 3,59:1, sous AA (l'encre faisait 4,05:1, sous AA aussi).
+- **Boutons contained survolés et pressés en sombre** : le texte reste blanc alors que les fonds s'éclaircissent (500 puis 400). 116 paires d'état sous AA, par exemple turquoise 1,27, success 1,85, comete et brand 2,16, information 2,3. Outlined et subtle survolés en sombre aussi : critical 2,27, warning 2,33, accents vers 2,5.
+- **`icon.inverted` sur `comete.bold` sombre** : 2,64:1, sous 3:1 (comete.bold sombre est à 600, le 3,4 à 3,6 noté plus bas datait du palier 500). Touche l'icône du bouton d'action de la BottomNav.
+- **Libellés en `text.subtlest`** (label par défaut de la BottomNav, sous-titre de la SideNav, description de l'état vide) : 3,94:1 en clair, 4,27:1 en sombre. Ce sont de vrais libellés.
+- **Sélection à 4,49:1 en clair** (comete 700 sur comete 100) : label sélectionné de la BottomNav, item sélectionné de la SideNav, Avatar comete et selected. Il manque un cran.
+- **Avatar** : texte accent purple 3,63, magenta 3,83, blue-grey 3,8 en sombre, turquoise 3,49 en clair. Icônes turquoise 2,25 et magenta 2,86 en clair.
+- **Texte bold sur fonds subtle et subtlest de sa famille** (tags, callouts) : warning 3,7 (subtlest clair) et 3,3 (subtle clair), critical 2,94 (subtle sombre), comete et brand 3,33 (subtle sombre), accents 3,0 à 3,8 en sombre. `text.link` sur sunken clair : 4,31.
+
 ## Suites du calage textes, icônes et bordures sur Figma (0.52.0, 2026-12-01)
 
 - **PR #11 (breakpoints)** : elle s'annonce en 0.52.0, numéro déjà pris. 0.53.0 et 0.54.0 sont publiées aussi : à renuméroter en 0.55.0 au merge.

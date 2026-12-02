@@ -582,7 +582,9 @@
   --surface-sunken-default: #f7f8f8;
   --surface-sunken-hovered: #eaedee;
   --surface-sunken-pressed: #d8dedf;
-  --surface-raise-default: #ffffff;
+  --surface-raise-default: #f6f6f6;
+  --surface-raise-hovered: #f8f8f8; /** État survolé d'une surface surélevée cliquable (carte, tuile). */
+  --surface-raise-pressed: #f0f1f2; /** État pressé d'une surface surélevée cliquable (carte, tuile). */
   --surface-overlay-default: #ffffff;
   --surface-overlay-success: #ebfef4;
   --surface-overlay-warning: #fffbed;
@@ -1410,8 +1412,10 @@
   --surface-sunken-default: #18181a;
   --surface-sunken-hovered: #1d1d1f;
   --surface-sunken-pressed: #202124;
-  --surface-raise-default: #1d1d1f;
-  --surface-overlay-default: #1d1d1f;
+  --surface-raise-default: #303134;
+  --surface-raise-hovered: #3d3f43; /** État survolé d'une surface surélevée cliquable (carte, tuile). */
+  --surface-raise-pressed: #63666b; /** État pressé d'une surface surélevée cliquable (carte, tuile). */
+  --surface-overlay-default: #303134;
   --surface-overlay-success: #0e2d24;
   --surface-overlay-warning: #441f06;
   --surface-overlay-critical: #2e1717;
@@ -2236,8 +2240,10 @@
     --surface-sunken-default: #18181a;
     --surface-sunken-hovered: #1d1d1f;
     --surface-sunken-pressed: #202124;
-    --surface-raise-default: #1d1d1f;
-    --surface-overlay-default: #1d1d1f;
+    --surface-raise-default: #303134;
+    --surface-raise-hovered: #3d3f43; /** État survolé d'une surface surélevée cliquable (carte, tuile). */
+    --surface-raise-pressed: #63666b; /** État pressé d'une surface surélevée cliquable (carte, tuile). */
+    --surface-overlay-default: #303134;
     --surface-overlay-success: #0e2d24;
     --surface-overlay-warning: #441f06;
     --surface-overlay-critical: #2e1717;
@@ -2958,32 +2964,32 @@
   --avatar-color-comete-background-default: var(--background-comete-subtlest-default);
   --avatar-color-comete-background-hovered: var(--background-comete-subtlest-hovered);
   --avatar-color-comete-background-pressed: var(--background-comete-subtlest-pressed);
-  --avatar-color-comete-text: var(--text-comete-bold-default); /** Initiales de l'avatar comete */
+  --avatar-color-comete-text: var(--text-comete-boldest-default); /** Initiales de l'avatar comete */
   --avatar-color-comete-icon: var(--icon-comete); /** Icône de l'avatar comete */
   --avatar-color-accent-purple-background-default: var(--background-accent-purple-subtlest-default);
   --avatar-color-accent-purple-background-hovered: var(--background-accent-purple-subtlest-hovered);
   --avatar-color-accent-purple-background-pressed: var(--background-accent-purple-subtlest-pressed);
-  --avatar-color-accent-purple-text: var(--text-accent-purple-bold-default); /** Initiales de l'avatar accent-purple */
+  --avatar-color-accent-purple-text: var(--text-accent-purple-boldest-default); /** Initiales de l'avatar accent-purple */
   --avatar-color-accent-purple-icon: var(--icon-accent-purple); /** Icône de l'avatar accent-purple */
   --avatar-color-accent-teal-background-default: var(--background-accent-teal-subtlest-default);
   --avatar-color-accent-teal-background-hovered: var(--background-accent-teal-subtlest-hovered);
   --avatar-color-accent-teal-background-pressed: var(--background-accent-teal-subtlest-pressed);
-  --avatar-color-accent-teal-text: var(--text-accent-teal-bold-default); /** Initiales de l'avatar accent-teal */
+  --avatar-color-accent-teal-text: var(--text-accent-teal-boldest-default); /** Initiales de l'avatar accent-teal */
   --avatar-color-accent-teal-icon: var(--icon-accent-teal); /** Icône de l'avatar accent-teal */
   --avatar-color-accent-turquoise-background-default: var(--background-accent-turquoise-subtlest-default);
   --avatar-color-accent-turquoise-background-hovered: var(--background-accent-turquoise-subtlest-hovered);
   --avatar-color-accent-turquoise-background-pressed: var(--background-accent-turquoise-subtlest-pressed);
-  --avatar-color-accent-turquoise-text: var(--text-accent-turquoise-bold-default); /** Initiales de l'avatar accent-turquoise */
+  --avatar-color-accent-turquoise-text: var(--text-accent-turquoise-boldest-default); /** Initiales de l'avatar accent-turquoise */
   --avatar-color-accent-turquoise-icon: var(--icon-accent-turquoise); /** Icône de l'avatar accent-turquoise */
   --avatar-color-accent-magenta-background-default: var(--background-accent-magenta-subtlest-default);
   --avatar-color-accent-magenta-background-hovered: var(--background-accent-magenta-subtlest-hovered);
   --avatar-color-accent-magenta-background-pressed: var(--background-accent-magenta-subtlest-pressed);
-  --avatar-color-accent-magenta-text: var(--text-accent-magenta-bold-default); /** Initiales de l'avatar accent-magenta */
+  --avatar-color-accent-magenta-text: var(--text-accent-magenta-boldest-default); /** Initiales de l'avatar accent-magenta */
   --avatar-color-accent-magenta-icon: var(--icon-accent-magenta); /** Icône de l'avatar accent-magenta */
   --avatar-color-accent-blue-grey-background-default: var(--background-accent-blue-grey-subtlest-default);
   --avatar-color-accent-blue-grey-background-hovered: var(--background-accent-blue-grey-subtlest-hovered);
   --avatar-color-accent-blue-grey-background-pressed: var(--background-accent-blue-grey-subtlest-pressed);
-  --avatar-color-accent-blue-grey-text: var(--text-accent-blue-grey-bold-default); /** Initiales de l'avatar accent-blue-grey */
+  --avatar-color-accent-blue-grey-text: var(--text-accent-blue-grey-boldest-default); /** Initiales de l'avatar accent-blue-grey */
   --avatar-color-accent-blue-grey-icon: var(--icon-accent-blue-grey); /** Icône de l'avatar accent-blue-grey */
   --avatar-color-selected-background: var(--background-selected-subtle-default); /** Fond de l'avatar sélectionné, prime sur la couleur et les états */
   --avatar-color-selected-text: var(--text-selected-default); /** Initiales de l'avatar sélectionné */
@@ -2996,14 +3002,14 @@
   --banner-color-critical-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau critical (texte inversé) */
   --banner-color-critical-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau critical */
   --banner-color-announcement-background: var(--background-accent-purple-bold-default); /** Fond du bandeau announcement (violet accent : nouveauté, mise à jour majeure) */
-  --banner-color-announcement-text: var(--text-inverted-boldest-default); /** Message du bandeau announcement (texte inversé) */
-  --banner-color-announcement-icon: var(--icon-inverted); /** Icône contextuelle du bandeau announcement */
+  --banner-color-announcement-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau announcement (texte inversé) */
+  --banner-color-announcement-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau announcement */
   --banner-color-success-background: var(--background-success-bold-default); /** Fond du bandeau success (vert) */
-  --banner-color-success-text: var(--text-inverted-boldest-default); /** Message du bandeau success (texte inversé) */
-  --banner-color-success-icon: var(--icon-inverted); /** Icône contextuelle du bandeau success */
+  --banner-color-success-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau success (texte inversé) */
+  --banner-color-success-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau success */
   --banner-color-information-background: var(--background-information-bold-default); /** Fond du bandeau information (bleu) */
-  --banner-color-information-text: var(--text-inverted-boldest-default); /** Message du bandeau information (texte inversé) */
-  --banner-color-information-icon: var(--icon-inverted); /** Icône contextuelle du bandeau information */
+  --banner-color-information-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau information (texte inversé) */
+  --banner-color-information-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau information */
   --banner-spacing-gap: var(--space150); /** Espace entre l'icône et le message (12 px) */
   --banner-spacing-padding: var(--space150); /** Marge intérieure du bandeau sur les quatre côtés (12 px) */
   --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */

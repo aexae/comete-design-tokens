@@ -2,6 +2,13 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Surfaces surélevées, Banner et Avatar calés sur Figma (0.55.0)
+
+- **Surfaces** (Axel, ajustées dans Figma) : `surface.raise.default` passe à `grey.solid.50` en clair et `dark-grey.solid.300` en sombre (était `white.100` / `dark-grey.solid.100`). Nouveaux `surface.raise.hovered` (`grey.solid.100` / `dark-grey.solid.400`) et `surface.raise.pressed` (`grey.solid.200` / `dark-grey.solid.500`). `surface.overlay.default` sombre passe à `dark-grey.solid.300`. En sombre, raise et overlay se détachent enfin de `surface.default`.
+- **Figma** : la syntaxe de code de `surface/raise/hovered` et `pressed` pointait sur `surface-raise-default`, corrigée.
+- **Banner** (Axel, Figma) : textes et icônes des variantes announcement, success et information en `text.on-dark-surface.neutral.boldest.default` et `icon.on-dark-surface` (blanc fixe), comme critical. Success en sombre reste sous AA (3,6:1, voir TODO).
+- **Avatar** (Axel) : « passe les textes en boldest ». `avatar.color.{comete,accent-*}.text` passent du niveau `bold` à `boldest`, dans Figma et dans le code. neutral l'était déjà, selected reste sur `text.selected`.
+
 ## 2026-12-02 — Audit code ↔ Figma, gris sombres, blanket en composant (0.54.0)
 
 - **Gris sombres** (Axel) : « met à jour les trois gris sombres dans le code ». `dark-grey.solid.50/100/200` passent à `#18181a`, `#1d1d1f`, `#202124` comme dans Figma (étaient `#1f1f21`, `#242528`, `#2b2c2f`). Les surfaces sombres (`default`, `raise`, `overlay`, `sunken`) foncent.

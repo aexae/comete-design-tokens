@@ -940,13 +940,23 @@
     "raise": {
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.100}"
+        "$value": "{dark-grey.solid.300}"
+      },
+      "hovered": {
+        "$type": "color",
+        "$value": "{dark-grey.solid.400}",
+        "$description": "État survolé d'une surface surélevée cliquable (carte, tuile)."
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{dark-grey.solid.500}",
+        "$description": "État pressé d'une surface surélevée cliquable (carte, tuile)."
       }
     },
     "overlay": {
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.100}"
+        "$value": "{dark-grey.solid.300}"
       },
       "success": {
         "$type": "color",

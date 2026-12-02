@@ -940,7 +940,17 @@
     "raise": {
       "default": {
         "$type": "color",
-        "$value": "{white.100}"
+        "$value": "{grey.solid.50}"
+      },
+      "hovered": {
+        "$type": "color",
+        "$value": "{grey.solid.100}",
+        "$description": "État survolé d'une surface surélevée cliquable (carte, tuile)."
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{grey.solid.200}",
+        "$description": "État pressé d'une surface surélevée cliquable (carte, tuile)."
       }
     },
     "overlay": {

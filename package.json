@@ -1,6 +1,6 @@
 {
   "name": "@aexae/comete-design-tokens",
-  "version": "0.61.0",
+  "version": "0.62.0",
   "author": "Comète",
   "type": "module",
   "license": "AGPL-3.0-only",
@@ -13,6 +13,8 @@
   "files": [
     "build/css",
     "build/omnis",
+    "build/tokens.flat.json",
+    "build/TOKENS.md",
     "tokens"
   ],
   "engines": {
@@ -43,7 +45,9 @@
     "./package.json": "./package.json",
     "./css": "./build/css/comete-tokens.css",
     "./omnis/*": "./build/omnis/*",
-    "./tokens/*": "./tokens/*"
+    "./tokens/*": "./tokens/*",
+    "./flat": "./build/tokens.flat.json",
+    "./TOKENS.md": "./build/TOKENS.md"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"

@@ -56,6 +56,11 @@ Après une correction, lancer `pnpm descriptions:baseline` pour retirer l'écart
 Limite : une description saisie directement dans Figma n'est vérifiée par rien. Toujours écrire
 le texte dans le JSON d'abord, puis le recopier tel quel dans la variable Figma.
 
+## Lire les tokens sans parser le CSS
+
+`build/tokens.flat.json` (valeurs claire et sombre, alias, description, dépréciation) et
+`build/TOKENS.md` (tables par famille) sont générés par `pnpm build`. Ne pas les éditer.
+
 ## Autres règles du dépôt
 
 - Nommage des tokens de composant : `README.md`, section « Tokens de composant : nommage (règle) ».

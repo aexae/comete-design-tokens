@@ -256,6 +256,114 @@ for (const theme of ["light", "dark"]) {
   await omnisSD.buildAllPlatforms();
 }
 
+// ─── 2d. Export plat (tokens.flat.json) et TOKENS.md ─────────────
+// Pour les consommateurs qui ne lisent pas le CSS (autres langages, assistants IA,
+// documentation) : un enregistrement par token avec valeurs claire et sombre résolues,
+// alias direct, description et dépréciation. Les commentaires du CSS disparaissent à
+// la minification, ce fichier est le canal durable des descriptions.
+interface FlatToken {
+  path: string;
+  css: string;
+  tier: string;
+  type: string;
+  light: string;
+  dark: string;
+  alias: string | null;
+  description: string;
+  deprecated: string | null;
+}
+const flatByTheme: Record<string, Map<string, FlatToken>> = {};
+const tokenValue = (value: unknown): string => (typeof value === "string" ? value : JSON.stringify(value));
+StyleDictionary.registerFormat({
+  name: "json/flat-collect",
+  format: ({ dictionary, options }) => {
+    const out = new Map<string, FlatToken>();
+    for (const token of dictionary.allTokens) {
+      const original = token.original.$value;
+      const ref = typeof original === "string" ? /^\{([^}]+)\}$/.exec(original)?.[1] : undefined;
+      const dotted = token.path.filter((segment) => segment !== "$root").join(".");
+      out.set(dotted, {
+        path: dotted,
+        css: `--${token.name}`,
+        tier: omnisTier(String(token.filePath)),
+        type: String(token.$type),
+        light: tokenValue(token.$value),
+        dark: tokenValue(token.$value),
+        alias: ref ? ref.replace(/\.\$root$/, "") : null,
+        description: typeof token.$description === "string" ? token.$description : "",
+        deprecated: token.$deprecated ? (typeof token.$deprecated === "string" ? token.$deprecated : "Déprécié.") : null,
+      });
+    }
+    flatByTheme[String(options.theme)] = out;
+    return "";
+  },
+});
+for (const theme of ["light", "dark"]) {
+  const flatSD = new StyleDictionary({
+    log: { verbosity: "silent", warnings: "disabled" },
+    source: ["tokens/base/**/*.json", `tokens/theme/${theme}.json`, "tokens/component/**/*.json"],
+    platforms: {
+      flat: {
+        transforms: CSS_TRANSFORMS,
+        buildPath: `${CSS_DIR}/`,
+        files: [{ destination: `_flat.${theme}.tmp`, format: "json/flat-collect", options: { theme } }],
+      },
+    },
+  });
+  await flatSD.buildAllPlatforms();
+  fs.rmSync(path.join(CSS_DIR, `_flat.${theme}.tmp`), { force: true });
+}
+const flatLight = flatByTheme.light ?? new Map<string, FlatToken>();
+const flatDark = flatByTheme.dark ?? new Map<string, FlatToken>();
+const flatTokens: FlatToken[] = [...flatLight.values()].map((token) => ({
+  ...token,
+  dark: flatDark.get(token.path)?.light ?? token.light,
+}));
+fs.writeFileSync(
+  "./build/tokens.flat.json",
+  `${JSON.stringify(
+    {
+      schema: "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
+      version: pkg.version,
+      count: flatTokens.length,
+      tokens: flatTokens,
+    },
+    null,
+    1,
+  )}\n`,
+);
+
+const TIER_TITLES: Record<string, string> = { base: "Primitives", theme: "Sémantiques", component: "Composants" };
+const cell = (text: string): string => text.replaceAll("|", "\\|").replaceAll("\n", " ");
+const md: string[] = [
+  `# Tokens Comète ${pkg.version}`,
+  "",
+  "> Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.",
+  "> Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.",
+  "> Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).",
+  "",
+];
+for (const tier of ["theme", "component", "base"]) {
+  const inTier = flatTokens.filter((token) => token.tier === tier && !token.deprecated);
+  md.push(`## ${TIER_TITLES[tier] ?? tier} (${inTier.length})`, "");
+  const families = [...new Set(inTier.map((token) => token.path.split(".")[0] ?? ""))];
+  for (const family of families) {
+    md.push(`### ${family}`, "", "| Token | CSS | Clair | Sombre | Description |", "|---|---|---|---|---|");
+    for (const token of inTier.filter((t) => t.path.split(".")[0] === family)) {
+      const dark = token.dark === token.light ? "=" : `\`${cell(token.dark)}\``;
+      md.push(
+        `| \`${token.path}\` | \`${token.css}\` | \`${cell(token.light)}\` | ${dark} | ${cell(token.description)} |`,
+      );
+    }
+    md.push("");
+  }
+}
+const deprecatedTokens = flatTokens.filter((token) => token.deprecated);
+md.push(`## Dépréciés (${deprecatedTokens.length})`, "", "| Token | CSS | Raison et remplaçant |", "|---|---|---|");
+for (const token of deprecatedTokens) md.push(`| \`${token.path}\` | \`${token.css}\` | ${cell(token.deprecated ?? "")} |`);
+md.push("");
+fs.writeFileSync("./build/TOKENS.md", md.join("\n"));
+
 // ─── 3. Assemble le fichier CSS unifié ──────────────────────────
 const primitives = fs.readFileSync(path.join(CSS_DIR, "_primitives.css"), "utf-8");
 const lightCSS = fs.readFileSync(path.join(CSS_DIR, "_semantic.light.css"), "utf-8");
@@ -311,3 +419,4 @@ fs.unlinkSync(path.join(CSS_DIR, "_component.css"));
 
 console.log("\\n✨ Build terminé");
 console.log("   📁 build/css/comete-tokens.css (fichier unique)");
+console.log("   📁 build/tokens.flat.json, build/TOKENS.md");

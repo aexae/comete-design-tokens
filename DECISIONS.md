@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Export plat des tokens et TOKENS.md (0.62.0)
+
+- **Décision** (Axel, plan « descriptions », phase 4) : le build génère `build/tokens.flat.json` et `build/TOKENS.md`, publiés et exportés (`./flat`, `./TOKENS.md`). Le DS y renvoie depuis ses instructions pour les assistants IA.
+- **Raison** : les descriptions n'étaient lisibles que dans les commentaires du CSS, qui disparaissent à la minification, et le catalogue Omnis ne porte que le nom, le type et le niveau. Les autres langages et les assistants IA n'avaient pas accès au rôle des tokens.
+- **Garde** : `tests/flat.test.ts` (version, unicité, description sur tout token non déprécié, valeurs résolues, alias existants, présence de TOKENS.md).
+
 ## 2026-12-02 — background.comete.bold en 700, cycle réactivé (0.61.0)
 
 - **Décision** (Axel) : « je passe background.comete en 700 sur Figma, reporte-le dans le code ». `background.comete.bold` passe à `comete.blue.700` / `800` / `900` en clair et `700` / `600` / `500` en sombre. Raison : c’est le « Bleu action » de la planche de marque (Figma 18448:410) et du texte blanc dessus atteint 5,34:1, contre 4,03:1 avec `blue.600`. Doctrine rappelée par Axel : une surface inerte prend `surface.comete`, un élément cliquable prend `background.comete.bold`.

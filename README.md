@@ -232,6 +232,13 @@ Le build se déroule en quatre passes :
 3. **Assemblage** — fusion en `comete-tokens.css` (`:root` = clair, `[data-theme="dark"]` = sombre, plus le fallback `prefers-color-scheme`), puis suppression des fichiers intermédiaires
 4. **Omnis** — `tokens/base/**` + `tokens/theme/{light,dark}.json` + `tokens/component/**` → `build/omnis/comete-tokens.{light,dark}.omnis.json` (voir ci-dessous)
 
+### Export plat et TOKENS.md (descriptions hors CSS)
+
+Le build produit aussi deux fichiers pour les consommateurs qui ne lisent pas le CSS (autres langages, outils, assistants IA). Les commentaires `/** … */` du CSS disparaissent à la minification : ces fichiers sont le canal durable des descriptions.
+
+- `build/tokens.flat.json` (export `@aexae/comete-design-tokens/flat`) : un enregistrement par token, `path` (notation à points), `css` (nom de la variable), `tier` (`base`, `theme`, `component`), `type`, `light` et `dark` (valeurs résolues), `alias` (token aliasé directement), `description`, `deprecated` (raison et remplaçant, ou `null`).
+- `build/TOKENS.md` (export `@aexae/comete-design-tokens/TOKENS.md`) : les mêmes tokens en tables Markdown par niveau et par famille, dépréciés à part. Lisible par un humain ou une IA sans outillage.
+
 ### Sortie Omnis (Comète SQL)
 
 Comète SQL (Omnis Studio 6.1.3) ne consomme ni le CSS ni le package npm : elle lit un fichier JSON **plat et résolu** par thème, committé dans `build/omnis/` et servi par URL épinglée sur un tag (`https://raw.githubusercontent.com/aexae/comete-design-tokens/vX.Y.Z/build/omnis/comete-tokens.light.omnis.json`).

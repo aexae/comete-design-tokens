@@ -3015,7 +3015,7 @@
   --banner-color-information-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau information */
   --banner-spacing-gap: var(--space150); /** Espace entre l'icône et le message (12 px) */
   --banner-spacing-padding: var(--space150); /** Marge intérieure du bandeau sur les quatre côtés (12 px) */
-  --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
+  --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
   --blanket-hovered: var(--surface-mask-hovered); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --blanket-pressed: var(--surface-mask-pressed); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --bottom-nav-color-background: var(--surface-default); /** Fond de la barre */

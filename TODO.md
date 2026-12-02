@@ -240,7 +240,7 @@ les développeurs. Aucune écriture effectuée.
 
 - Sans tokens de couleur alors qu'ils en auraient besoin : Accordion, Banner,
   BottomNav, Drawer, Divider, Field / InputContainer, Hero, IconTile, List,
-  Popover, ProgressBar, ProgressIndicator, QuickActions, SearchField, SideNav,
+  Popover, ProgressBar, ProgressIndicator, ~~QuickActions~~ (famille `quick-actions-menu` depuis 0.48.0), SearchField, SideNav,
   Skeleton, Spotlight, Stepper, Switch, Table, TimePicker, DatePicker,
   (AvatarGroup fait le 2026-11-19 : `border-width` et `spacing.overlap`.)
 - Légitimement sans tokens de couleur (primitives de layout) : Bleed, Cluster,

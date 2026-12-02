@@ -20,9 +20,37 @@ section « Descriptions des tokens (règle) ». Elle fait foi. En résumé :
   puis « utiliser <remplaçant>. » ou « sans remplaçant direct, … ».
 - Même texte dans `light.json` et `dark.json`, et dans la description de la variable Figma.
 
+### Pourquoi cette règle (constats de l'audit de 11 design systems, 2026-12-02)
+
+1. **L'usage plutôt que l'apparence** : on dit où et pour quoi employer le token (« Use for… »,
+   « Fond de composant… »), pas à quoi il ressemble.
+2. **Un exemple qui cite de vrais composants** (« such as », « Exemple : bouton primaire »). C'est ce
+   qui aide le plus les designers.
+3. **Jamais la valeur dans le texte.** La valeur est affichée ailleurs et le texte ne la répète pas.
+   Primer est l'exception (« 12px - … »), et ce texte vieillit mal.
+4. **Les états renvoient au token de base** : « Hovered state of X ». Une phrase type suffit.
+5. **La dépréciation passe par un champ dédié** (`$deprecated`), avec un texte court qui nomme le
+   remplaçant.
+6. **Les primitives ne sont pas décrites une par une.** On explique la convention de nommage pour
+   toute la famille.
+
 `tests/descriptions.test.ts` vérifie la règle. Ne jamais ajouter d'entrée à
 `tests/descriptions.baseline.json` pour faire passer le test : corriger la description.
 Après une correction, lancer `pnpm descriptions:baseline` pour retirer l'écart de la liste.
+
+### Comment la règle est garantie (4 niveaux)
+
+1. **Le test bloque** : `tests/descriptions.test.ts` fait échouer la CI sur toute nouvelle
+   description fautive, en nommant le token et la règle enfreinte. C'est la seule garantie réelle.
+2. **Ce fichier** (`AGENTS.md`) est lu par la plupart des assistants (Cursor, Copilot, Codex…).
+   `CLAUDE.md` l'importe pour Claude Code.
+3. **Le DS y renvoie** : `../comete-design-system/docs/figma-mcp-rules.md` (importé par le
+   `CLAUDE.md` du DS) pointe vers ce fichier, car la plupart des modifications de tokens partent
+   d'une session ouverte dans le DS.
+4. **La mémoire de Claude Code** du projet DS contient la règle (`feedback_token_descriptions_rule`).
+
+Limite : une description saisie directement dans Figma n'est vérifiée par rien. Toujours écrire
+le texte dans le JSON d'abord, puis le recopier tel quel dans la variable Figma.
 
 ## Autres règles du dépôt
 

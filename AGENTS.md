@@ -9,7 +9,8 @@ Avant de créer ou de modifier une `$description` dans `tokens/**`, ou la descri
 variable Figma du fichier Comète (`YO9cW75K8aLcM5BbojZAqB`), appliquer la règle du `README.md`,
 section « Descriptions des tokens (règle) ». Elle fait foi. En résumé :
 
-- Français (jamais d'anglais, même pour les primitives), présent, 1 à 3 phrases, 240 caractères au plus, sans tiret cadratin ni point-virgule.
+- Français (jamais d'anglais, même pour les primitives), présent, apostrophe typographique (’),
+  jamais `<` ni `>` (Figma les réencode en entités HTML), 1 à 3 phrases, 240 caractères au plus, sans tiret cadratin ni point-virgule.
 - Ordre : rôle et usage, puis « Exemples : … » (vrais composants), puis l'appariement s'il existe,
   puis l'exclusion seulement si une confusion est probable (« Pas pour … (utiliser …) »).
 - Jamais de valeur (hex, px, palier, « en clair / en sombre »), jamais d'historique ni de version,

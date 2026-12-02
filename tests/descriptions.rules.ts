@@ -58,6 +58,7 @@ const RULES: Record<string, string> = {
   ref: "les tokens cités existent et ne sont pas dépréciés",
   color: "pas de nom de couleur (jaune, rouge, vert, bleu, navy…), le rôle plutôt que l'apparence",
   punctuation: "pas de tiret cadratin ni de point-virgule",
+  typography: "apostrophe typographique (’) et pas de chevrons < > : Figma réencode ' < > en entités HTML",
   version: "pas de numéro de version ni d'historique",
   length: `${MAX_LENGTH} caractères au plus`,
   name: "pas une simple reprise du nom",
@@ -125,6 +126,7 @@ export function findViolations(tokens: DescribedToken[]): string[] {
     const prose = text.replace(/\b[a-z][\w-]*(?:\.[\w*-]+)+/gi, "");
     if (/\b(jaune|rouge|verte?|bleue?|navy|violet|violette|orange)\b/i.test(prose)) add("color");
     if (/[—;]/.test(text)) add("punctuation");
+    if (/['<>]/.test(text)) add("typography");
     if (!token.deprecated) {
       for (const ref of tokenReferences(text, roots)) {
         if (!referenceExists(ref, known)) add("ref");

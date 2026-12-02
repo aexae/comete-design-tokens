@@ -56,7 +56,7 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.800}",
-          "$description": "Fond neutre le plus contrasté pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.neutral.bold.default."
+          "$description": "Fond neutre le plus contrasté pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.neutral.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -75,7 +75,7 @@
         "default": {
           "$type": "color",
           "$value": "{white.6}",
-          "$description": "Fond translucide le plus discret d'un contrôle posé sur surface.inverted. Pour un contrôle posé sur la page, utiliser background.neutral.subtlest.default."
+          "$description": "Fond translucide le plus discret d’un contrôle posé sur surface.inverted. Pour un contrôle posé sur la page, utiliser background.neutral.subtlest.default."
         },
         "hovered": {
           "$type": "color",
@@ -92,7 +92,7 @@
         "default": {
           "$type": "color",
           "$value": "{white.10}",
-          "$description": "Fond translucide d'un contrôle posé sur surface.inverted, qui laisse voir la surface dessous. Exemple : Button contained inverted. Pour un contrôle posé sur la page, utiliser background.neutral.subtle.default."
+          "$description": "Fond translucide d’un contrôle posé sur surface.inverted, qui laisse voir la surface dessous. Exemple : Button contained inverted. Pour un contrôle posé sur la page, utiliser background.neutral.subtle.default."
         },
         "hovered": {
           "$type": "color",
@@ -251,7 +251,7 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.100}",
-          "$description": "Fond de l'élément sélectionné dans une liste, un menu, une navigation ou un tableau. Exemples : List, Menu, Select, SideNav, BottomNav. Texte en text.selected.default, icône en icon.selected."
+          "$description": "Fond de l’élément sélectionné dans une liste, un menu, une navigation ou un tableau. Exemples : List, Menu, Select, SideNav, BottomNav. Texte en text.selected.default, icône en icon.selected."
         },
         "hovered": {
           "$type": "color",
@@ -268,7 +268,7 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.800}",
-          "$description": "Fond plein d'un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default."
+          "$description": "Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -287,7 +287,7 @@
         "default": {
           "$type": "color",
           "$value": "{green.100}",
-          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s'imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default."
+          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -338,7 +338,7 @@
         "default": {
           "$type": "color",
           "$value": "{green.800}",
-          "$description": "Fond succès le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default."
+          "$description": "Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -357,7 +357,7 @@
         "default": {
           "$type": "color",
           "$value": "{orange.100}",
-          "$description": "Fond avertissement le plus léger, pour signaler un point d'attention non bloquant sans s'imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default."
+          "$description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -391,7 +391,7 @@
         "default": {
           "$type": "color",
           "$value": "{orange.400}",
-          "$description": "Fond avertissement plein, pour un point d'attention non bloquant qui doit ressortir. Exemples : Button contained warning, Banner, Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default."
+          "$description": "Fond avertissement plein, pour un point d’attention non bloquant qui doit ressortir. Exemples : Button contained warning, Banner, Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -408,7 +408,7 @@
         "default": {
           "$type": "color",
           "$value": "{orange.800}",
-          "$description": "Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default."
+          "$description": "Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -427,7 +427,7 @@
         "default": {
           "$type": "color",
           "$value": "{red.100}",
-          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s'imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default."
+          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -478,7 +478,7 @@
         "default": {
           "$type": "color",
           "$value": "{red.800}",
-          "$description": "Fond critique le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default."
+          "$description": "Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -497,7 +497,7 @@
         "default": {
           "$type": "color",
           "$value": "{blue.100}",
-          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s'imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default."
+          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -548,7 +548,7 @@
         "default": {
           "$type": "color",
           "$value": "{blue.800}",
-          "$description": "Fond information le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default."
+          "$description": "Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -568,7 +568,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.100}",
-            "$description": "Fond de l'accent purple le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -585,7 +585,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.200}",
-            "$description": "Fond de l'accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default."
+            "$description": "Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -602,7 +602,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.600}",
-            "$description": "Fond de l'accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner announcement, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner announcement, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -619,7 +619,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.800}",
-            "$description": "Fond de l'accent purple le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default."
+            "$description": "Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -638,7 +638,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.100}",
-            "$description": "Fond de l'accent teal le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -655,7 +655,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.200}",
-            "$description": "Fond de l'accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default."
+            "$description": "Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -672,7 +672,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.600}",
-            "$description": "Fond de l'accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -689,7 +689,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.800}",
-            "$description": "Fond de l'accent teal le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default."
+            "$description": "Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -708,7 +708,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.100}",
-            "$description": "Fond de l'accent turquoise le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -725,7 +725,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.200}",
-            "$description": "Fond de l'accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default."
+            "$description": "Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -742,7 +742,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.600}",
-            "$description": "Fond de l'accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -759,7 +759,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.800}",
-            "$description": "Fond de l'accent turquoise le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default."
+            "$description": "Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -778,7 +778,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.100}",
-            "$description": "Fond de l'accent magenta le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -795,7 +795,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.200}",
-            "$description": "Fond de l'accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default."
+            "$description": "Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -812,7 +812,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.600}",
-            "$description": "Fond de l'accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -829,7 +829,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.800}",
-            "$description": "Fond de l'accent magenta le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default."
+            "$description": "Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -848,7 +848,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.100}",
-            "$description": "Fond de l'accent blue-grey le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -865,7 +865,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.200}",
-            "$description": "Fond de l'accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default."
+            "$description": "Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -882,7 +882,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.600}",
-            "$description": "Fond de l'accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -899,7 +899,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.800}",
-            "$description": "Fond de l'accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default."
+            "$description": "Fond de l’accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -918,15 +918,15 @@
       "default": {
         "$type": "color",
         "$value": "{black.10}",
-        "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
+        "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled)."
       }
     },
     "field": {
       "default": {
         "$type": "color",
         "$value": "{white.100}",
-        "$description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l'InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default."
+        "$description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default."
       }
     },
     "cycle": {
@@ -1032,7 +1032,7 @@
     "inverted": {
       "$type": "color",
       "$value": "{cool-grey.950}",
-      "$description": "Surface inversée par rapport au thème, pour un bloc qui s'oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete."
+      "$description": "Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete."
     },
     "comete": {
       "$type": "color",
@@ -1060,7 +1060,7 @@
       "default": {
         "$type": "color",
         "$value": "{white.100}",
-        "$description": "Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d'heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default)."
+        "$description": "Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default)."
       },
       "hovered": {
         "$type": "color",
@@ -1140,7 +1140,7 @@
       "default": {
         "$type": "color",
         "$value": "{grey.alpha.500A}",
-        "$description": "Voile local posé sur un élément, pas sur l'écran : chargement d'une table ou d'une liste, média en cours d'envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default."
+        "$description": "Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default."
       },
       "hovered": {
         "$type": "color",
@@ -1183,7 +1183,7 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.700}",
-          "$description": "Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d'Ariane, libellé de navigation au repos. Pas pour l'information essentielle (utiliser text.default.boldest.default)."
+          "$description": "Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.default.boldest.default)."
         },
         "hovered": {
           "$type": "color",
@@ -1294,7 +1294,7 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.500}",
-          "$description": "Texte tertiaire sur surface.inverted et sur les fonds qui s'inversent avec le thème. Pas pour un texte essentiel."
+          "$description": "Texte tertiaire sur surface.inverted et sur les fonds qui s’inversent avec le thème. Pas pour un texte essentiel."
         },
         "hovered": {
           "$type": "color",
@@ -1311,7 +1311,7 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.300}",
-          "$description": "Texte secondaire sur surface.inverted et sur les fonds qui s'inversent avec le thème, aux côtés de text.inverted.boldest.default."
+          "$description": "Texte secondaire sur surface.inverted et sur les fonds qui s’inversent avec le thème, aux côtés de text.inverted.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1328,7 +1328,7 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.100}",
-          "$description": "Texte appuyé sur surface.inverted et sur les fonds qui s'inversent avec le thème, un cran sous text.inverted.boldest.default."
+          "$description": "Texte appuyé sur surface.inverted et sur les fonds qui s’inversent avec le thème, un cran sous text.inverted.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1345,7 +1345,7 @@
         "default": {
           "$type": "color",
           "$value": "{white.100}",
-          "$description": "Texte principal sur surface.inverted et sur les fonds qui s'inversent avec le thème. Exemples : Snackbar, Tag et Badge bold. Sur une surface sombre fixe, utiliser text.on-dark-surface.neutral.boldest.default."
+          "$description": "Texte principal sur surface.inverted et sur les fonds qui s’inversent avec le thème. Exemples : Snackbar, Tag et Badge bold. Sur une surface sombre fixe, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1439,7 +1439,7 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.800}",
-          "$description": "Texte Comète le plus contrasté, pour un titre ou un repère d'identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default)."
+          "$description": "Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default)."
         },
         "hovered": {
           "$type": "color",
@@ -1569,7 +1569,7 @@
       "default": {
         "$type": "color",
         "$value": "{comete.blue.800}",
-        "$description": "Texte de l'élément sélectionné. Exemples : item de List, Menu, Select, SideNav, BottomNav, Avatar selected. Fond en background.selected.subtle.default, icône en icon.selected."
+        "$description": "Texte de l’élément sélectionné. Exemples : item de List, Menu, Select, SideNav, BottomNav, Avatar selected. Fond en background.selected.subtle.default, icône en icon.selected."
       }
     },
     "success": {
@@ -1617,7 +1617,7 @@
         "default": {
           "$type": "color",
           "$value": "{green.700}",
-          "$description": "Texte de statut succès de référence, pour une réussite ou un statut validé. Exemples : texte d'un message succès, Tag success. Sur un fond success plein, utiliser text.on-dark-surface.neutral.boldest.default."
+          "$description": "Texte de statut succès de référence, pour une réussite ou un statut validé. Exemples : texte d’un message succès, Tag success. Sur un fond success plein, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1634,7 +1634,7 @@
         "default": {
           "$type": "color",
           "$value": "{green.800}",
-          "$description": "Texte succès le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart success."
+          "$description": "Texte succès le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart success."
         },
         "hovered": {
           "$type": "color",
@@ -1705,7 +1705,7 @@
         "default": {
           "$type": "color",
           "$value": "{orange.700}",
-          "$description": "Texte de statut avertissement de référence, pour un point d'attention non bloquant. Exemples : texte d'un message avertissement, Tag warning. Sur un fond warning plein, utiliser text.on-light-surface.neutral.boldest.default."
+          "$description": "Texte de statut avertissement de référence, pour un point d’attention non bloquant. Exemples : texte d’un message avertissement, Tag warning. Sur un fond warning plein, utiliser text.on-light-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1722,7 +1722,7 @@
         "default": {
           "$type": "color",
           "$value": "{orange.800}",
-          "$description": "Texte avertissement le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart warning."
+          "$description": "Texte avertissement le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart warning."
         },
         "hovered": {
           "$type": "color",
@@ -1793,7 +1793,7 @@
         "default": {
           "$type": "color",
           "$value": "{red.700}",
-          "$description": "Texte de statut critique de référence, pour une erreur, un danger ou une action destructrice. Exemples : message d'erreur d'un champ, Tag critical. Sur un fond critical plein, utiliser text.on-dark-surface.neutral.boldest.default."
+          "$description": "Texte de statut critique de référence, pour une erreur, un danger ou une action destructrice. Exemples : message d’erreur d’un champ, Tag critical. Sur un fond critical plein, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1810,7 +1810,7 @@
         "default": {
           "$type": "color",
           "$value": "{red.800}",
-          "$description": "Texte critique le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart critical."
+          "$description": "Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical."
         },
         "hovered": {
           "$type": "color",
@@ -1881,7 +1881,7 @@
         "default": {
           "$type": "color",
           "$value": "{blue.700}",
-          "$description": "Texte de statut information de référence, pour une information neutre ou une aide. Exemples : texte d'un message information, Tag information. Sur un fond information plein, utiliser text.on-dark-surface.neutral.boldest.default."
+          "$description": "Texte de statut information de référence, pour une information neutre ou une aide. Exemples : texte d’un message information, Tag information. Sur un fond information plein, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1898,7 +1898,7 @@
         "default": {
           "$type": "color",
           "$value": "{blue.800}",
-          "$description": "Texte information le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart information."
+          "$description": "Texte information le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart information."
         },
         "hovered": {
           "$type": "color",
@@ -1936,7 +1936,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.500}",
-            "$description": "Texte de l'accent purple tertiaire, pour une mention discrète. Pas pour un texte essentiel."
+            "$description": "Texte de l’accent purple tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -1953,7 +1953,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.600}",
-            "$description": "Texte de l'accent purple secondaire, aux côtés de text.accent.purple.bold.default."
+            "$description": "Texte de l’accent purple secondaire, aux côtés de text.accent.purple.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -1970,7 +1970,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.700}",
-            "$description": "Texte de l'accent purple, catégoriel, sans sens de statut. Exemples : Tag purple, libellé d'une catégorie."
+            "$description": "Texte de l’accent purple, catégoriel, sans sens de statut. Exemples : Tag purple, libellé d’une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -1987,7 +1987,7 @@
           "default": {
             "$type": "color",
             "$value": "{purple.800}",
-            "$description": "Texte de l'accent purple le plus contrasté. Exemples : initiales de l'Avatar purple, titre d'un encart purple."
+            "$description": "Texte de l’accent purple le plus contrasté. Exemples : initiales de l’Avatar purple, titre d’un encart purple."
           },
           "hovered": {
             "$type": "color",
@@ -2024,7 +2024,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.500}",
-            "$description": "Texte de l'accent teal tertiaire, pour une mention discrète. Pas pour un texte essentiel."
+            "$description": "Texte de l’accent teal tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2041,7 +2041,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.600}",
-            "$description": "Texte de l'accent teal secondaire, aux côtés de text.accent.teal.bold.default."
+            "$description": "Texte de l’accent teal secondaire, aux côtés de text.accent.teal.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2058,7 +2058,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.700}",
-            "$description": "Texte de l'accent teal, catégoriel, sans sens de statut. Exemples : Tag teal, libellé d'une catégorie."
+            "$description": "Texte de l’accent teal, catégoriel, sans sens de statut. Exemples : Tag teal, libellé d’une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2075,7 +2075,7 @@
           "default": {
             "$type": "color",
             "$value": "{teal.800}",
-            "$description": "Texte de l'accent teal le plus contrasté. Exemples : initiales de l'Avatar teal, titre d'un encart teal."
+            "$description": "Texte de l’accent teal le plus contrasté. Exemples : initiales de l’Avatar teal, titre d’un encart teal."
           },
           "hovered": {
             "$type": "color",
@@ -2112,7 +2112,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.500}",
-            "$description": "Texte de l'accent turquoise tertiaire, pour une mention discrète. Pas pour un texte essentiel."
+            "$description": "Texte de l’accent turquoise tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2129,7 +2129,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.600}",
-            "$description": "Texte de l'accent turquoise secondaire, aux côtés de text.accent.turquoise.bold.default."
+            "$description": "Texte de l’accent turquoise secondaire, aux côtés de text.accent.turquoise.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2146,7 +2146,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.700}",
-            "$description": "Texte de l'accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d'une catégorie."
+            "$description": "Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2163,7 +2163,7 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.800}",
-            "$description": "Texte de l'accent turquoise le plus contrasté. Exemples : initiales de l'Avatar turquoise, titre d'un encart turquoise."
+            "$description": "Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise."
           },
           "hovered": {
             "$type": "color",
@@ -2200,7 +2200,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.500}",
-            "$description": "Texte de l'accent magenta tertiaire, pour une mention discrète. Pas pour un texte essentiel."
+            "$description": "Texte de l’accent magenta tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2217,7 +2217,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.600}",
-            "$description": "Texte de l'accent magenta secondaire, aux côtés de text.accent.magenta.bold.default."
+            "$description": "Texte de l’accent magenta secondaire, aux côtés de text.accent.magenta.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2234,7 +2234,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.700}",
-            "$description": "Texte de l'accent magenta, catégoriel, sans sens de statut. Exemples : Tag magenta, libellé d'une catégorie."
+            "$description": "Texte de l’accent magenta, catégoriel, sans sens de statut. Exemples : Tag magenta, libellé d’une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2251,7 +2251,7 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.800}",
-            "$description": "Texte de l'accent magenta le plus contrasté. Exemples : initiales de l'Avatar magenta, titre d'un encart magenta."
+            "$description": "Texte de l’accent magenta le plus contrasté. Exemples : initiales de l’Avatar magenta, titre d’un encart magenta."
           },
           "hovered": {
             "$type": "color",
@@ -2288,7 +2288,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.500}",
-            "$description": "Texte de l'accent blue-grey tertiaire, pour une mention discrète. Pas pour un texte essentiel."
+            "$description": "Texte de l’accent blue-grey tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2305,7 +2305,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.600}",
-            "$description": "Texte de l'accent blue-grey secondaire, aux côtés de text.accent.blue-grey.bold.default."
+            "$description": "Texte de l’accent blue-grey secondaire, aux côtés de text.accent.blue-grey.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2322,7 +2322,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.700}",
-            "$description": "Texte de l'accent blue-grey, catégoriel, sans sens de statut. Exemples : Tag blue-grey, libellé d'une catégorie."
+            "$description": "Texte de l’accent blue-grey, catégoriel, sans sens de statut. Exemples : Tag blue-grey, libellé d’une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2339,7 +2339,7 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.800}",
-            "$description": "Texte de l'accent blue-grey le plus contrasté. Exemples : initiales de l'Avatar blue-grey, titre d'un encart blue-grey."
+            "$description": "Texte de l’accent blue-grey le plus contrasté. Exemples : initiales de l’Avatar blue-grey, titre d’un encart blue-grey."
           },
           "hovered": {
             "$type": "color",
@@ -2369,8 +2369,8 @@
     "disabled": {
       "$type": "color",
       "$value": "{black.40}",
-      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
-      "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
+      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré.",
+      "$description": "DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled)."
     },
     "link": {
       "default": {
@@ -2901,7 +2901,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.500}",
-              "$description": "Texte de l'accent purple tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2918,7 +2918,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.600}",
-              "$description": "Texte de l'accent purple secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2935,7 +2935,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.700}",
-              "$description": "Texte de l'accent purple de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2952,7 +2952,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.800}",
-              "$description": "Texte de l'accent purple le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2971,7 +2971,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.500}",
-              "$description": "Texte de l'accent teal tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2988,7 +2988,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.600}",
-              "$description": "Texte de l'accent teal secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3005,7 +3005,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.700}",
-              "$description": "Texte de l'accent teal de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3022,7 +3022,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.800}",
-              "$description": "Texte de l'accent teal le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3041,7 +3041,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.500}",
-              "$description": "Texte de l'accent turquoise tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3058,7 +3058,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.600}",
-              "$description": "Texte de l'accent turquoise secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3075,7 +3075,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.700}",
-              "$description": "Texte de l'accent turquoise de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3092,7 +3092,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.800}",
-              "$description": "Texte de l'accent turquoise le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3111,7 +3111,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.500}",
-              "$description": "Texte de l'accent magenta tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3128,7 +3128,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.600}",
-              "$description": "Texte de l'accent magenta secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3145,7 +3145,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.700}",
-              "$description": "Texte de l'accent magenta de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3162,7 +3162,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.800}",
-              "$description": "Texte de l'accent magenta le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3181,7 +3181,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.500}",
-              "$description": "Texte de l'accent blue-grey tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3198,7 +3198,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.600}",
-              "$description": "Texte de l'accent blue-grey secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3215,7 +3215,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.700}",
-              "$description": "Texte de l'accent blue-grey de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3232,7 +3232,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.800}",
-              "$description": "Texte de l'accent blue-grey le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3751,7 +3751,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.600}",
-              "$description": "Texte de l'accent purple tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3768,7 +3768,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.500}",
-              "$description": "Texte de l'accent purple secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3785,7 +3785,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.400}",
-              "$description": "Texte de l'accent purple de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3802,7 +3802,7 @@
             "default": {
               "$type": "color",
               "$value": "{purple.300}",
-              "$description": "Texte de l'accent purple le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent purple le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3821,7 +3821,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.600}",
-              "$description": "Texte de l'accent teal tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3838,7 +3838,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.500}",
-              "$description": "Texte de l'accent teal secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3855,7 +3855,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.400}",
-              "$description": "Texte de l'accent teal de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3872,7 +3872,7 @@
             "default": {
               "$type": "color",
               "$value": "{teal.300}",
-              "$description": "Texte de l'accent teal le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent teal le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3891,7 +3891,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.600}",
-              "$description": "Texte de l'accent turquoise tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3908,7 +3908,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.500}",
-              "$description": "Texte de l'accent turquoise secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3925,7 +3925,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.400}",
-              "$description": "Texte de l'accent turquoise de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3942,7 +3942,7 @@
             "default": {
               "$type": "color",
               "$value": "{turquoise.300}",
-              "$description": "Texte de l'accent turquoise le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent turquoise le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3961,7 +3961,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.600}",
-              "$description": "Texte de l'accent magenta tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3978,7 +3978,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.500}",
-              "$description": "Texte de l'accent magenta secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3995,7 +3995,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.400}",
-              "$description": "Texte de l'accent magenta de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -4012,7 +4012,7 @@
             "default": {
               "$type": "color",
               "$value": "{magenta.300}",
-              "$description": "Texte de l'accent magenta le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent magenta le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -4031,7 +4031,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.600}",
-              "$description": "Texte de l'accent blue-grey tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -4048,7 +4048,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.500}",
-              "$description": "Texte de l'accent blue-grey secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -4065,7 +4065,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.400}",
-              "$description": "Texte de l'accent blue-grey de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -4082,7 +4082,7 @@
             "default": {
               "$type": "color",
               "$value": "{blue-grey.300}",
-              "$description": "Texte de l'accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
+              "$description": "Texte de l’accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -4110,7 +4110,7 @@
       "subtlest": {
         "$type": "color",
         "$value": "{cool-grey.100}",
-        "$description": "Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. Pour la bordure d'un contrôle, utiliser border.neutral.subtle."
+        "$description": "Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. Pour la bordure d’un contrôle, utiliser border.neutral.subtle."
       },
       "subtle": {
         "$type": "color",
@@ -4149,7 +4149,7 @@
     "inverted": {
       "$type": "color",
       "$value": "{white.100}",
-      "$description": "Bordure sur un fond qui s'inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface."
+      "$description": "Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface."
     },
     "comete": {
       "subtle": {
@@ -4160,12 +4160,12 @@
       "bold": {
         "$type": "color",
         "$value": "{comete.blue.900}",
-        "$description": "Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l'anneau de focus (utiliser border.focused.default)."
+        "$description": "Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default)."
       },
       "boldest": {
         "$type": "color",
         "$value": "{comete.blue.950}",
-        "$description": "Bordure Comète la plus appuyée, pour un accent d'identité. Pas pour un contrôle (utiliser border.comete.bold)."
+        "$description": "Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.bold)."
       }
     },
     "brand": {
@@ -4195,7 +4195,7 @@
       "default": {
         "$type": "color",
         "$value": "{comete.blue.500}",
-        "$description": "Bordure ou trait de l'élément sélectionné. Exemples : onglet actif, option de Menu et de Select, DropIndicator. Ne pas cumuler avec border.focused.default sur un même bord."
+        "$description": "Bordure ou trait de l’élément sélectionné. Exemples : onglet actif, option de Menu et de Select, DropIndicator. Ne pas cumuler avec border.focused.default sur un même bord."
       },
       "inverted": {
         "$type": "color",
@@ -4212,7 +4212,7 @@
       "bold": {
         "$type": "color",
         "$value": "{green.600}",
-        "$description": "Bordure succès appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined success. Pas pour l'anneau de focus (utiliser border.focused.default)."
+        "$description": "Bordure succès appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined success. Pas pour l’anneau de focus (utiliser border.focused.default)."
       }
     },
     "warning": {
@@ -4224,7 +4224,7 @@
       "bold": {
         "$type": "color",
         "$value": "{orange.600}",
-        "$description": "Bordure avertissement appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined warning. Pas pour l'anneau de focus (utiliser border.focused.default)."
+        "$description": "Bordure avertissement appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined warning. Pas pour l’anneau de focus (utiliser border.focused.default)."
       }
     },
     "critical": {
@@ -4236,7 +4236,7 @@
       "bold": {
         "$type": "color",
         "$value": "{red.600}",
-        "$description": "Bordure critique appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemples : Button outlined critical, champ en erreur. Pas pour l'anneau de focus (utiliser border.focused.default)."
+        "$description": "Bordure critique appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemples : Button outlined critical, champ en erreur. Pas pour l’anneau de focus (utiliser border.focused.default)."
       }
     },
     "information": {
@@ -4248,7 +4248,7 @@
       "bold": {
         "$type": "color",
         "$value": "{blue.600}",
-        "$description": "Bordure information appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined information. Pas pour l'anneau de focus (utiliser border.focused.default)."
+        "$description": "Bordure information appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined information. Pas pour l’anneau de focus (utiliser border.focused.default)."
       }
     },
     "accent": {
@@ -4256,68 +4256,68 @@
         "subtle": {
           "$type": "color",
           "$value": "{purple.200}",
-          "$description": "Bordure de l'accent purple discrète, pour un conteneur teinté. Exemple : encart sur background.accent.purple.subtlest.default. Décorative : ne porte pas seule une information."
+          "$description": "Bordure de l’accent purple discrète, pour un conteneur teinté. Exemple : encart sur background.accent.purple.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
           "$value": "{purple.500}",
-          "$description": "Bordure de l'accent purple appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
+          "$description": "Bordure de l’accent purple appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default)."
         }
       },
       "teal": {
         "subtle": {
           "$type": "color",
           "$value": "{teal.200}",
-          "$description": "Bordure de l'accent teal discrète, pour un conteneur teinté. Exemple : encart sur background.accent.teal.subtlest.default. Décorative : ne porte pas seule une information."
+          "$description": "Bordure de l’accent teal discrète, pour un conteneur teinté. Exemple : encart sur background.accent.teal.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
           "$value": "{teal.500}",
-          "$description": "Bordure de l'accent teal appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
+          "$description": "Bordure de l’accent teal appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default)."
         }
       },
       "turquoise": {
         "subtle": {
           "$type": "color",
           "$value": "{turquoise.200}",
-          "$description": "Bordure de l'accent turquoise discrète, pour un conteneur teinté. Exemple : encart sur background.accent.turquoise.subtlest.default. Décorative : ne porte pas seule une information."
+          "$description": "Bordure de l’accent turquoise discrète, pour un conteneur teinté. Exemple : encart sur background.accent.turquoise.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
           "$value": "{turquoise.500}",
-          "$description": "Bordure de l'accent turquoise appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
+          "$description": "Bordure de l’accent turquoise appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default)."
         }
       },
       "magenta": {
         "subtle": {
           "$type": "color",
           "$value": "{magenta.200}",
-          "$description": "Bordure de l'accent magenta discrète, pour un conteneur teinté. Exemple : encart sur background.accent.magenta.subtlest.default. Décorative : ne porte pas seule une information."
+          "$description": "Bordure de l’accent magenta discrète, pour un conteneur teinté. Exemple : encart sur background.accent.magenta.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
           "$value": "{magenta.500}",
-          "$description": "Bordure de l'accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
+          "$description": "Bordure de l’accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default)."
         }
       },
       "blue-grey": {
         "subtle": {
           "$type": "color",
           "$value": "{blue-grey.200}",
-          "$description": "Bordure de l'accent blue-grey discrète, pour un conteneur teinté. Exemple : encart sur background.accent.blue-grey.subtlest.default. Décorative : ne porte pas seule une information."
+          "$description": "Bordure de l’accent blue-grey discrète, pour un conteneur teinté. Exemple : encart sur background.accent.blue-grey.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
           "$value": "{blue-grey.500}",
-          "$description": "Bordure de l'accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
+          "$description": "Bordure de l’accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default)."
         }
       }
     },
     "disabled": {
       "$type": "color",
       "$value": "{black.20}",
-      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
-      "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
+      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré.",
+      "$description": "DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled)."
     },
     "night": {
       "subtle": {
@@ -4502,7 +4502,7 @@
     "invisible": {
       "$type": "color",
       "$value": "{white.100}",
-      "$description": "Bordure de la couleur de la surface, pour réserver l'épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit."
+      "$description": "Bordure de la couleur de la surface, pour réserver l’épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit."
     }
   },
   "icon": {
@@ -4510,7 +4510,7 @@
       "subtlest": {
         "$type": "color",
         "$value": "{cool-grey.500}",
-        "$description": "Icône tertiaire et décorative. Exemples : icône d'un champ vide, icône des sélecteurs de date, item de BottomNav au repos. Ne porte pas seule une information."
+        "$description": "Icône tertiaire et décorative. Exemples : icône d’un champ vide, icône des sélecteurs de date, item de BottomNav au repos. Ne porte pas seule une information."
       },
       "subtle": {
         "$type": "color",
@@ -4520,7 +4520,7 @@
       "bold": {
         "$type": "color",
         "$value": "{cool-grey.700}",
-        "$description": "Icône principale, aux côtés de text.default.boldest.default. Exemples : chevron d'Accordion, Avatar neutre, Spinner, AutosaveIndicator."
+        "$description": "Icône principale, aux côtés de text.default.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator."
       },
       "boldest": {
         "$type": "color",
@@ -4555,13 +4555,13 @@
     "inverted": {
       "$type": "color",
       "$value": "{cool-grey.50}",
-      "$description": "Icône sur un fond qui s'inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface."
+      "$description": "Icône sur un fond qui s’inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface."
     },
     "comete": {
       "$root": {
         "$type": "color",
         "$value": "{comete.blue.800}",
-        "$description": "Icône aux couleurs Comète, pour une iconographie d'identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand."
+        "$description": "Icône aux couleurs Comète, pour une iconographie d’identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand."
       },
       "default": {
         "$type": "color",
@@ -4598,60 +4598,60 @@
     "selected": {
       "$type": "color",
       "$value": "{comete.blue.600}",
-      "$description": "Icône de l'élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected."
+      "$description": "Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected."
     },
     "success": {
       "$type": "color",
       "$value": "{green.600}",
-      "$description": "Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l'information : l'accompagner d'un libellé."
+      "$description": "Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé."
     },
     "warning": {
       "$type": "color",
       "$value": "{orange.800}",
-      "$description": "Icône de statut avertissement, pour un point d'attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l'information : l'accompagner d'un libellé."
+      "$description": "Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé."
     },
     "critical": {
       "$type": "color",
       "$value": "{red.600}",
-      "$description": "Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l'information : l'accompagner d'un libellé."
+      "$description": "Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l’information : l’accompagner d’un libellé."
     },
     "information": {
       "$type": "color",
       "$value": "{blue.600}",
-      "$description": "Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l'information : l'accompagner d'un libellé."
+      "$description": "Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé."
     },
     "accent": {
       "purple": {
         "$type": "color",
         "$value": "{purple.500}",
-        "$description": "Icône de l'accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple."
+        "$description": "Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple."
       },
       "teal": {
         "$type": "color",
         "$value": "{teal.500}",
-        "$description": "Icône de l'accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal."
+        "$description": "Icône de l’accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal."
       },
       "turquoise": {
         "$type": "color",
         "$value": "{turquoise.600}",
-        "$description": "Icône de l'accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise."
+        "$description": "Icône de l’accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise."
       },
       "magenta": {
         "$type": "color",
         "$value": "{magenta.500}",
-        "$description": "Icône de l'accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta."
+        "$description": "Icône de l’accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta."
       },
       "blue-grey": {
         "$type": "color",
         "$value": "{blue-grey.500}",
-        "$description": "Icône de l'accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey."
+        "$description": "Icône de l’accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey."
       }
     },
     "disabled": {
       "$type": "color",
       "$value": "{black.40}",
-      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
-      "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
+      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré.",
+      "$description": "DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled)."
     },
     "night": {
       "$type": "color",
@@ -4705,27 +4705,27 @@
         "purple": {
           "$type": "color",
           "$value": "{purple.500}",
-          "$description": "Icône de l'accent purple fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.purple.bold.default."
+          "$description": "Icône de l’accent purple fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.purple.bold.default."
         },
         "teal": {
           "$type": "color",
           "$value": "{teal.500}",
-          "$description": "Icône de l'accent teal fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.teal.bold.default."
+          "$description": "Icône de l’accent teal fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.teal.bold.default."
         },
         "turquoise": {
           "$type": "color",
           "$value": "{turquoise.600}",
-          "$description": "Icône de l'accent turquoise fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.turquoise.bold.default."
+          "$description": "Icône de l’accent turquoise fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.turquoise.bold.default."
         },
         "magenta": {
           "$type": "color",
           "$value": "{magenta.500}",
-          "$description": "Icône de l'accent magenta fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.magenta.bold.default."
+          "$description": "Icône de l’accent magenta fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.magenta.bold.default."
         },
         "blue-grey": {
           "$type": "color",
           "$value": "{blue-grey.500}",
-          "$description": "Icône de l'accent blue-grey fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.blue-grey.bold.default."
+          "$description": "Icône de l’accent blue-grey fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.blue-grey.bold.default."
         }
       }
     },
@@ -4769,27 +4769,27 @@
         "purple": {
           "$type": "color",
           "$value": "{purple.300}",
-          "$description": "Icône de l'accent purple fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.purple.bold.default."
+          "$description": "Icône de l’accent purple fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.purple.bold.default."
         },
         "teal": {
           "$type": "color",
           "$value": "{teal.300}",
-          "$description": "Icône de l'accent teal fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.teal.bold.default."
+          "$description": "Icône de l’accent teal fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.teal.bold.default."
         },
         "turquoise": {
           "$type": "color",
           "$value": "{turquoise.300}",
-          "$description": "Icône de l'accent turquoise fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.turquoise.bold.default."
+          "$description": "Icône de l’accent turquoise fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.turquoise.bold.default."
         },
         "magenta": {
           "$type": "color",
           "$value": "{magenta.300}",
-          "$description": "Icône de l'accent magenta fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.magenta.bold.default."
+          "$description": "Icône de l’accent magenta fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.magenta.bold.default."
         },
         "blue-grey": {
           "$type": "color",
           "$value": "{blue-grey.300}",
-          "$description": "Icône de l'accent blue-grey fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.blue-grey.bold.default."
+          "$description": "Icône de l’accent blue-grey fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.blue-grey.bold.default."
         }
       }
     }
@@ -4814,12 +4814,12 @@
       "inverted": {
         "$type": "color",
         "$value": "{comete.blue.50}",
-        "$description": "Couleur du logo Comète en apparence inverted, sur surface.inverted ou un fond qui s'inverse avec le thème."
+        "$description": "Couleur du logo Comète en apparence inverted, sur surface.inverted ou un fond qui s’inverse avec le thème."
       },
       "subtle-inverted": {
         "$type": "color",
         "$value": "{cool-grey.300}",
-        "$description": "Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s'inverse avec le thème."
+        "$description": "Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s’inverse avec le thème."
       },
       "gradient-dark": {
         "$type": "color",

@@ -13,3 +13,6 @@
 .env
 .claude/launch.json
 .claude/settings.local.json
+
+# inventaire généré par `pnpm inventory` (dépend du design system local)
+/build/inventory.json

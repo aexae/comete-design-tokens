@@ -1,10 +1,10 @@
-# Tokens Comète 0.62.0
+# Tokens Comète 0.63.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
 > Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).
 
-## Sémantiques (735)
+## Sémantiques (768)
 
 ### background
 
@@ -28,28 +28,37 @@
 | `background.inverted.subtle.default` | `--background-inverted-subtle-default` | `rgba(255, 255, 255, 0.1)` | `rgba(5, 21, 36, 0.06)` | Fond translucide d’un contrôle posé sur surface.inverted, qui laisse voir la surface dessous. Exemple : Button contained inverted. Pour un contrôle posé sur la page, utiliser background.neutral.subtle.default. |
 | `background.inverted.subtle.hovered` | `--background-inverted-subtle-hovered` | `rgba(255, 255, 255, 0.2)` | `rgba(11, 18, 14, 0.14)` | État survolé de background.inverted.subtle.default. |
 | `background.inverted.subtle.pressed` | `--background-inverted-subtle-pressed` | `rgba(255, 255, 255, 0.3)` | `rgba(8, 15, 33, 0.31)` | État pressé de background.inverted.subtle.default. |
-| `background.comete.subtlest.default` | `--background-comete-subtlest-default` | `#dceefd` | `#224986` | Fond Comète le plus léger, pour marquer discrètement un élément lié à Comète. Exemples : Tag, IconTile et Avatar comete, Card subtle comete. Pour la charte du client, utiliser background.brand.subtlest.default. |
-| `background.comete.subtlest.hovered` | `--background-comete-subtlest-hovered` | `#c1e3fc` | `#2354aa` | État survolé de background.comete.subtlest.default. |
-| `background.comete.subtlest.pressed` | `--background-comete-subtlest-pressed` | `#97d2f9` | `#2467d1` | État pressé de background.comete.subtlest.default. |
-| `background.comete.subtle.default` | `--background-comete-subtle-default` | `#c1e3fc` | `#2354aa` | Fond Comète léger, un cran au-dessus de background.comete.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default. |
-| `background.comete.subtle.hovered` | `--background-comete-subtle-hovered` | `#97d2f9` | `#2467d1` | État survolé de background.comete.subtle.default. |
-| `background.comete.subtle.pressed` | `--background-comete-subtle-pressed` | `#66b8f4` | `#2c7ee4` | État pressé de background.comete.subtle.default. |
-| `background.comete.bold.default` | `--background-comete-bold-default` | `#2467d1` | = | Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. |
-| `background.comete.bold.hovered` | `--background-comete-bold-hovered` | `#2354aa` | `#2c7ee4` | État survolé de background.comete.bold.default. |
-| `background.comete.bold.pressed` | `--background-comete-bold-pressed` | `#224986` | `#429aef` | État pressé de background.comete.bold.default. |
-| `background.comete.boldest.default` | `--background-comete-boldest-default` | `#2354aa` | `#c1e3fc` | Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete. |
-| `background.comete.boldest.hovered` | `--background-comete-boldest-hovered` | `#224986` | `#dceefd` | État survolé de background.comete.boldest.default. |
-| `background.comete.boldest.pressed` | `--background-comete-boldest-pressed` | `#1e3661` | `#f0f8fe` | État pressé de background.comete.boldest.default. |
-| `background.brand.subtlest.default` | `--background-brand-subtlest-default` | `#dceefd` | `#224986` | Miroir de background.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples : Card, Bleed et IconTile brand. |
+| `background.comete.primary.subtlest.default` | `--background-comete-primary-subtlest-default` | `#dceefd` | `#224986` | Fond Comète le plus léger, pour marquer discrètement un élément lié à Comète. Exemples : Tag, IconTile et Avatar comete, Card subtle comete. Pour la charte du client, utiliser background.brand.subtlest.default. |
+| `background.comete.primary.subtlest.hovered` | `--background-comete-primary-subtlest-hovered` | `#c1e3fc` | `#2354aa` | État survolé de background.comete.primary.subtlest.default. |
+| `background.comete.primary.subtlest.pressed` | `--background-comete-primary-subtlest-pressed` | `#97d2f9` | `#2467d1` | État pressé de background.comete.primary.subtlest.default. |
+| `background.comete.primary.subtle.default` | `--background-comete-primary-subtle-default` | `#c1e3fc` | `#2354aa` | Fond Comète léger, un cran au-dessus de background.comete.primary.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default. |
+| `background.comete.primary.subtle.hovered` | `--background-comete-primary-subtle-hovered` | `#97d2f9` | `#2467d1` | État survolé de background.comete.primary.subtle.default. |
+| `background.comete.primary.subtle.pressed` | `--background-comete-primary-subtle-pressed` | `#66b8f4` | `#2c7ee4` | État pressé de background.comete.primary.subtle.default. |
+| `background.comete.primary.bold.default` | `--background-comete-primary-bold-default` | `#2467d1` | = | Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default. |
+| `background.comete.primary.bold.hovered` | `--background-comete-primary-bold-hovered` | `#2354aa` | `#2c7ee4` | État survolé de background.comete.primary.bold.default. |
+| `background.comete.primary.bold.pressed` | `--background-comete-primary-bold-pressed` | `#224986` | `#429aef` | État pressé de background.comete.primary.bold.default. |
+| `background.comete.primary.boldest.default` | `--background-comete-primary-boldest-default` | `#2354aa` | `#c1e3fc` | Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete. |
+| `background.comete.primary.boldest.hovered` | `--background-comete-primary-boldest-hovered` | `#224986` | `#dceefd` | État survolé de background.comete.primary.boldest.default. |
+| `background.comete.primary.boldest.pressed` | `--background-comete-primary-boldest-pressed` | `#1e3661` | `#f0f8fe` | État pressé de background.comete.primary.boldest.default. |
+| `background.comete.secondary.subtlest.default` | `--background-comete-secondary-subtlest-default` | `#fffeea` | `#482300` | Fond d’accent Comète le plus léger, pour un aplat décoratif discret aux couleurs secondaires de la marque. Décoratif : ne porte pas seul une information. |
+| `background.comete.secondary.subtlest.hovered` | `--background-comete-secondary-subtlest-hovered` | `#fffcc5` | `#7c440b` | État survolé de background.comete.secondary.subtlest.default. |
+| `background.comete.secondary.subtlest.pressed` | `--background-comete-secondary-subtlest-pressed` | `#fffa86` | `#975309` | État pressé de background.comete.secondary.subtlest.default. |
+| `background.comete.secondary.subtle.default` | `--background-comete-secondary-subtle-default` | `#fffcc5` | `#7c440b` | Fond d’accent Comète léger, pour un aplat décoratif un peu plus présent que background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information. |
+| `background.comete.secondary.subtle.hovered` | `--background-comete-secondary-subtle-hovered` | `#fffa86` | `#975309` | État survolé de background.comete.secondary.subtle.default. |
+| `background.comete.secondary.subtle.pressed` | `--background-comete-secondary-subtle-pressed` | `#fff146` | `#bb6c02` | État pressé de background.comete.secondary.subtle.default. |
+| `background.comete.secondary.bold.default` | `--background-comete-secondary-bold-default` | `#f8bf01` | = | Fond d’accent Comète plein, pour un élément de décoration qui doit ressortir. Exemples : pastille, bandeau d’identité. Texte en text.on-light-surface.neutral.boldest.default. |
+| `background.comete.secondary.bold.hovered` | `--background-comete-secondary-bold-hovered` | `#e19800` | `#ffe31c` | État survolé de background.comete.secondary.bold.default. |
+| `background.comete.secondary.bold.pressed` | `--background-comete-secondary-bold-pressed` | `#bb6c02` | `#fff146` | État pressé de background.comete.secondary.bold.default. |
+| `background.brand.subtlest.default` | `--background-brand-subtlest-default` | `#dceefd` | `#224986` | Miroir de background.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples : Card, Bleed et IconTile brand. |
 | `background.brand.subtlest.hovered` | `--background-brand-subtlest-hovered` | `#c1e3fc` | `#2354aa` | État survolé de background.brand.subtlest.default. |
 | `background.brand.subtlest.pressed` | `--background-brand-subtlest-pressed` | `#97d2f9` | `#2467d1` | État pressé de background.brand.subtlest.default. |
-| `background.brand.subtle.default` | `--background-brand-subtle-default` | `#c1e3fc` | `#2354aa` | Miroir de background.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `background.brand.subtle.default` | `--background-brand-subtle-default` | `#c1e3fc` | `#2354aa` | Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `background.brand.subtle.hovered` | `--background-brand-subtle-hovered` | `#97d2f9` | `#2467d1` | État survolé de background.brand.subtle.default. |
 | `background.brand.subtle.pressed` | `--background-brand-subtle-pressed` | `#66b8f4` | `#2c7ee4` | État pressé de background.brand.subtle.default. |
-| `background.brand.bold.default` | `--background-brand-bold-default` | `#2467d1` | `#2c7ee4` | Miroir de background.comete.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default. |
+| `background.brand.bold.default` | `--background-brand-bold-default` | `#2467d1` | `#2c7ee4` | Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default. |
 | `background.brand.bold.hovered` | `--background-brand-bold-hovered` | `#2354aa` | `#429aef` | État survolé de background.brand.bold.default. |
 | `background.brand.bold.pressed` | `--background-brand-bold-pressed` | `#224986` | `#66b8f4` | État pressé de background.brand.bold.default. |
-| `background.brand.boldest.default` | `--background-brand-boldest-default` | `#2354aa` | `#c1e3fc` | Miroir de background.comete.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default. |
+| `background.brand.boldest.default` | `--background-brand-boldest-default` | `#2354aa` | `#c1e3fc` | Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default. |
 | `background.brand.boldest.hovered` | `--background-brand-boldest-hovered` | `#224986` | `#dceefd` | État survolé de background.brand.boldest.default. |
 | `background.brand.boldest.pressed` | `--background-brand-boldest-pressed` | `#1e3661` | `#f0f8fe` | État pressé de background.brand.boldest.default. |
 | `background.selected.subtle.default` | `--background-selected-subtle-default` | `#dceefd` | `#1e3661` | Fond de l’élément sélectionné dans une liste, un menu, une navigation ou un tableau. Exemples : List, Menu, Select, SideNav, BottomNav. Texte en text.selected.default, icône en icon.selected. |
@@ -227,28 +236,31 @@
 | `text.inverted.boldest.default` | `--text-inverted-boldest-default` | `#ffffff` | `#252a2c` | Texte principal sur surface.inverted et sur les fonds qui s’inversent avec le thème. Exemples : Snackbar, Tag et Badge bold. Sur une surface sombre fixe, utiliser text.on-dark-surface.neutral.boldest.default. |
 | `text.inverted.boldest.hovered` | `--text-inverted-boldest-hovered` | `rgba(255, 255, 255, 0.8)` | `#3f4a4d` | État survolé de text.inverted.boldest.default. |
 | `text.inverted.boldest.pressed` | `--text-inverted-boldest-pressed` | `rgba(255, 255, 255, 0.7)` | `#49585b` | État pressé de text.inverted.boldest.default. |
-| `text.comete.subtlest.default` | `--text-comete-subtlest-default` | `#429aef` | `#2c7ee4` | Texte Comète tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
-| `text.comete.subtlest.hovered` | `--text-comete-subtlest-hovered` | `#2c7ee4` | `#429aef` | État survolé de text.comete.subtlest.default. |
-| `text.comete.subtlest.pressed` | `--text-comete-subtlest-pressed` | `#2467d1` | `#66b8f4` | État pressé de text.comete.subtlest.default. |
-| `text.comete.subtle.default` | `--text-comete-subtle-default` | `#2c7ee4` | `#429aef` | Texte Comète secondaire, aux côtés de text.comete.bold.default. |
-| `text.comete.subtle.hovered` | `--text-comete-subtle-hovered` | `#2467d1` | `#66b8f4` | État survolé de text.comete.subtle.default. |
-| `text.comete.subtle.pressed` | `--text-comete-subtle-pressed` | `#2354aa` | `#97d2f9` | État pressé de text.comete.subtle.default. |
-| `text.comete.bold.default` | `--text-comete-bold-default` | `#2467d1` | `#66b8f4` | Texte interactif Comète : lien, action textuelle. Exemple : Button link comete. Pour la charte du client, utiliser text.brand.bold.default. |
-| `text.comete.bold.hovered` | `--text-comete-bold-hovered` | `#2354aa` | `#97d2f9` | État survolé de text.comete.bold.default. |
-| `text.comete.bold.pressed` | `--text-comete-bold-pressed` | `#224986` | `#c1e3fc` | État pressé de text.comete.bold.default. |
-| `text.comete.boldest.default` | `--text-comete-boldest-default` | `#2354aa` | `#97d2f9` | Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default). |
-| `text.comete.boldest.hovered` | `--text-comete-boldest-hovered` | `#224986` | `#c1e3fc` | État survolé de text.comete.boldest.default. |
-| `text.comete.boldest.pressed` | `--text-comete-boldest-pressed` | `#1e3661` | `#dceefd` | État pressé de text.comete.boldest.default. |
-| `text.brand.subtlest.default` | `--text-brand-subtlest-default` | `#429aef` | `#2c7ee4` | Miroir de text.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
+| `text.comete.primary.subtlest.default` | `--text-comete-primary-subtlest-default` | `#429aef` | `#2c7ee4` | Texte Comète tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
+| `text.comete.primary.subtlest.hovered` | `--text-comete-primary-subtlest-hovered` | `#2c7ee4` | `#429aef` | État survolé de text.comete.primary.subtlest.default. |
+| `text.comete.primary.subtlest.pressed` | `--text-comete-primary-subtlest-pressed` | `#2467d1` | `#66b8f4` | État pressé de text.comete.primary.subtlest.default. |
+| `text.comete.primary.subtle.default` | `--text-comete-primary-subtle-default` | `#2c7ee4` | `#429aef` | Texte Comète secondaire, aux côtés de text.comete.primary.bold.default. |
+| `text.comete.primary.subtle.hovered` | `--text-comete-primary-subtle-hovered` | `#2467d1` | `#66b8f4` | État survolé de text.comete.primary.subtle.default. |
+| `text.comete.primary.subtle.pressed` | `--text-comete-primary-subtle-pressed` | `#2354aa` | `#97d2f9` | État pressé de text.comete.primary.subtle.default. |
+| `text.comete.primary.bold.default` | `--text-comete-primary-bold-default` | `#2467d1` | `#66b8f4` | Texte interactif Comète : lien, action textuelle. Exemple : Button link comete. Pour la charte du client, utiliser text.brand.bold.default. |
+| `text.comete.primary.bold.hovered` | `--text-comete-primary-bold-hovered` | `#2354aa` | `#97d2f9` | État survolé de text.comete.primary.bold.default. |
+| `text.comete.primary.bold.pressed` | `--text-comete-primary-bold-pressed` | `#224986` | `#c1e3fc` | État pressé de text.comete.primary.bold.default. |
+| `text.comete.primary.boldest.default` | `--text-comete-primary-boldest-default` | `#2354aa` | `#97d2f9` | Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utiliser text.comete.primary.bold.default). |
+| `text.comete.primary.boldest.hovered` | `--text-comete-primary-boldest-hovered` | `#224986` | `#c1e3fc` | État survolé de text.comete.primary.boldest.default. |
+| `text.comete.primary.boldest.pressed` | `--text-comete-primary-boldest-pressed` | `#1e3661` | `#dceefd` | État pressé de text.comete.primary.boldest.default. |
+| `text.comete.secondary.bold.default` | `--text-comete-secondary-bold-default` | `#975309` | `#fff146` | Texte d’accent Comète aux couleurs secondaires de la marque, pour un mot mis en avant sur la surface du thème. Sur une surface sombre fixe, utiliser text.on-dark-surface.comete.secondary.bold.default. |
+| `text.comete.secondary.bold.hovered` | `--text-comete-secondary-bold-hovered` | `#7c440b` | `#fffa86` | État survolé de text.comete.secondary.bold.default. |
+| `text.comete.secondary.bold.pressed` | `--text-comete-secondary-bold-pressed` | `#482300` | `#fffcc5` | État pressé de text.comete.secondary.bold.default. |
+| `text.brand.subtlest.default` | `--text-brand-subtlest-default` | `#429aef` | `#2c7ee4` | Miroir de text.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `text.brand.subtlest.hovered` | `--text-brand-subtlest-hovered` | `#2c7ee4` | `#429aef` | État survolé de text.brand.subtlest.default. |
 | `text.brand.subtlest.pressed` | `--text-brand-subtlest-pressed` | `#2467d1` | `#66b8f4` | État pressé de text.brand.subtlest.default. |
-| `text.brand.subtle.default` | `--text-brand-subtle-default` | `#2c7ee4` | `#429aef` | Miroir de text.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `text.brand.subtle.default` | `--text-brand-subtle-default` | `#2c7ee4` | `#429aef` | Miroir de text.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `text.brand.subtle.hovered` | `--text-brand-subtle-hovered` | `#2467d1` | `#66b8f4` | État survolé de text.brand.subtle.default. |
 | `text.brand.subtle.pressed` | `--text-brand-subtle-pressed` | `#2354aa` | `#97d2f9` | État pressé de text.brand.subtle.default. |
-| `text.brand.bold.default` | `--text-brand-bold-default` | `#2467d1` | `#66b8f4` | Miroir de text.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
+| `text.brand.bold.default` | `--text-brand-bold-default` | `#2467d1` | `#66b8f4` | Miroir de text.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `text.brand.bold.hovered` | `--text-brand-bold-hovered` | `#2354aa` | `#97d2f9` | État survolé de text.brand.bold.default. |
 | `text.brand.bold.pressed` | `--text-brand-bold-pressed` | `#224986` | `#c1e3fc` | État pressé de text.brand.bold.default. |
-| `text.brand.boldest.default` | `--text-brand-boldest-default` | `#2354aa` | `#97d2f9` | Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
+| `text.brand.boldest.default` | `--text-brand-boldest-default` | `#2354aa` | `#97d2f9` | Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `text.brand.boldest.hovered` | `--text-brand-boldest-hovered` | `#224986` | `#c1e3fc` | État survolé de text.brand.boldest.default. |
 | `text.brand.boldest.pressed` | `--text-brand-boldest-pressed` | `#1e3661` | `#dceefd` | État pressé de text.brand.boldest.default. |
 | `text.selected.default` | `--text-selected-default` | `#2354aa` | `#c1e3fc` | Texte de l’élément sélectionné. Exemples : item de List, Menu, Select, SideNav, BottomNav, Avatar selected. Fond en background.selected.subtle.default, icône en icon.selected. |
@@ -372,28 +384,28 @@
 | `text.on-light-surface.neutral.boldest.default` | `--text-on-light-surface-neutral-boldest-default` | `#252a2c` | = | Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.default.boldest.default. |
 | `text.on-light-surface.neutral.boldest.hovered` | `--text-on-light-surface-neutral-boldest-hovered` | `#374043` | = | État survolé de text.on-light-surface.neutral.boldest.default. |
 | `text.on-light-surface.neutral.boldest.pressed` | `--text-on-light-surface-neutral-boldest-pressed` | `#3f4a4d` | = | État pressé de text.on-light-surface.neutral.boldest.default. |
-| `text.on-light-surface.comete.subtlest.default` | `--text-on-light-surface-comete-subtlest-default` | `#429aef` | = | Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
-| `text.on-light-surface.comete.subtlest.hovered` | `--text-on-light-surface-comete-subtlest-hovered` | `#2c7ee4` | = | État survolé de text.on-light-surface.comete.subtlest.default. |
-| `text.on-light-surface.comete.subtlest.pressed` | `--text-on-light-surface-comete-subtlest-pressed` | `#2467d1` | = | État pressé de text.on-light-surface.comete.subtlest.default. |
-| `text.on-light-surface.comete.subtle.default` | `--text-on-light-surface-comete-subtle-default` | `#2c7ee4` | = | Texte Comète fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
-| `text.on-light-surface.comete.subtle.hovered` | `--text-on-light-surface-comete-subtle-hovered` | `#2467d1` | = | État survolé de text.on-light-surface.comete.subtle.default. |
-| `text.on-light-surface.comete.subtle.pressed` | `--text-on-light-surface-comete-subtle-pressed` | `#2354aa` | = | État pressé de text.on-light-surface.comete.subtle.default. |
-| `text.on-light-surface.comete.bold.default` | `--text-on-light-surface-comete-bold-default` | `#2467d1` | = | Texte Comète fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
-| `text.on-light-surface.comete.bold.hovered` | `--text-on-light-surface-comete-bold-hovered` | `#2354aa` | = | État survolé de text.on-light-surface.comete.bold.default. |
-| `text.on-light-surface.comete.bold.pressed` | `--text-on-light-surface-comete-bold-pressed` | `#224986` | = | État pressé de text.on-light-surface.comete.bold.default. |
-| `text.on-light-surface.comete.boldest.default` | `--text-on-light-surface-comete-boldest-default` | `#2354aa` | = | Texte Comète fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
-| `text.on-light-surface.comete.boldest.hovered` | `--text-on-light-surface-comete-boldest-hovered` | `#224986` | = | État survolé de text.on-light-surface.comete.boldest.default. |
-| `text.on-light-surface.comete.boldest.pressed` | `--text-on-light-surface-comete-boldest-pressed` | `#1e3661` | = | État pressé de text.on-light-surface.comete.boldest.default. |
-| `text.on-light-surface.brand.subtlest.default` | `--text-on-light-surface-brand-subtlest-default` | `#429aef` | = | Miroir de text.on-light-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-light-surface.comete.primary.subtlest.default` | `--text-on-light-surface-comete-primary-subtlest-default` | `#429aef` | = | Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
+| `text.on-light-surface.comete.primary.subtlest.hovered` | `--text-on-light-surface-comete-primary-subtlest-hovered` | `#2c7ee4` | = | État survolé de text.on-light-surface.comete.primary.subtlest.default. |
+| `text.on-light-surface.comete.primary.subtlest.pressed` | `--text-on-light-surface-comete-primary-subtlest-pressed` | `#2467d1` | = | État pressé de text.on-light-surface.comete.primary.subtlest.default. |
+| `text.on-light-surface.comete.primary.subtle.default` | `--text-on-light-surface-comete-primary-subtle-default` | `#2c7ee4` | = | Texte Comète fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
+| `text.on-light-surface.comete.primary.subtle.hovered` | `--text-on-light-surface-comete-primary-subtle-hovered` | `#2467d1` | = | État survolé de text.on-light-surface.comete.primary.subtle.default. |
+| `text.on-light-surface.comete.primary.subtle.pressed` | `--text-on-light-surface-comete-primary-subtle-pressed` | `#2354aa` | = | État pressé de text.on-light-surface.comete.primary.subtle.default. |
+| `text.on-light-surface.comete.primary.bold.default` | `--text-on-light-surface-comete-primary-bold-default` | `#2467d1` | = | Texte Comète fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
+| `text.on-light-surface.comete.primary.bold.hovered` | `--text-on-light-surface-comete-primary-bold-hovered` | `#2354aa` | = | État survolé de text.on-light-surface.comete.primary.bold.default. |
+| `text.on-light-surface.comete.primary.bold.pressed` | `--text-on-light-surface-comete-primary-bold-pressed` | `#224986` | = | État pressé de text.on-light-surface.comete.primary.bold.default. |
+| `text.on-light-surface.comete.primary.boldest.default` | `--text-on-light-surface-comete-primary-boldest-default` | `#2354aa` | = | Texte Comète fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
+| `text.on-light-surface.comete.primary.boldest.hovered` | `--text-on-light-surface-comete-primary-boldest-hovered` | `#224986` | = | État survolé de text.on-light-surface.comete.primary.boldest.default. |
+| `text.on-light-surface.comete.primary.boldest.pressed` | `--text-on-light-surface-comete-primary-boldest-pressed` | `#1e3661` | = | État pressé de text.on-light-surface.comete.primary.boldest.default. |
+| `text.on-light-surface.brand.subtlest.default` | `--text-on-light-surface-brand-subtlest-default` | `#429aef` | = | Miroir de text.on-light-surface.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-light-surface.brand.subtlest.hovered` | `--text-on-light-surface-brand-subtlest-hovered` | `#2c7ee4` | = | État survolé de text.on-light-surface.brand.subtlest.default. |
 | `text.on-light-surface.brand.subtlest.pressed` | `--text-on-light-surface-brand-subtlest-pressed` | `#2467d1` | = | État pressé de text.on-light-surface.brand.subtlest.default. |
-| `text.on-light-surface.brand.subtle.default` | `--text-on-light-surface-brand-subtle-default` | `#2c7ee4` | = | Miroir de text.on-light-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-light-surface.brand.subtle.default` | `--text-on-light-surface-brand-subtle-default` | `#2c7ee4` | = | Miroir de text.on-light-surface.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-light-surface.brand.subtle.hovered` | `--text-on-light-surface-brand-subtle-hovered` | `#2467d1` | = | État survolé de text.on-light-surface.brand.subtle.default. |
 | `text.on-light-surface.brand.subtle.pressed` | `--text-on-light-surface-brand-subtle-pressed` | `#2354aa` | = | État pressé de text.on-light-surface.brand.subtle.default. |
-| `text.on-light-surface.brand.bold.default` | `--text-on-light-surface-brand-bold-default` | `#2467d1` | = | Miroir de text.on-light-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-light-surface.brand.bold.default` | `--text-on-light-surface-brand-bold-default` | `#2467d1` | = | Miroir de text.on-light-surface.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-light-surface.brand.bold.hovered` | `--text-on-light-surface-brand-bold-hovered` | `#2354aa` | = | État survolé de text.on-light-surface.brand.bold.default. |
 | `text.on-light-surface.brand.bold.pressed` | `--text-on-light-surface-brand-bold-pressed` | `#224986` | = | État pressé de text.on-light-surface.brand.bold.default. |
-| `text.on-light-surface.brand.boldest.default` | `--text-on-light-surface-brand-boldest-default` | `#2354aa` | = | Miroir de text.on-light-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-light-surface.brand.boldest.default` | `--text-on-light-surface-brand-boldest-default` | `#2354aa` | = | Miroir de text.on-light-surface.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-light-surface.brand.boldest.hovered` | `--text-on-light-surface-brand-boldest-hovered` | `#224986` | = | État survolé de text.on-light-surface.brand.boldest.default. |
 | `text.on-light-surface.brand.boldest.pressed` | `--text-on-light-surface-brand-boldest-pressed` | `#1e3661` | = | État pressé de text.on-light-surface.brand.boldest.default. |
 | `text.on-light-surface.success.subtlest.default` | `--text-on-light-surface-success-subtlest-default` | `#0abf76` | = | Texte succès fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
@@ -516,28 +528,34 @@
 | `text.on-dark-surface.neutral.boldest.default` | `--text-on-dark-surface-neutral-boldest-default` | `#ffffff` | = | Texte blanc fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Button contained coloré, Banner, surface.comete. Pour un fond qui suit le thème, utiliser text.inverted.boldest.default. |
 | `text.on-dark-surface.neutral.boldest.hovered` | `--text-on-dark-surface-neutral-boldest-hovered` | `rgba(255, 255, 255, 0.8)` | = | État survolé de text.on-dark-surface.neutral.boldest.default. |
 | `text.on-dark-surface.neutral.boldest.pressed` | `--text-on-dark-surface-neutral-boldest-pressed` | `rgba(255, 255, 255, 0.7)` | = | État pressé de text.on-dark-surface.neutral.boldest.default. |
-| `text.on-dark-surface.comete.subtlest.default` | `--text-on-dark-surface-comete-subtlest-default` | `#2c7ee4` | = | Texte Comète fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
-| `text.on-dark-surface.comete.subtlest.hovered` | `--text-on-dark-surface-comete-subtlest-hovered` | `#429aef` | = | État survolé de text.on-dark-surface.comete.subtlest.default. |
-| `text.on-dark-surface.comete.subtlest.pressed` | `--text-on-dark-surface-comete-subtlest-pressed` | `#66b8f4` | = | État pressé de text.on-dark-surface.comete.subtlest.default. |
-| `text.on-dark-surface.comete.subtle.default` | `--text-on-dark-surface-comete-subtle-default` | `#429aef` | = | Texte Comète fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
-| `text.on-dark-surface.comete.subtle.hovered` | `--text-on-dark-surface-comete-subtle-hovered` | `#66b8f4` | = | État survolé de text.on-dark-surface.comete.subtle.default. |
-| `text.on-dark-surface.comete.subtle.pressed` | `--text-on-dark-surface-comete-subtle-pressed` | `#97d2f9` | = | État pressé de text.on-dark-surface.comete.subtle.default. |
-| `text.on-dark-surface.comete.bold.default` | `--text-on-dark-surface-comete-bold-default` | `#66b8f4` | = | Texte Comète fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
-| `text.on-dark-surface.comete.bold.hovered` | `--text-on-dark-surface-comete-bold-hovered` | `#97d2f9` | = | État survolé de text.on-dark-surface.comete.bold.default. |
-| `text.on-dark-surface.comete.bold.pressed` | `--text-on-dark-surface-comete-bold-pressed` | `#c1e3fc` | = | État pressé de text.on-dark-surface.comete.bold.default. |
-| `text.on-dark-surface.comete.boldest.default` | `--text-on-dark-surface-comete-boldest-default` | `#97d2f9` | = | Texte Comète fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
-| `text.on-dark-surface.comete.boldest.hovered` | `--text-on-dark-surface-comete-boldest-hovered` | `#c1e3fc` | = | État survolé de text.on-dark-surface.comete.boldest.default. |
-| `text.on-dark-surface.comete.boldest.pressed` | `--text-on-dark-surface-comete-boldest-pressed` | `#dceefd` | = | État pressé de text.on-dark-surface.comete.boldest.default. |
-| `text.on-dark-surface.brand.subtlest.default` | `--text-on-dark-surface-brand-subtlest-default` | `#2c7ee4` | = | Miroir de text.on-dark-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-dark-surface.comete.primary.subtlest.default` | `--text-on-dark-surface-comete-primary-subtlest-default` | `#2c7ee4` | = | Texte Comète fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
+| `text.on-dark-surface.comete.primary.subtlest.hovered` | `--text-on-dark-surface-comete-primary-subtlest-hovered` | `#429aef` | = | État survolé de text.on-dark-surface.comete.primary.subtlest.default. |
+| `text.on-dark-surface.comete.primary.subtlest.pressed` | `--text-on-dark-surface-comete-primary-subtlest-pressed` | `#66b8f4` | = | État pressé de text.on-dark-surface.comete.primary.subtlest.default. |
+| `text.on-dark-surface.comete.primary.subtle.default` | `--text-on-dark-surface-comete-primary-subtle-default` | `#429aef` | = | Texte Comète fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
+| `text.on-dark-surface.comete.primary.subtle.hovered` | `--text-on-dark-surface-comete-primary-subtle-hovered` | `#66b8f4` | = | État survolé de text.on-dark-surface.comete.primary.subtle.default. |
+| `text.on-dark-surface.comete.primary.subtle.pressed` | `--text-on-dark-surface-comete-primary-subtle-pressed` | `#97d2f9` | = | État pressé de text.on-dark-surface.comete.primary.subtle.default. |
+| `text.on-dark-surface.comete.primary.bold.default` | `--text-on-dark-surface-comete-primary-bold-default` | `#66b8f4` | = | Texte Comète fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
+| `text.on-dark-surface.comete.primary.bold.hovered` | `--text-on-dark-surface-comete-primary-bold-hovered` | `#97d2f9` | = | État survolé de text.on-dark-surface.comete.primary.bold.default. |
+| `text.on-dark-surface.comete.primary.bold.pressed` | `--text-on-dark-surface-comete-primary-bold-pressed` | `#c1e3fc` | = | État pressé de text.on-dark-surface.comete.primary.bold.default. |
+| `text.on-dark-surface.comete.primary.boldest.default` | `--text-on-dark-surface-comete-primary-boldest-default` | `#97d2f9` | = | Texte Comète fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
+| `text.on-dark-surface.comete.primary.boldest.hovered` | `--text-on-dark-surface-comete-primary-boldest-hovered` | `#c1e3fc` | = | État survolé de text.on-dark-surface.comete.primary.boldest.default. |
+| `text.on-dark-surface.comete.primary.boldest.pressed` | `--text-on-dark-surface-comete-primary-boldest-pressed` | `#dceefd` | = | État pressé de text.on-dark-surface.comete.primary.boldest.default. |
+| `text.on-dark-surface.comete.secondary.subtle.default` | `--text-on-dark-surface-comete-secondary-subtle-default` | `#f8bf01` | = | Texte d’accent Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemple : mots mis en avant d’un titre sur surface.comete. |
+| `text.on-dark-surface.comete.secondary.subtle.hovered` | `--text-on-dark-surface-comete-secondary-subtle-hovered` | `#ffe31c` | = | État survolé de text.on-dark-surface.comete.secondary.subtle.default. |
+| `text.on-dark-surface.comete.secondary.subtle.pressed` | `--text-on-dark-surface-comete-secondary-subtle-pressed` | `#fff146` | = | État pressé de text.on-dark-surface.comete.secondary.subtle.default. |
+| `text.on-dark-surface.comete.secondary.bold.default` | `--text-on-dark-surface-comete-secondary-bold-default` | `#fff146` | = | Texte d’accent Comète fixe le plus lumineux sur une surface sombre fixe, identique dans les deux thèmes. Pour un accent plus soutenu que text.on-dark-surface.comete.secondary.subtle.default. |
+| `text.on-dark-surface.comete.secondary.bold.hovered` | `--text-on-dark-surface-comete-secondary-bold-hovered` | `#fffa86` | = | État survolé de text.on-dark-surface.comete.secondary.bold.default. |
+| `text.on-dark-surface.comete.secondary.bold.pressed` | `--text-on-dark-surface-comete-secondary-bold-pressed` | `#fffcc5` | = | État pressé de text.on-dark-surface.comete.secondary.bold.default. |
+| `text.on-dark-surface.brand.subtlest.default` | `--text-on-dark-surface-brand-subtlest-default` | `#2c7ee4` | = | Miroir de text.on-dark-surface.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-dark-surface.brand.subtlest.hovered` | `--text-on-dark-surface-brand-subtlest-hovered` | `#429aef` | = | État survolé de text.on-dark-surface.brand.subtlest.default. |
 | `text.on-dark-surface.brand.subtlest.pressed` | `--text-on-dark-surface-brand-subtlest-pressed` | `#66b8f4` | = | État pressé de text.on-dark-surface.brand.subtlest.default. |
-| `text.on-dark-surface.brand.subtle.default` | `--text-on-dark-surface-brand-subtle-default` | `#429aef` | = | Miroir de text.on-dark-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-dark-surface.brand.subtle.default` | `--text-on-dark-surface-brand-subtle-default` | `#429aef` | = | Miroir de text.on-dark-surface.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-dark-surface.brand.subtle.hovered` | `--text-on-dark-surface-brand-subtle-hovered` | `#66b8f4` | = | État survolé de text.on-dark-surface.brand.subtle.default. |
 | `text.on-dark-surface.brand.subtle.pressed` | `--text-on-dark-surface-brand-subtle-pressed` | `#97d2f9` | = | État pressé de text.on-dark-surface.brand.subtle.default. |
-| `text.on-dark-surface.brand.bold.default` | `--text-on-dark-surface-brand-bold-default` | `#66b8f4` | = | Miroir de text.on-dark-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-dark-surface.brand.bold.default` | `--text-on-dark-surface-brand-bold-default` | `#66b8f4` | = | Miroir de text.on-dark-surface.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-dark-surface.brand.bold.hovered` | `--text-on-dark-surface-brand-bold-hovered` | `#97d2f9` | = | État survolé de text.on-dark-surface.brand.bold.default. |
 | `text.on-dark-surface.brand.bold.pressed` | `--text-on-dark-surface-brand-bold-pressed` | `#c1e3fc` | = | État pressé de text.on-dark-surface.brand.bold.default. |
-| `text.on-dark-surface.brand.boldest.default` | `--text-on-dark-surface-brand-boldest-default` | `#97d2f9` | = | Miroir de text.on-dark-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
+| `text.on-dark-surface.brand.boldest.default` | `--text-on-dark-surface-brand-boldest-default` | `#97d2f9` | = | Miroir de text.on-dark-surface.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `text.on-dark-surface.brand.boldest.hovered` | `--text-on-dark-surface-brand-boldest-hovered` | `#c1e3fc` | = | État survolé de text.on-dark-surface.brand.boldest.default. |
 | `text.on-dark-surface.brand.boldest.pressed` | `--text-on-dark-surface-brand-boldest-pressed` | `#dceefd` | = | État pressé de text.on-dark-surface.brand.boldest.default. |
 | `text.on-dark-surface.success.subtlest.default` | `--text-on-dark-surface-success-subtlest-default` | `#009b60` | = | Texte succès fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
@@ -648,6 +666,12 @@
 | `text.on-dark-surface.accent.blue-grey.boldest.default` | `--text-on-dark-surface-accent-blue-grey-boldest-default` | `#a8b9d1` | = | Texte de l’accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes. |
 | `text.on-dark-surface.accent.blue-grey.boldest.hovered` | `--text-on-dark-surface-accent-blue-grey-boldest-hovered` | `#d1d9e6` | = | État survolé de text.on-dark-surface.accent.blue-grey.boldest.default. |
 | `text.on-dark-surface.accent.blue-grey.boldest.pressed` | `--text-on-dark-surface-accent-blue-grey-boldest-pressed` | `#eaedf4` | = | État pressé de text.on-dark-surface.accent.blue-grey.boldest.default. |
+| `text.cycle.day.bold.default` | `--text-cycle-day-bold-default` | `#c56509` | `#feb939` | Texte d’une vacation de jour dans un planning, sur la surface du thème ou sur background.cycle.day.subtle.default. Exemples : libellé de cellule, légende. |
+| `text.cycle.day.bold.hovered` | `--text-cycle-day-bold-hovered` | `#9c4f10` | `#ffd672` | État survolé de text.cycle.day.bold.default. |
+| `text.cycle.day.bold.pressed` | `--text-cycle-day-bold-pressed` | `#7e4210` | `#ffe8a9` | État pressé de text.cycle.day.bold.default. |
+| `text.cycle.night.bold.default` | `--text-cycle-night-bold-default` | `#0060b0` | `#26b5ff` | Texte d’une vacation de nuit dans un planning, sur la surface du thème ou sur background.cycle.night.subtle.default. Exemples : libellé de cellule, légende. |
+| `text.cycle.night.bold.hovered` | `--text-cycle-night-bold-hovered` | `#005391` | `#71cdff` | État survolé de text.cycle.night.bold.default. |
+| `text.cycle.night.bold.pressed` | `--text-cycle-night-bold-pressed` | `#034477` | `#b4e3ff` | État pressé de text.cycle.night.bold.default. |
 
 ### border
 
@@ -658,12 +682,14 @@
 | `border.neutral.bold` | `--border-neutral-bold` | `#b5c1c4` | `#6f8488` | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. |
 | `border.neutral.boldest` | `--border-neutral-boldest` | `#374043` | `#f4f4f4` | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
 | `border.inverted` | `--border-inverted` | `#ffffff` | `#252a2c` | Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. |
-| `border.comete.subtle` | `--border-comete-subtle` | `#c1e3fc` | `#2354aa` | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.subtlest.default. Décorative : ne porte pas seule une information. |
-| `border.comete.bold` | `--border-comete-bold` | `#224986` | `#dceefd` | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). |
-| `border.comete.boldest` | `--border-comete-boldest` | `#1e3661` | `#f0f8fe` | Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.bold). |
-| `border.brand.subtle` | `--border-brand-subtle` | `#c1e3fc` | `#2354aa` | Miroir de border.comete.subtle pour la charte du client, surchargé par BrandProvider. |
-| `border.brand.bold` | `--border-brand-bold` | `#224986` | `#dceefd` | Miroir de border.comete.bold pour la charte du client, surchargé par BrandProvider. |
-| `border.brand.boldest` | `--border-brand-boldest` | `#1e3661` | `#f0f8fe` | Miroir de border.comete.boldest pour la charte du client (BrandProvider). |
+| `border.comete.primary.subtle` | `--border-comete-primary-subtle` | `#c1e3fc` | `#2354aa` | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.default. Décorative : ne porte pas seule une information. |
+| `border.comete.primary.bold` | `--border-comete-primary-bold` | `#224986` | `#dceefd` | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). |
+| `border.comete.primary.boldest` | `--border-comete-primary-boldest` | `#1e3661` | `#f0f8fe` | Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold). |
+| `border.comete.secondary.subtle` | `--border-comete-secondary-subtle` | `#fffa86` | `#975309` | Filet d’accent Comète discret, pour un élément de décoration. Exemple : encart sur background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information. |
+| `border.comete.secondary.bold` | `--border-comete-secondary-bold` | `#f8bf01` | = | Filet d’accent Comète appuyé, pour un élément de décoration qui doit ressortir. Exemple : soulignement d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold). |
+| `border.brand.subtle` | `--border-brand-subtle` | `#c1e3fc` | `#2354aa` | Miroir de border.comete.primary.subtle pour la charte du client, surchargé par BrandProvider. |
+| `border.brand.bold` | `--border-brand-bold` | `#224986` | `#dceefd` | Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider. |
+| `border.brand.boldest` | `--border-brand-boldest` | `#1e3661` | `#f0f8fe` | Miroir de border.comete.primary.boldest pour la charte du client (BrandProvider). |
 | `border.selected.default` | `--border-selected-default` | `#429aef` | `#66b8f4` | Bordure ou trait de l’élément sélectionné. Exemples : onglet actif, option de Menu et de Select, DropIndicator. Ne pas cumuler avec border.focused.default sur un même bord. |
 | `border.selected.inverted` | `--border-selected-inverted` | `#c1e3fc` | `#2354aa` | Bordure de sélection sur un fond bold ou inversé. Sur la page, utiliser border.selected.default. |
 | `border.success.subtle` | `--border-success-subtle` | `#a4f6ca` | `#036240` | Bordure succès discrète, pour un conteneur teinté. Exemple : encart sur background.success.subtlest.default. Décorative : ne porte pas seule une information. |
@@ -687,7 +713,7 @@
 | `border.focused.default` | `--border-focused-default` | `#429aef` | `#66b8f4` | Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. |
 | `border.focused.inverted` | `--border-focused-inverted` | `#dceefd` | `#224986` | Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border.focused.default. |
 | `border.on-dark-surface` | `--border-on-dark-surface` | `#ffffff` | = | Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, fond bold coloré. |
-| `border.on-dark-surface.comete` | `--border-on-dark-surface-comete` | `#dceefd` | = | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `border.on-dark-surface.comete.primary` | `--border-on-dark-surface-comete-primary` | `#dceefd` | = | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `border.on-dark-surface.brand` | `--border-on-dark-surface-brand` | `#dceefd` | = | Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `border.on-dark-surface.success` | `--border-on-dark-surface-success` | `#0abf76` | = | Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `border.on-dark-surface.warning` | `--border-on-dark-surface-warning` | `#fca013` | = | Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes. |
@@ -699,7 +725,7 @@
 | `border.on-dark-surface.accent.magenta` | `--border-on-dark-surface-accent-magenta` | `#da62ac` | = | Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `border.on-dark-surface.accent.blue-grey` | `--border-on-dark-surface-accent-blue-grey` | `#58759f` | = | Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `border.on-light-surface` | `--border-on-light-surface` | `#252a2c` | = | Bordure foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemple : fond warning bold. |
-| `border.on-light-surface.comete` | `--border-on-light-surface-comete` | `#224986` | = | Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. |
+| `border.on-light-surface.comete.primary` | `--border-on-light-surface-comete-primary` | `#224986` | = | Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. |
 | `border.on-light-surface.brand` | `--border-on-light-surface-brand` | `#224986` | = | Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. |
 | `border.on-light-surface.success` | `--border-on-light-surface-success` | `#009b60` | = | Bordure success fixe sur une surface claire fixe, dans les deux thèmes. |
 | `border.on-light-surface.warning` | `--border-on-light-surface-warning` | `#f68909` | = | Bordure warning fixe sur une surface claire fixe, dans les deux thèmes. |
@@ -711,6 +737,10 @@
 | `border.on-light-surface.accent.magenta` | `--border-on-light-surface-accent-magenta` | `#da62ac` | = | Bordure accent magenta fixe sur une surface claire fixe, dans les deux thèmes. |
 | `border.on-light-surface.accent.blue-grey` | `--border-on-light-surface-accent-blue-grey` | `#58759f` | = | Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. |
 | `border.invisible` | `--border-invisible` | `#ffffff` | `#252a2c` | Bordure de la couleur de la surface, pour réserver l’épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit. |
+| `border.cycle.day.subtle` | `--border-cycle-day-subtle` | `#fff6d4` | `#7e4210` | Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. |
+| `border.cycle.day.bold` | `--border-cycle-day-bold` | `#f68909` | `#fca013` | Bordure appuyée d’une vacation de jour, pour une cellule ou un repère qui doit ressortir du planning. |
+| `border.cycle.night.subtle` | `--border-cycle-night-subtle` | `#71cdff` | `#0060b0` | Bordure discrète d’une vacation de nuit dans un planning. Exemple : cellule sur background.cycle.night.subtle.default. Décorative : ne porte pas seule une information. |
+| `border.cycle.night.bold` | `--border-cycle-night-bold` | `#0076d8` | `#009bfe` | Bordure appuyée d’une vacation de nuit, pour une cellule ou un repère qui doit ressortir du planning. |
 
 ### icon
 
@@ -721,8 +751,9 @@
 | `icon.neutral.bold` | `--icon-neutral-bold` | `#49585b` | `#eaedee` | Icône principale, aux côtés de text.default.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator. |
 | `icon.neutral.boldest` | `--icon-neutral-boldest` | `#252a2c` | `#f7f8f8` | Icône neutre la plus contrastée, qui suit le thème. Exemple : glyphe du pouce du Switch warning ou critical au repos. |
 | `icon.inverted` | `--icon-inverted` | `#f7f8f8` | `#374043` | Icône sur un fond qui s’inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface. |
-| `icon.comete` | `--icon-comete` | `#2354aa` | `#c1e3fc` | Icône aux couleurs Comète, pour une iconographie d’identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand. |
-| `icon.brand` | `--icon-brand` | `#2354aa` | `#c1e3fc` | Miroir de icon.comete pour la charte du client (BrandProvider). |
+| `icon.comete.primary` | `--icon-comete-primary` | `#2354aa` | `#c1e3fc` | Icône aux couleurs Comète, pour une iconographie d’identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand. |
+| `icon.comete.secondary` | `--icon-comete-secondary` | `#f8bf01` | = | Icône d’accent Comète aux couleurs secondaires de la marque, pour un pictogramme de décoration. Ne porte pas seule une information. |
+| `icon.brand` | `--icon-brand` | `#2354aa` | `#c1e3fc` | Miroir de icon.comete.primary pour la charte du client (BrandProvider). |
 | `icon.selected` | `--icon-selected` | `#2c7ee4` | `#97d2f9` | Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected. |
 | `icon.success` | `--icon-success` | `#009b60` | `#2fd88e` | Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.warning` | `--icon-warning` | `#9c4f10` | `#ffd672` | Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé. |
@@ -734,8 +765,8 @@
 | `icon.accent.magenta` | `--icon-accent-magenta` | `#da62ac` | `#efb2da` | Icône de l’accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta. |
 | `icon.accent.blue-grey` | `--icon-accent-blue-grey` | `#58759f` | `#a8b9d1` | Icône de l’accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey. |
 | `icon.on-light-surface` | `--icon-on-light-surface` | `#252a2c` | = | Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Button warning. Pendant de text.on-light-surface.neutral.boldest.default. |
-| `icon.on-light-surface.comete` | `--icon-on-light-surface-comete` | `#2354aa` | = | Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.comete.bold.default. |
-| `icon.on-light-surface.brand` | `--icon-on-light-surface-brand` | `#2354aa` | = | Miroir de icon.on-light-surface.comete pour la charte du client, surchargé par BrandProvider. |
+| `icon.on-light-surface.comete.primary` | `--icon-on-light-surface-comete-primary` | `#2354aa` | = | Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.comete.primary.bold.default. |
+| `icon.on-light-surface.brand` | `--icon-on-light-surface-brand` | `#2354aa` | = | Miroir de icon.on-light-surface.comete.primary pour la charte du client, surchargé par BrandProvider. |
 | `icon.on-light-surface.success` | `--icon-on-light-surface-success` | `#009b60` | = | Icône succès fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.success.bold.default. |
 | `icon.on-light-surface.warning` | `--icon-on-light-surface-warning` | `#9c4f10` | = | Icône avertissement fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.warning.bold.default. |
 | `icon.on-light-surface.critical` | `--icon-on-light-surface-critical` | `#e12121` | = | Icône critique fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.critical.bold.default. |
@@ -746,8 +777,8 @@
 | `icon.on-light-surface.accent.magenta` | `--icon-on-light-surface-accent-magenta` | `#da62ac` | = | Icône de l’accent magenta fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.magenta.bold.default. |
 | `icon.on-light-surface.accent.blue-grey` | `--icon-on-light-surface-accent-blue-grey` | `#58759f` | = | Icône de l’accent blue-grey fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.blue-grey.bold.default. |
 | `icon.on-dark-surface` | `--icon-on-dark-surface` | `#ffffff` | = | Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button contained coloré. Pendant de text.on-dark-surface.neutral.boldest.default. |
-| `icon.on-dark-surface.comete` | `--icon-on-dark-surface-comete` | `#c1e3fc` | = | Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.comete.bold.default. |
-| `icon.on-dark-surface.brand` | `--icon-on-dark-surface-brand` | `#c1e3fc` | = | Miroir de icon.on-dark-surface.comete pour la charte du client, surchargé par BrandProvider. |
+| `icon.on-dark-surface.comete.primary` | `--icon-on-dark-surface-comete-primary` | `#c1e3fc` | = | Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.comete.primary.bold.default. |
+| `icon.on-dark-surface.brand` | `--icon-on-dark-surface-brand` | `#c1e3fc` | = | Miroir de icon.on-dark-surface.comete.primary pour la charte du client, surchargé par BrandProvider. |
 | `icon.on-dark-surface.success` | `--icon-on-dark-surface-success` | `#2fd88e` | = | Icône succès fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.success.bold.default. |
 | `icon.on-dark-surface.warning` | `--icon-on-dark-surface-warning` | `#ffd672` | = | Icône avertissement fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.warning.bold.default. |
 | `icon.on-dark-surface.critical` | `--icon-on-dark-surface-critical` | `#ffa2a2` | = | Icône critique fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.critical.bold.default. |
@@ -757,13 +788,15 @@
 | `icon.on-dark-surface.accent.turquoise` | `--icon-on-dark-surface-accent-turquoise` | `#3afff9` | = | Icône de l’accent turquoise fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.turquoise.bold.default. |
 | `icon.on-dark-surface.accent.magenta` | `--icon-on-dark-surface-accent-magenta` | `#efb2da` | = | Icône de l’accent magenta fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.magenta.bold.default. |
 | `icon.on-dark-surface.accent.blue-grey` | `--icon-on-dark-surface-accent-blue-grey` | `#a8b9d1` | = | Icône de l’accent blue-grey fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.blue-grey.bold.default. |
+| `icon.cycle.day` | `--icon-cycle-day` | `#f68909` | `#feb939` | Icône d’une vacation de jour dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé. |
+| `icon.cycle.night` | `--icon-cycle-night` | `#0076d8` | `#26b5ff` | Icône d’une vacation de nuit dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 
 ### logo
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `logo.comete.neutral` | `--logo-comete-neutral` | `#224986` | `#f0f8fe` | Couleur du logo Comète en apparence neutral, monochrome, qui suit le thème. |
-| `logo.comete.default` | `--logo-comete-default` | `#1e3661` | `#ffffff` | Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.boldest.default ou surface.comete). |
+| `logo.comete.default` | `--logo-comete-default` | `#1e3661` | `#ffffff` | Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.primary.boldest.default ou surface.comete). |
 | `logo.comete.subtle` | `--logo-comete-subtle` | `#596b70` | `#d8dedf` | Couleur du logo Comète en apparence subtle, effacée, pour une signature discrète. |
 | `logo.comete.inverted` | `--logo-comete-inverted` | `#f0f8fe` | `#1e3661` | Couleur du logo Comète en apparence inverted, sur surface.inverted ou un fond qui s’inverse avec le thème. |
 | `logo.comete.subtle-inverted` | `--logo-comete-subtle-inverted` | `#b5c1c4` | `#596b70` | Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s’inverse avec le thème. |
@@ -2315,10 +2348,22 @@
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Dépréciés (88)
+## Dépréciés (144)
 
 | Token | CSS | Raison et remplaçant |
 |---|---|---|
+| `background.comete.subtlest.default` | `--background-comete-subtlest-default` | Remplacé par `background.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.subtlest.hovered` | `--background-comete-subtlest-hovered` | Remplacé par `background.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.subtlest.pressed` | `--background-comete-subtlest-pressed` | Remplacé par `background.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.subtle.default` | `--background-comete-subtle-default` | Remplacé par `background.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.subtle.hovered` | `--background-comete-subtle-hovered` | Remplacé par `background.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.subtle.pressed` | `--background-comete-subtle-pressed` | Remplacé par `background.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.bold.default` | `--background-comete-bold-default` | Remplacé par `background.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.bold.hovered` | `--background-comete-bold-hovered` | Remplacé par `background.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.bold.pressed` | `--background-comete-bold-pressed` | Remplacé par `background.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.boldest.default` | `--background-comete-boldest-default` | Remplacé par `background.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.boldest.hovered` | `--background-comete-boldest-hovered` | Remplacé par `background.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `background.comete.boldest.pressed` | `--background-comete-boldest-pressed` | Remplacé par `background.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `background.disabled.default` | `--background-disabled-default` | Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré. |
 | `surface.overlay.success` | `--surface-overlay-success` | Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. |
 | `surface.overlay.warning` | `--surface-overlay-warning` | Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. |
@@ -2341,10 +2386,22 @@
 | `text.inverted.default` | `--text-inverted-default` | Remplacé par `text.inverted.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.inverted.hovered` | `--text-inverted-hovered` | Remplacé par `text.inverted.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.inverted.pressed` | `--text-inverted-pressed` | Remplacé par `text.inverted.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.comete.default` | `--text-comete-default` | Remplacé par `text.comete.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.comete.boldest` | `--text-comete-boldest` | Remplacé par `text.comete.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.comete.hovered` | `--text-comete-hovered` | Remplacé par `text.comete.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.comete.pressed` | `--text-comete-pressed` | Remplacé par `text.comete.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.default` | `--text-comete-default` | Remplacé par `text.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.subtlest.default` | `--text-comete-subtlest-default` | Remplacé par `text.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.subtlest.hovered` | `--text-comete-subtlest-hovered` | Remplacé par `text.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.subtlest.pressed` | `--text-comete-subtlest-pressed` | Remplacé par `text.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.subtle.default` | `--text-comete-subtle-default` | Remplacé par `text.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.subtle.hovered` | `--text-comete-subtle-hovered` | Remplacé par `text.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.subtle.pressed` | `--text-comete-subtle-pressed` | Remplacé par `text.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.bold.default` | `--text-comete-bold-default` | Remplacé par `text.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.bold.hovered` | `--text-comete-bold-hovered` | Remplacé par `text.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.bold.pressed` | `--text-comete-bold-pressed` | Remplacé par `text.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.boldest` | `--text-comete-boldest` | Remplacé par `text.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.boldest.default` | `--text-comete-boldest-default` | Remplacé par `text.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.boldest.hovered` | `--text-comete-boldest-hovered` | Remplacé par `text.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.boldest.pressed` | `--text-comete-boldest-pressed` | Remplacé par `text.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.hovered` | `--text-comete-hovered` | Remplacé par `text.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.comete.pressed` | `--text-comete-pressed` | Remplacé par `text.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `text.brand.default` | `--text-brand-default` | Remplacé par `text.brand.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.brand.boldest` | `--text-brand-boldest` | Remplacé par `text.brand.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.brand.hovered` | `--text-brand-hovered` | Remplacé par `text.brand.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
@@ -2383,27 +2440,59 @@
 | `text.link.pressed` | `--text-link-pressed` | Sans remplaçant direct : un lien est un Button link (button.color.link.*). Supprimé quand les apps consommatrices auront migré. |
 | `text.subtle-inverted` | `--text-subtle-inverted` | Remplacé par `text.inverted.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.on-light-surface` | `--text-on-light-surface` | Remplacé par `text.on-light-surface.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.subtlest.default` | `--text-on-light-surface-comete-subtlest-default` | Remplacé par `text.on-light-surface.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.subtlest.hovered` | `--text-on-light-surface-comete-subtlest-hovered` | Remplacé par `text.on-light-surface.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.subtlest.pressed` | `--text-on-light-surface-comete-subtlest-pressed` | Remplacé par `text.on-light-surface.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.subtle.default` | `--text-on-light-surface-comete-subtle-default` | Remplacé par `text.on-light-surface.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.subtle.hovered` | `--text-on-light-surface-comete-subtle-hovered` | Remplacé par `text.on-light-surface.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.subtle.pressed` | `--text-on-light-surface-comete-subtle-pressed` | Remplacé par `text.on-light-surface.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.bold.default` | `--text-on-light-surface-comete-bold-default` | Remplacé par `text.on-light-surface.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.bold.hovered` | `--text-on-light-surface-comete-bold-hovered` | Remplacé par `text.on-light-surface.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.bold.pressed` | `--text-on-light-surface-comete-bold-pressed` | Remplacé par `text.on-light-surface.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.boldest.default` | `--text-on-light-surface-comete-boldest-default` | Remplacé par `text.on-light-surface.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.boldest.hovered` | `--text-on-light-surface-comete-boldest-hovered` | Remplacé par `text.on-light-surface.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-light-surface.comete.boldest.pressed` | `--text-on-light-surface-comete-boldest-pressed` | Remplacé par `text.on-light-surface.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `text.on-dark-surface` | `--text-on-dark-surface` | Remplacé par `text.on-dark-surface.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.subtlest.default` | `--text-on-dark-surface-comete-subtlest-default` | Remplacé par `text.on-dark-surface.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.subtlest.hovered` | `--text-on-dark-surface-comete-subtlest-hovered` | Remplacé par `text.on-dark-surface.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.subtlest.pressed` | `--text-on-dark-surface-comete-subtlest-pressed` | Remplacé par `text.on-dark-surface.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.subtle.default` | `--text-on-dark-surface-comete-subtle-default` | Remplacé par `text.on-dark-surface.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.subtle.hovered` | `--text-on-dark-surface-comete-subtle-hovered` | Remplacé par `text.on-dark-surface.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.subtle.pressed` | `--text-on-dark-surface-comete-subtle-pressed` | Remplacé par `text.on-dark-surface.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.bold.default` | `--text-on-dark-surface-comete-bold-default` | Remplacé par `text.on-dark-surface.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.bold.hovered` | `--text-on-dark-surface-comete-bold-hovered` | Remplacé par `text.on-dark-surface.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.bold.pressed` | `--text-on-dark-surface-comete-bold-pressed` | Remplacé par `text.on-dark-surface.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.boldest.default` | `--text-on-dark-surface-comete-boldest-default` | Remplacé par `text.on-dark-surface.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.boldest.hovered` | `--text-on-dark-surface-comete-boldest-hovered` | Remplacé par `text.on-dark-surface.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `text.on-dark-surface.comete.boldest.pressed` | `--text-on-dark-surface-comete-boldest-pressed` | Remplacé par `text.on-dark-surface.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `border.neutral` | `--border-neutral` | Remplacé par `border.neutral.boldest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `border.default` | `--border-default` | Remplacé par `border.neutral.subtle` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `border.subtle` | `--border-subtle` | Remplacé par `border.neutral.subtlest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `border.bold` | `--border-bold` | Remplacé par `border.neutral.bold` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `border.comete.subtle` | `--border-comete-subtle` | Remplacé par `border.comete.primary.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `border.comete.bold` | `--border-comete-bold` | Remplacé par `border.comete.primary.bold` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `border.comete.boldest` | `--border-comete-boldest` | Remplacé par `border.comete.primary.boldest` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `border.selected` | `--border-selected` | Remplacé par `border.selected.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `border.disabled` | `--border-disabled` | Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré. |
-| `border.night.subtle` | `--border-night-subtle` | Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `border.night.bold` | `--border-night-bold` | Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `border.day.subtle` | `--border-day-subtle` | Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `border.day.bold` | `--border-day-bold` | Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `border.night.subtle` | `--border-night-subtle` | Remplacé par `border.cycle.night.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `border.night.bold` | `--border-night-bold` | Remplacé par `border.cycle.night.bold` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `border.day.subtle` | `--border-day-subtle` | Remplacé par `border.cycle.day.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `border.day.bold` | `--border-day-bold` | Remplacé par `border.cycle.day.bold` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `border.focused` | `--border-focused` | Remplacé par `border.focused.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `border.on-dark-surface.comete` | `--border-on-dark-surface-comete` | Remplacé par `border.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `border.on-light-surface.comete` | `--border-on-light-surface-comete` | Remplacé par `border.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `border.focus-inverted` | `--border-focus-inverted` | Remplacé par `border.focused.inverted` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.default` | `--icon-default` | Remplacé par `icon.neutral.bold` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.subtlest` | `--icon-subtlest` | Remplacé par `icon.neutral.subtlest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.subtle` | `--icon-subtle` | Remplacé par `icon.neutral.subtle` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.bold` | `--icon-bold` | Remplacé par `icon.neutral.boldest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `icon.comete.default` | `--icon-comete-default` | Remplacé par `icon.comete` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `icon.comete` | `--icon-comete` | Remplacé par `icon.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `icon.comete.default` | `--icon-comete-default` | Remplacé par `icon.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.comete.boldest` | `--icon-comete-boldest` | Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.brand.default` | `--icon-brand-default` | Remplacé par `icon.brand` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.brand.boldest` | `--icon-brand-boldest` | Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.disabled` | `--icon-disabled` | Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled du composant). Supprimé quand le DS et les apps auront migré. |
-| `icon.night` | `--icon-night` | Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `icon.day` | `--icon-day` | Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `icon.night` | `--icon-night` | Remplacé par `icon.cycle.night` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `icon.day` | `--icon-day` | Remplacé par `icon.cycle.day` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `icon.on-light-surface.comete` | `--icon-on-light-surface-comete` | Remplacé par `icon.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `icon.on-dark-surface.comete` | `--icon-on-dark-surface-comete` | Remplacé par `icon.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |

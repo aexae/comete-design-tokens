@@ -3,6 +3,17 @@
 > Failles, faiblesses et pistes d'amélioration signalées au fil des échanges.
 
 
+
+## comete.primary, comete.secondary, cycle, 0.63.0 (2026-12-02)
+
+- **62 alias dépréciés de plus** (`*.comete.*` sans `primary`, `border.day.*`, `border.night.*`, `icon.day`, `icon.night`). À supprimer quand le design system et Comète SQL auront migré.
+- **Comète SQL** lit toujours `borderCometeBold`, désormais déprécié : prévenir pour un passage à `borderCometePrimaryBold`.
+- **Tokens de composant non renommés** : `button.color.contained.comete.*`, `card.bold.comete.*`, `avatar.color.comete.*` gardent `comete` (valeur de la prop `color`). À arbitrer si la prop doit devenir `comete-primary`.
+- **`comete.secondary` incomplet par rapport à `comete.primary`** : pas de `boldest`, pas de `text.on-light-surface`, pas de `border` ni `icon` sur surface fixe. Créés à la demande.
+- **Contraste de `text.comete.secondary.bold`** (`yellow.800` sur blanc, `yellow.300` sur surface sombre) : non mesuré.
+- **`text.cycle.*` sans équivalent Figma avant ce jour** : variables créées dans Figma en même temps, à relire par Axel.
+- **README, compteurs de la table des familles** (`--background-*` (158), `--text-*` (445)…) : non recalculés après l’ajout de `secondary` et `cycle`.
+
 ## comete.bold en 700 et cycle réactivé, 0.61.0 (2026-12-02)
 
 - **Design system non recalé** : `@aexae/comete-design-system` n’a pas encore monté les tokens en 0.61.0. Le Button contained comete, la Card bold comete et l’action de la BottomNav changeront de bleu au bump (`#2c7ee4` vers `#2467d1`). À vérifier dans Storybook, thème sombre compris.

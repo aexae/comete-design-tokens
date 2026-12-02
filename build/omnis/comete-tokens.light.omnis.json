@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.62.0",
+ "version": "0.63.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -369,6 +369,27 @@
   "backgroundInvertedSubtleDefault": 16777215,
   "backgroundInvertedSubtleHovered": 16777215,
   "backgroundInvertedSubtlePressed": 16777215,
+  "backgroundCometePrimarySubtlestDefault": 16641756,
+  "backgroundCometePrimarySubtlestHovered": 16573377,
+  "backgroundCometePrimarySubtlestPressed": 16372375,
+  "backgroundCometePrimarySubtleDefault": 16573377,
+  "backgroundCometePrimarySubtleHovered": 16372375,
+  "backgroundCometePrimarySubtlePressed": 16037990,
+  "backgroundCometePrimaryBoldDefault": 13723428,
+  "backgroundCometePrimaryBoldHovered": 11162659,
+  "backgroundCometePrimaryBoldPressed": 8800546,
+  "backgroundCometePrimaryBoldestDefault": 11162659,
+  "backgroundCometePrimaryBoldestHovered": 8800546,
+  "backgroundCometePrimaryBoldestPressed": 6370846,
+  "backgroundCometeSecondarySubtlestDefault": 15400703,
+  "backgroundCometeSecondarySubtlestHovered": 12975359,
+  "backgroundCometeSecondarySubtlestPressed": 8846079,
+  "backgroundCometeSecondarySubtleDefault": 12975359,
+  "backgroundCometeSecondarySubtleHovered": 8846079,
+  "backgroundCometeSecondarySubtlePressed": 4649471,
+  "backgroundCometeSecondaryBoldDefault": 114680,
+  "backgroundCometeSecondaryBoldHovered": 39137,
+  "backgroundCometeSecondaryBoldPressed": 158907,
   "backgroundCometeSubtlestDefault": 16641756,
   "backgroundCometeSubtlestHovered": 16573377,
   "backgroundCometeSubtlestPressed": 16372375,
@@ -580,6 +601,21 @@
   "textInvertedBoldestPressed": 16777215,
   "textInvertedHovered": 16777215,
   "textInvertedPressed": 16777215,
+  "textCometePrimarySubtlestDefault": 15702594,
+  "textCometePrimarySubtlestHovered": 14974508,
+  "textCometePrimarySubtlestPressed": 13723428,
+  "textCometePrimarySubtleDefault": 14974508,
+  "textCometePrimarySubtleHovered": 13723428,
+  "textCometePrimarySubtlePressed": 11162659,
+  "textCometePrimaryBoldDefault": 13723428,
+  "textCometePrimaryBoldHovered": 11162659,
+  "textCometePrimaryBoldPressed": 8800546,
+  "textCometePrimaryBoldestDefault": 11162659,
+  "textCometePrimaryBoldestHovered": 8800546,
+  "textCometePrimaryBoldestPressed": 6370846,
+  "textCometeSecondaryBoldDefault": 611223,
+  "textCometeSecondaryBoldHovered": 738428,
+  "textCometeSecondaryBoldPressed": 9032,
   "textCometeDefault": 13723428,
   "textCometeSubtlestDefault": 15702594,
   "textCometeSubtlestHovered": 14974508,
@@ -767,6 +803,18 @@
   "textOnLightSurfaceNeutralBoldestDefault": 2894373,
   "textOnLightSurfaceNeutralBoldestHovered": 4407351,
   "textOnLightSurfaceNeutralBoldestPressed": 5065279,
+  "textOnLightSurfaceCometePrimarySubtlestDefault": 15702594,
+  "textOnLightSurfaceCometePrimarySubtlestHovered": 14974508,
+  "textOnLightSurfaceCometePrimarySubtlestPressed": 13723428,
+  "textOnLightSurfaceCometePrimarySubtleDefault": 14974508,
+  "textOnLightSurfaceCometePrimarySubtleHovered": 13723428,
+  "textOnLightSurfaceCometePrimarySubtlePressed": 11162659,
+  "textOnLightSurfaceCometePrimaryBoldDefault": 13723428,
+  "textOnLightSurfaceCometePrimaryBoldHovered": 11162659,
+  "textOnLightSurfaceCometePrimaryBoldPressed": 8800546,
+  "textOnLightSurfaceCometePrimaryBoldestDefault": 11162659,
+  "textOnLightSurfaceCometePrimaryBoldestHovered": 8800546,
+  "textOnLightSurfaceCometePrimaryBoldestPressed": 6370846,
   "textOnLightSurfaceCometeSubtlestDefault": 15702594,
   "textOnLightSurfaceCometeSubtlestHovered": 14974508,
   "textOnLightSurfaceCometeSubtlestPressed": 13723428,
@@ -912,6 +960,24 @@
   "textOnDarkSurfaceNeutralBoldestDefault": 16777215,
   "textOnDarkSurfaceNeutralBoldestHovered": 16777215,
   "textOnDarkSurfaceNeutralBoldestPressed": 16777215,
+  "textOnDarkSurfaceCometePrimarySubtlestDefault": 14974508,
+  "textOnDarkSurfaceCometePrimarySubtlestHovered": 15702594,
+  "textOnDarkSurfaceCometePrimarySubtlestPressed": 16037990,
+  "textOnDarkSurfaceCometePrimarySubtleDefault": 15702594,
+  "textOnDarkSurfaceCometePrimarySubtleHovered": 16037990,
+  "textOnDarkSurfaceCometePrimarySubtlePressed": 16372375,
+  "textOnDarkSurfaceCometePrimaryBoldDefault": 16037990,
+  "textOnDarkSurfaceCometePrimaryBoldHovered": 16372375,
+  "textOnDarkSurfaceCometePrimaryBoldPressed": 16573377,
+  "textOnDarkSurfaceCometePrimaryBoldestDefault": 16372375,
+  "textOnDarkSurfaceCometePrimaryBoldestHovered": 16573377,
+  "textOnDarkSurfaceCometePrimaryBoldestPressed": 16641756,
+  "textOnDarkSurfaceCometeSecondarySubtleDefault": 114680,
+  "textOnDarkSurfaceCometeSecondarySubtleHovered": 1893375,
+  "textOnDarkSurfaceCometeSecondarySubtlePressed": 4649471,
+  "textOnDarkSurfaceCometeSecondaryBoldDefault": 4649471,
+  "textOnDarkSurfaceCometeSecondaryBoldHovered": 8846079,
+  "textOnDarkSurfaceCometeSecondaryBoldPressed": 12975359,
   "textOnDarkSurfaceCometeSubtlestDefault": 14974508,
   "textOnDarkSurfaceCometeSubtlestHovered": 15702594,
   "textOnDarkSurfaceCometeSubtlestPressed": 16037990,
@@ -1044,6 +1110,12 @@
   "textOnDarkSurfaceAccentBlueGreyBoldestDefault": 13744552,
   "textOnDarkSurfaceAccentBlueGreyBoldestHovered": 15129041,
   "textOnDarkSurfaceAccentBlueGreyBoldestPressed": 16051690,
+  "textCycleDayBoldDefault": 615877,
+  "textCycleDayBoldHovered": 1068956,
+  "textCycleDayBoldPressed": 1065598,
+  "textCycleNightBoldDefault": 11558912,
+  "textCycleNightBoldHovered": 9523968,
+  "textCycleNightBoldPressed": 7816195,
   "borderNeutral": 4407351,
   "borderNeutralSubtlest": 15658474,
   "borderNeutralSubtle": 14671576,
@@ -1053,6 +1125,11 @@
   "borderSubtle": 15658474,
   "borderBold": 12894645,
   "borderInverted": 16777215,
+  "borderCometePrimarySubtle": 16573377,
+  "borderCometePrimaryBold": 8800546,
+  "borderCometePrimaryBoldest": 6370846,
+  "borderCometeSecondarySubtle": 8846079,
+  "borderCometeSecondaryBold": 114680,
   "borderCometeSubtle": 16573377,
   "borderCometeBold": 8800546,
   "borderCometeBoldest": 6370846,
@@ -1089,6 +1166,7 @@
   "borderFocusedDefault": 15702594,
   "borderFocusedInverted": 16641756,
   "borderOnDarkSurface": 16777215,
+  "borderOnDarkSurfaceCometePrimary": 16641756,
   "borderOnDarkSurfaceComete": 16641756,
   "borderOnDarkSurfaceBrand": 16641756,
   "borderOnDarkSurfaceSuccess": 7782154,
@@ -1101,6 +1179,7 @@
   "borderOnDarkSurfaceAccentMagenta": 11297498,
   "borderOnDarkSurfaceAccentBlueGrey": 10450264,
   "borderOnLightSurface": 2894373,
+  "borderOnLightSurfaceCometePrimary": 8800546,
   "borderOnLightSurfaceComete": 8800546,
   "borderOnLightSurfaceBrand": 8800546,
   "borderOnLightSurfaceSuccess": 6331136,
@@ -1114,6 +1193,10 @@
   "borderOnLightSurfaceAccentBlueGrey": 10450264,
   "borderFocusInverted": 16641756,
   "borderInvisible": 16777215,
+  "borderCycleDaySubtle": 13956863,
+  "borderCycleDayBold": 625142,
+  "borderCycleNightSubtle": 16764273,
+  "borderCycleNightBold": 14185984,
   "iconNeutralSubtlest": 8946799,
   "iconNeutralSubtle": 7367513,
   "iconNeutralBold": 5986377,
@@ -1123,6 +1206,8 @@
   "iconSubtle": 7367513,
   "iconBold": 2894373,
   "iconInverted": 16316663,
+  "iconCometePrimary": 11162659,
+  "iconCometeSecondary": 114680,
   "iconComete": 11162659,
   "iconCometeDefault": 11162659,
   "iconCometeBoldest": 6370846,
@@ -1143,6 +1228,7 @@
   "iconNight": 14185984,
   "iconDay": 625142,
   "iconOnLightSurface": 2894373,
+  "iconOnLightSurfaceCometePrimary": 11162659,
   "iconOnLightSurfaceComete": 11162659,
   "iconOnLightSurfaceBrand": 11162659,
   "iconOnLightSurfaceSuccess": 6331136,
@@ -1155,6 +1241,7 @@
   "iconOnLightSurfaceAccentMagenta": 11297498,
   "iconOnLightSurfaceAccentBlueGrey": 10450264,
   "iconOnDarkSurface": 16777215,
+  "iconOnDarkSurfaceCometePrimary": 16573377,
   "iconOnDarkSurfaceComete": 16573377,
   "iconOnDarkSurfaceBrand": 16573377,
   "iconOnDarkSurfaceSuccess": 9361455,
@@ -1166,6 +1253,8 @@
   "iconOnDarkSurfaceAccentTurquoise": 16383802,
   "iconOnDarkSurfaceAccentMagenta": 14332655,
   "iconOnDarkSurfaceAccentBlueGrey": 13744552,
+  "iconCycleDay": 625142,
+  "iconCycleNight": 14185984,
   "logoCometeNeutral": 8800546,
   "logoCometeDefault": 6370846,
   "logoCometeSubtle": 7367513,
@@ -1790,6 +1879,18 @@
   "spinnerColorCometeDark": 114680
  },
  "deprecated": [
+  "backgroundCometeSubtlestDefault",
+  "backgroundCometeSubtlestHovered",
+  "backgroundCometeSubtlestPressed",
+  "backgroundCometeSubtleDefault",
+  "backgroundCometeSubtleHovered",
+  "backgroundCometeSubtlePressed",
+  "backgroundCometeBoldDefault",
+  "backgroundCometeBoldHovered",
+  "backgroundCometeBoldPressed",
+  "backgroundCometeBoldestDefault",
+  "backgroundCometeBoldestHovered",
+  "backgroundCometeBoldestPressed",
   "backgroundDisabledDefault",
   "surfaceOverlaySuccess",
   "surfaceOverlayWarning",
@@ -1813,7 +1914,19 @@
   "textInvertedHovered",
   "textInvertedPressed",
   "textCometeDefault",
+  "textCometeSubtlestDefault",
+  "textCometeSubtlestHovered",
+  "textCometeSubtlestPressed",
+  "textCometeSubtleDefault",
+  "textCometeSubtleHovered",
+  "textCometeSubtlePressed",
+  "textCometeBoldDefault",
+  "textCometeBoldHovered",
+  "textCometeBoldPressed",
   "textCometeBoldest",
+  "textCometeBoldestDefault",
+  "textCometeBoldestHovered",
+  "textCometeBoldestPressed",
   "textCometeHovered",
   "textCometePressed",
   "textBrandDefault",
@@ -1854,11 +1967,38 @@
   "textLinkPressed",
   "textSubtleInverted",
   "textOnLightSurface",
+  "textOnLightSurfaceCometeSubtlestDefault",
+  "textOnLightSurfaceCometeSubtlestHovered",
+  "textOnLightSurfaceCometeSubtlestPressed",
+  "textOnLightSurfaceCometeSubtleDefault",
+  "textOnLightSurfaceCometeSubtleHovered",
+  "textOnLightSurfaceCometeSubtlePressed",
+  "textOnLightSurfaceCometeBoldDefault",
+  "textOnLightSurfaceCometeBoldHovered",
+  "textOnLightSurfaceCometeBoldPressed",
+  "textOnLightSurfaceCometeBoldestDefault",
+  "textOnLightSurfaceCometeBoldestHovered",
+  "textOnLightSurfaceCometeBoldestPressed",
   "textOnDarkSurface",
+  "textOnDarkSurfaceCometeSubtlestDefault",
+  "textOnDarkSurfaceCometeSubtlestHovered",
+  "textOnDarkSurfaceCometeSubtlestPressed",
+  "textOnDarkSurfaceCometeSubtleDefault",
+  "textOnDarkSurfaceCometeSubtleHovered",
+  "textOnDarkSurfaceCometeSubtlePressed",
+  "textOnDarkSurfaceCometeBoldDefault",
+  "textOnDarkSurfaceCometeBoldHovered",
+  "textOnDarkSurfaceCometeBoldPressed",
+  "textOnDarkSurfaceCometeBoldestDefault",
+  "textOnDarkSurfaceCometeBoldestHovered",
+  "textOnDarkSurfaceCometeBoldestPressed",
   "borderNeutral",
   "borderDefault",
   "borderSubtle",
   "borderBold",
+  "borderCometeSubtle",
+  "borderCometeBold",
+  "borderCometeBoldest",
   "borderSelected",
   "borderDisabled",
   "borderNightSubtle",
@@ -1866,18 +2006,23 @@
   "borderDaySubtle",
   "borderDayBold",
   "borderFocused",
+  "borderOnDarkSurfaceComete",
+  "borderOnLightSurfaceComete",
   "borderFocusInverted",
   "iconDefault",
   "iconSubtlest",
   "iconSubtle",
   "iconBold",
+  "iconComete",
   "iconCometeDefault",
   "iconCometeBoldest",
   "iconBrandDefault",
   "iconBrandBoldest",
   "iconDisabled",
   "iconNight",
-  "iconDay"
+  "iconDay",
+  "iconOnLightSurfaceComete",
+  "iconOnDarkSurfaceComete"
  ],
  "catalog": [
   {
@@ -3706,6 +3851,111 @@
    "tier": "theme"
   },
   {
+   "name": "backgroundCometePrimarySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimarySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimarySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimarySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimarySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimarySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimaryBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimaryBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometePrimaryBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondarySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondarySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondarySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondarySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondarySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondarySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundCometeSecondaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "backgroundCometeSubtlestDefault",
    "type": "color",
    "tier": "theme"
@@ -4761,6 +5011,81 @@
    "tier": "theme"
   },
   {
+   "name": "textCometePrimarySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimarySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimarySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimarySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimarySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimarySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimaryBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimaryBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometePrimaryBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSecondaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSecondaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCometeSecondaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "textCometeDefault",
    "type": "color",
    "tier": "theme"
@@ -5696,6 +6021,66 @@
    "tier": "theme"
   },
   {
+   "name": "textOnLightSurfaceCometePrimarySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimarySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimarySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimarySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimarySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimarySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimaryBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimaryBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnLightSurfaceCometePrimaryBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "textOnLightSurfaceCometeSubtlestDefault",
    "type": "color",
    "tier": "theme"
@@ -6421,6 +6806,96 @@
    "tier": "theme"
   },
   {
+   "name": "textOnDarkSurfaceCometePrimarySubtlestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimarySubtlestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimarySubtlestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimarySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimarySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimarySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimaryBoldestDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimaryBoldestHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometePrimaryBoldestPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSecondarySubtleDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSecondarySubtleHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSecondarySubtlePressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSecondaryBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSecondaryBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textOnDarkSurfaceCometeSecondaryBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "textOnDarkSurfaceCometeSubtlestDefault",
    "type": "color",
    "tier": "theme"
@@ -7081,6 +7556,36 @@
    "tier": "theme"
   },
   {
+   "name": "textCycleDayBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCycleDayBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCycleDayBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCycleNightBoldDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCycleNightBoldHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "textCycleNightBoldPressed",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "borderNeutral",
    "type": "color",
    "tier": "theme"
@@ -7122,6 +7627,31 @@
   },
   {
    "name": "borderInverted",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometePrimarySubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometePrimaryBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometePrimaryBoldest",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometeSecondarySubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCometeSecondaryBold",
    "type": "color",
    "tier": "theme"
   },
@@ -7306,6 +7836,11 @@
    "tier": "theme"
   },
   {
+   "name": "borderOnDarkSurfaceCometePrimary",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "borderOnDarkSurfaceComete",
    "type": "color",
    "tier": "theme"
@@ -7362,6 +7897,11 @@
   },
   {
    "name": "borderOnLightSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceCometePrimary",
    "type": "color",
    "tier": "theme"
   },
@@ -7431,6 +7971,26 @@
    "tier": "theme"
   },
   {
+   "name": "borderCycleDaySubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCycleDayBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCycleNightSubtle",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderCycleNightBold",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "iconNeutralSubtlest",
    "type": "color",
    "tier": "theme"
@@ -7472,6 +8032,16 @@
   },
   {
    "name": "iconInverted",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconCometePrimary",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconCometeSecondary",
    "type": "color",
    "tier": "theme"
   },
@@ -7576,6 +8146,11 @@
    "tier": "theme"
   },
   {
+   "name": "iconOnLightSurfaceCometePrimary",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "iconOnLightSurfaceComete",
    "type": "color",
    "tier": "theme"
@@ -7636,6 +8211,11 @@
    "tier": "theme"
   },
   {
+   "name": "iconOnDarkSurfaceCometePrimary",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "iconOnDarkSurfaceComete",
    "type": "color",
    "tier": "theme"
@@ -7687,6 +8267,16 @@
   },
   {
    "name": "iconOnDarkSurfaceAccentBlueGrey",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconCycleDay",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconCycleNight",
    "type": "color",
    "tier": "theme"
   },

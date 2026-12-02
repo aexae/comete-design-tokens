@@ -101,17 +101,17 @@ Six familles (plus `surface`), déclinées par **intention**, puis par **niveau*
 
 | Famille | Intentions |
 |---|---|
-| `--background-*` (158) | `field`, `neutral`, `inverted`, `comete`, `brand`, `selected`, `focused`, `success`, `warning`, `critical`, `information`, `accent` |
+| `--background-*` (158) | `field`, `neutral`, `inverted`, `comete` (`primary`, `secondary`), `cycle` (`day`, `night`), `brand`, `selected`, `focused`, `success`, `warning`, `critical`, `information`, `accent` |
 | `--surface-*` (22) | `default`, `sunken`, `raise`, `overlay`, `mask`, `comete`, `inverted` (voir la doctrine background vs surface) |
-| `--border-*` (34) | `neutral` (`subtlest` à `boldest`), `focused` et `selected` (`default`, `inverted`), `inverted`, `invisible`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent` |
-| `--text-*` (445) | `default`, `inverted`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, chacun en `subtlest` / `subtle` / `bold` / `boldest` × état. `on-dark-surface` et `on-light-surface` reprennent la même grille pour `neutral` et chaque couleur. `selected`, `link` (déprécié) |
-| `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
+| `--border-*` (34) | `neutral` (`subtlest` à `boldest`), `focused` et `selected` (`default`, `inverted`), `inverted`, `invisible`, `comete` (`primary`, `secondary`), `cycle` (`day`, `night`), `brand`, `success`, `warning`, `critical`, `information`, `accent` |
+| `--text-*` (445) | `default`, `inverted`, `comete` (`primary`, `secondary`), `cycle` (`day`, `night`), `brand`, `success`, `warning`, `critical`, `information`, `accent`, chacun en `subtlest` / `subtle` / `bold` / `boldest` × état. `on-dark-surface` et `on-light-surface` reprennent la même grille pour `neutral` et chaque couleur. `selected`, `link` (déprécié) |
+| `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete` (`primary`, `secondary`), `cycle` (`day`, `night`), `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
 | `--logo-*` (8) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark`. `placeholder.default` : logo client neutre des bases de démo |
 
 #### `comete-*` vs `brand-*`
 
-- **`comete-*`** — couleur fixe de la marque Comète, jamais surchargée par un client.
-- **`brand-*`** — charte du client, surchargeable à l'exécution. **Miroir rôle pour rôle de `comete-*`**, mêmes valeurs par défaut (bleu Comète). Le design system fournit un `BrandProvider` qui génère et injecte ces valeurs.
+- **`comete-*`** — couleurs fixes de la marque Comète, jamais surchargées par un client. `comete-primary-*` porte le bleu (actions, repères), `comete-secondary-*` le jaune de la comète, réservé aux filets, aux éléments de décoration et aux mots mis en avant. Les anciens noms sans `primary` restent en alias dépréciés.
+- **`brand-*`** — charte du client, surchargeable à l'exécution. **Miroir rôle pour rôle de `comete-primary-*`**, mêmes valeurs par défaut (bleu Comète). Le design system fournit un `BrandProvider` qui génère et injecte ces valeurs.
 
 Chaque famille porte quatre niveaux d'emphase de fond : `subtlest`, `subtle`, `bold` (bleu action, `comete-blue-700` en clair et `comete-blue-500` en sombre, pour les contrôles et appels à l'action) et `boldest` (le palier le plus contrasté, `comete-blue-950` en clair et `comete-blue-200` en sombre, cartes bold et bandeaux, jamais sur un contrôle). Les deux suivent le thème. `text`, `border` et `icon` ont aussi leur `boldest`. La surface navy non interactive est `--surface-comete` (identique en clair et en sombre).
 

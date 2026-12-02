@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.62.0",
- "count": 1833,
+ "version": "0.63.0",
+ "count": 1922,
  "tokens": [
   {
    "path": "duration.instant",
@@ -4470,8 +4470,8 @@
    "deprecated": null
   },
   {
-   "path": "background.comete.subtlest.default",
-   "css": "--background-comete-subtlest-default",
+   "path": "background.comete.primary.subtlest.default",
+   "css": "--background-comete-primary-subtlest-default",
    "tier": "theme",
    "type": "color",
    "light": "#dceefd",
@@ -4481,63 +4481,63 @@
    "deprecated": null
   },
   {
-   "path": "background.comete.subtlest.hovered",
-   "css": "--background-comete-subtlest-hovered",
+   "path": "background.comete.primary.subtlest.hovered",
+   "css": "--background-comete-primary-subtlest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
    "alias": "comete.blue.200",
-   "description": "État survolé de background.comete.subtlest.default.",
+   "description": "État survolé de background.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.subtlest.pressed",
-   "css": "--background-comete-subtlest-pressed",
+   "path": "background.comete.primary.subtlest.pressed",
+   "css": "--background-comete-primary-subtlest-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#97d2f9",
    "dark": "#2467d1",
    "alias": "comete.blue.300",
-   "description": "État pressé de background.comete.subtlest.default.",
+   "description": "État pressé de background.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.subtle.default",
-   "css": "--background-comete-subtle-default",
+   "path": "background.comete.primary.subtle.default",
+   "css": "--background-comete-primary-subtle-default",
    "tier": "theme",
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
    "alias": "comete.blue.200",
-   "description": "Fond Comète léger, un cran au-dessus de background.comete.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default.",
+   "description": "Fond Comète léger, un cran au-dessus de background.comete.primary.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.subtle.hovered",
-   "css": "--background-comete-subtle-hovered",
+   "path": "background.comete.primary.subtle.hovered",
+   "css": "--background-comete-primary-subtle-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#97d2f9",
    "dark": "#2467d1",
    "alias": "comete.blue.300",
-   "description": "État survolé de background.comete.subtle.default.",
+   "description": "État survolé de background.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.subtle.pressed",
-   "css": "--background-comete-subtle-pressed",
+   "path": "background.comete.primary.subtle.pressed",
+   "css": "--background-comete-primary-subtle-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#66b8f4",
    "dark": "#2c7ee4",
    "alias": "comete.blue.400",
-   "description": "État pressé de background.comete.subtle.default.",
+   "description": "État pressé de background.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.bold.default",
-   "css": "--background-comete-bold-default",
+   "path": "background.comete.primary.bold.default",
+   "css": "--background-comete-primary-bold-default",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
@@ -4547,30 +4547,30 @@
    "deprecated": null
   },
   {
-   "path": "background.comete.bold.hovered",
-   "css": "--background-comete-bold-hovered",
+   "path": "background.comete.primary.bold.hovered",
+   "css": "--background-comete-primary-bold-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#2c7ee4",
    "alias": "comete.blue.800",
-   "description": "État survolé de background.comete.bold.default.",
+   "description": "État survolé de background.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.bold.pressed",
-   "css": "--background-comete-bold-pressed",
+   "path": "background.comete.primary.bold.pressed",
+   "css": "--background-comete-primary-bold-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#224986",
    "dark": "#429aef",
    "alias": "comete.blue.900",
-   "description": "État pressé de background.comete.bold.default.",
+   "description": "État pressé de background.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "background.comete.boldest.default",
-   "css": "--background-comete-boldest-default",
+   "path": "background.comete.primary.boldest.default",
+   "css": "--background-comete-primary-boldest-default",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
@@ -4580,15 +4580,246 @@
    "deprecated": null
   },
   {
+   "path": "background.comete.primary.boldest.hovered",
+   "css": "--background-comete-primary-boldest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#dceefd",
+   "alias": "comete.blue.900",
+   "description": "État survolé de background.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.primary.boldest.pressed",
+   "css": "--background-comete-primary-boldest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#1e3661",
+   "dark": "#f0f8fe",
+   "alias": "comete.blue.950",
+   "description": "État pressé de background.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.subtlest.default",
+   "css": "--background-comete-secondary-subtlest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffeea",
+   "dark": "#482300",
+   "alias": "comete.yellow.50",
+   "description": "Fond d’accent Comète le plus léger, pour un aplat décoratif discret aux couleurs secondaires de la marque. Décoratif : ne porte pas seul une information.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.subtlest.hovered",
+   "css": "--background-comete-secondary-subtlest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffcc5",
+   "dark": "#7c440b",
+   "alias": "comete.yellow.100",
+   "description": "État survolé de background.comete.secondary.subtlest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.subtlest.pressed",
+   "css": "--background-comete-secondary-subtlest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffa86",
+   "dark": "#975309",
+   "alias": "comete.yellow.200",
+   "description": "État pressé de background.comete.secondary.subtlest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.subtle.default",
+   "css": "--background-comete-secondary-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffcc5",
+   "dark": "#7c440b",
+   "alias": "comete.yellow.100",
+   "description": "Fond d’accent Comète léger, pour un aplat décoratif un peu plus présent que background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.subtle.hovered",
+   "css": "--background-comete-secondary-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffa86",
+   "dark": "#975309",
+   "alias": "comete.yellow.200",
+   "description": "État survolé de background.comete.secondary.subtle.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.subtle.pressed",
+   "css": "--background-comete-secondary-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fff146",
+   "dark": "#bb6c02",
+   "alias": "comete.yellow.300",
+   "description": "État pressé de background.comete.secondary.subtle.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.bold.default",
+   "css": "--background-comete-secondary-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#f8bf01",
+   "dark": "#f8bf01",
+   "alias": "comete.yellow.500",
+   "description": "Fond d’accent Comète plein, pour un élément de décoration qui doit ressortir. Exemples : pastille, bandeau d’identité. Texte en text.on-light-surface.neutral.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.bold.hovered",
+   "css": "--background-comete-secondary-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#e19800",
+   "dark": "#ffe31c",
+   "alias": "comete.yellow.600",
+   "description": "État survolé de background.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.secondary.bold.pressed",
+   "css": "--background-comete-secondary-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#bb6c02",
+   "dark": "#fff146",
+   "alias": "comete.yellow.700",
+   "description": "État pressé de background.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "background.comete.subtlest.default",
+   "css": "--background-comete-subtlest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#dceefd",
+   "dark": "#224986",
+   "alias": "background.comete.primary.subtlest.default",
+   "description": "DEPRECATED : utiliser background.comete.primary.subtlest.default.",
+   "deprecated": "Remplacé par `background.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.subtlest.hovered",
+   "css": "--background-comete-subtlest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#2354aa",
+   "alias": "background.comete.primary.subtlest.hovered",
+   "description": "DEPRECATED : utiliser background.comete.primary.subtlest.hovered.",
+   "deprecated": "Remplacé par `background.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.subtlest.pressed",
+   "css": "--background-comete-subtlest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#97d2f9",
+   "dark": "#2467d1",
+   "alias": "background.comete.primary.subtlest.pressed",
+   "description": "DEPRECATED : utiliser background.comete.primary.subtlest.pressed.",
+   "deprecated": "Remplacé par `background.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.subtle.default",
+   "css": "--background-comete-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#2354aa",
+   "alias": "background.comete.primary.subtle.default",
+   "description": "DEPRECATED : utiliser background.comete.primary.subtle.default.",
+   "deprecated": "Remplacé par `background.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.subtle.hovered",
+   "css": "--background-comete-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#97d2f9",
+   "dark": "#2467d1",
+   "alias": "background.comete.primary.subtle.hovered",
+   "description": "DEPRECATED : utiliser background.comete.primary.subtle.hovered.",
+   "deprecated": "Remplacé par `background.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.subtle.pressed",
+   "css": "--background-comete-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#66b8f4",
+   "dark": "#2c7ee4",
+   "alias": "background.comete.primary.subtle.pressed",
+   "description": "DEPRECATED : utiliser background.comete.primary.subtle.pressed.",
+   "deprecated": "Remplacé par `background.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.bold.default",
+   "css": "--background-comete-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#2467d1",
+   "alias": "background.comete.primary.bold.default",
+   "description": "DEPRECATED : utiliser background.comete.primary.bold.default.",
+   "deprecated": "Remplacé par `background.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.bold.hovered",
+   "css": "--background-comete-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#2c7ee4",
+   "alias": "background.comete.primary.bold.hovered",
+   "description": "DEPRECATED : utiliser background.comete.primary.bold.hovered.",
+   "deprecated": "Remplacé par `background.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.bold.pressed",
+   "css": "--background-comete-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#429aef",
+   "alias": "background.comete.primary.bold.pressed",
+   "description": "DEPRECATED : utiliser background.comete.primary.bold.pressed.",
+   "deprecated": "Remplacé par `background.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "background.comete.boldest.default",
+   "css": "--background-comete-boldest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#c1e3fc",
+   "alias": "background.comete.primary.boldest.default",
+   "description": "DEPRECATED : utiliser background.comete.primary.boldest.default.",
+   "deprecated": "Remplacé par `background.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
    "path": "background.comete.boldest.hovered",
    "css": "--background-comete-boldest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#224986",
    "dark": "#dceefd",
-   "alias": "comete.blue.900",
-   "description": "État survolé de background.comete.boldest.default.",
-   "deprecated": null
+   "alias": "background.comete.primary.boldest.hovered",
+   "description": "DEPRECATED : utiliser background.comete.primary.boldest.hovered.",
+   "deprecated": "Remplacé par `background.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "background.comete.boldest.pressed",
@@ -4597,9 +4828,9 @@
    "type": "color",
    "light": "#1e3661",
    "dark": "#f0f8fe",
-   "alias": "comete.blue.950",
-   "description": "État pressé de background.comete.boldest.default.",
-   "deprecated": null
+   "alias": "background.comete.primary.boldest.pressed",
+   "description": "DEPRECATED : utiliser background.comete.primary.boldest.pressed.",
+   "deprecated": "Remplacé par `background.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "background.brand.subtlest.default",
@@ -4609,7 +4840,7 @@
    "light": "#dceefd",
    "dark": "#224986",
    "alias": "comete.blue.100",
-   "description": "Miroir de background.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples : Card, Bleed et IconTile brand.",
+   "description": "Miroir de background.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples : Card, Bleed et IconTile brand.",
    "deprecated": null
   },
   {
@@ -4642,7 +4873,7 @@
    "light": "#c1e3fc",
    "dark": "#2354aa",
    "alias": "comete.blue.200",
-   "description": "Miroir de background.comete.subtle.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -4675,7 +4906,7 @@
    "light": "#2467d1",
    "dark": "#2c7ee4",
    "alias": "comete.blue.700",
-   "description": "Miroir de background.comete.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default.",
+   "description": "Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default.",
    "deprecated": null
   },
   {
@@ -4708,7 +4939,7 @@
    "light": "#2354aa",
    "dark": "#c1e3fc",
    "alias": "comete.blue.800",
-   "description": "Miroir de background.comete.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default.",
+   "description": "Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default.",
    "deprecated": null
   },
   {
@@ -6791,19 +7022,8 @@
    "deprecated": "Remplacé par `text.inverted.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
   },
   {
-   "path": "text.comete.default",
-   "css": "--text-comete-default",
-   "tier": "theme",
-   "type": "color",
-   "light": "#2467d1",
-   "dark": "#66b8f4",
-   "alias": "text.comete.bold.default",
-   "description": "DEPRECATED : utiliser text.comete.bold.default.",
-   "deprecated": "Remplacé par `text.comete.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
-  },
-  {
-   "path": "text.comete.subtlest.default",
-   "css": "--text-comete-subtlest-default",
+   "path": "text.comete.primary.subtlest.default",
+   "css": "--text-comete-primary-subtlest-default",
    "tier": "theme",
    "type": "color",
    "light": "#429aef",
@@ -6813,63 +7033,63 @@
    "deprecated": null
   },
   {
-   "path": "text.comete.subtlest.hovered",
-   "css": "--text-comete-subtlest-hovered",
+   "path": "text.comete.primary.subtlest.hovered",
+   "css": "--text-comete-primary-subtlest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2c7ee4",
    "dark": "#429aef",
    "alias": "comete.blue.600",
-   "description": "État survolé de text.comete.subtlest.default.",
+   "description": "État survolé de text.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "text.comete.subtlest.pressed",
-   "css": "--text-comete-subtlest-pressed",
+   "path": "text.comete.primary.subtlest.pressed",
+   "css": "--text-comete-primary-subtlest-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
    "dark": "#66b8f4",
    "alias": "comete.blue.700",
-   "description": "État pressé de text.comete.subtlest.default.",
+   "description": "État pressé de text.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "text.comete.subtle.default",
-   "css": "--text-comete-subtle-default",
+   "path": "text.comete.primary.subtle.default",
+   "css": "--text-comete-primary-subtle-default",
    "tier": "theme",
    "type": "color",
    "light": "#2c7ee4",
    "dark": "#429aef",
    "alias": "comete.blue.600",
-   "description": "Texte Comète secondaire, aux côtés de text.comete.bold.default.",
+   "description": "Texte Comète secondaire, aux côtés de text.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "text.comete.subtle.hovered",
-   "css": "--text-comete-subtle-hovered",
+   "path": "text.comete.primary.subtle.hovered",
+   "css": "--text-comete-primary-subtle-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
    "dark": "#66b8f4",
    "alias": "comete.blue.700",
-   "description": "État survolé de text.comete.subtle.default.",
+   "description": "État survolé de text.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "text.comete.subtle.pressed",
-   "css": "--text-comete-subtle-pressed",
+   "path": "text.comete.primary.subtle.pressed",
+   "css": "--text-comete-primary-subtle-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
    "alias": "comete.blue.800",
-   "description": "État pressé de text.comete.subtle.default.",
+   "description": "État pressé de text.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "text.comete.bold.default",
-   "css": "--text-comete-bold-default",
+   "path": "text.comete.primary.bold.default",
+   "css": "--text-comete-primary-bold-default",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
@@ -6879,15 +7099,191 @@
    "deprecated": null
   },
   {
+   "path": "text.comete.primary.bold.hovered",
+   "css": "--text-comete-primary-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#97d2f9",
+   "alias": "comete.blue.800",
+   "description": "État survolé de text.comete.primary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.primary.bold.pressed",
+   "css": "--text-comete-primary-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#c1e3fc",
+   "alias": "comete.blue.900",
+   "description": "État pressé de text.comete.primary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.primary.boldest.default",
+   "css": "--text-comete-primary-boldest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#97d2f9",
+   "alias": "comete.blue.800",
+   "description": "Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utiliser text.comete.primary.bold.default).",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.primary.boldest.hovered",
+   "css": "--text-comete-primary-boldest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#c1e3fc",
+   "alias": "comete.blue.900",
+   "description": "État survolé de text.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.primary.boldest.pressed",
+   "css": "--text-comete-primary-boldest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#1e3661",
+   "dark": "#dceefd",
+   "alias": "comete.blue.950",
+   "description": "État pressé de text.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.secondary.bold.default",
+   "css": "--text-comete-secondary-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#975309",
+   "dark": "#fff146",
+   "alias": "comete.yellow.800",
+   "description": "Texte d’accent Comète aux couleurs secondaires de la marque, pour un mot mis en avant sur la surface du thème. Sur une surface sombre fixe, utiliser text.on-dark-surface.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.secondary.bold.hovered",
+   "css": "--text-comete-secondary-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#7c440b",
+   "dark": "#fffa86",
+   "alias": "comete.yellow.900",
+   "description": "État survolé de text.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.secondary.bold.pressed",
+   "css": "--text-comete-secondary-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#482300",
+   "dark": "#fffcc5",
+   "alias": "comete.yellow.950",
+   "description": "État pressé de text.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.comete.default",
+   "css": "--text-comete-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#66b8f4",
+   "alias": "text.comete.primary.bold.default",
+   "description": "DEPRECATED : utiliser text.comete.primary.bold.default.",
+   "deprecated": "Remplacé par `text.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.subtlest.default",
+   "css": "--text-comete-subtlest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#429aef",
+   "dark": "#2c7ee4",
+   "alias": "text.comete.primary.subtlest.default",
+   "description": "DEPRECATED : utiliser text.comete.primary.subtlest.default.",
+   "deprecated": "Remplacé par `text.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.subtlest.hovered",
+   "css": "--text-comete-subtlest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2c7ee4",
+   "dark": "#429aef",
+   "alias": "text.comete.primary.subtlest.hovered",
+   "description": "DEPRECATED : utiliser text.comete.primary.subtlest.hovered.",
+   "deprecated": "Remplacé par `text.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.subtlest.pressed",
+   "css": "--text-comete-subtlest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#66b8f4",
+   "alias": "text.comete.primary.subtlest.pressed",
+   "description": "DEPRECATED : utiliser text.comete.primary.subtlest.pressed.",
+   "deprecated": "Remplacé par `text.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.subtle.default",
+   "css": "--text-comete-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2c7ee4",
+   "dark": "#429aef",
+   "alias": "text.comete.primary.subtle.default",
+   "description": "DEPRECATED : utiliser text.comete.primary.subtle.default.",
+   "deprecated": "Remplacé par `text.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.subtle.hovered",
+   "css": "--text-comete-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#66b8f4",
+   "alias": "text.comete.primary.subtle.hovered",
+   "description": "DEPRECATED : utiliser text.comete.primary.subtle.hovered.",
+   "deprecated": "Remplacé par `text.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.subtle.pressed",
+   "css": "--text-comete-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#97d2f9",
+   "alias": "text.comete.primary.subtle.pressed",
+   "description": "DEPRECATED : utiliser text.comete.primary.subtle.pressed.",
+   "deprecated": "Remplacé par `text.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.comete.bold.default",
+   "css": "--text-comete-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#66b8f4",
+   "alias": "text.comete.primary.bold.default",
+   "description": "DEPRECATED : utiliser text.comete.primary.bold.default.",
+   "deprecated": "Remplacé par `text.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
    "path": "text.comete.bold.hovered",
    "css": "--text-comete-bold-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "comete.blue.800",
-   "description": "État survolé de text.comete.bold.default.",
-   "deprecated": null
+   "alias": "text.comete.primary.bold.hovered",
+   "description": "DEPRECATED : utiliser text.comete.primary.bold.hovered.",
+   "deprecated": "Remplacé par `text.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.bold.pressed",
@@ -6896,9 +7292,9 @@
    "type": "color",
    "light": "#224986",
    "dark": "#c1e3fc",
-   "alias": "comete.blue.900",
-   "description": "État pressé de text.comete.bold.default.",
-   "deprecated": null
+   "alias": "text.comete.primary.bold.pressed",
+   "description": "DEPRECATED : utiliser text.comete.primary.bold.pressed.",
+   "deprecated": "Remplacé par `text.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.boldest",
@@ -6907,9 +7303,9 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "text.comete.boldest.default",
-   "description": "DEPRECATED : utiliser text.comete.boldest.default.",
-   "deprecated": "Remplacé par `text.comete.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "text.comete.primary.boldest.default",
+   "description": "DEPRECATED : utiliser text.comete.primary.boldest.default.",
+   "deprecated": "Remplacé par `text.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.boldest.default",
@@ -6918,9 +7314,9 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "comete.blue.800",
-   "description": "Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default).",
-   "deprecated": null
+   "alias": "text.comete.primary.boldest.default",
+   "description": "DEPRECATED : utiliser text.comete.primary.boldest.default.",
+   "deprecated": "Remplacé par `text.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.boldest.hovered",
@@ -6929,9 +7325,9 @@
    "type": "color",
    "light": "#224986",
    "dark": "#c1e3fc",
-   "alias": "comete.blue.900",
-   "description": "État survolé de text.comete.boldest.default.",
-   "deprecated": null
+   "alias": "text.comete.primary.boldest.hovered",
+   "description": "DEPRECATED : utiliser text.comete.primary.boldest.hovered.",
+   "deprecated": "Remplacé par `text.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.boldest.pressed",
@@ -6940,9 +7336,9 @@
    "type": "color",
    "light": "#1e3661",
    "dark": "#dceefd",
-   "alias": "comete.blue.950",
-   "description": "État pressé de text.comete.boldest.default.",
-   "deprecated": null
+   "alias": "text.comete.primary.boldest.pressed",
+   "description": "DEPRECATED : utiliser text.comete.primary.boldest.pressed.",
+   "deprecated": "Remplacé par `text.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.hovered",
@@ -6951,9 +7347,9 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "text.comete.bold.hovered",
-   "description": "DEPRECATED : utiliser text.comete.bold.hovered.",
-   "deprecated": "Remplacé par `text.comete.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "text.comete.primary.bold.hovered",
+   "description": "DEPRECATED : utiliser text.comete.primary.bold.hovered.",
+   "deprecated": "Remplacé par `text.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.comete.pressed",
@@ -6962,9 +7358,9 @@
    "type": "color",
    "light": "#224986",
    "dark": "#c1e3fc",
-   "alias": "text.comete.bold.pressed",
-   "description": "DEPRECATED : utiliser text.comete.bold.pressed.",
-   "deprecated": "Remplacé par `text.comete.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "text.comete.primary.bold.pressed",
+   "description": "DEPRECATED : utiliser text.comete.primary.bold.pressed.",
+   "deprecated": "Remplacé par `text.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.brand.default",
@@ -6985,7 +7381,7 @@
    "light": "#429aef",
    "dark": "#2c7ee4",
    "alias": "comete.blue.500",
-   "description": "Miroir de text.comete.subtlest.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -7018,7 +7414,7 @@
    "light": "#2c7ee4",
    "dark": "#429aef",
    "alias": "comete.blue.600",
-   "description": "Miroir de text.comete.subtle.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -7051,7 +7447,7 @@
    "light": "#2467d1",
    "dark": "#66b8f4",
    "alias": "comete.blue.700",
-   "description": "Miroir de text.comete.bold.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -7095,7 +7491,7 @@
    "light": "#2354aa",
    "dark": "#97d2f9",
    "alias": "comete.blue.800",
-   "description": "Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -8848,8 +9244,8 @@
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.subtlest.default",
-   "css": "--text-on-light-surface-comete-subtlest-default",
+   "path": "text.on-light-surface.comete.primary.subtlest.default",
+   "css": "--text-on-light-surface-comete-primary-subtlest-default",
    "tier": "theme",
    "type": "color",
    "light": "#429aef",
@@ -8859,30 +9255,30 @@
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.subtlest.hovered",
-   "css": "--text-on-light-surface-comete-subtlest-hovered",
+   "path": "text.on-light-surface.comete.primary.subtlest.hovered",
+   "css": "--text-on-light-surface-comete-primary-subtlest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2c7ee4",
    "dark": "#2c7ee4",
    "alias": "comete.blue.600",
-   "description": "État survolé de text.on-light-surface.comete.subtlest.default.",
+   "description": "État survolé de text.on-light-surface.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.subtlest.pressed",
-   "css": "--text-on-light-surface-comete-subtlest-pressed",
+   "path": "text.on-light-surface.comete.primary.subtlest.pressed",
+   "css": "--text-on-light-surface-comete-primary-subtlest-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
    "dark": "#2467d1",
    "alias": "comete.blue.700",
-   "description": "État pressé de text.on-light-surface.comete.subtlest.default.",
+   "description": "État pressé de text.on-light-surface.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.subtle.default",
-   "css": "--text-on-light-surface-comete-subtle-default",
+   "path": "text.on-light-surface.comete.primary.subtle.default",
+   "css": "--text-on-light-surface-comete-primary-subtle-default",
    "tier": "theme",
    "type": "color",
    "light": "#2c7ee4",
@@ -8892,30 +9288,30 @@
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.subtle.hovered",
-   "css": "--text-on-light-surface-comete-subtle-hovered",
+   "path": "text.on-light-surface.comete.primary.subtle.hovered",
+   "css": "--text-on-light-surface-comete-primary-subtle-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
    "dark": "#2467d1",
    "alias": "comete.blue.700",
-   "description": "État survolé de text.on-light-surface.comete.subtle.default.",
+   "description": "État survolé de text.on-light-surface.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.subtle.pressed",
-   "css": "--text-on-light-surface-comete-subtle-pressed",
+   "path": "text.on-light-surface.comete.primary.subtle.pressed",
+   "css": "--text-on-light-surface-comete-primary-subtle-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#2354aa",
    "alias": "comete.blue.800",
-   "description": "État pressé de text.on-light-surface.comete.subtle.default.",
+   "description": "État pressé de text.on-light-surface.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.bold.default",
-   "css": "--text-on-light-surface-comete-bold-default",
+   "path": "text.on-light-surface.comete.primary.bold.default",
+   "css": "--text-on-light-surface-comete-primary-bold-default",
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
@@ -8925,30 +9321,30 @@
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.bold.hovered",
-   "css": "--text-on-light-surface-comete-bold-hovered",
+   "path": "text.on-light-surface.comete.primary.bold.hovered",
+   "css": "--text-on-light-surface-comete-primary-bold-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#2354aa",
    "alias": "comete.blue.800",
-   "description": "État survolé de text.on-light-surface.comete.bold.default.",
+   "description": "État survolé de text.on-light-surface.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.bold.pressed",
-   "css": "--text-on-light-surface-comete-bold-pressed",
+   "path": "text.on-light-surface.comete.primary.bold.pressed",
+   "css": "--text-on-light-surface-comete-primary-bold-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#224986",
    "dark": "#224986",
    "alias": "comete.blue.900",
-   "description": "État pressé de text.on-light-surface.comete.bold.default.",
+   "description": "État pressé de text.on-light-surface.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-light-surface.comete.boldest.default",
-   "css": "--text-on-light-surface-comete-boldest-default",
+   "path": "text.on-light-surface.comete.primary.boldest.default",
+   "css": "--text-on-light-surface-comete-primary-boldest-default",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
@@ -8958,15 +9354,147 @@
    "deprecated": null
   },
   {
+   "path": "text.on-light-surface.comete.primary.boldest.hovered",
+   "css": "--text-on-light-surface-comete-primary-boldest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#224986",
+   "alias": "comete.blue.900",
+   "description": "État survolé de text.on-light-surface.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-light-surface.comete.primary.boldest.pressed",
+   "css": "--text-on-light-surface-comete-primary-boldest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#1e3661",
+   "dark": "#1e3661",
+   "alias": "comete.blue.950",
+   "description": "État pressé de text.on-light-surface.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-light-surface.comete.subtlest.default",
+   "css": "--text-on-light-surface-comete-subtlest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#429aef",
+   "dark": "#429aef",
+   "alias": "text.on-light-surface.comete.primary.subtlest.default",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.subtlest.default.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.subtlest.hovered",
+   "css": "--text-on-light-surface-comete-subtlest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2c7ee4",
+   "dark": "#2c7ee4",
+   "alias": "text.on-light-surface.comete.primary.subtlest.hovered",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.subtlest.hovered.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.subtlest.pressed",
+   "css": "--text-on-light-surface-comete-subtlest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#2467d1",
+   "alias": "text.on-light-surface.comete.primary.subtlest.pressed",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.subtlest.pressed.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.subtle.default",
+   "css": "--text-on-light-surface-comete-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2c7ee4",
+   "dark": "#2c7ee4",
+   "alias": "text.on-light-surface.comete.primary.subtle.default",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.subtle.default.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.subtle.hovered",
+   "css": "--text-on-light-surface-comete-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#2467d1",
+   "alias": "text.on-light-surface.comete.primary.subtle.hovered",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.subtle.hovered.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.subtle.pressed",
+   "css": "--text-on-light-surface-comete-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#2354aa",
+   "alias": "text.on-light-surface.comete.primary.subtle.pressed",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.subtle.pressed.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.bold.default",
+   "css": "--text-on-light-surface-comete-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#2467d1",
+   "alias": "text.on-light-surface.comete.primary.bold.default",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.bold.default.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.bold.hovered",
+   "css": "--text-on-light-surface-comete-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#2354aa",
+   "alias": "text.on-light-surface.comete.primary.bold.hovered",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.bold.hovered.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.bold.pressed",
+   "css": "--text-on-light-surface-comete-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#224986",
+   "alias": "text.on-light-surface.comete.primary.bold.pressed",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.bold.pressed.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-light-surface.comete.boldest.default",
+   "css": "--text-on-light-surface-comete-boldest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#2354aa",
+   "alias": "text.on-light-surface.comete.primary.boldest.default",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.boldest.default.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
    "path": "text.on-light-surface.comete.boldest.hovered",
    "css": "--text-on-light-surface-comete-boldest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#224986",
    "dark": "#224986",
-   "alias": "comete.blue.900",
-   "description": "État survolé de text.on-light-surface.comete.boldest.default.",
-   "deprecated": null
+   "alias": "text.on-light-surface.comete.primary.boldest.hovered",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.boldest.hovered.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.on-light-surface.comete.boldest.pressed",
@@ -8975,9 +9503,9 @@
    "type": "color",
    "light": "#1e3661",
    "dark": "#1e3661",
-   "alias": "comete.blue.950",
-   "description": "État pressé de text.on-light-surface.comete.boldest.default.",
-   "deprecated": null
+   "alias": "text.on-light-surface.comete.primary.boldest.pressed",
+   "description": "DEPRECATED : utiliser text.on-light-surface.comete.primary.boldest.pressed.",
+   "deprecated": "Remplacé par `text.on-light-surface.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.on-light-surface.brand.subtlest.default",
@@ -8987,7 +9515,7 @@
    "light": "#429aef",
    "dark": "#429aef",
    "alias": "comete.blue.500",
-   "description": "Miroir de text.on-light-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-light-surface.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -9020,7 +9548,7 @@
    "light": "#2c7ee4",
    "dark": "#2c7ee4",
    "alias": "comete.blue.600",
-   "description": "Miroir de text.on-light-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-light-surface.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -9053,7 +9581,7 @@
    "light": "#2467d1",
    "dark": "#2467d1",
    "alias": "comete.blue.700",
-   "description": "Miroir de text.on-light-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-light-surface.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -9086,7 +9614,7 @@
    "light": "#2354aa",
    "dark": "#2354aa",
    "alias": "comete.blue.800",
-   "description": "Miroir de text.on-light-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-light-surface.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -10443,8 +10971,8 @@
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.subtlest.default",
-   "css": "--text-on-dark-surface-comete-subtlest-default",
+   "path": "text.on-dark-surface.comete.primary.subtlest.default",
+   "css": "--text-on-dark-surface-comete-primary-subtlest-default",
    "tier": "theme",
    "type": "color",
    "light": "#2c7ee4",
@@ -10454,30 +10982,30 @@
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.subtlest.hovered",
-   "css": "--text-on-dark-surface-comete-subtlest-hovered",
+   "path": "text.on-dark-surface.comete.primary.subtlest.hovered",
+   "css": "--text-on-dark-surface-comete-primary-subtlest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#429aef",
    "dark": "#429aef",
    "alias": "comete.blue.500",
-   "description": "État survolé de text.on-dark-surface.comete.subtlest.default.",
+   "description": "État survolé de text.on-dark-surface.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.subtlest.pressed",
-   "css": "--text-on-dark-surface-comete-subtlest-pressed",
+   "path": "text.on-dark-surface.comete.primary.subtlest.pressed",
+   "css": "--text-on-dark-surface-comete-primary-subtlest-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#66b8f4",
    "dark": "#66b8f4",
    "alias": "comete.blue.400",
-   "description": "État pressé de text.on-dark-surface.comete.subtlest.default.",
+   "description": "État pressé de text.on-dark-surface.comete.primary.subtlest.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.subtle.default",
-   "css": "--text-on-dark-surface-comete-subtle-default",
+   "path": "text.on-dark-surface.comete.primary.subtle.default",
+   "css": "--text-on-dark-surface-comete-primary-subtle-default",
    "tier": "theme",
    "type": "color",
    "light": "#429aef",
@@ -10487,30 +11015,30 @@
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.subtle.hovered",
-   "css": "--text-on-dark-surface-comete-subtle-hovered",
+   "path": "text.on-dark-surface.comete.primary.subtle.hovered",
+   "css": "--text-on-dark-surface-comete-primary-subtle-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#66b8f4",
    "dark": "#66b8f4",
    "alias": "comete.blue.400",
-   "description": "État survolé de text.on-dark-surface.comete.subtle.default.",
+   "description": "État survolé de text.on-dark-surface.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.subtle.pressed",
-   "css": "--text-on-dark-surface-comete-subtle-pressed",
+   "path": "text.on-dark-surface.comete.primary.subtle.pressed",
+   "css": "--text-on-dark-surface-comete-primary-subtle-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#97d2f9",
    "dark": "#97d2f9",
    "alias": "comete.blue.300",
-   "description": "État pressé de text.on-dark-surface.comete.subtle.default.",
+   "description": "État pressé de text.on-dark-surface.comete.primary.subtle.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.bold.default",
-   "css": "--text-on-dark-surface-comete-bold-default",
+   "path": "text.on-dark-surface.comete.primary.bold.default",
+   "css": "--text-on-dark-surface-comete-primary-bold-default",
    "tier": "theme",
    "type": "color",
    "light": "#66b8f4",
@@ -10520,30 +11048,30 @@
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.bold.hovered",
-   "css": "--text-on-dark-surface-comete-bold-hovered",
+   "path": "text.on-dark-surface.comete.primary.bold.hovered",
+   "css": "--text-on-dark-surface-comete-primary-bold-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#97d2f9",
    "dark": "#97d2f9",
    "alias": "comete.blue.300",
-   "description": "État survolé de text.on-dark-surface.comete.bold.default.",
+   "description": "État survolé de text.on-dark-surface.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.bold.pressed",
-   "css": "--text-on-dark-surface-comete-bold-pressed",
+   "path": "text.on-dark-surface.comete.primary.bold.pressed",
+   "css": "--text-on-dark-surface-comete-primary-bold-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#c1e3fc",
    "alias": "comete.blue.200",
-   "description": "État pressé de text.on-dark-surface.comete.bold.default.",
+   "description": "État pressé de text.on-dark-surface.comete.primary.bold.default.",
    "deprecated": null
   },
   {
-   "path": "text.on-dark-surface.comete.boldest.default",
-   "css": "--text-on-dark-surface-comete-boldest-default",
+   "path": "text.on-dark-surface.comete.primary.boldest.default",
+   "css": "--text-on-dark-surface-comete-primary-boldest-default",
    "tier": "theme",
    "type": "color",
    "light": "#97d2f9",
@@ -10553,15 +11081,213 @@
    "deprecated": null
   },
   {
+   "path": "text.on-dark-surface.comete.primary.boldest.hovered",
+   "css": "--text-on-dark-surface-comete-primary-boldest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#c1e3fc",
+   "alias": "comete.blue.200",
+   "description": "État survolé de text.on-dark-surface.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.primary.boldest.pressed",
+   "css": "--text-on-dark-surface-comete-primary-boldest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#dceefd",
+   "dark": "#dceefd",
+   "alias": "comete.blue.100",
+   "description": "État pressé de text.on-dark-surface.comete.primary.boldest.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.secondary.subtle.default",
+   "css": "--text-on-dark-surface-comete-secondary-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#f8bf01",
+   "dark": "#f8bf01",
+   "alias": "comete.yellow.500",
+   "description": "Texte d’accent Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemple : mots mis en avant d’un titre sur surface.comete.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.secondary.subtle.hovered",
+   "css": "--text-on-dark-surface-comete-secondary-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#ffe31c",
+   "dark": "#ffe31c",
+   "alias": "comete.yellow.400",
+   "description": "État survolé de text.on-dark-surface.comete.secondary.subtle.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.secondary.subtle.pressed",
+   "css": "--text-on-dark-surface-comete-secondary-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fff146",
+   "dark": "#fff146",
+   "alias": "comete.yellow.300",
+   "description": "État pressé de text.on-dark-surface.comete.secondary.subtle.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.secondary.bold.default",
+   "css": "--text-on-dark-surface-comete-secondary-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fff146",
+   "dark": "#fff146",
+   "alias": "comete.yellow.300",
+   "description": "Texte d’accent Comète fixe le plus lumineux sur une surface sombre fixe, identique dans les deux thèmes. Pour un accent plus soutenu que text.on-dark-surface.comete.secondary.subtle.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.secondary.bold.hovered",
+   "css": "--text-on-dark-surface-comete-secondary-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffa86",
+   "dark": "#fffa86",
+   "alias": "comete.yellow.200",
+   "description": "État survolé de text.on-dark-surface.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.secondary.bold.pressed",
+   "css": "--text-on-dark-surface-comete-secondary-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffcc5",
+   "dark": "#fffcc5",
+   "alias": "comete.yellow.100",
+   "description": "État pressé de text.on-dark-surface.comete.secondary.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.on-dark-surface.comete.subtlest.default",
+   "css": "--text-on-dark-surface-comete-subtlest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2c7ee4",
+   "dark": "#2c7ee4",
+   "alias": "text.on-dark-surface.comete.primary.subtlest.default",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtlest.default.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.subtlest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.subtlest.hovered",
+   "css": "--text-on-dark-surface-comete-subtlest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#429aef",
+   "dark": "#429aef",
+   "alias": "text.on-dark-surface.comete.primary.subtlest.hovered",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtlest.hovered.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.subtlest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.subtlest.pressed",
+   "css": "--text-on-dark-surface-comete-subtlest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#66b8f4",
+   "dark": "#66b8f4",
+   "alias": "text.on-dark-surface.comete.primary.subtlest.pressed",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtlest.pressed.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.subtlest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.subtle.default",
+   "css": "--text-on-dark-surface-comete-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#429aef",
+   "dark": "#429aef",
+   "alias": "text.on-dark-surface.comete.primary.subtle.default",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtle.default.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.subtle.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.subtle.hovered",
+   "css": "--text-on-dark-surface-comete-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#66b8f4",
+   "dark": "#66b8f4",
+   "alias": "text.on-dark-surface.comete.primary.subtle.hovered",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtle.hovered.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.subtle.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.subtle.pressed",
+   "css": "--text-on-dark-surface-comete-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#97d2f9",
+   "dark": "#97d2f9",
+   "alias": "text.on-dark-surface.comete.primary.subtle.pressed",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtle.pressed.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.subtle.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.bold.default",
+   "css": "--text-on-dark-surface-comete-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#66b8f4",
+   "dark": "#66b8f4",
+   "alias": "text.on-dark-surface.comete.primary.bold.default",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.bold.default.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.bold.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.bold.hovered",
+   "css": "--text-on-dark-surface-comete-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#97d2f9",
+   "dark": "#97d2f9",
+   "alias": "text.on-dark-surface.comete.primary.bold.hovered",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.bold.hovered.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.bold.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.bold.pressed",
+   "css": "--text-on-dark-surface-comete-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#c1e3fc",
+   "alias": "text.on-dark-surface.comete.primary.bold.pressed",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.bold.pressed.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.bold.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "text.on-dark-surface.comete.boldest.default",
+   "css": "--text-on-dark-surface-comete-boldest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#97d2f9",
+   "dark": "#97d2f9",
+   "alias": "text.on-dark-surface.comete.primary.boldest.default",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.boldest.default.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.boldest.default` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
    "path": "text.on-dark-surface.comete.boldest.hovered",
    "css": "--text-on-dark-surface-comete-boldest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#c1e3fc",
-   "alias": "comete.blue.200",
-   "description": "État survolé de text.on-dark-surface.comete.boldest.default.",
-   "deprecated": null
+   "alias": "text.on-dark-surface.comete.primary.boldest.hovered",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.boldest.hovered.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.on-dark-surface.comete.boldest.pressed",
@@ -10570,9 +11296,9 @@
    "type": "color",
    "light": "#dceefd",
    "dark": "#dceefd",
-   "alias": "comete.blue.100",
-   "description": "État pressé de text.on-dark-surface.comete.boldest.default.",
-   "deprecated": null
+   "alias": "text.on-dark-surface.comete.primary.boldest.pressed",
+   "description": "DEPRECATED : utiliser text.on-dark-surface.comete.primary.boldest.pressed.",
+   "deprecated": "Remplacé par `text.on-dark-surface.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "text.on-dark-surface.brand.subtlest.default",
@@ -10582,7 +11308,7 @@
    "light": "#2c7ee4",
    "dark": "#2c7ee4",
    "alias": "comete.blue.600",
-   "description": "Miroir de text.on-dark-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-dark-surface.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -10615,7 +11341,7 @@
    "light": "#429aef",
    "dark": "#429aef",
    "alias": "comete.blue.500",
-   "description": "Miroir de text.on-dark-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-dark-surface.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -10648,7 +11374,7 @@
    "light": "#66b8f4",
    "dark": "#66b8f4",
    "alias": "comete.blue.400",
-   "description": "Miroir de text.on-dark-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-dark-surface.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -10681,7 +11407,7 @@
    "light": "#97d2f9",
    "dark": "#97d2f9",
    "alias": "comete.blue.300",
-   "description": "Miroir de text.on-dark-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de text.on-dark-surface.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -11895,6 +12621,72 @@
    "deprecated": null
   },
   {
+   "path": "text.cycle.day.bold.default",
+   "css": "--text-cycle-day-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c56509",
+   "dark": "#feb939",
+   "alias": "orange.700",
+   "description": "Texte d’une vacation de jour dans un planning, sur la surface du thème ou sur background.cycle.day.subtle.default. Exemples : libellé de cellule, légende.",
+   "deprecated": null
+  },
+  {
+   "path": "text.cycle.day.bold.hovered",
+   "css": "--text-cycle-day-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#9c4f10",
+   "dark": "#ffd672",
+   "alias": "orange.800",
+   "description": "État survolé de text.cycle.day.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.cycle.day.bold.pressed",
+   "css": "--text-cycle-day-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#7e4210",
+   "dark": "#ffe8a9",
+   "alias": "orange.900",
+   "description": "État pressé de text.cycle.day.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.cycle.night.bold.default",
+   "css": "--text-cycle-night-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#0060b0",
+   "dark": "#26b5ff",
+   "alias": "blue.700",
+   "description": "Texte d’une vacation de nuit dans un planning, sur la surface du thème ou sur background.cycle.night.subtle.default. Exemples : libellé de cellule, légende.",
+   "deprecated": null
+  },
+  {
+   "path": "text.cycle.night.bold.hovered",
+   "css": "--text-cycle-night-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#005391",
+   "dark": "#71cdff",
+   "alias": "blue.800",
+   "description": "État survolé de text.cycle.night.bold.default.",
+   "deprecated": null
+  },
+  {
+   "path": "text.cycle.night.bold.pressed",
+   "css": "--text-cycle-night-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#034477",
+   "dark": "#b4e3ff",
+   "alias": "blue.900",
+   "description": "État pressé de text.cycle.night.bold.default.",
+   "deprecated": null
+  },
+  {
    "path": "border.neutral",
    "css": "--border-neutral",
    "tier": "theme",
@@ -11994,19 +12786,19 @@
    "deprecated": null
   },
   {
-   "path": "border.comete.subtle",
-   "css": "--border-comete-subtle",
+   "path": "border.comete.primary.subtle",
+   "css": "--border-comete-primary-subtle",
    "tier": "theme",
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
    "alias": "comete.blue.200",
-   "description": "Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.subtlest.default. Décorative : ne porte pas seule une information.",
+   "description": "Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.default. Décorative : ne porte pas seule une information.",
    "deprecated": null
   },
   {
-   "path": "border.comete.bold",
-   "css": "--border-comete-bold",
+   "path": "border.comete.primary.bold",
+   "css": "--border-comete-primary-bold",
    "tier": "theme",
    "type": "color",
    "light": "#224986",
@@ -12016,15 +12808,70 @@
    "deprecated": null
   },
   {
+   "path": "border.comete.primary.boldest",
+   "css": "--border-comete-primary-boldest",
+   "tier": "theme",
+   "type": "color",
+   "light": "#1e3661",
+   "dark": "#f0f8fe",
+   "alias": "comete.blue.950",
+   "description": "Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold).",
+   "deprecated": null
+  },
+  {
+   "path": "border.comete.secondary.subtle",
+   "css": "--border-comete-secondary-subtle",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fffa86",
+   "dark": "#975309",
+   "alias": "comete.yellow.200",
+   "description": "Filet d’accent Comète discret, pour un élément de décoration. Exemple : encart sur background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information.",
+   "deprecated": null
+  },
+  {
+   "path": "border.comete.secondary.bold",
+   "css": "--border-comete-secondary-bold",
+   "tier": "theme",
+   "type": "color",
+   "light": "#f8bf01",
+   "dark": "#f8bf01",
+   "alias": "comete.yellow.500",
+   "description": "Filet d’accent Comète appuyé, pour un élément de décoration qui doit ressortir. Exemple : soulignement d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold).",
+   "deprecated": null
+  },
+  {
+   "path": "border.comete.subtle",
+   "css": "--border-comete-subtle",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#2354aa",
+   "alias": "border.comete.primary.subtle",
+   "description": "DEPRECATED : utiliser border.comete.primary.subtle.",
+   "deprecated": "Remplacé par `border.comete.primary.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
+   "path": "border.comete.bold",
+   "css": "--border-comete-bold",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#dceefd",
+   "alias": "border.comete.primary.bold",
+   "description": "DEPRECATED : utiliser border.comete.primary.bold.",
+   "deprecated": "Remplacé par `border.comete.primary.bold` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
    "path": "border.comete.boldest",
    "css": "--border-comete-boldest",
    "tier": "theme",
    "type": "color",
    "light": "#1e3661",
    "dark": "#f0f8fe",
-   "alias": "comete.blue.950",
-   "description": "Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.bold).",
-   "deprecated": null
+   "alias": "border.comete.primary.boldest",
+   "description": "DEPRECATED : utiliser border.comete.primary.boldest.",
+   "deprecated": "Remplacé par `border.comete.primary.boldest` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.brand.subtle",
@@ -12034,7 +12881,7 @@
    "light": "#c1e3fc",
    "dark": "#2354aa",
    "alias": "comete.blue.200",
-   "description": "Miroir de border.comete.subtle pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de border.comete.primary.subtle pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -12045,7 +12892,7 @@
    "light": "#224986",
    "dark": "#dceefd",
    "alias": "comete.blue.900",
-   "description": "Miroir de border.comete.bold pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -12056,7 +12903,7 @@
    "light": "#1e3661",
    "dark": "#f0f8fe",
    "alias": "comete.blue.950",
-   "description": "Miroir de border.comete.boldest pour la charte du client (BrandProvider).",
+   "description": "Miroir de border.comete.primary.boldest pour la charte du client (BrandProvider).",
    "deprecated": null
   },
   {
@@ -12308,9 +13155,9 @@
    "type": "color",
    "light": "#71cdff",
    "dark": "#0060b0",
-   "alias": "blue.300",
-   "description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-   "deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "border.cycle.night.subtle",
+   "description": "DEPRECATED : utiliser border.cycle.night.subtle.",
+   "deprecated": "Remplacé par `border.cycle.night.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.night.bold",
@@ -12319,9 +13166,9 @@
    "type": "color",
    "light": "#0076d8",
    "dark": "#009bfe",
-   "alias": "blue.600",
-   "description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-   "deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "border.cycle.night.bold",
+   "description": "DEPRECATED : utiliser border.cycle.night.bold.",
+   "deprecated": "Remplacé par `border.cycle.night.bold` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.day.subtle",
@@ -12330,9 +13177,9 @@
    "type": "color",
    "light": "#fff6d4",
    "dark": "#7e4210",
-   "alias": "orange.100",
-   "description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-   "deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "border.cycle.day.subtle",
+   "description": "DEPRECATED : utiliser border.cycle.day.subtle.",
+   "deprecated": "Remplacé par `border.cycle.day.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.day.bold",
@@ -12341,9 +13188,9 @@
    "type": "color",
    "light": "#f68909",
    "dark": "#fca013",
-   "alias": "orange.600",
-   "description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-   "deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "border.cycle.day.bold",
+   "description": "DEPRECATED : utiliser border.cycle.day.bold.",
+   "deprecated": "Remplacé par `border.cycle.day.bold` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.focused",
@@ -12390,8 +13237,8 @@
    "deprecated": null
   },
   {
-   "path": "border.on-dark-surface.comete",
-   "css": "--border-on-dark-surface-comete",
+   "path": "border.on-dark-surface.comete.primary",
+   "css": "--border-on-dark-surface-comete-primary",
    "tier": "theme",
    "type": "color",
    "light": "#dceefd",
@@ -12399,6 +13246,17 @@
    "alias": "comete.blue.100",
    "description": "Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes.",
    "deprecated": null
+  },
+  {
+   "path": "border.on-dark-surface.comete",
+   "css": "--border-on-dark-surface-comete",
+   "tier": "theme",
+   "type": "color",
+   "light": "#dceefd",
+   "dark": "#dceefd",
+   "alias": "border.on-dark-surface.comete.primary",
+   "description": "DEPRECATED : utiliser border.on-dark-surface.comete.primary.",
+   "deprecated": "Remplacé par `border.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.on-dark-surface.brand",
@@ -12522,8 +13380,8 @@
    "deprecated": null
   },
   {
-   "path": "border.on-light-surface.comete",
-   "css": "--border-on-light-surface-comete",
+   "path": "border.on-light-surface.comete.primary",
+   "css": "--border-on-light-surface-comete-primary",
    "tier": "theme",
    "type": "color",
    "light": "#224986",
@@ -12531,6 +13389,17 @@
    "alias": "comete.blue.900",
    "description": "Bordure comete fixe sur une surface claire fixe, dans les deux thèmes.",
    "deprecated": null
+  },
+  {
+   "path": "border.on-light-surface.comete",
+   "css": "--border-on-light-surface-comete",
+   "tier": "theme",
+   "type": "color",
+   "light": "#224986",
+   "dark": "#224986",
+   "alias": "border.on-light-surface.comete.primary",
+   "description": "DEPRECATED : utiliser border.on-light-surface.comete.primary.",
+   "deprecated": "Remplacé par `border.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "border.on-light-surface.brand",
@@ -12665,6 +13534,50 @@
    "deprecated": null
   },
   {
+   "path": "border.cycle.day.subtle",
+   "css": "--border-cycle-day-subtle",
+   "tier": "theme",
+   "type": "color",
+   "light": "#fff6d4",
+   "dark": "#7e4210",
+   "alias": "orange.100",
+   "description": "Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information.",
+   "deprecated": null
+  },
+  {
+   "path": "border.cycle.day.bold",
+   "css": "--border-cycle-day-bold",
+   "tier": "theme",
+   "type": "color",
+   "light": "#f68909",
+   "dark": "#fca013",
+   "alias": "orange.600",
+   "description": "Bordure appuyée d’une vacation de jour, pour une cellule ou un repère qui doit ressortir du planning.",
+   "deprecated": null
+  },
+  {
+   "path": "border.cycle.night.subtle",
+   "css": "--border-cycle-night-subtle",
+   "tier": "theme",
+   "type": "color",
+   "light": "#71cdff",
+   "dark": "#0060b0",
+   "alias": "blue.300",
+   "description": "Bordure discrète d’une vacation de nuit dans un planning. Exemple : cellule sur background.cycle.night.subtle.default. Décorative : ne porte pas seule une information.",
+   "deprecated": null
+  },
+  {
+   "path": "border.cycle.night.bold",
+   "css": "--border-cycle-night-bold",
+   "tier": "theme",
+   "type": "color",
+   "light": "#0076d8",
+   "dark": "#009bfe",
+   "alias": "blue.600",
+   "description": "Bordure appuyée d’une vacation de nuit, pour une cellule ou un repère qui doit ressortir du planning.",
+   "deprecated": null
+  },
+  {
    "path": "icon.neutral.subtlest",
    "css": "--icon-neutral-subtlest",
    "tier": "theme",
@@ -12764,8 +13677,8 @@
    "deprecated": null
   },
   {
-   "path": "icon.comete",
-   "css": "--icon-comete",
+   "path": "icon.comete.primary",
+   "css": "--icon-comete-primary",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
@@ -12775,15 +13688,37 @@
    "deprecated": null
   },
   {
+   "path": "icon.comete.secondary",
+   "css": "--icon-comete-secondary",
+   "tier": "theme",
+   "type": "color",
+   "light": "#f8bf01",
+   "dark": "#f8bf01",
+   "alias": "comete.yellow.500",
+   "description": "Icône d’accent Comète aux couleurs secondaires de la marque, pour un pictogramme de décoration. Ne porte pas seule une information.",
+   "deprecated": null
+  },
+  {
+   "path": "icon.comete",
+   "css": "--icon-comete",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#c1e3fc",
+   "alias": "icon.comete.primary",
+   "description": "DEPRECATED : utiliser icon.comete.primary.",
+   "deprecated": "Remplacé par `icon.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
+  },
+  {
    "path": "icon.comete.default",
    "css": "--icon-comete-default",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#c1e3fc",
-   "alias": "icon.comete",
-   "description": "DEPRECATED : utiliser icon.comete.",
-   "deprecated": "Remplacé par `icon.comete` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "icon.comete.primary",
+   "description": "DEPRECATED : utiliser icon.comete.primary.",
+   "deprecated": "Remplacé par `icon.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "icon.comete.boldest",
@@ -12804,7 +13739,7 @@
    "light": "#2354aa",
    "dark": "#c1e3fc",
    "alias": "comete.blue.800",
-   "description": "Miroir de icon.comete pour la charte du client (BrandProvider).",
+   "description": "Miroir de icon.comete.primary pour la charte du client (BrandProvider).",
    "deprecated": null
   },
   {
@@ -12957,9 +13892,9 @@
    "type": "color",
    "light": "#0076d8",
    "dark": "#26b5ff",
-   "alias": "blue.600",
-   "description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-   "deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "icon.cycle.night",
+   "description": "DEPRECATED : utiliser icon.cycle.night.",
+   "deprecated": "Remplacé par `icon.cycle.night` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "icon.day",
@@ -12968,9 +13903,9 @@
    "type": "color",
    "light": "#f68909",
    "dark": "#feb939",
-   "alias": "orange.600",
-   "description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-   "deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
+   "alias": "icon.cycle.day",
+   "description": "DEPRECATED : utiliser icon.cycle.day.",
+   "deprecated": "Remplacé par `icon.cycle.day` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "icon.on-light-surface",
@@ -12984,15 +13919,26 @@
    "deprecated": null
   },
   {
+   "path": "icon.on-light-surface.comete.primary",
+   "css": "--icon-on-light-surface-comete-primary",
+   "tier": "theme",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#2354aa",
+   "alias": "comete.blue.800",
+   "description": "Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.comete.primary.bold.default.",
+   "deprecated": null
+  },
+  {
    "path": "icon.on-light-surface.comete",
    "css": "--icon-on-light-surface-comete",
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
    "dark": "#2354aa",
-   "alias": "comete.blue.800",
-   "description": "Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.comete.bold.default.",
-   "deprecated": null
+   "alias": "icon.on-light-surface.comete.primary",
+   "description": "DEPRECATED : utiliser icon.on-light-surface.comete.primary.",
+   "deprecated": "Remplacé par `icon.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "icon.on-light-surface.brand",
@@ -13002,7 +13948,7 @@
    "light": "#2354aa",
    "dark": "#2354aa",
    "alias": "comete.blue.800",
-   "description": "Miroir de icon.on-light-surface.comete pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de icon.on-light-surface.comete.primary pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -13116,15 +14062,26 @@
    "deprecated": null
   },
   {
+   "path": "icon.on-dark-surface.comete.primary",
+   "css": "--icon-on-dark-surface-comete-primary",
+   "tier": "theme",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#c1e3fc",
+   "alias": "comete.blue.200",
+   "description": "Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.comete.primary.bold.default.",
+   "deprecated": null
+  },
+  {
    "path": "icon.on-dark-surface.comete",
    "css": "--icon-on-dark-surface-comete",
    "tier": "theme",
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#c1e3fc",
-   "alias": "comete.blue.200",
-   "description": "Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.comete.bold.default.",
-   "deprecated": null
+   "alias": "icon.on-dark-surface.comete.primary",
+   "description": "DEPRECATED : utiliser icon.on-dark-surface.comete.primary.",
+   "deprecated": "Remplacé par `icon.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré."
   },
   {
    "path": "icon.on-dark-surface.brand",
@@ -13134,7 +14091,7 @@
    "light": "#c1e3fc",
    "dark": "#c1e3fc",
    "alias": "comete.blue.200",
-   "description": "Miroir de icon.on-dark-surface.comete pour la charte du client, surchargé par BrandProvider.",
+   "description": "Miroir de icon.on-dark-surface.comete.primary pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null
   },
   {
@@ -13237,6 +14194,28 @@
    "deprecated": null
   },
   {
+   "path": "icon.cycle.day",
+   "css": "--icon-cycle-day",
+   "tier": "theme",
+   "type": "color",
+   "light": "#f68909",
+   "dark": "#feb939",
+   "alias": "orange.600",
+   "description": "Icône d’une vacation de jour dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé.",
+   "deprecated": null
+  },
+  {
+   "path": "icon.cycle.night",
+   "css": "--icon-cycle-night",
+   "tier": "theme",
+   "type": "color",
+   "light": "#0076d8",
+   "dark": "#26b5ff",
+   "alias": "blue.600",
+   "description": "Icône d’une vacation de nuit dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé.",
+   "deprecated": null
+  },
+  {
    "path": "logo.comete.neutral",
    "css": "--logo-comete-neutral",
    "tier": "theme",
@@ -13255,7 +14234,7 @@
    "light": "#1e3661",
    "dark": "#ffffff",
    "alias": "comete.blue.950",
-   "description": "Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.boldest.default ou surface.comete).",
+   "description": "Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.primary.boldest.default ou surface.comete).",
    "deprecated": null
   },
   {
@@ -13617,7 +14596,7 @@
    "type": "color",
    "light": "#dceefd",
    "dark": "#224986",
-   "alias": "background.comete.subtlest.default",
+   "alias": "background.comete.primary.subtlest.default",
    "description": "Fond de l’avatar comete. Texte en avatar.color.comete.text, icône en avatar.color.comete.icon.",
    "deprecated": null
   },
@@ -13628,7 +14607,7 @@
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
-   "alias": "background.comete.subtlest.hovered",
+   "alias": "background.comete.primary.subtlest.hovered",
    "description": "État survolé de avatar.color.comete.background.default.",
    "deprecated": null
   },
@@ -13639,7 +14618,7 @@
    "type": "color",
    "light": "#97d2f9",
    "dark": "#2467d1",
-   "alias": "background.comete.subtlest.pressed",
+   "alias": "background.comete.primary.subtlest.pressed",
    "description": "État pressé de avatar.color.comete.background.default.",
    "deprecated": null
   },
@@ -13650,7 +14629,7 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "text.comete.boldest.default",
+   "alias": "text.comete.primary.boldest.default",
    "description": "Initiales de l’avatar comete",
    "deprecated": null
   },
@@ -13661,7 +14640,7 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#c1e3fc",
-   "alias": "icon.comete",
+   "alias": "icon.comete.primary",
    "description": "Icône de l’avatar comete",
    "deprecated": null
   },
@@ -14453,7 +15432,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#2467d1",
-   "alias": "background.comete.bold.default",
+   "alias": "background.comete.primary.bold.default",
    "description": "Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client.",
    "deprecated": null
   },
@@ -14860,7 +15839,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#2467d1",
-   "alias": "background.comete.bold.default",
+   "alias": "background.comete.primary.bold.default",
    "description": "Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default.",
    "deprecated": null
   },
@@ -14871,7 +15850,7 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#2c7ee4",
-   "alias": "background.comete.bold.hovered",
+   "alias": "background.comete.primary.bold.hovered",
    "description": "État survolé de button.color.contained.comete.background.default.",
    "deprecated": null
   },
@@ -14882,7 +15861,7 @@
    "type": "color",
    "light": "#224986",
    "dark": "#429aef",
-   "alias": "background.comete.bold.pressed",
+   "alias": "background.comete.primary.bold.pressed",
    "description": "État pressé de button.color.contained.comete.background.default.",
    "deprecated": null
   },
@@ -15509,7 +16488,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#66b8f4",
-   "alias": "text.comete.bold.default",
+   "alias": "text.comete.primary.bold.default",
    "description": "Texte au repos du bouton outlined comete.",
    "deprecated": null
   },
@@ -15520,7 +16499,7 @@
    "type": "color",
    "light": "#224986",
    "dark": "#dceefd",
-   "alias": "border.comete.bold",
+   "alias": "border.comete.primary.bold",
    "description": "Bordure au repos du bouton outlined comete.",
    "deprecated": null
   },
@@ -15531,7 +16510,7 @@
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
-   "alias": "background.comete.subtlest.hovered",
+   "alias": "background.comete.primary.subtlest.hovered",
    "description": "Fond du bouton outlined comete au survol. Transparent au repos.",
    "deprecated": null
   },
@@ -15542,7 +16521,7 @@
    "type": "color",
    "light": "#97d2f9",
    "dark": "#2467d1",
-   "alias": "background.comete.subtlest.pressed",
+   "alias": "background.comete.primary.subtlest.pressed",
    "description": "Fond du bouton outlined comete à l’appui. Transparent au repos.",
    "deprecated": null
   },
@@ -16125,7 +17104,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#66b8f4",
-   "alias": "text.comete.bold.default",
+   "alias": "text.comete.primary.bold.default",
    "description": "Texte au repos du bouton subtle comete.",
    "deprecated": null
   },
@@ -16136,7 +17115,7 @@
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
-   "alias": "background.comete.subtlest.hovered",
+   "alias": "background.comete.primary.subtlest.hovered",
    "description": "Fond du bouton subtle comete au survol. Transparent au repos.",
    "deprecated": null
   },
@@ -16147,7 +17126,7 @@
    "type": "color",
    "light": "#97d2f9",
    "dark": "#2467d1",
-   "alias": "background.comete.subtlest.pressed",
+   "alias": "background.comete.primary.subtlest.pressed",
    "description": "Fond du bouton subtle comete à l’appui. Transparent au repos.",
    "deprecated": null
   },
@@ -16554,7 +17533,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#66b8f4",
-   "alias": "text.comete.bold.default",
+   "alias": "text.comete.primary.bold.default",
    "description": "Texte au repos du bouton link comete.",
    "deprecated": null
   },
@@ -16565,7 +17544,7 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "text.comete.bold.hovered",
+   "alias": "text.comete.primary.bold.hovered",
    "description": "État survolé de button.color.link.comete.text.default.",
    "deprecated": null
   },
@@ -16576,7 +17555,7 @@
    "type": "color",
    "light": "#224986",
    "dark": "#c1e3fc",
-   "alias": "text.comete.bold.pressed",
+   "alias": "text.comete.primary.bold.pressed",
    "description": "État pressé de button.color.link.comete.text.default.",
    "deprecated": null
   },
@@ -17049,7 +18028,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#66b8f4",
-   "alias": "text.comete.bold.default",
+   "alias": "text.comete.primary.bold.default",
    "description": "Texte au repos du bouton link-subtle comete.",
    "deprecated": null
   },
@@ -17060,7 +18039,7 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#97d2f9",
-   "alias": "text.comete.bold.hovered",
+   "alias": "text.comete.primary.bold.hovered",
    "description": "État survolé de button.color.link-subtle.comete.text.default.",
    "deprecated": null
   },
@@ -17071,7 +18050,7 @@
    "type": "color",
    "light": "#224986",
    "dark": "#c1e3fc",
-   "alias": "text.comete.bold.pressed",
+   "alias": "text.comete.primary.bold.pressed",
    "description": "État pressé de button.color.link-subtle.comete.text.default.",
    "deprecated": null
   },
@@ -17841,7 +18820,7 @@
    "type": "color",
    "light": "#224986",
    "dark": "#dceefd",
-   "alias": "border.comete.bold",
+   "alias": "border.comete.primary.bold",
    "description": "Bordure de la carte outlined comete.",
    "deprecated": null
   },
@@ -18061,7 +19040,7 @@
    "type": "color",
    "light": "#dceefd",
    "dark": "#224986",
-   "alias": "background.comete.subtlest.default",
+   "alias": "background.comete.primary.subtlest.default",
    "description": "Fond de la carte subtle comete au repos.",
    "deprecated": null
   },
@@ -18072,7 +19051,7 @@
    "type": "color",
    "light": "#c1e3fc",
    "dark": "#2354aa",
-   "alias": "background.comete.subtlest.hovered",
+   "alias": "background.comete.primary.subtlest.hovered",
    "description": "État survolé de card.subtle.comete.color.background.default.",
    "deprecated": null
   },
@@ -18083,7 +19062,7 @@
    "type": "color",
    "light": "#97d2f9",
    "dark": "#2467d1",
-   "alias": "background.comete.subtlest.pressed",
+   "alias": "background.comete.primary.subtlest.pressed",
    "description": "État pressé de card.subtle.comete.color.background.default.",
    "deprecated": null
   },
@@ -18479,7 +19458,7 @@
    "type": "color",
    "light": "#2467d1",
    "dark": "#2467d1",
-   "alias": "background.comete.bold.default",
+   "alias": "background.comete.primary.bold.default",
    "description": "Fond de la carte bold comete au repos. Texte en card.bold.comete.color.text.",
    "deprecated": null
   },
@@ -18490,7 +19469,7 @@
    "type": "color",
    "light": "#2354aa",
    "dark": "#2c7ee4",
-   "alias": "background.comete.bold.hovered",
+   "alias": "background.comete.primary.bold.hovered",
    "description": "État survolé de card.bold.comete.color.background.default.",
    "deprecated": null
   },
@@ -18501,7 +19480,7 @@
    "type": "color",
    "light": "#224986",
    "dark": "#429aef",
-   "alias": "background.comete.bold.pressed",
+   "alias": "background.comete.primary.bold.pressed",
    "description": "État pressé de card.bold.comete.color.background.default.",
    "deprecated": null
   },

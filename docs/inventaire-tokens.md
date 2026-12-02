@@ -9,29 +9,29 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Lot | Tokens | Décrits (ok) | À écrire ou réécrire | Non consommés par le DS |
 |---|---:|---:|---:|---:|
-| A | 458 | 415 (91 %) | 0 | 411 |
+| A | 492 | 421 (86 %) | 0 | 448 |
 | B | 120 | 108 (90 %) | 0 | 85 |
-| C | 244 | 199 (82 %) | 0 | 182 |
-| D | 199 | 198 (99 %) | 1 | 77 |
+| C | 300 | 239 (80 %) | 0 | 246 |
+| D | 199 | 198 (99 %) | 1 | 76 |
 | E | 189 | 189 (100 %) | 0 | 186 |
-| F | 622 | 599 (96 %) | 23 | 139 |
-| **Total** | **1832** | **1708 (93 %)** | **24** | **1080** |
+| F | 622 | 599 (96 %) | 23 | 12 |
+| **Total** | **1922** | **1754 (91 %)** | **24** | **1053** |
 
 ## Lot A — sémantique neutre : text, background, border, icon (default, neutral, surface, selected…)
 
-458 tokens.
+492 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--background-neutral-subtlest-default` | color | #f7f8f8 | #374043 | `cool-grey.50` | 13 / 24 | ok | Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile n… |
+| `--background-neutral-subtlest-default` | color | #f7f8f8 | #374043 | `cool-grey.50` | 12 / 24 | ok | Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile n… |
 | `--background-neutral-subtlest-hovered` | color | #eaedee | #3f4a4d | `cool-grey.100` | 6 / 2 | ok | État survolé de background.neutral.subtlest.default. |
 | `--background-neutral-subtlest-pressed` | color | #d8dedf | #49585b | `cool-grey.200` | 5 / 0 | ok | État pressé de background.neutral.subtlest.default. |
-| `--background-neutral-subtle-default` | color | #eaedee | #3f4a4d | `cool-grey.100` | 10 / 10 | ok | Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de … |
-| `--background-neutral-subtle-hovered` | color | #d8dedf | #49585b | `cool-grey.200` | 16 / 1 | ok | État survolé de background.neutral.subtle.default. |
-| `--background-neutral-subtle-pressed` | color | #b5c1c4 | #596b70 | `cool-grey.300` | 13 / 1 | ok | État pressé de background.neutral.subtle.default. |
-| `--background-neutral-bold-default` | color | #49585b | #596b70 | `cool-grey.700` | 10 / 8 | ok | Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce … |
-| `--background-neutral-bold-hovered` | color | #3f4a4d | #6f8488 | `cool-grey.800` | 6 / 0 | ok | État survolé de background.neutral.bold.default. |
-| `--background-neutral-bold-pressed` | color | #374043 | #8d9fa3 | `cool-grey.900` | 6 / 0 | ok | État pressé de background.neutral.bold.default. |
+| `--background-neutral-subtle-default` | color | #eaedee | #3f4a4d | `cool-grey.100` | 9 / 10 | ok | Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de … |
+| `--background-neutral-subtle-hovered` | color | #d8dedf | #49585b | `cool-grey.200` | 15 / 1 | ok | État survolé de background.neutral.subtle.default. |
+| `--background-neutral-subtle-pressed` | color | #b5c1c4 | #596b70 | `cool-grey.300` | 12 / 1 | ok | État pressé de background.neutral.subtle.default. |
+| `--background-neutral-bold-default` | color | #49585b | #596b70 | `cool-grey.700` | 9 / 8 | ok | Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce … |
+| `--background-neutral-bold-hovered` | color | #3f4a4d | #6f8488 | `cool-grey.800` | 5 / 0 | ok | État survolé de background.neutral.bold.default. |
+| `--background-neutral-bold-pressed` | color | #374043 | #8d9fa3 | `cool-grey.900` | 5 / 0 | ok | État pressé de background.neutral.bold.default. |
 | `--background-neutral-boldest-default` | color | #3f4a4d | #d8dedf | `cool-grey.800` | 0 / 0 | ok | Fond neutre le plus contrasté pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.… |
 | `--background-neutral-boldest-hovered` | color | #374043 | #eaedee | `cool-grey.900` | 0 / 0 | ok | État survolé de background.neutral.boldest.default. |
 | `--background-neutral-boldest-pressed` | color | #252a2c | #f7f8f8 | `cool-grey.950` | 0 / 0 | ok | État pressé de background.neutral.boldest.default. |
@@ -102,7 +102,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-inverted-bold-default` | color | #eaedee | #374043 | `cool-grey.100` | 0 / 0 | ok | Texte appuyé sur surface.inverted et sur les fonds qui s’inversent avec le thème, un cran sous text.inverted.… |
 | `--text-inverted-bold-hovered` | color | #d8dedf | #3f4a4d | `cool-grey.200` | 0 / 0 | ok | État survolé de text.inverted.bold.default. |
 | `--text-inverted-bold-pressed` | color | #b5c1c4 | #49585b | `cool-grey.300` | 0 / 0 | ok | État pressé de text.inverted.bold.default. |
-| `--text-inverted-boldest-default` | color | #ffffff | #252a2c | `white.100` | 43 / 5 | ok | Texte principal sur surface.inverted et sur les fonds qui s’inversent avec le thème. Exemples : Snackbar, Tag… |
+| `--text-inverted-boldest-default` | color | #ffffff | #252a2c | `white.100` | 39 / 5 | ok | Texte principal sur surface.inverted et sur les fonds qui s’inversent avec le thème. Exemples : Snackbar, Tag… |
 | `--text-inverted-boldest-hovered` | color | #ffffffcc | #3f4a4d | `white.80` | 0 / 0 | ok | État survolé de text.inverted.boldest.default. |
 | `--text-inverted-boldest-pressed` | color | #ffffffb3 | #49585b | `white.70` | 0 / 0 | ok | État pressé de text.inverted.boldest.default. |
 | `--text-inverted-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.hovered. |
@@ -124,31 +124,43 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-light-surface-neutral-bold-default` | color | #374043 | = | `cool-grey.900` | 0 / 0 | ok | Texte appuyé foncé fixe sur une surface claire fixe, un cran sous text.on-light-surface.neutral.boldest.defau… |
 | `--text-on-light-surface-neutral-bold-hovered` | color | #3f4a4d | = | `cool-grey.800` | 0 / 0 | ok | État survolé de text.on-light-surface.neutral.bold.default. |
 | `--text-on-light-surface-neutral-bold-pressed` | color | #49585b | = | `cool-grey.700` | 0 / 0 | ok | État pressé de text.on-light-surface.neutral.bold.default. |
-| `--text-on-light-surface-neutral-boldest-default` | color | #252a2c | = | `cool-grey.950` | 8 / 0 | ok | Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge e… |
+| `--text-on-light-surface-neutral-boldest-default` | color | #252a2c | = | `cool-grey.950` | 4 / 0 | ok | Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge e… |
 | `--text-on-light-surface-neutral-boldest-hovered` | color | #374043 | = | `cool-grey.900` | 0 / 0 | ok | État survolé de text.on-light-surface.neutral.boldest.default. |
 | `--text-on-light-surface-neutral-boldest-pressed` | color | #3f4a4d | = | `cool-grey.800` | 0 / 0 | ok | État pressé de text.on-light-surface.neutral.boldest.default. |
-| `--text-on-light-surface-comete-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
-| `--text-on-light-surface-comete-subtlest-hovered` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.subtlest.default. |
-| `--text-on-light-surface-comete-subtlest-pressed` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.subtlest.default. |
-| `--text-on-light-surface-comete-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Texte Comète fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
-| `--text-on-light-surface-comete-subtle-hovered` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.subtle.default. |
-| `--text-on-light-surface-comete-subtle-pressed` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.subtle.default. |
-| `--text-on-light-surface-comete-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Texte Comète fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
-| `--text-on-light-surface-comete-bold-hovered` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.bold.default. |
-| `--text-on-light-surface-comete-bold-pressed` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.bold.default. |
-| `--text-on-light-surface-comete-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Texte Comète fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
-| `--text-on-light-surface-comete-boldest-hovered` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.boldest.default. |
-| `--text-on-light-surface-comete-boldest-pressed` | color | #1e3661 | = | `comete.blue.950` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.boldest.default. |
-| `--text-on-light-surface-brand-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-light-surface-comete-primary-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
+| `--text-on-light-surface-comete-primary-subtlest-hovered` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.primary.subtlest.default. |
+| `--text-on-light-surface-comete-primary-subtlest-pressed` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.primary.subtlest.default. |
+| `--text-on-light-surface-comete-primary-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Texte Comète fixe secondaire sur une surface claire fixe, identique dans les deux thèmes. |
+| `--text-on-light-surface-comete-primary-subtle-hovered` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.primary.subtle.default. |
+| `--text-on-light-surface-comete-primary-subtle-pressed` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.primary.subtle.default. |
+| `--text-on-light-surface-comete-primary-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Texte Comète fixe de référence sur une surface claire fixe, identique dans les deux thèmes. |
+| `--text-on-light-surface-comete-primary-bold-hovered` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.primary.bold.default. |
+| `--text-on-light-surface-comete-primary-bold-pressed` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.primary.bold.default. |
+| `--text-on-light-surface-comete-primary-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Texte Comète fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes. |
+| `--text-on-light-surface-comete-primary-boldest-hovered` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État survolé de text.on-light-surface.comete.primary.boldest.default. |
+| `--text-on-light-surface-comete-primary-boldest-pressed` | color | #1e3661 | = | `comete.blue.950` | 0 / 0 | ok | État pressé de text.on-light-surface.comete.primary.boldest.default. |
+| `--text-on-light-surface-comete-subtlest-default` | color | #429aef | = | `text.on-light-surface.comete.primary.subtlest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.subtlest.default. |
+| `--text-on-light-surface-comete-subtlest-hovered` | color | #2c7ee4 | = | `text.on-light-surface.comete.primary.subtlest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.subtlest.hovered. |
+| `--text-on-light-surface-comete-subtlest-pressed` | color | #2467d1 | = | `text.on-light-surface.comete.primary.subtlest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.subtlest.pressed. |
+| `--text-on-light-surface-comete-subtle-default` | color | #2c7ee4 | = | `text.on-light-surface.comete.primary.subtle.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.subtle.default. |
+| `--text-on-light-surface-comete-subtle-hovered` | color | #2467d1 | = | `text.on-light-surface.comete.primary.subtle.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.subtle.hovered. |
+| `--text-on-light-surface-comete-subtle-pressed` | color | #2354aa | = | `text.on-light-surface.comete.primary.subtle.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.subtle.pressed. |
+| `--text-on-light-surface-comete-bold-default` | color | #2467d1 | = | `text.on-light-surface.comete.primary.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.bold.default. |
+| `--text-on-light-surface-comete-bold-hovered` | color | #2354aa | = | `text.on-light-surface.comete.primary.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.bold.hovered. |
+| `--text-on-light-surface-comete-bold-pressed` | color | #224986 | = | `text.on-light-surface.comete.primary.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.bold.pressed. |
+| `--text-on-light-surface-comete-boldest-default` | color | #2354aa | = | `text.on-light-surface.comete.primary.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.boldest.default. |
+| `--text-on-light-surface-comete-boldest-hovered` | color | #224986 | = | `text.on-light-surface.comete.primary.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.boldest.hovered. |
+| `--text-on-light-surface-comete-boldest-pressed` | color | #1e3661 | = | `text.on-light-surface.comete.primary.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.comete.primary.boldest.pressed. |
+| `--text-on-light-surface-brand-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.primary.subtlest.default pour la charte du client, surchargé par Brand… |
 | `--text-on-light-surface-brand-subtlest-hovered` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.subtlest.default. |
 | `--text-on-light-surface-brand-subtlest-pressed` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.subtlest.default. |
-| `--text-on-light-surface-brand-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-light-surface-brand-subtle-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.primary.subtle.default pour la charte du client, surchargé par BrandPr… |
 | `--text-on-light-surface-brand-subtle-hovered` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.subtle.default. |
 | `--text-on-light-surface-brand-subtle-pressed` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.subtle.default. |
-| `--text-on-light-surface-brand-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-light-surface-brand-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.primary.bold.default pour la charte du client, surchargé par BrandProv… |
 | `--text-on-light-surface-brand-bold-hovered` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.bold.default. |
 | `--text-on-light-surface-brand-bold-pressed` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.bold.default. |
-| `--text-on-light-surface-brand-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-light-surface-brand-boldest-default` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Miroir de text.on-light-surface.comete.primary.boldest.default pour la charte du client, surchargé par BrandP… |
 | `--text-on-light-surface-brand-boldest-hovered` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | État survolé de text.on-light-surface.brand.boldest.default. |
 | `--text-on-light-surface-brand-boldest-pressed` | color | #1e3661 | = | `comete.blue.950` | 0 / 0 | ok | État pressé de text.on-light-surface.brand.boldest.default. |
 | `--text-on-light-surface-success-subtlest-default` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | Texte succès fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
@@ -269,31 +281,49 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-dark-surface-neutral-bold-default` | color | #eaedee | = | `cool-grey.100` | 0 / 0 | ok | Texte appuyé clair fixe sur une surface sombre fixe, un cran sous text.on-dark-surface.neutral.boldest.defaul… |
 | `--text-on-dark-surface-neutral-bold-hovered` | color | #d8dedf | = | `cool-grey.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.neutral.bold.default. |
 | `--text-on-dark-surface-neutral-bold-pressed` | color | #b5c1c4 | = | `cool-grey.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.neutral.bold.default. |
-| `--text-on-dark-surface-neutral-boldest-default` | color | #ffffff | = | `white.100` | 7 / 4 | ok | Texte blanc fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Button contained col… |
+| `--text-on-dark-surface-neutral-boldest-default` | color | #ffffff | = | `white.100` | 3 / 4 | ok | Texte blanc fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Button contained col… |
 | `--text-on-dark-surface-neutral-boldest-hovered` | color | #ffffffcc | = | `white.80` | 0 / 0 | ok | État survolé de text.on-dark-surface.neutral.boldest.default. |
 | `--text-on-dark-surface-neutral-boldest-pressed` | color | #ffffffb3 | = | `white.70` | 0 / 0 | ok | État pressé de text.on-dark-surface.neutral.boldest.default. |
-| `--text-on-dark-surface-comete-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Texte Comète fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
-| `--text-on-dark-surface-comete-subtlest-hovered` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.subtlest.default. |
-| `--text-on-dark-surface-comete-subtlest-pressed` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.subtlest.default. |
-| `--text-on-dark-surface-comete-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Texte Comète fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
-| `--text-on-dark-surface-comete-subtle-hovered` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.subtle.default. |
-| `--text-on-dark-surface-comete-subtle-pressed` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.subtle.default. |
-| `--text-on-dark-surface-comete-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | Texte Comète fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
-| `--text-on-dark-surface-comete-bold-hovered` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.bold.default. |
-| `--text-on-dark-surface-comete-bold-pressed` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.bold.default. |
-| `--text-on-dark-surface-comete-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | Texte Comète fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
-| `--text-on-dark-surface-comete-boldest-hovered` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.boldest.default. |
-| `--text-on-dark-surface-comete-boldest-pressed` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.boldest.default. |
-| `--text-on-dark-surface-brand-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-dark-surface-comete-primary-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Texte Comète fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
+| `--text-on-dark-surface-comete-primary-subtlest-hovered` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.primary.subtlest.default. |
+| `--text-on-dark-surface-comete-primary-subtlest-pressed` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.primary.subtlest.default. |
+| `--text-on-dark-surface-comete-primary-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Texte Comète fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes. |
+| `--text-on-dark-surface-comete-primary-subtle-hovered` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.primary.subtle.default. |
+| `--text-on-dark-surface-comete-primary-subtle-pressed` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.primary.subtle.default. |
+| `--text-on-dark-surface-comete-primary-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | Texte Comète fixe de référence sur une surface sombre fixe, identique dans les deux thèmes. |
+| `--text-on-dark-surface-comete-primary-bold-hovered` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.primary.bold.default. |
+| `--text-on-dark-surface-comete-primary-bold-pressed` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.primary.bold.default. |
+| `--text-on-dark-surface-comete-primary-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | Texte Comète fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes. |
+| `--text-on-dark-surface-comete-primary-boldest-hovered` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.primary.boldest.default. |
+| `--text-on-dark-surface-comete-primary-boldest-pressed` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.primary.boldest.default. |
+| `--text-on-dark-surface-comete-secondary-subtle-default` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | ok | Texte d’accent Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemple : mots mis en… |
+| `--text-on-dark-surface-comete-secondary-subtle-hovered` | color | #ffe31c | = | `comete.yellow.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.secondary.subtle.default. |
+| `--text-on-dark-surface-comete-secondary-subtle-pressed` | color | #fff146 | = | `comete.yellow.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.secondary.subtle.default. |
+| `--text-on-dark-surface-comete-secondary-bold-default` | color | #fff146 | = | `comete.yellow.300` | 0 / 0 | ok | Texte d’accent Comète fixe le plus lumineux sur une surface sombre fixe, identique dans les deux thèmes. Pour… |
+| `--text-on-dark-surface-comete-secondary-bold-hovered` | color | #fffa86 | = | `comete.yellow.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.comete.secondary.bold.default. |
+| `--text-on-dark-surface-comete-secondary-bold-pressed` | color | #fffcc5 | = | `comete.yellow.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.comete.secondary.bold.default. |
+| `--text-on-dark-surface-comete-subtlest-default` | color | #2c7ee4 | = | `text.on-dark-surface.comete.primary.subtlest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtlest.default. |
+| `--text-on-dark-surface-comete-subtlest-hovered` | color | #429aef | = | `text.on-dark-surface.comete.primary.subtlest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtlest.hovered. |
+| `--text-on-dark-surface-comete-subtlest-pressed` | color | #66b8f4 | = | `text.on-dark-surface.comete.primary.subtlest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtlest.pressed. |
+| `--text-on-dark-surface-comete-subtle-default` | color | #429aef | = | `text.on-dark-surface.comete.primary.subtle.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtle.default. |
+| `--text-on-dark-surface-comete-subtle-hovered` | color | #66b8f4 | = | `text.on-dark-surface.comete.primary.subtle.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtle.hovered. |
+| `--text-on-dark-surface-comete-subtle-pressed` | color | #97d2f9 | = | `text.on-dark-surface.comete.primary.subtle.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.subtle.pressed. |
+| `--text-on-dark-surface-comete-bold-default` | color | #66b8f4 | = | `text.on-dark-surface.comete.primary.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.bold.default. |
+| `--text-on-dark-surface-comete-bold-hovered` | color | #97d2f9 | = | `text.on-dark-surface.comete.primary.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.bold.hovered. |
+| `--text-on-dark-surface-comete-bold-pressed` | color | #c1e3fc | = | `text.on-dark-surface.comete.primary.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.bold.pressed. |
+| `--text-on-dark-surface-comete-boldest-default` | color | #97d2f9 | = | `text.on-dark-surface.comete.primary.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.boldest.default. |
+| `--text-on-dark-surface-comete-boldest-hovered` | color | #c1e3fc | = | `text.on-dark-surface.comete.primary.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.boldest.hovered. |
+| `--text-on-dark-surface-comete-boldest-pressed` | color | #dceefd | = | `text.on-dark-surface.comete.primary.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.comete.primary.boldest.pressed. |
+| `--text-on-dark-surface-brand-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.primary.subtlest.default pour la charte du client, surchargé par BrandP… |
 | `--text-on-dark-surface-brand-subtlest-hovered` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.subtlest.default. |
 | `--text-on-dark-surface-brand-subtlest-pressed` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.subtlest.default. |
-| `--text-on-dark-surface-brand-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-dark-surface-brand-subtle-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.primary.subtle.default pour la charte du client, surchargé par BrandPro… |
 | `--text-on-dark-surface-brand-subtle-hovered` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.subtle.default. |
 | `--text-on-dark-surface-brand-subtle-pressed` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.subtle.default. |
-| `--text-on-dark-surface-brand-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-dark-surface-brand-bold-default` | color | #66b8f4 | = | `comete.blue.400` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.primary.bold.default pour la charte du client, surchargé par BrandProvi… |
 | `--text-on-dark-surface-brand-bold-hovered` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.bold.default. |
 | `--text-on-dark-surface-brand-bold-pressed` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.bold.default. |
-| `--text-on-dark-surface-brand-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-on-dark-surface-brand-boldest-default` | color | #97d2f9 | = | `comete.blue.300` | 0 / 0 | ok | Miroir de text.on-dark-surface.comete.primary.boldest.default pour la charte du client, surchargé par BrandPr… |
 | `--text-on-dark-surface-brand-boldest-hovered` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | État survolé de text.on-dark-surface.brand.boldest.default. |
 | `--text-on-dark-surface-brand-boldest-pressed` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.brand.boldest.default. |
 | `--text-on-dark-surface-success-subtlest-default` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Texte succès fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes. |
@@ -406,13 +436,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-dark-surface-accent-blue-grey-boldest-pressed` | color | #eaedf4 | = | `blue-grey.100` | 0 / 0 | ok | État pressé de text.on-dark-surface.accent.blue-grey.boldest.default. |
 | `--border-neutral` | color | #374043 | #f4f4f4 | `border.neutral.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.boldest. |
 | `--border-neutral-subtlest` | color | #eaedee | #3f4a4d | `cool-grey.100` | 7 / 19 | ok | Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. … |
-| `--border-neutral-subtle` | color | #d8dedf | #49585b | `cool-grey.200` | 19 / 46 | ok | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs,… |
-| `--border-neutral-bold` | color | #b5c1c4 | #6f8488 | `cool-grey.300` | 5 / 3 | ok | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas s… |
+| `--border-neutral-subtle` | color | #d8dedf | #49585b | `cool-grey.200` | 18 / 46 | ok | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs,… |
+| `--border-neutral-bold` | color | #b5c1c4 | #6f8488 | `cool-grey.300` | 4 / 3 | ok | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas s… |
 | `--border-neutral-boldest` | color | #374043 | #f4f4f4 | `cool-grey.900` | 4 / 0 | ok | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
 | `--border-default` | color | #d8dedf | #49585b | `border.neutral.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtle. |
 | `--border-subtle` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtlest. |
 | `--border-bold` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.bold. |
-| `--border-inverted` | color | #ffffff | #252a2c | `white.100` | 1 / 0 | ok | Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surf… |
+| `--border-inverted` | color | #ffffff | #252a2c | `white.100` | 0 / 0 | ok | Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surf… |
 | `--border-selected` | color | #429aef | #66b8f4 | `border.selected.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.selected.default. |
 | `--border-selected-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 9 / 2 | ok | Bordure ou trait de l’élément sélectionné. Exemples : onglet actif, option de Menu et de Select, DropIndicato… |
 | `--border-selected-inverted` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Bordure de sélection sur un fond bold ou inversé. Sur la page, utiliser border.selected.default. |
@@ -421,7 +451,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 18 / 10 | ok | Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pou… |
 | `--border-focused-inverted` | color | #dceefd | #224986 | `comete.blue.100` | 0 / 0 | ok | Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border… |
 | `--border-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 3 | ok | Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, … |
-| `--border-on-dark-surface-comete` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-comete-primary` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-comete` | color | #dceefd | = | `border.on-dark-surface.comete.primary` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.on-dark-surface.comete.primary. |
 | `--border-on-dark-surface-brand` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-success` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-warning` | color | #fca013 | = | `orange.500` | 0 / 0 | ok | Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes. |
@@ -433,7 +464,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-on-dark-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 0 / 0 | ok | Bordure foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemple : fond warning bold. |
-| `--border-on-light-surface-comete` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-comete-primary` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-comete` | color | #224986 | = | `border.on-light-surface.comete.primary` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.on-light-surface.comete.primary. |
 | `--border-on-light-surface-brand` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. |
 | `--border-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Bordure success fixe sur une surface claire fixe, dans les deux thèmes. |
 | `--border-on-light-surface-warning` | color | #f68909 | = | `orange.600` | 0 / 0 | ok | Bordure warning fixe sur une surface claire fixe, dans les deux thèmes. |
@@ -454,12 +486,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-subtlest` | color | #6f8488 | = | `icon.neutral.subtlest` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.subtlest. |
 | `--icon-subtle` | color | #596b70 | #8d9fa3 | `icon.neutral.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.subtle. |
 | `--icon-bold` | color | #252a2c | #f7f8f8 | `icon.neutral.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.boldest. |
-| `--icon-inverted` | color | #f7f8f8 | #374043 | `cool-grey.50` | 4 / 0 | ok | Icône sur un fond qui s’inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner… |
+| `--icon-inverted` | color | #f7f8f8 | #374043 | `cool-grey.50` | 1 / 0 | ok | Icône sur un fond qui s’inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner… |
 | `--icon-selected` | color | #2c7ee4 | #97d2f9 | `comete.blue.600` | 2 / 0 | ok | Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avata… |
 | `--icon-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 0 / 0 | dépréciée | DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). |
-| `--icon-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 3 / 0 | ok | Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Butt… |
-| `--icon-on-light-surface-comete` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surfa… |
-| `--icon-on-light-surface-brand` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Miroir de icon.on-light-surface.comete pour la charte du client, surchargé par BrandProvider. |
+| `--icon-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 0 / 0 | ok | Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Butt… |
+| `--icon-on-light-surface-comete-primary` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surfa… |
+| `--icon-on-light-surface-comete` | color | #2354aa | = | `icon.on-light-surface.comete.primary` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.on-light-surface.comete.primary. |
+| `--icon-on-light-surface-brand` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | ok | Miroir de icon.on-light-surface.comete.primary pour la charte du client, surchargé par BrandProvider. |
 | `--icon-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Icône succès fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surfa… |
 | `--icon-on-light-surface-warning` | color | #9c4f10 | = | `orange.800` | 0 / 0 | ok | Icône avertissement fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-ligh… |
 | `--icon-on-light-surface-critical` | color | #e12121 | = | `red.600` | 0 / 0 | ok | Icône critique fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-sur… |
@@ -469,9 +502,10 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-on-light-surface-accent-turquoise` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | ok | Icône de l’accent turquoise fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text… |
 | `--icon-on-light-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Icône de l’accent magenta fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.o… |
 | `--icon-on-light-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Icône de l’accent blue-grey fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text… |
-| `--icon-on-dark-surface` | color | #ffffff | = | `white.100` | 3 / 0 | ok | Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button con… |
-| `--icon-on-dark-surface-comete` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surfac… |
-| `--icon-on-dark-surface-brand` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | Miroir de icon.on-dark-surface.comete pour la charte du client, surchargé par BrandProvider. |
+| `--icon-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 0 | ok | Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button con… |
+| `--icon-on-dark-surface-comete-primary` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surfac… |
+| `--icon-on-dark-surface-comete` | color | #c1e3fc | = | `icon.on-dark-surface.comete.primary` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.on-dark-surface.comete.primary. |
+| `--icon-on-dark-surface-brand` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | ok | Miroir de icon.on-dark-surface.comete.primary pour la charte du client, surchargé par BrandProvider. |
 | `--icon-on-dark-surface-success` | color | #2fd88e | = | `green.400` | 0 / 0 | ok | Icône succès fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surfac… |
 | `--icon-on-dark-surface-warning` | color | #ffd672 | = | `orange.300` | 0 / 0 | ok | Icône avertissement fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark… |
 | `--icon-on-dark-surface-critical` | color | #ffa2a2 | = | `red.300` | 0 / 0 | ok | Icône critique fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surf… |
@@ -488,51 +522,51 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--background-success-subtlest-default` | color | #d0fbe2 | #245041 | `green.100` | 6 / 3 | ok | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, Ico… |
-| `--background-success-subtlest-hovered` | color | #a4f6ca | #036240 | `green.200` | 3 / 0 | ok | État survolé de background.success.subtlest.default. |
-| `--background-success-subtlest-pressed` | color | #6aebae | #00784d | `green.300` | 3 / 0 | ok | État pressé de background.success.subtlest.default. |
+| `--background-success-subtlest-default` | color | #d0fbe2 | #245041 | `green.100` | 5 / 3 | ok | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, Ico… |
+| `--background-success-subtlest-hovered` | color | #a4f6ca | #036240 | `green.200` | 2 / 0 | ok | État survolé de background.success.subtlest.default. |
+| `--background-success-subtlest-pressed` | color | #6aebae | #00784d | `green.300` | 2 / 0 | ok | État pressé de background.success.subtlest.default. |
 | `--background-success-subtle-default` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | ok | Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. T… |
 | `--background-success-subtle-hovered` | color | #6aebae | #00784d | `green.300` | 0 / 0 | ok | État survolé de background.success.subtle.default. |
 | `--background-success-subtle-pressed` | color | #2fd88e | #009b60 | `green.400` | 0 / 0 | ok | État pressé de background.success.subtle.default. |
-| `--background-success-bold-default` | color | #00784d | = | `green.700` | 8 / 2 | ok | Fond succès plein, pour une réussite ou un statut validé qui doit ressortir. Exemples : Button contained succ… |
-| `--background-success-bold-hovered` | color | #036240 | #009b60 | `green.800` | 2 / 0 | ok | État survolé de background.success.bold.default. |
-| `--background-success-bold-pressed` | color | #245041 | #0abf76 | `green.900` | 2 / 0 | ok | État pressé de background.success.bold.default. |
+| `--background-success-bold-default` | color | #00784d | = | `green.700` | 7 / 2 | ok | Fond succès plein, pour une réussite ou un statut validé qui doit ressortir. Exemples : Button contained succ… |
+| `--background-success-bold-hovered` | color | #036240 | #009b60 | `green.800` | 1 / 0 | ok | État survolé de background.success.bold.default. |
+| `--background-success-bold-pressed` | color | #245041 | #0abf76 | `green.900` | 1 / 0 | ok | État pressé de background.success.bold.default. |
 | `--background-success-boldest-default` | color | #036240 | #a4f6ca | `green.800` | 0 / 0 | ok | Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Tex… |
 | `--background-success-boldest-hovered` | color | #245041 | #d0fbe2 | `green.900` | 0 / 0 | ok | État survolé de background.success.boldest.default. |
 | `--background-success-boldest-pressed` | color | #0e2d24 | #ebfef4 | `green.950` | 0 / 0 | ok | État pressé de background.success.boldest.default. |
-| `--background-warning-subtlest-default` | color | #fff6d4 | #7e4210 | `orange.100` | 7 / 3 | ok | Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : … |
-| `--background-warning-subtlest-hovered` | color | #ffe8a9 | #9c4f10 | `orange.200` | 3 / 0 | ok | État survolé de background.warning.subtlest.default. |
-| `--background-warning-subtlest-pressed` | color | #ffd672 | #c56509 | `orange.300` | 3 / 0 | ok | État pressé de background.warning.subtlest.default. |
+| `--background-warning-subtlest-default` | color | #fff6d4 | #7e4210 | `orange.100` | 6 / 3 | ok | Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : … |
+| `--background-warning-subtlest-hovered` | color | #ffe8a9 | #9c4f10 | `orange.200` | 2 / 0 | ok | État survolé de background.warning.subtlest.default. |
+| `--background-warning-subtlest-pressed` | color | #ffd672 | #c56509 | `orange.300` | 2 / 0 | ok | État pressé de background.warning.subtlest.default. |
 | `--background-warning-subtle-default` | color | #ffe8a9 | #9c4f10 | `orange.200` | 0 / 0 | ok | Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus vis… |
 | `--background-warning-subtle-hovered` | color | #ffd672 | #c56509 | `orange.300` | 0 / 0 | ok | État survolé de background.warning.subtle.default. |
 | `--background-warning-subtle-pressed` | color | #feb939 | #f68909 | `orange.400` | 0 / 0 | ok | État pressé de background.warning.subtle.default. |
-| `--background-warning-bold-default` | color | #feb939 | = | `orange.400` | 8 / 4 | ok | Fond avertissement plein, pour un point d’attention non bloquant qui doit ressortir. Exemples : Button contai… |
-| `--background-warning-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 2 / 0 | ok | État survolé de background.warning.bold.default. |
-| `--background-warning-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 2 / 0 | ok | État pressé de background.warning.bold.default. |
+| `--background-warning-bold-default` | color | #feb939 | = | `orange.400` | 7 / 4 | ok | Fond avertissement plein, pour un point d’attention non bloquant qui doit ressortir. Exemples : Button contai… |
+| `--background-warning-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 1 / 0 | ok | État survolé de background.warning.bold.default. |
+| `--background-warning-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 1 / 0 | ok | État pressé de background.warning.bold.default. |
 | `--background-warning-boldest-default` | color | #9c4f10 | #ffe8a9 | `orange.800` | 0 / 0 | ok | Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bande… |
 | `--background-warning-boldest-hovered` | color | #7e4210 | #fff6d4 | `orange.900` | 0 / 0 | ok | État survolé de background.warning.boldest.default. |
 | `--background-warning-boldest-pressed` | color | #441f06 | #fffbed | `orange.950` | 0 / 0 | ok | État pressé de background.warning.boldest.default. |
-| `--background-critical-subtlest-default` | color | #ffe1e1 | #821a1a | `red.100` | 7 / 1 | ok | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. E… |
-| `--background-critical-subtlest-hovered` | color | #ffc8c8 | #9d1717 | `red.200` | 5 / 0 | ok | État survolé de background.critical.subtlest.default. |
-| `--background-critical-subtlest-pressed` | color | #ffa2a2 | #be1717 | `red.300` | 5 / 0 | ok | État pressé de background.critical.subtlest.default. |
+| `--background-critical-subtlest-default` | color | #ffe1e1 | #821a1a | `red.100` | 6 / 1 | ok | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. E… |
+| `--background-critical-subtlest-hovered` | color | #ffc8c8 | #9d1717 | `red.200` | 4 / 0 | ok | État survolé de background.critical.subtlest.default. |
+| `--background-critical-subtlest-pressed` | color | #ffa2a2 | #be1717 | `red.300` | 4 / 0 | ok | État pressé de background.critical.subtlest.default. |
 | `--background-critical-subtle-default` | color | #ffc8c8 | #9d1717 | `red.200` | 0 / 0 | ok | Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible… |
 | `--background-critical-subtle-hovered` | color | #ffa2a2 | #be1717 | `red.300` | 0 / 0 | ok | État survolé de background.critical.subtle.default. |
 | `--background-critical-subtle-pressed` | color | #fc6d6d | #e12121 | `red.400` | 0 / 0 | ok | État pressé de background.critical.subtle.default. |
-| `--background-critical-bold-default` | color | #e12121 | = | `red.600` | 10 / 2 | ok | Fond critique plein, pour une erreur, un danger ou une action destructrice qui doit ressortir. Exemples : But… |
-| `--background-critical-bold-hovered` | color | #be1717 | #f44040 | `red.700` | 4 / 0 | ok | État survolé de background.critical.bold.default. |
-| `--background-critical-bold-pressed` | color | #9d1717 | #fc6d6d | `red.800` | 4 / 0 | ok | État pressé de background.critical.bold.default. |
+| `--background-critical-bold-default` | color | #e12121 | = | `red.600` | 9 / 2 | ok | Fond critique plein, pour une erreur, un danger ou une action destructrice qui doit ressortir. Exemples : But… |
+| `--background-critical-bold-hovered` | color | #be1717 | #f44040 | `red.700` | 3 / 0 | ok | État survolé de background.critical.bold.default. |
+| `--background-critical-bold-pressed` | color | #9d1717 | #fc6d6d | `red.800` | 3 / 0 | ok | État pressé de background.critical.bold.default. |
 | `--background-critical-boldest-default` | color | #9d1717 | #ffc8c8 | `red.800` | 0 / 0 | ok | Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. T… |
 | `--background-critical-boldest-hovered` | color | #821a1a | #ffe1e1 | `red.900` | 0 / 0 | ok | État survolé de background.critical.boldest.default. |
 | `--background-critical-boldest-pressed` | color | #2e1717 | #fef2f2 | `red.950` | 0 / 0 | ok | État pressé de background.critical.boldest.default. |
-| `--background-information-subtlest-default` | color | #ddf1ff | #034477 | `blue.100` | 6 / 1 | ok | Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : T… |
-| `--background-information-subtlest-hovered` | color | #b4e3ff | #005391 | `blue.200` | 5 / 0 | ok | État survolé de background.information.subtlest.default. |
-| `--background-information-subtlest-pressed` | color | #71cdff | #0060b0 | `blue.300` | 5 / 0 | ok | État pressé de background.information.subtlest.default. |
+| `--background-information-subtlest-default` | color | #ddf1ff | #034477 | `blue.100` | 5 / 1 | ok | Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : T… |
+| `--background-information-subtlest-hovered` | color | #b4e3ff | #005391 | `blue.200` | 4 / 0 | ok | État survolé de background.information.subtlest.default. |
+| `--background-information-subtlest-pressed` | color | #71cdff | #0060b0 | `blue.300` | 4 / 0 | ok | État pressé de background.information.subtlest.default. |
 | `--background-information-subtle-default` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | ok | Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus v… |
 | `--background-information-subtle-hovered` | color | #71cdff | #0060b0 | `blue.300` | 0 / 0 | ok | État survolé de background.information.subtle.default. |
 | `--background-information-subtle-pressed` | color | #26b5ff | #0076d8 | `blue.400` | 0 / 0 | ok | État pressé de background.information.subtle.default. |
-| `--background-information-bold-default` | color | #0076d8 | = | `blue.600` | 8 / 0 | ok | Fond information plein, pour une information neutre ou une aide qui doit ressortir. Exemples : Button contain… |
-| `--background-information-bold-hovered` | color | #0060b0 | #009bfe | `blue.700` | 4 / 0 | ok | État survolé de background.information.bold.default. |
-| `--background-information-bold-pressed` | color | #005391 | #26b5ff | `blue.800` | 4 / 0 | ok | État pressé de background.information.bold.default. |
+| `--background-information-bold-default` | color | #0076d8 | = | `blue.600` | 7 / 0 | ok | Fond information plein, pour une information neutre ou une aide qui doit ressortir. Exemples : Button contain… |
+| `--background-information-bold-hovered` | color | #0060b0 | #009bfe | `blue.700` | 3 / 0 | ok | État survolé de background.information.bold.default. |
+| `--background-information-bold-pressed` | color | #005391 | #26b5ff | `blue.800` | 3 / 0 | ok | État pressé de background.information.bold.default. |
 | `--background-information-boldest-default` | color | #005391 | #b4e3ff | `blue.800` | 0 / 0 | ok | Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau… |
 | `--background-information-boldest-hovered` | color | #034477 | #ddf1ff | `blue.900` | 0 / 0 | ok | État survolé de background.information.boldest.default. |
 | `--background-information-boldest-pressed` | color | #023059 | #eff8ff | `blue.950` | 0 / 0 | ok | État pressé de background.information.boldest.default. |
@@ -597,13 +631,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-information-hovered` | color | #005391 | #71cdff | `text.information.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.information.bold.hovered. |
 | `--text-information-pressed` | color | #034477 | #b4e3ff | `text.information.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.information.bold.pressed. |
 | `--border-success-subtle` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | ok | Bordure succès discrète, pour un conteneur teinté. Exemple : encart sur background.success.subtlest.default. … |
-| `--border-success-bold` | color | #009b60 | #0abf76 | `green.600` | 3 / 2 | ok | Bordure succès appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined succes… |
+| `--border-success-bold` | color | #009b60 | #0abf76 | `green.600` | 2 / 2 | ok | Bordure succès appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined succes… |
 | `--border-warning-subtle` | color | #ffe8a9 | #9c4f10 | `orange.200` | 0 / 0 | ok | Bordure avertissement discrète, pour un conteneur teinté. Exemple : encart sur background.warning.subtlest.de… |
-| `--border-warning-bold` | color | #f68909 | #fca013 | `orange.600` | 3 / 1 | ok | Bordure avertissement appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined… |
+| `--border-warning-bold` | color | #f68909 | #fca013 | `orange.600` | 2 / 1 | ok | Bordure avertissement appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined… |
 | `--border-critical-subtle` | color | #ffc8c8 | #9d1717 | `red.200` | 0 / 0 | ok | Bordure critique discrète, pour un conteneur teinté. Exemple : encart sur background.critical.subtlest.defaul… |
-| `--border-critical-bold` | color | #e12121 | #f44040 | `red.600` | 5 / 0 | ok | Bordure critique appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemples : Button outlined cri… |
+| `--border-critical-bold` | color | #e12121 | #f44040 | `red.600` | 4 / 0 | ok | Bordure critique appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemples : Button outlined cri… |
 | `--border-information-subtle` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | ok | Bordure information discrète, pour un conteneur teinté. Exemple : encart sur background.information.subtlest.… |
-| `--border-information-bold` | color | #0076d8 | #009bfe | `blue.600` | 3 / 1 | ok | Bordure information appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined i… |
+| `--border-information-bold` | color | #0076d8 | #009bfe | `blue.600` | 2 / 1 | ok | Bordure information appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined i… |
 | `--icon-success` | color | #009b60 | #2fd88e | `green.600` | 1 / 0 | ok | Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success… |
 | `--icon-warning` | color | #9c4f10 | #ffd672 | `orange.800` | 1 / 0 | ok | Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag… |
 | `--icon-critical` | color | #e12121 | #ffa2a2 | `red.600` | 2 / 0 | ok | Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMe… |
@@ -611,135 +645,171 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 ## Lot C — marque : brand, comete, accent, cycle, logo
 
-244 tokens.
+300 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--background-comete-subtlest-default` | color | #dceefd | #224986 | `comete.blue.100` | 7 / 1 | ok | Fond Comète le plus léger, pour marquer discrètement un élément lié à Comète. Exemples : Tag, IconTile et Ava… |
-| `--background-comete-subtlest-hovered` | color | #c1e3fc | #2354aa | `comete.blue.200` | 5 / 1 | ok | État survolé de background.comete.subtlest.default. |
-| `--background-comete-subtlest-pressed` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 3 / 0 | ok | État pressé de background.comete.subtlest.default. |
-| `--background-comete-subtle-default` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Fond Comète léger, un cran au-dessus de background.comete.subtlest.default. Pour la charte du client, utilise… |
-| `--background-comete-subtle-hovered` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 0 / 0 | ok | État survolé de background.comete.subtle.default. |
-| `--background-comete-subtle-pressed` | color | #66b8f4 | #2c7ee4 | `comete.blue.400` | 0 / 0 | ok | État pressé de background.comete.subtle.default. |
-| `--background-comete-bold-default` | color | #2c7ee4 | = | `comete.blue.600` | 9 / 0 | ok | Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action d… |
-| `--background-comete-bold-hovered` | color | #2467d1 | #429aef | `comete.blue.700` | 2 / 0 | ok | État survolé de background.comete.bold.default. |
-| `--background-comete-bold-pressed` | color | #2354aa | #66b8f4 | `comete.blue.800` | 1 / 0 | ok | État pressé de background.comete.bold.default. |
-| `--background-comete-boldest-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 1 / 0 | ok | Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.… |
-| `--background-comete-boldest-hovered` | color | #224986 | #dceefd | `comete.blue.900` | 1 / 0 | ok | État survolé de background.comete.boldest.default. |
-| `--background-comete-boldest-pressed` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 1 / 0 | ok | État pressé de background.comete.boldest.default. |
-| `--background-brand-subtlest-default` | color | #dceefd | #224986 | `comete.blue.100` | 3 / 5 | ok | Miroir de background.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples … |
-| `--background-brand-subtlest-hovered` | color | #c1e3fc | #2354aa | `comete.blue.200` | 1 / 0 | ok | État survolé de background.brand.subtlest.default. |
-| `--background-brand-subtlest-pressed` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 1 / 0 | ok | État pressé de background.brand.subtlest.default. |
-| `--background-brand-subtle-default` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Miroir de background.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `--background-comete-primary-subtlest-default` | color | #dceefd | #224986 | `comete.blue.100` | 0 / 0 | ok | Fond Comète le plus léger, pour marquer discrètement un élément lié à Comète. Exemples : Tag, IconTile et Ava… |
+| `--background-comete-primary-subtlest-hovered` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | État survolé de background.comete.primary.subtlest.default. |
+| `--background-comete-primary-subtlest-pressed` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 0 / 0 | ok | État pressé de background.comete.primary.subtlest.default. |
+| `--background-comete-primary-subtle-default` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Fond Comète léger, un cran au-dessus de background.comete.primary.subtlest.default. Pour la charte du client,… |
+| `--background-comete-primary-subtle-hovered` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 0 / 0 | ok | État survolé de background.comete.primary.subtle.default. |
+| `--background-comete-primary-subtle-pressed` | color | #66b8f4 | #2c7ee4 | `comete.blue.400` | 0 / 0 | ok | État pressé de background.comete.primary.subtle.default. |
+| `--background-comete-primary-bold-default` | color | #2467d1 | = | `comete.blue.700` | 0 / 0 | ok | Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action d… |
+| `--background-comete-primary-bold-hovered` | color | #2354aa | #2c7ee4 | `comete.blue.800` | 0 / 0 | ok | État survolé de background.comete.primary.bold.default. |
+| `--background-comete-primary-bold-pressed` | color | #224986 | #429aef | `comete.blue.900` | 0 / 0 | ok | État pressé de background.comete.primary.bold.default. |
+| `--background-comete-primary-boldest-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.… |
+| `--background-comete-primary-boldest-hovered` | color | #224986 | #dceefd | `comete.blue.900` | 0 / 0 | ok | État survolé de background.comete.primary.boldest.default. |
+| `--background-comete-primary-boldest-pressed` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | État pressé de background.comete.primary.boldest.default. |
+| `--background-comete-secondary-subtlest-default` | color | #fffeea | #482300 | `comete.yellow.50` | 0 / 0 | ok | Fond d’accent Comète le plus léger, pour un aplat décoratif discret aux couleurs secondaires de la marque. Dé… |
+| `--background-comete-secondary-subtlest-hovered` | color | #fffcc5 | #7c440b | `comete.yellow.100` | 0 / 0 | ok | État survolé de background.comete.secondary.subtlest.default. |
+| `--background-comete-secondary-subtlest-pressed` | color | #fffa86 | #975309 | `comete.yellow.200` | 0 / 0 | ok | État pressé de background.comete.secondary.subtlest.default. |
+| `--background-comete-secondary-subtle-default` | color | #fffcc5 | #7c440b | `comete.yellow.100` | 0 / 0 | ok | Fond d’accent Comète léger, pour un aplat décoratif un peu plus présent que background.comete.secondary.subtl… |
+| `--background-comete-secondary-subtle-hovered` | color | #fffa86 | #975309 | `comete.yellow.200` | 0 / 0 | ok | État survolé de background.comete.secondary.subtle.default. |
+| `--background-comete-secondary-subtle-pressed` | color | #fff146 | #bb6c02 | `comete.yellow.300` | 0 / 0 | ok | État pressé de background.comete.secondary.subtle.default. |
+| `--background-comete-secondary-bold-default` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | ok | Fond d’accent Comète plein, pour un élément de décoration qui doit ressortir. Exemples : pastille, bandeau d’… |
+| `--background-comete-secondary-bold-hovered` | color | #e19800 | #ffe31c | `comete.yellow.600` | 0 / 0 | ok | État survolé de background.comete.secondary.bold.default. |
+| `--background-comete-secondary-bold-pressed` | color | #bb6c02 | #fff146 | `comete.yellow.700` | 0 / 0 | ok | État pressé de background.comete.secondary.bold.default. |
+| `--background-comete-subtlest-default` | color | #dceefd | #224986 | `background.comete.primary.subtlest.default` | 6 / 1 | dépréciée | DEPRECATED : utiliser background.comete.primary.subtlest.default. |
+| `--background-comete-subtlest-hovered` | color | #c1e3fc | #2354aa | `background.comete.primary.subtlest.hovered` | 4 / 1 | dépréciée | DEPRECATED : utiliser background.comete.primary.subtlest.hovered. |
+| `--background-comete-subtlest-pressed` | color | #97d2f9 | #2467d1 | `background.comete.primary.subtlest.pressed` | 2 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.subtlest.pressed. |
+| `--background-comete-subtle-default` | color | #c1e3fc | #2354aa | `background.comete.primary.subtle.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.subtle.default. |
+| `--background-comete-subtle-hovered` | color | #97d2f9 | #2467d1 | `background.comete.primary.subtle.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.subtle.hovered. |
+| `--background-comete-subtle-pressed` | color | #66b8f4 | #2c7ee4 | `background.comete.primary.subtle.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.subtle.pressed. |
+| `--background-comete-bold-default` | color | #2467d1 | = | `background.comete.primary.bold.default` | 9 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.bold.default. |
+| `--background-comete-bold-hovered` | color | #2354aa | #2c7ee4 | `background.comete.primary.bold.hovered` | 2 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.bold.hovered. |
+| `--background-comete-bold-pressed` | color | #224986 | #429aef | `background.comete.primary.bold.pressed` | 1 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.bold.pressed. |
+| `--background-comete-boldest-default` | color | #2354aa | #c1e3fc | `background.comete.primary.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.boldest.default. |
+| `--background-comete-boldest-hovered` | color | #224986 | #dceefd | `background.comete.primary.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.boldest.hovered. |
+| `--background-comete-boldest-pressed` | color | #1e3661 | #f0f8fe | `background.comete.primary.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser background.comete.primary.boldest.pressed. |
+| `--background-brand-subtlest-default` | color | #dceefd | #224986 | `comete.blue.100` | 2 / 5 | ok | Miroir de background.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. E… |
+| `--background-brand-subtlest-hovered` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | État survolé de background.brand.subtlest.default. |
+| `--background-brand-subtlest-pressed` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 0 / 0 | ok | État pressé de background.brand.subtlest.default. |
+| `--background-brand-subtle-default` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `--background-brand-subtle-hovered` | color | #97d2f9 | #2467d1 | `comete.blue.300` | 0 / 0 | ok | État survolé de background.brand.subtle.default. |
 | `--background-brand-subtle-pressed` | color | #66b8f4 | #2c7ee4 | `comete.blue.400` | 0 / 0 | ok | État pressé de background.brand.subtle.default. |
-| `--background-brand-bold-default` | color | #2467d1 | #2c7ee4 | `comete.blue.700` | 0 / 4 | ok | Miroir de background.comete.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : But… |
+| `--background-brand-bold-default` | color | #2467d1 | #2c7ee4 | `comete.blue.700` | 0 / 4 | ok | Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemp… |
 | `--background-brand-bold-hovered` | color | #2354aa | #429aef | `comete.blue.800` | 0 / 0 | ok | État survolé de background.brand.bold.default. |
 | `--background-brand-bold-pressed` | color | #224986 | #66b8f4 | `comete.blue.900` | 0 / 0 | ok | État pressé de background.brand.bold.default. |
-| `--background-brand-boldest-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 1 / 0 | ok | Miroir de background.comete.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : … |
-| `--background-brand-boldest-hovered` | color | #224986 | #dceefd | `comete.blue.900` | 1 / 0 | ok | État survolé de background.brand.boldest.default. |
-| `--background-brand-boldest-pressed` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 1 / 0 | ok | État pressé de background.brand.boldest.default. |
-| `--background-accent-purple-subtlest-default` | color | #e6e8f9 | #453d72 | `purple.100` | 6 / 0 | ok | Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exempl… |
-| `--background-accent-purple-subtlest-hovered` | color | #d1d4f4 | #51458e | `purple.200` | 3 / 0 | ok | État survolé de background.accent.purple.subtlest.default. |
-| `--background-accent-purple-subtlest-pressed` | color | #b5b8ec | #5e4db2 | `purple.300` | 3 / 0 | ok | État pressé de background.accent.purple.subtlest.default. |
+| `--background-brand-boldest-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Ex… |
+| `--background-brand-boldest-hovered` | color | #224986 | #dceefd | `comete.blue.900` | 0 / 0 | ok | État survolé de background.brand.boldest.default. |
+| `--background-brand-boldest-pressed` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | État pressé de background.brand.boldest.default. |
+| `--background-accent-purple-subtlest-default` | color | #e6e8f9 | #453d72 | `purple.100` | 5 / 0 | ok | Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exempl… |
+| `--background-accent-purple-subtlest-hovered` | color | #d1d4f4 | #51458e | `purple.200` | 2 / 0 | ok | État survolé de background.accent.purple.subtlest.default. |
+| `--background-accent-purple-subtlest-pressed` | color | #b5b8ec | #5e4db2 | `purple.300` | 2 / 0 | ok | État pressé de background.accent.purple.subtlest.default. |
 | `--background-accent-purple-subtle-default` | color | #d1d4f4 | #51458e | `purple.200` | 0 / 0 | ok | Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marqua… |
 | `--background-accent-purple-subtle-hovered` | color | #b5b8ec | #5e4db2 | `purple.300` | 0 / 0 | ok | État survolé de background.accent.purple.subtle.default. |
 | `--background-accent-purple-subtle-pressed` | color | #9897e2 | #6e5dc6 | `purple.400` | 0 / 0 | ok | État pressé de background.accent.purple.subtle.default. |
-| `--background-accent-purple-bold-default` | color | #6e5dc6 | = | `purple.600` | 6 / 1 | ok | Fond de l’accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner … |
-| `--background-accent-purple-bold-hovered` | color | #5e4db2 | #8270db | `purple.700` | 2 / 0 | ok | État survolé de background.accent.purple.bold.default. |
-| `--background-accent-purple-bold-pressed` | color | #453d72 | #9897e2 | `purple.900` | 2 / 0 | ok | État pressé de background.accent.purple.bold.default. |
+| `--background-accent-purple-bold-default` | color | #6e5dc6 | = | `purple.600` | 5 / 1 | ok | Fond de l’accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner … |
+| `--background-accent-purple-bold-hovered` | color | #5e4db2 | #8270db | `purple.700` | 1 / 0 | ok | État survolé de background.accent.purple.bold.default. |
+| `--background-accent-purple-bold-pressed` | color | #453d72 | #9897e2 | `purple.900` | 1 / 0 | ok | État pressé de background.accent.purple.bold.default. |
 | `--background-accent-purple-boldest-default` | color | #51458e | #d1d4f4 | `purple.800` | 0 / 0 | ok | Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, … |
 | `--background-accent-purple-boldest-hovered` | color | #453d72 | #e6e8f9 | `purple.900` | 0 / 0 | ok | État survolé de background.accent.purple.boldest.default. |
 | `--background-accent-purple-boldest-pressed` | color | #292442 | #f3f0ff | `purple.950` | 0 / 0 | ok | État pressé de background.accent.purple.boldest.default. |
-| `--background-accent-teal-subtlest-default` | color | #d5f1f8 | #1f435a | `teal.100` | 6 / 0 | ok | Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples… |
-| `--background-accent-teal-subtlest-hovered` | color | #afe3f2 | #215069 | `teal.200` | 3 / 0 | ok | État survolé de background.accent.teal.subtlest.default. |
-| `--background-accent-teal-subtlest-pressed` | color | #79cee7 | #1e6080 | `teal.300` | 3 / 0 | ok | État pressé de background.accent.teal.subtlest.default. |
+| `--background-accent-teal-subtlest-default` | color | #d5f1f8 | #1f435a | `teal.100` | 5 / 0 | ok | Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples… |
+| `--background-accent-teal-subtlest-hovered` | color | #afe3f2 | #215069 | `teal.200` | 2 / 0 | ok | État survolé de background.accent.teal.subtlest.default. |
+| `--background-accent-teal-subtlest-pressed` | color | #79cee7 | #1e6080 | `teal.300` | 2 / 0 | ok | État pressé de background.accent.teal.subtlest.default. |
 | `--background-accent-teal-subtle-default` | color | #afe3f2 | #215069 | `teal.200` | 0 / 0 | ok | Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage p… |
 | `--background-accent-teal-subtle-hovered` | color | #79cee7 | #1e6080 | `teal.300` | 0 / 0 | ok | État survolé de background.accent.teal.subtle.default. |
 | `--background-accent-teal-subtle-pressed` | color | #42b2d7 | #1c759e | `teal.400` | 0 / 0 | ok | État pressé de background.accent.teal.subtle.default. |
-| `--background-accent-teal-bold-default` | color | #1c759e | #1f92bb | `teal.600` | 4 / 0 | ok | Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et … |
-| `--background-accent-teal-bold-hovered` | color | #1e6080 | #42b2d7 | `teal.700` | 2 / 0 | ok | État survolé de background.accent.teal.bold.default. |
-| `--background-accent-teal-bold-pressed` | color | #215069 | #79cee7 | `teal.800` | 2 / 0 | ok | État pressé de background.accent.teal.bold.default. |
+| `--background-accent-teal-bold-default` | color | #1c759e | #1f92bb | `teal.600` | 3 / 0 | ok | Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et … |
+| `--background-accent-teal-bold-hovered` | color | #1e6080 | #42b2d7 | `teal.700` | 1 / 0 | ok | État survolé de background.accent.teal.bold.default. |
+| `--background-accent-teal-bold-pressed` | color | #215069 | #79cee7 | `teal.800` | 1 / 0 | ok | État pressé de background.accent.teal.bold.default. |
 | `--background-accent-teal-boldest-default` | color | #215069 | #afe3f2 | `teal.800` | 0 / 0 | ok | Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, ba… |
 | `--background-accent-teal-boldest-hovered` | color | #1f435a | #d5f1f8 | `teal.900` | 0 / 0 | ok | État survolé de background.accent.teal.boldest.default. |
 | `--background-accent-teal-boldest-pressed` | color | #0f2b3d | #eefafd | `teal.950` | 0 / 0 | ok | État pressé de background.accent.teal.boldest.default. |
-| `--background-accent-turquoise-subtlest-default` | color | #c0fffc | #045d5d | `turquoise.100` | 6 / 0 | ok | Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exe… |
-| `--background-accent-turquoise-subtlest-hovered` | color | #81fffb | #007271 | `turquoise.200` | 3 / 0 | ok | État survolé de background.accent.turquoise.subtlest.default. |
-| `--background-accent-turquoise-subtlest-pressed` | color | #3afff9 | #00918d | `turquoise.300` | 3 / 0 | ok | État pressé de background.accent.turquoise.subtlest.default. |
+| `--background-accent-turquoise-subtlest-default` | color | #c0fffc | #045d5d | `turquoise.100` | 5 / 0 | ok | Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exe… |
+| `--background-accent-turquoise-subtlest-hovered` | color | #81fffb | #007271 | `turquoise.200` | 2 / 0 | ok | État survolé de background.accent.turquoise.subtlest.default. |
+| `--background-accent-turquoise-subtlest-pressed` | color | #3afff9 | #00918d | `turquoise.300` | 2 / 0 | ok | État pressé de background.accent.turquoise.subtlest.default. |
 | `--background-accent-turquoise-subtle-default` | color | #81fffb | #007271 | `turquoise.200` | 0 / 0 | ok | Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un … |
 | `--background-accent-turquoise-subtle-hovered` | color | #3afff9 | #00918d | `turquoise.300` | 0 / 0 | ok | État survolé de background.accent.turquoise.subtle.default. |
 | `--background-accent-turquoise-subtle-pressed` | color | #00ffef | #00b7b1 | `turquoise.400` | 0 / 0 | ok | État pressé de background.accent.turquoise.subtle.default. |
-| `--background-accent-turquoise-bold-default` | color | #00b7b1 | = | `turquoise.600` | 4 / 0 | ok | Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badg… |
-| `--background-accent-turquoise-bold-hovered` | color | #00918d | #00e2d5 | `turquoise.700` | 2 / 0 | ok | État survolé de background.accent.turquoise.bold.default. |
-| `--background-accent-turquoise-bold-pressed` | color | #007271 | #00ffef | `turquoise.800` | 2 / 0 | ok | État pressé de background.accent.turquoise.bold.default. |
+| `--background-accent-turquoise-bold-default` | color | #00b7b1 | = | `turquoise.600` | 3 / 0 | ok | Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badg… |
+| `--background-accent-turquoise-bold-hovered` | color | #00918d | #00e2d5 | `turquoise.700` | 1 / 0 | ok | État survolé de background.accent.turquoise.bold.default. |
+| `--background-accent-turquoise-bold-pressed` | color | #007271 | #00ffef | `turquoise.800` | 1 / 0 | ok | État pressé de background.accent.turquoise.bold.default. |
 | `--background-accent-turquoise-boldest-default` | color | #007271 | #81fffb | `turquoise.800` | 0 / 0 | ok | Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bol… |
 | `--background-accent-turquoise-boldest-hovered` | color | #045d5d | #c0fffc | `turquoise.900` | 0 / 0 | ok | État survolé de background.accent.turquoise.boldest.default. |
 | `--background-accent-turquoise-boldest-pressed` | color | #00373a | #edfffd | `turquoise.950` | 0 / 0 | ok | État pressé de background.accent.turquoise.boldest.default. |
-| `--background-accent-magenta-subtlest-default` | color | #f9eaf5 | #762550 | `magenta.100` | 6 / 0 | ok | Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemp… |
-| `--background-accent-magenta-subtlest-hovered` | color | #f6d4eb | #8d275d | `magenta.200` | 3 / 0 | ok | État survolé de background.accent.magenta.subtlest.default. |
-| `--background-accent-magenta-subtlest-pressed` | color | #efb2da | #aa2c6f | `magenta.300` | 3 / 0 | ok | État pressé de background.accent.magenta.subtlest.default. |
+| `--background-accent-magenta-subtlest-default` | color | #f9eaf5 | #762550 | `magenta.100` | 5 / 0 | ok | Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemp… |
+| `--background-accent-magenta-subtlest-hovered` | color | #f6d4eb | #8d275d | `magenta.200` | 2 / 0 | ok | État survolé de background.accent.magenta.subtlest.default. |
+| `--background-accent-magenta-subtlest-pressed` | color | #efb2da | #aa2c6f | `magenta.300` | 2 / 0 | ok | État pressé de background.accent.magenta.subtlest.default. |
 | `--background-accent-magenta-subtle-default` | color | #f6d4eb | #8d275d | `magenta.200` | 0 / 0 | ok | Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marq… |
 | `--background-accent-magenta-subtle-hovered` | color | #efb2da | #aa2c6f | `magenta.300` | 0 / 0 | ok | État survolé de background.accent.magenta.subtle.default. |
 | `--background-accent-magenta-subtle-pressed` | color | #e581c1 | #c63c8a | `magenta.400` | 0 / 0 | ok | État pressé de background.accent.magenta.subtle.default. |
-| `--background-accent-magenta-bold-default` | color | #c63c8a | = | `magenta.600` | 4 / 0 | ok | Fond de l’accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge … |
-| `--background-accent-magenta-bold-hovered` | color | #aa2c6f | #da62ac | `magenta.700` | 2 / 0 | ok | État survolé de background.accent.magenta.bold.default. |
-| `--background-accent-magenta-bold-pressed` | color | #8d275d | #e581c1 | `magenta.800` | 2 / 0 | ok | État pressé de background.accent.magenta.bold.default. |
+| `--background-accent-magenta-bold-default` | color | #c63c8a | = | `magenta.600` | 3 / 0 | ok | Fond de l’accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge … |
+| `--background-accent-magenta-bold-hovered` | color | #aa2c6f | #da62ac | `magenta.700` | 1 / 0 | ok | État survolé de background.accent.magenta.bold.default. |
+| `--background-accent-magenta-bold-pressed` | color | #8d275d | #e581c1 | `magenta.800` | 1 / 0 | ok | État pressé de background.accent.magenta.bold.default. |
 | `--background-accent-magenta-boldest-default` | color | #8d275d | #f6d4eb | `magenta.800` | 0 / 0 | ok | Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold,… |
 | `--background-accent-magenta-boldest-hovered` | color | #762550 | #f9eaf5 | `magenta.900` | 0 / 0 | ok | État survolé de background.accent.magenta.boldest.default. |
 | `--background-accent-magenta-boldest-pressed` | color | #47102d | #fcf3f9 | `magenta.950` | 0 / 0 | ok | État pressé de background.accent.magenta.boldest.default. |
-| `--background-accent-blue-grey-subtlest-default` | color | #eaedf4 | #2c374b | `blue-grey.100` | 6 / 0 | ok | Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exe… |
-| `--background-accent-blue-grey-subtlest-hovered` | color | #d1d9e6 | #32415a | `blue-grey.200` | 3 / 0 | ok | État survolé de background.accent.blue-grey.subtlest.default. |
-| `--background-accent-blue-grey-subtlest-pressed` | color | #a8b9d1 | #384b6c | `blue-grey.300` | 3 / 0 | ok | État pressé de background.accent.blue-grey.subtlest.default. |
+| `--background-accent-blue-grey-subtlest-default` | color | #eaedf4 | #2c374b | `blue-grey.100` | 5 / 0 | ok | Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exe… |
+| `--background-accent-blue-grey-subtlest-hovered` | color | #d1d9e6 | #32415a | `blue-grey.200` | 2 / 0 | ok | État survolé de background.accent.blue-grey.subtlest.default. |
+| `--background-accent-blue-grey-subtlest-pressed` | color | #a8b9d1 | #384b6c | `blue-grey.300` | 2 / 0 | ok | État pressé de background.accent.blue-grey.subtlest.default. |
 | `--background-accent-blue-grey-subtle-default` | color | #d1d9e6 | #32415a | `blue-grey.200` | 0 / 0 | ok | Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un … |
 | `--background-accent-blue-grey-subtle-hovered` | color | #a8b9d1 | #384b6c | `blue-grey.300` | 0 / 0 | ok | État survolé de background.accent.blue-grey.subtle.default. |
 | `--background-accent-blue-grey-subtle-pressed` | color | #7993b7 | #455d84 | `blue-grey.400` | 0 / 0 | ok | État pressé de background.accent.blue-grey.subtle.default. |
-| `--background-accent-blue-grey-bold-default` | color | #455d84 | = | `blue-grey.600` | 4 / 0 | ok | Fond de l’accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badg… |
-| `--background-accent-blue-grey-bold-hovered` | color | #384b6c | #58759f | `blue-grey.700` | 2 / 0 | ok | État survolé de background.accent.blue-grey.bold.default. |
-| `--background-accent-blue-grey-bold-pressed` | color | #32415a | #7993b7 | `blue-grey.800` | 2 / 0 | ok | État pressé de background.accent.blue-grey.bold.default. |
+| `--background-accent-blue-grey-bold-default` | color | #455d84 | = | `blue-grey.600` | 3 / 0 | ok | Fond de l’accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badg… |
+| `--background-accent-blue-grey-bold-hovered` | color | #384b6c | #58759f | `blue-grey.700` | 1 / 0 | ok | État survolé de background.accent.blue-grey.bold.default. |
+| `--background-accent-blue-grey-bold-pressed` | color | #32415a | #7993b7 | `blue-grey.800` | 1 / 0 | ok | État pressé de background.accent.blue-grey.bold.default. |
 | `--background-accent-blue-grey-boldest-default` | color | #32415a | #d1d9e6 | `blue-grey.800` | 0 / 0 | ok | Fond de l’accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bol… |
 | `--background-accent-blue-grey-boldest-hovered` | color | #2c374b | #eaedf4 | `blue-grey.900` | 0 / 0 | ok | État survolé de background.accent.blue-grey.boldest.default. |
 | `--background-accent-blue-grey-boldest-pressed` | color | #1e2533 | #f5f7fa | `blue-grey.950` | 0 / 0 | ok | État pressé de background.accent.blue-grey.boldest.default. |
-| `--background-cycle-night-subtle-default` | color | #eff8ff | #023059 | `blue.50` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-night-subtle-hovered` | color | #ddf1ff | #034477 | `blue.100` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-night-subtle-pressed` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-night-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-night-bold-hovered` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-night-bold-pressed` | color | #034477 | #b4e3ff | `blue.900` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-day-subtle-default` | color | #fffbed | #7e4210 | `orange.50` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-day-subtle-hovered` | color | #fff6d4 | #9c4f10 | `orange.100` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-day-subtle-pressed` | color | #ffe8a9 | #c56509 | `orange.200` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-day-bold-default` | color | #feb939 | = | `orange.400` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-day-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--background-cycle-day-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
+| `--background-cycle-night-subtle-default` | color | #eff8ff | #023059 | `blue.50` | 0 / 0 | ok | Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte … |
+| `--background-cycle-night-subtle-hovered` | color | #ddf1ff | #034477 | `blue.100` | 0 / 0 | ok | État survolé de background.cycle.night.subtle.default. |
+| `--background-cycle-night-subtle-pressed` | color | #b4e3ff | #005391 | `blue.200` | 0 / 0 | ok | État pressé de background.cycle.night.subtle.default. |
+| `--background-cycle-night-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | ok | Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacat… |
+| `--background-cycle-night-bold-hovered` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | ok | État survolé de background.cycle.night.bold.default. |
+| `--background-cycle-night-bold-pressed` | color | #034477 | #b4e3ff | `blue.900` | 0 / 0 | ok | État pressé de background.cycle.night.bold.default. |
+| `--background-cycle-day-subtle-default` | color | #fffbed | #7e4210 | `orange.50` | 0 / 0 | ok | Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte … |
+| `--background-cycle-day-subtle-hovered` | color | #fff6d4 | #9c4f10 | `orange.100` | 0 / 0 | ok | État survolé de background.cycle.day.subtle.default. |
+| `--background-cycle-day-subtle-pressed` | color | #ffe8a9 | #c56509 | `orange.200` | 0 / 0 | ok | État pressé de background.cycle.day.subtle.default. |
+| `--background-cycle-day-bold-default` | color | #feb939 | = | `orange.400` | 0 / 0 | ok | Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacat… |
+| `--background-cycle-day-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 0 / 0 | ok | État survolé de background.cycle.day.bold.default. |
+| `--background-cycle-day-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 0 / 0 | ok | État pressé de background.cycle.day.bold.default. |
 | `--surface-comete` | color | #1e3661 | = | `comete.blue.950` | 0 / 2 | ok | Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Text… |
-| `--text-comete-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.default. |
-| `--text-comete-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | ok | Texte Comète tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
-| `--text-comete-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | État survolé de text.comete.subtlest.default. |
-| `--text-comete-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État pressé de text.comete.subtlest.default. |
-| `--text-comete-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | Texte Comète secondaire, aux côtés de text.comete.bold.default. |
-| `--text-comete-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État survolé de text.comete.subtle.default. |
-| `--text-comete-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État pressé de text.comete.subtle.default. |
-| `--text-comete-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 3 / 0 | ok | Texte interactif Comète : lien, action textuelle. Exemple : Button link comete. Pour la charte du client, uti… |
-| `--text-comete-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.comete.bold.default. |
-| `--text-comete-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.comete.bold.default. |
-| `--text-comete-boldest` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.boldest.default. |
-| `--text-comete-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utili… |
-| `--text-comete-boldest-hovered` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État survolé de text.comete.boldest.default. |
-| `--text-comete-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | ok | État pressé de text.comete.boldest.default. |
-| `--text-comete-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.hovered. |
-| `--text-comete-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.pressed. |
+| `--text-comete-primary-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | ok | Texte Comète tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
+| `--text-comete-primary-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | État survolé de text.comete.primary.subtlest.default. |
+| `--text-comete-primary-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État pressé de text.comete.primary.subtlest.default. |
+| `--text-comete-primary-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | Texte Comète secondaire, aux côtés de text.comete.primary.bold.default. |
+| `--text-comete-primary-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État survolé de text.comete.primary.subtle.default. |
+| `--text-comete-primary-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État pressé de text.comete.primary.subtle.default. |
+| `--text-comete-primary-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | Texte interactif Comète : lien, action textuelle. Exemple : Button link comete. Pour la charte du client, uti… |
+| `--text-comete-primary-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.comete.primary.bold.default. |
+| `--text-comete-primary-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.comete.primary.bold.default. |
+| `--text-comete-primary-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Texte Comète le plus contrasté, pour un titre ou un repère d’identité. Pas pour un lien ni un contrôle (utili… |
+| `--text-comete-primary-boldest-hovered` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État survolé de text.comete.primary.boldest.default. |
+| `--text-comete-primary-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | ok | État pressé de text.comete.primary.boldest.default. |
+| `--text-comete-secondary-bold-default` | color | #975309 | #fff146 | `comete.yellow.800` | 0 / 0 | ok | Texte d’accent Comète aux couleurs secondaires de la marque, pour un mot mis en avant sur la surface du thème… |
+| `--text-comete-secondary-bold-hovered` | color | #7c440b | #fffa86 | `comete.yellow.900` | 0 / 0 | ok | État survolé de text.comete.secondary.bold.default. |
+| `--text-comete-secondary-bold-pressed` | color | #482300 | #fffcc5 | `comete.yellow.950` | 0 / 0 | ok | État pressé de text.comete.secondary.bold.default. |
+| `--text-comete-default` | color | #2467d1 | #66b8f4 | `text.comete.primary.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.bold.default. |
+| `--text-comete-subtlest-default` | color | #429aef | #2c7ee4 | `text.comete.primary.subtlest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.subtlest.default. |
+| `--text-comete-subtlest-hovered` | color | #2c7ee4 | #429aef | `text.comete.primary.subtlest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.subtlest.hovered. |
+| `--text-comete-subtlest-pressed` | color | #2467d1 | #66b8f4 | `text.comete.primary.subtlest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.subtlest.pressed. |
+| `--text-comete-subtle-default` | color | #2c7ee4 | #429aef | `text.comete.primary.subtle.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.subtle.default. |
+| `--text-comete-subtle-hovered` | color | #2467d1 | #66b8f4 | `text.comete.primary.subtle.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.subtle.hovered. |
+| `--text-comete-subtle-pressed` | color | #2354aa | #97d2f9 | `text.comete.primary.subtle.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.subtle.pressed. |
+| `--text-comete-bold-default` | color | #2467d1 | #66b8f4 | `text.comete.primary.bold.default` | 3 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.bold.default. |
+| `--text-comete-bold-hovered` | color | #2354aa | #97d2f9 | `text.comete.primary.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.bold.hovered. |
+| `--text-comete-bold-pressed` | color | #224986 | #c1e3fc | `text.comete.primary.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.bold.pressed. |
+| `--text-comete-boldest` | color | #2354aa | #97d2f9 | `text.comete.primary.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.boldest.default. |
+| `--text-comete-boldest-default` | color | #2354aa | #97d2f9 | `text.comete.primary.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.boldest.default. |
+| `--text-comete-boldest-hovered` | color | #224986 | #c1e3fc | `text.comete.primary.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.boldest.hovered. |
+| `--text-comete-boldest-pressed` | color | #1e3661 | #dceefd | `text.comete.primary.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.boldest.pressed. |
+| `--text-comete-hovered` | color | #2354aa | #97d2f9 | `text.comete.primary.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.bold.hovered. |
+| `--text-comete-pressed` | color | #224986 | #c1e3fc | `text.comete.primary.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.primary.bold.pressed. |
 | `--text-brand-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.default. |
-| `--text-brand-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | ok | Miroir de text.comete.subtlest.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-brand-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | ok | Miroir de text.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | État survolé de text.brand.subtlest.default. |
 | `--text-brand-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État pressé de text.brand.subtlest.default. |
-| `--text-brand-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | Miroir de text.comete.subtle.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-brand-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | ok | Miroir de text.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | ok | État survolé de text.brand.subtle.default. |
 | `--text-brand-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État pressé de text.brand.subtle.default. |
-| `--text-brand-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 1 / 7 | ok | Miroir de text.comete.bold.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-brand-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 1 / 7 | ok | Miroir de text.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.brand.bold.default. |
 | `--text-brand-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.brand.bold.default. |
 | `--text-brand-boldest` | color | #2354aa | #97d2f9 | `text.brand.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.boldest.default. |
-| `--text-brand-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
+| `--text-brand-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-boldest-hovered` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État survolé de text.brand.boldest.default. |
 | `--text-brand-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | ok | État pressé de text.brand.boldest.default. |
 | `--text-brand-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.hovered. |
@@ -819,30 +889,47 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-accent-blue-grey-boldest-pressed` | color | #1e2533 | #eaedf4 | `blue-grey.950` | 0 / 0 | ok | État pressé de text.accent.blue-grey.boldest.default. |
 | `--text-accent-blue-grey-hovered` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.hovered. |
 | `--text-accent-blue-grey-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.pressed. |
-| `--border-comete-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.subtlest.default. D… |
-| `--border-comete-bold` | color | #224986 | #dceefd | `comete.blue.900` | 8 / 3 | ok | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete… |
-| `--border-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.bold). |
-| `--border-brand-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Miroir de border.comete.subtle pour la charte du client, surchargé par BrandProvider. |
-| `--border-brand-bold` | color | #224986 | #dceefd | `comete.blue.900` | 2 / 0 | ok | Miroir de border.comete.bold pour la charte du client, surchargé par BrandProvider. |
-| `--border-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Miroir de border.comete.boldest pour la charte du client (BrandProvider). |
+| `--text-cycle-day-bold-default` | color | #c56509 | #feb939 | `orange.700` | 0 / 0 | ok | Texte d’une vacation de jour dans un planning, sur la surface du thème ou sur background.cycle.day.subtle.def… |
+| `--text-cycle-day-bold-hovered` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | ok | État survolé de text.cycle.day.bold.default. |
+| `--text-cycle-day-bold-pressed` | color | #7e4210 | #ffe8a9 | `orange.900` | 0 / 0 | ok | État pressé de text.cycle.day.bold.default. |
+| `--text-cycle-night-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | ok | Texte d’une vacation de nuit dans un planning, sur la surface du thème ou sur background.cycle.night.subtle.d… |
+| `--text-cycle-night-bold-hovered` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | ok | État survolé de text.cycle.night.bold.default. |
+| `--text-cycle-night-bold-pressed` | color | #034477 | #b4e3ff | `blue.900` | 0 / 0 | ok | État pressé de text.cycle.night.bold.default. |
+| `--border-comete-primary-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.de… |
+| `--border-comete-primary-bold` | color | #224986 | #dceefd | `comete.blue.900` | 0 / 0 | ok | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete… |
+| `--border-comete-primary-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.prima… |
+| `--border-comete-secondary-subtle` | color | #fffa86 | #975309 | `comete.yellow.200` | 0 / 0 | ok | Filet d’accent Comète discret, pour un élément de décoration. Exemple : encart sur background.comete.secondar… |
+| `--border-comete-secondary-bold` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | ok | Filet d’accent Comète appuyé, pour un élément de décoration qui doit ressortir. Exemple : soulignement d’iden… |
+| `--border-comete-subtle` | color | #c1e3fc | #2354aa | `border.comete.primary.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.comete.primary.subtle. |
+| `--border-comete-bold` | color | #224986 | #dceefd | `border.comete.primary.bold` | 7 / 3 | dépréciée | DEPRECATED : utiliser border.comete.primary.bold. |
+| `--border-comete-boldest` | color | #1e3661 | #f0f8fe | `border.comete.primary.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.comete.primary.boldest. |
+| `--border-brand-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | ok | Miroir de border.comete.primary.subtle pour la charte du client, surchargé par BrandProvider. |
+| `--border-brand-bold` | color | #224986 | #dceefd | `comete.blue.900` | 1 / 0 | ok | Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider. |
+| `--border-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Miroir de border.comete.primary.boldest pour la charte du client (BrandProvider). |
 | `--border-accent-purple-subtle` | color | #d1d4f4 | #51458e | `purple.200` | 0 / 0 | ok | Bordure de l’accent purple discrète, pour un conteneur teinté. Exemple : encart sur background.accent.purple.… |
-| `--border-accent-purple-bold` | color | #8270db | = | `purple.500` | 3 / 0 | ok | Bordure de l’accent purple appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de… |
+| `--border-accent-purple-bold` | color | #8270db | = | `purple.500` | 2 / 0 | ok | Bordure de l’accent purple appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de… |
 | `--border-accent-teal-subtle` | color | #afe3f2 | #215069 | `teal.200` | 0 / 0 | ok | Bordure de l’accent teal discrète, pour un conteneur teinté. Exemple : encart sur background.accent.teal.subt… |
-| `--border-accent-teal-bold` | color | #1f92bb | = | `teal.500` | 3 / 0 | ok | Bordure de l’accent teal appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de f… |
+| `--border-accent-teal-bold` | color | #1f92bb | = | `teal.500` | 2 / 0 | ok | Bordure de l’accent teal appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de f… |
 | `--border-accent-turquoise-subtle` | color | #81fffb | #007271 | `turquoise.200` | 0 / 0 | ok | Bordure de l’accent turquoise discrète, pour un conteneur teinté. Exemple : encart sur background.accent.turq… |
-| `--border-accent-turquoise-bold` | color | #00e2d5 | = | `turquoise.500` | 3 / 0 | ok | Bordure de l’accent turquoise appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau… |
+| `--border-accent-turquoise-bold` | color | #00e2d5 | = | `turquoise.500` | 2 / 0 | ok | Bordure de l’accent turquoise appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau… |
 | `--border-accent-magenta-subtle` | color | #f6d4eb | #8d275d | `magenta.200` | 0 / 0 | ok | Bordure de l’accent magenta discrète, pour un conteneur teinté. Exemple : encart sur background.accent.magent… |
-| `--border-accent-magenta-bold` | color | #da62ac | = | `magenta.500` | 3 / 0 | ok | Bordure de l’accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau d… |
+| `--border-accent-magenta-bold` | color | #da62ac | = | `magenta.500` | 2 / 0 | ok | Bordure de l’accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau d… |
 | `--border-accent-blue-grey-subtle` | color | #d1d9e6 | #32415a | `blue-grey.200` | 0 / 0 | ok | Bordure de l’accent blue-grey discrète, pour un conteneur teinté. Exemple : encart sur background.accent.blue… |
-| `--border-accent-blue-grey-bold` | color | #58759f | = | `blue-grey.500` | 3 / 0 | ok | Bordure de l’accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau… |
-| `--border-night-subtle` | color | #71cdff | #0060b0 | `blue.300` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--border-night-bold` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--border-day-subtle` | color | #fff6d4 | #7e4210 | `orange.100` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--border-day-bold` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--icon-comete` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Icône aux couleurs Comète, pour une iconographie d’identité. Exemples : IconTile et Avatar comete. Pour la ch… |
-| `--icon-comete-default` | color | #2354aa | #c1e3fc | `icon.comete.$root` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.comete. |
+| `--border-accent-blue-grey-bold` | color | #58759f | = | `blue-grey.500` | 2 / 0 | ok | Bordure de l’accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau… |
+| `--border-night-subtle` | color | #71cdff | #0060b0 | `border.cycle.night.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.cycle.night.subtle. |
+| `--border-night-bold` | color | #0076d8 | #009bfe | `border.cycle.night.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.cycle.night.bold. |
+| `--border-day-subtle` | color | #fff6d4 | #7e4210 | `border.cycle.day.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.cycle.day.subtle. |
+| `--border-day-bold` | color | #f68909 | #fca013 | `border.cycle.day.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.cycle.day.bold. |
+| `--border-cycle-day-subtle` | color | #fff6d4 | #7e4210 | `orange.100` | 0 / 0 | ok | Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.d… |
+| `--border-cycle-day-bold` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | ok | Bordure appuyée d’une vacation de jour, pour une cellule ou un repère qui doit ressortir du planning. |
+| `--border-cycle-night-subtle` | color | #71cdff | #0060b0 | `blue.300` | 0 / 0 | ok | Bordure discrète d’une vacation de nuit dans un planning. Exemple : cellule sur background.cycle.night.subtle… |
+| `--border-cycle-night-bold` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | ok | Bordure appuyée d’une vacation de nuit, pour une cellule ou un repère qui doit ressortir du planning. |
+| `--icon-comete-primary` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Icône aux couleurs Comète, pour une iconographie d’identité. Exemples : IconTile et Avatar comete. Pour la ch… |
+| `--icon-comete-secondary` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | ok | Icône d’accent Comète aux couleurs secondaires de la marque, pour un pictogramme de décoration. Ne porte pas … |
+| `--icon-comete` | color | #2354aa | #c1e3fc | `icon.comete.primary` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.comete.primary. |
+| `--icon-comete-default` | color | #2354aa | #c1e3fc | `icon.comete.primary` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.comete.primary. |
 | `--icon-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--icon-brand` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 1 | ok | Miroir de icon.comete pour la charte du client (BrandProvider). |
+| `--icon-brand` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 1 | ok | Miroir de icon.comete.primary pour la charte du client (BrandProvider). |
 | `--icon-brand-default` | color | #2354aa | #c1e3fc | `icon.brand.$root` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.brand. |
 | `--icon-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
 | `--icon-accent-purple` | color | #8270db | #b5b8ec | `purple.500` | 0 / 0 | ok | Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. |
@@ -850,15 +937,18 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-accent-turquoise` | color | #00b7b1 | #3afff9 | `turquoise.600` | 0 / 0 | ok | Icône de l’accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise. |
 | `--icon-accent-magenta` | color | #da62ac | #efb2da | `magenta.500` | 0 / 0 | ok | Icône de l’accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta. |
 | `--icon-accent-blue-grey` | color | #58759f | #a8b9d1 | `blue-grey.500` | 0 / 0 | ok | Icône de l’accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey. |
-| `--icon-night` | color | #0076d8 | #26b5ff | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--icon-day` | color | #f68909 | #feb939 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
+| `--icon-night` | color | #0076d8 | #26b5ff | `icon.cycle.night` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.cycle.night. |
+| `--icon-day` | color | #f68909 | #feb939 | `icon.cycle.day` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.cycle.day. |
+| `--icon-cycle-day` | color | #f68909 | #feb939 | `orange.600` | 0 / 0 | ok | Icône d’une vacation de jour dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule… |
+| `--icon-cycle-night` | color | #0076d8 | #26b5ff | `blue.600` | 0 / 0 | ok | Icône d’une vacation de nuit dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule… |
 | `--logo-comete-neutral` | color | #224986 | #f0f8fe | `comete.blue.900` | 0 / 0 | ok | Couleur du logo Comète en apparence neutral, monochrome, qui suit le thème. |
-| `--logo-comete-default` | color | #1e3661 | #ffffff | `comete.blue.950` | 0 / 0 | ok | Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.bo… |
+| `--logo-comete-default` | color | #1e3661 | #ffffff | `comete.blue.950` | 0 / 0 | ok | Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.pr… |
 | `--logo-comete-subtle` | color | #596b70 | #d8dedf | `cool-grey.600` | 0 / 0 | ok | Couleur du logo Comète en apparence subtle, effacée, pour une signature discrète. |
 | `--logo-comete-inverted` | color | #f0f8fe | #1e3661 | `comete.blue.50` | 0 / 0 | ok | Couleur du logo Comète en apparence inverted, sur surface.inverted ou un fond qui s’inverse avec le thème. |
 | `--logo-comete-subtle-inverted` | color | #b5c1c4 | #596b70 | `cool-grey.300` | 0 / 0 | ok | Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s’inverse avec le thème. |
 | `--logo-comete-gradient-dark` | color | #f8bf01 | = | `comete.yellow.500` | 0 / 0 | ok | Teinte foncée du dégradé du logo Comète (apparence gradient). |
 | `--logo-comete-gradient-light` | color | #fff146 | = | `comete.yellow.300` | 0 / 0 | ok | Teinte claire du dégradé du logo Comète (apparence gradient). |
+| `--logo-placeholder-default` | color | #596b70 | #d8dedf | `cool-grey.600` | 0 / 0 | ok | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une m… |
 
 ## Lot D — primitives hors couleur : spacing, sizing, radius, typographie, control, ombres, animation, z-index, breakpoints, opacité
 
@@ -915,13 +1005,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--opacity-50` | number | 0.5 | = |  | 0 / 3 | ok | Pas de l’échelle d’opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
 | `--opacity-75` | number | 0.75 | = |  | 0 / 1 | ok | Pas de l’échelle d’opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
 | `--opacity-100` | number | 1 | = |  | 1 / 0 | ok | Pas de l’échelle d’opacité. Primitive : préférer opacity.disabled, opacity.overlay ou un token de composant. |
-| `--opacity-disabled` | number | 0.38 | = |  | 22 / 2 | ok | Opacité d’un élément désactivé, qui garde ses couleurs. Préférer le token opacity.disabled du composant s’il … |
+| `--opacity-disabled` | number | 0.38 | = |  | 21 / 2 | ok | Opacité d’un élément désactivé, qui garde ses couleurs. Préférer le token opacity.disabled du composant s’il … |
 | `--opacity-overlay` | number | 0.5 | = |  | 0 / 0 | ok | Opacité d’un calque de recouvrement. |
 | `--radius0` | dimension | 0px | = | `Size0` | 0 / 0 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius0125` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius025` | dimension | 2px | = | `Size025` | 4 / 0 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius0375` | dimension | 3px | = | `Size0375` | 28 / 7 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
-| `--radius050` | dimension | 4px | = | `Size050` | 27 / 7 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius050` | dimension | 4px | = | `Size050` | 25 / 7 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius0625` | dimension | 5px | = | `Size0625` | 1 / 0 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius075` | dimension | 6px | = | `Size075` | 3 / 1 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
 | `--radius100` | dimension | 8px | = | `Size100` | 4 / 5 | ok | Rayon de l’échelle d’arrondis. Primitive : préférer un token de contrôle ou de composant. |
@@ -944,15 +1034,15 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--shadow-ambiant-4` | shadow | {"offsetX":"0px","offsetY":"6px","blur":"10px","spread":"4px","color":"#1e36611f"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d’une élévation, combinée à l’ombre portée de même rang. Primitive : utiliser elevatio… |
 | `--shadow-ambiant-5` | shadow | {"offsetX":"0px","offsetY":"6px","blur":"10px","spread":"4px","color":"#1e36611f"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d’une élévation, combinée à l’ombre portée de même rang. Primitive : utiliser elevatio… |
 | `--shadow-ambiant-6` | shadow | {"offsetX":"0px","offsetY":"8px","blur":"12px","spread":"6px","color":"#1e366124"} | = |  | 0 / 0 | ok | Ombre ambiante diffuse d’une élévation, combinée à l’ombre portée de même rang. Primitive : utiliser elevatio… |
-| `--elevation-none` | shadow | ["{shadow.key.0}","{shadow.ambiant.0}"] | = |  | 0 / 0 | ok | Aucune élévation, élément posé à plat sur la surface. |
-| `--elevation-xsmall` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = |  | 1 / 2 | ok | Élévation la plus légère, pour un élément à peine détaché. |
-| `--elevation-small` | shadow | ["{shadow.key.2}","{shadow.ambiant.2}"] | = |  | 2 / 1 | ok | Élévation légère. Exemple : Card au repos. |
-| `--elevation-medium` | shadow | ["{shadow.key.3}","{shadow.ambiant.3}"] | = |  | 1 / 1 | ok | Élévation moyenne. Exemples : Card actionable survolée, item du QuickActionsMenu. |
+| `--elevation-none` | shadow | ["{shadow.key.0}","{shadow.ambiant.0}"] | = |  | 1 / 0 | ok | Aucune élévation, élément posé à plat sur la surface. |
+| `--elevation-xsmall` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = |  | 0 / 2 | ok | Élévation la plus légère, pour un élément à peine détaché. |
+| `--elevation-small` | shadow | ["{shadow.key.2}","{shadow.ambiant.2}"] | = |  | 0 / 1 | ok | Élévation légère. Exemple : Card au repos. |
+| `--elevation-medium` | shadow | ["{shadow.key.3}","{shadow.ambiant.3}"] | = |  | 0 / 1 | ok | Élévation moyenne. Exemples : Card actionable survolée, item du QuickActionsMenu. |
 | `--elevation-large` | shadow | ["{shadow.key.4}","{shadow.ambiant.4}"] | = |  | 7 / 0 | ok | Élévation forte. Exemples : Popover, panneau de sélecteur. |
 | `--elevation-xlarge` | shadow | ["{shadow.key.5}","{shadow.ambiant.5}"] | = |  | 2 / 1 | ok | Élévation très forte, pour un calque flottant. |
 | `--elevation-xxlarge` | shadow | ["{shadow.key.6}","{shadow.ambiant.6}"] | = |  | 0 / 0 | ok | Élévation maximale. Exemples : ModalDialog, Drawer. |
 | `--size0` | dimension | 0px | = |  | 1 / 0 | ok | Pas de l’échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
-| `--size0125` | dimension | 1px | = |  | 16 / 1 | ok | Pas de l’échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size0125` | dimension | 1px | = |  | 14 / 1 | ok | Pas de l’échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
 | `--size025` | dimension | 2px | = |  | 21 / 0 | ok | Pas de l’échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
 | `--size0375` | dimension | 3px | = |  | 2 / 0 | ok | Pas de l’échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
 | `--size050` | dimension | 4px | = |  | 12 / 1 | ok | Pas de l’échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
@@ -983,9 +1073,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--space0375` | dimension | 3px | = | `Size0375` | 0 / 0 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space050` | dimension | 4px | = | `Size050` | 50 / 14 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space075` | dimension | 6px | = | `Size075` | 34 / 11 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
-| `--space100` | dimension | 8px | = | `Size100` | 60 / 45 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space100` | dimension | 8px | = | `Size100` | 59 / 45 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space150` | dimension | 12px | = | `Size150` | 22 / 38 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
-| `--space200` | dimension | 16px | = | `Size200` | 40 / 76 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space200` | dimension | 16px | = | `Size200` | 40 / 75 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space125` | dimension | 10px | = | `Size125` | 3 / 7 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space250` | dimension | 20px | = | `Size250` | 2 / 3 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--space300` | dimension | 24px | = | `Size300` | 20 / 36 | ok | Pas de l’échelle d’espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
@@ -1280,11 +1370,11 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--avatar-color-neutral-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 2 / 0 | ok | État pressé de avatar.color.neutral.background.default. |
 | `--avatar-color-neutral-text` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 2 / 0 | ok | Initiales de l’avatar neutral |
 | `--avatar-color-neutral-icon` | color | #49585b | #eaedee | `icon.neutral.bold` | 1 / 0 | ok | Icône de l’avatar neutral |
-| `--avatar-color-comete-background-default` | color | #dceefd | #224986 | `background.comete.subtlest.default` | 1 / 0 | ok | Fond de l’avatar comete. Texte en avatar.color.comete.text, icône en avatar.color.comete.icon. |
-| `--avatar-color-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.comete.background.default. |
-| `--avatar-color-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.comete.background.default. |
-| `--avatar-color-comete-text` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 1 / 0 | ok | Initiales de l’avatar comete |
-| `--avatar-color-comete-icon` | color | #2354aa | #c1e3fc | `icon.comete.$root` | 1 / 0 | trop courte | Icône de l’avatar comete |
+| `--avatar-color-comete-background-default` | color | #dceefd | #224986 | `background.comete.primary.subtlest.default` | 1 / 0 | ok | Fond de l’avatar comete. Texte en avatar.color.comete.text, icône en avatar.color.comete.icon. |
+| `--avatar-color-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.primary.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.comete.background.default. |
+| `--avatar-color-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.primary.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.comete.background.default. |
+| `--avatar-color-comete-text` | color | #2354aa | #97d2f9 | `text.comete.primary.boldest.default` | 1 / 0 | ok | Initiales de l’avatar comete |
+| `--avatar-color-comete-icon` | color | #2354aa | #c1e3fc | `icon.comete.primary` | 1 / 0 | trop courte | Icône de l’avatar comete |
 | `--avatar-color-accent-purple-background-default` | color | #e6e8f9 | #453d72 | `background.accent.purple.subtlest.default` | 1 / 0 | ok | Fond de l’avatar accent-purple. Texte en avatar.color.accent-purple.text, icône en avatar.color.accent-purple… |
 | `--avatar-color-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | ok | État survolé de avatar.color.accent-purple.background.default. |
 | `--avatar-color-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | ok | État pressé de avatar.color.accent-purple.background.default. |
@@ -1370,7 +1460,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--bottom-nav-color-item-icon-default` | color | #6f8488 | = | `icon.neutral.subtlest` | 1 / 0 | trop courte | Icône d’un item au repos |
 | `--bottom-nav-color-item-icon-selected` | color | #2c7ee4 | #97d2f9 | `icon.selected` | 1 / 0 | ok | Icône d’un item sélectionné, et croix de fermeture d’un item ouvert |
 | `--bottom-nav-color-item-background-selected` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 0 / 0 | ok | Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé … |
-| `--bottom-nav-color-action-background` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
+| `--bottom-nav-color-action-background` | color | #2467d1 | = | `background.comete.primary.bold.default` | 1 / 0 | ok | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
 | `--bottom-nav-color-action-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône du bouton d’action central |
 | `--bottom-nav-color-action-cradle` | color | #ffffff | #1d1d1f | `bottom-nav.color.background` | 1 / 0 | ok | Anneau (cradle) autour de la moitié haute du bouton d’action |
 | `--bottom-nav-size-item-icon` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Icône d’un item |
@@ -1407,9 +1497,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-contained-subtlest-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | ok | État survolé de button.color.contained.subtlest.background.default. |
 | `--button-color-contained-subtlest-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | ok | État pressé de button.color.contained.subtlest.background.default. |
 | `--button-color-contained-comete-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained comete. |
-| `--button-color-contained-comete-background-default` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default. |
-| `--button-color-contained-comete-background-hovered` | color | #2467d1 | #429aef | `background.comete.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.comete.background.default. |
-| `--button-color-contained-comete-background-pressed` | color | #2354aa | #66b8f4 | `background.comete.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.comete.background.default. |
+| `--button-color-contained-comete-background-default` | color | #2467d1 | = | `background.comete.primary.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default. |
+| `--button-color-contained-comete-background-hovered` | color | #2354aa | #2c7ee4 | `background.comete.primary.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.comete.background.default. |
+| `--button-color-contained-comete-background-pressed` | color | #224986 | #429aef | `background.comete.primary.bold.pressed` | 1 / 0 | ok | État pressé de button.color.contained.comete.background.default. |
 | `--button-color-contained-success-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte au repos du bouton contained success. |
 | `--button-color-contained-success-background-default` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | ok | Fond au repos du bouton contained success. Texte en button.color.contained.success.text.default. |
 | `--button-color-contained-success-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 1 / 0 | ok | État survolé de button.color.contained.success.background.default. |
@@ -1466,10 +1556,10 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-outlined-subtlest-border-default` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 1 / 0 | ok | Bordure au repos du bouton outlined subtlest. |
 | `--button-color-outlined-subtlest-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined subtlest au survol. Transparent au repos. |
 | `--button-color-outlined-subtlest-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined subtlest à l’appui. Transparent au repos. |
-| `--button-color-outlined-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined comete. |
-| `--button-color-outlined-comete-border-default` | color | #224986 | #dceefd | `border.comete.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined comete. |
-| `--button-color-outlined-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined comete au survol. Transparent au repos. |
-| `--button-color-outlined-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined comete à l’appui. Transparent au repos. |
+| `--button-color-outlined-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.primary.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined comete. |
+| `--button-color-outlined-comete-border-default` | color | #224986 | #dceefd | `border.comete.primary.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined comete. |
+| `--button-color-outlined-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.primary.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined comete au survol. Transparent au repos. |
+| `--button-color-outlined-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.primary.subtlest.pressed` | 1 / 0 | ok | Fond du bouton outlined comete à l’appui. Transparent au repos. |
 | `--button-color-outlined-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton outlined success. |
 | `--button-color-outlined-success-border-default` | color | #009b60 | #0abf76 | `border.success.bold` | 1 / 0 | ok | Bordure au repos du bouton outlined success. |
 | `--button-color-outlined-success-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | ok | Fond du bouton outlined success au survol. Transparent au repos. |
@@ -1522,9 +1612,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-subtle-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Texte au repos du bouton subtle subtlest. |
 | `--button-color-subtle-subtlest-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle subtlest au survol. Transparent au repos. |
 | `--button-color-subtle-subtlest-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle subtlest à l’appui. Transparent au repos. |
-| `--button-color-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle comete. |
-| `--button-color-subtle-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle comete au survol. Transparent au repos. |
-| `--button-color-subtle-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle comete à l’appui. Transparent au repos. |
+| `--button-color-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.primary.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle comete. |
+| `--button-color-subtle-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.primary.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle comete au survol. Transparent au repos. |
+| `--button-color-subtle-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.primary.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle comete à l’appui. Transparent au repos. |
 | `--button-color-subtle-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton subtle success. |
 | `--button-color-subtle-success-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | ok | Fond du bouton subtle success au survol. Transparent au repos. |
 | `--button-color-subtle-success-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 1 / 0 | ok | Fond du bouton subtle success à l’appui. Transparent au repos. |
@@ -1561,9 +1651,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-link-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton link inverted. |
 | `--button-color-link-inverted-text-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 1 / 0 | ok | État survolé de button.color.link.inverted.text.default. |
 | `--button-color-link-inverted-text-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 1 / 0 | ok | État pressé de button.color.link.inverted.text.default. |
-| `--button-color-link-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton link comete. |
-| `--button-color-link-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.comete.text.default. |
-| `--button-color-link-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.comete.text.default. |
+| `--button-color-link-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.primary.bold.default` | 1 / 0 | ok | Texte au repos du bouton link comete. |
+| `--button-color-link-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.primary.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.comete.text.default. |
+| `--button-color-link-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.primary.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.comete.text.default. |
 | `--button-color-link-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton link success. |
 | `--button-color-link-success-text-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link.success.text.default. |
 | `--button-color-link-success-text-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link.success.text.default. |
@@ -1606,9 +1696,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-link-subtle-inverted-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle inverted. |
 | `--button-color-link-subtle-inverted-text-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.inverted.text.default. |
 | `--button-color-link-subtle-inverted-text-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.inverted.text.default. |
-| `--button-color-link-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle comete. |
-| `--button-color-link-subtle-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.comete.text.default. |
-| `--button-color-link-subtle-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.comete.text.default. |
+| `--button-color-link-subtle-comete-text-default` | color | #2467d1 | #66b8f4 | `text.comete.primary.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle comete. |
+| `--button-color-link-subtle-comete-text-hovered` | color | #2354aa | #97d2f9 | `text.comete.primary.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.comete.text.default. |
+| `--button-color-link-subtle-comete-text-pressed` | color | #224986 | #c1e3fc | `text.comete.primary.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.comete.text.default. |
 | `--button-color-link-subtle-success-text-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 1 / 0 | ok | Texte au repos du bouton link-subtle success. |
 | `--button-color-link-subtle-success-text-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 1 / 0 | ok | État survolé de button.color.link-subtle.success.text.default. |
 | `--button-color-link-subtle-success-text-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 1 / 0 | ok | État pressé de button.color.link-subtle.success.text.default. |
@@ -1669,133 +1759,133 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-radius-default` | dimension | 6px | = | `Control.Radius.Default` | 3 / 0 | ok | Rayon des coins du bouton en densité default. |
 | `--button-radius-touch` | dimension | 8px | = | `Control.Radius.Touch` | 2 / 0 | ok | Rayon des coins du bouton en densité touch. |
 | `--button-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité du bouton désactivé (couleur conservée, estompée) |
-| `--card-radius` | dimension | 8px | = | `Radius100` | 0 / 0 | ok | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
-| `--card-border-width-default` | dimension | 1px | = | `Size0125` | 0 / 0 | ok | Épaisseur de la bordure de la carte outlined. |
-| `--card-border-width-selected` | dimension | 2px | = | `Size025` | 0 / 0 | ok | Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. |
-| `--card-color-border-selected` | color | #429aef | #66b8f4 | `border.selected.default` | 0 / 0 | ok | Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. |
-| `--card-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 0 / 0 | ok | Opacité d’une carte désactivée, posée sur la carte entière. |
-| `--card-elevation-dragged` | shadow | ["{shadow.key.4}","{shadow.ambiant.4}"] | = | `elevation.large` | 0 / 0 | ok | Ombre d’une carte en cours de glissement, toutes apparences. |
-| `--card-duration-transition` | duration | 100ms | = | `duration.fast` | 0 / 0 | ok | Durée des transitions de couleur et d’ombre d’une carte actionnable. |
-| `--card-easing-transition` | other | cubic-bezier(0.2, 0, 0.38, 0.9) | = | `easing.default` | 0 / 0 | ok | Courbe des transitions de couleur et d’ombre d’une carte actionnable. |
-| `--card-outlined-neutral-color-border` | color | #d8dedf | #49585b | `border.neutral.subtle` | 0 / 0 | ok | Bordure de la carte outlined neutral. |
-| `--card-outlined-comete-color-border` | color | #224986 | #dceefd | `border.comete.bold` | 0 / 0 | ok | Bordure de la carte outlined comete. |
-| `--card-outlined-brand-color-border` | color | #224986 | #dceefd | `border.brand.bold` | 0 / 0 | ok | Bordure de la carte outlined brand. |
-| `--card-outlined-success-color-border` | color | #009b60 | #0abf76 | `border.success.bold` | 0 / 0 | ok | Bordure de la carte outlined success. |
-| `--card-outlined-warning-color-border` | color | #f68909 | #fca013 | `border.warning.bold` | 0 / 0 | ok | Bordure de la carte outlined warning. |
-| `--card-outlined-critical-color-border` | color | #e12121 | #f44040 | `border.critical.bold` | 0 / 0 | ok | Bordure de la carte outlined critical. |
-| `--card-outlined-information-color-border` | color | #0076d8 | #009bfe | `border.information.bold` | 0 / 0 | ok | Bordure de la carte outlined information. |
-| `--card-outlined-accent-purple-color-border` | color | #8270db | = | `border.accent.purple.bold` | 0 / 0 | ok | Bordure de la carte outlined accent purple. |
-| `--card-outlined-accent-teal-color-border` | color | #1f92bb | = | `border.accent.teal.bold` | 0 / 0 | ok | Bordure de la carte outlined accent teal. |
-| `--card-outlined-accent-turquoise-color-border` | color | #00e2d5 | = | `border.accent.turquoise.bold` | 0 / 0 | ok | Bordure de la carte outlined accent turquoise. |
-| `--card-outlined-accent-magenta-color-border` | color | #da62ac | = | `border.accent.magenta.bold` | 0 / 0 | ok | Bordure de la carte outlined accent magenta. |
-| `--card-outlined-accent-blue-grey-color-border` | color | #58759f | = | `border.accent.blue-grey.bold` | 0 / 0 | ok | Bordure de la carte outlined accent blue-grey. |
-| `--card-outlined-elevation-hovered` | shadow | ["{shadow.key.2}","{shadow.ambiant.2}"] | = | `elevation.small` | 0 / 0 | ok | Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence. |
-| `--card-outlined-elevation-pressed` | shadow | ["{shadow.key.0}","{shadow.ambiant.0}"] | = | `elevation.none` | 0 / 0 | ok | Ombre à l’appui d’une carte outlined actionnable. |
-| `--card-raised-color-surface-default` | color | #ffffff | #303134 | `surface.raise.default` | 0 / 0 | ok | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
-| `--card-raised-color-surface-hovered` | color | #f8f8f8 | #3d3f43 | `surface.raise.hovered` | 0 / 0 | ok | État survolé de card.raised.color.surface.default. |
-| `--card-raised-color-surface-pressed` | color | #f4f4f4 | #63666b | `surface.raise.pressed` | 0 / 0 | ok | État pressé de card.raised.color.surface.default. |
-| `--card-raised-elevation` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = | `elevation.xsmall` | 0 / 0 | ok | Ombre de la carte raised, constante dans tous ses états. |
-| `--card-subtle-neutral-color-background-default` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle neutral au repos. |
-| `--card-subtle-neutral-color-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.neutral.color.background.default. |
-| `--card-subtle-neutral-color-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.neutral.color.background.default. |
-| `--card-subtle-comete-color-background-default` | color | #dceefd | #224986 | `background.comete.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle comete au repos. |
-| `--card-subtle-comete-color-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.comete.color.background.default. |
-| `--card-subtle-comete-color-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.comete.color.background.default. |
-| `--card-subtle-brand-color-background-default` | color | #dceefd | #224986 | `background.brand.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle brand au repos. |
-| `--card-subtle-brand-color-background-hovered` | color | #c1e3fc | #2354aa | `background.brand.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.brand.color.background.default. |
-| `--card-subtle-brand-color-background-pressed` | color | #97d2f9 | #2467d1 | `background.brand.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.brand.color.background.default. |
-| `--card-subtle-success-color-background-default` | color | #d0fbe2 | #245041 | `background.success.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle success au repos. |
-| `--card-subtle-success-color-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.success.color.background.default. |
-| `--card-subtle-success-color-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.success.color.background.default. |
-| `--card-subtle-warning-color-background-default` | color | #fff6d4 | #7e4210 | `background.warning.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle warning au repos. |
-| `--card-subtle-warning-color-background-hovered` | color | #ffe8a9 | #9c4f10 | `background.warning.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.warning.color.background.default. |
-| `--card-subtle-warning-color-background-pressed` | color | #ffd672 | #c56509 | `background.warning.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.warning.color.background.default. |
-| `--card-subtle-critical-color-background-default` | color | #ffe1e1 | #821a1a | `background.critical.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle critical au repos. |
-| `--card-subtle-critical-color-background-hovered` | color | #ffc8c8 | #9d1717 | `background.critical.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.critical.color.background.default. |
-| `--card-subtle-critical-color-background-pressed` | color | #ffa2a2 | #be1717 | `background.critical.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.critical.color.background.default. |
-| `--card-subtle-information-color-background-default` | color | #ddf1ff | #034477 | `background.information.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle information au repos. |
-| `--card-subtle-information-color-background-hovered` | color | #b4e3ff | #005391 | `background.information.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.information.color.background.default. |
-| `--card-subtle-information-color-background-pressed` | color | #71cdff | #0060b0 | `background.information.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.information.color.background.default. |
-| `--card-subtle-accent-purple-color-background-default` | color | #e6e8f9 | #453d72 | `background.accent.purple.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle accent purple au repos. |
-| `--card-subtle-accent-purple-color-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.accent.purple.color.background.default. |
-| `--card-subtle-accent-purple-color-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.accent.purple.color.background.default. |
-| `--card-subtle-accent-teal-color-background-default` | color | #d5f1f8 | #1f435a | `background.accent.teal.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle accent teal au repos. |
-| `--card-subtle-accent-teal-color-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.accent.teal.color.background.default. |
-| `--card-subtle-accent-teal-color-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.accent.teal.color.background.default. |
-| `--card-subtle-accent-turquoise-color-background-default` | color | #c0fffc | #045d5d | `background.accent.turquoise.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle accent turquoise au repos. |
-| `--card-subtle-accent-turquoise-color-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.accent.turquoise.color.background.default. |
-| `--card-subtle-accent-turquoise-color-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.accent.turquoise.color.background.default. |
-| `--card-subtle-accent-magenta-color-background-default` | color | #f9eaf5 | #762550 | `background.accent.magenta.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle accent magenta au repos. |
-| `--card-subtle-accent-magenta-color-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.accent.magenta.color.background.default. |
-| `--card-subtle-accent-magenta-color-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.accent.magenta.color.background.default. |
-| `--card-subtle-accent-blue-grey-color-background-default` | color | #eaedf4 | #2c374b | `background.accent.blue-grey.subtlest.default` | 0 / 0 | ok | Fond de la carte subtle accent blue-grey au repos. |
-| `--card-subtle-accent-blue-grey-color-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 0 / 0 | ok | État survolé de card.subtle.accent.blue-grey.color.background.default. |
-| `--card-subtle-accent-blue-grey-color-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 0 / 0 | ok | État pressé de card.subtle.accent.blue-grey.color.background.default. |
-| `--card-bold-neutral-color-background-default` | color | #49585b | #596b70 | `background.neutral.bold.default` | 0 / 0 | ok | Fond de la carte bold neutral au repos. Texte en card.bold.neutral.color.text. |
-| `--card-bold-neutral-color-background-hovered` | color | #3f4a4d | #6f8488 | `background.neutral.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.neutral.color.background.default. |
-| `--card-bold-neutral-color-background-pressed` | color | #374043 | #8d9fa3 | `background.neutral.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.neutral.color.background.default. |
-| `--card-bold-neutral-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold neutral, dans les deux thèmes. |
-| `--card-bold-neutral-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold neutral, dans les deux thèmes. |
-| `--card-bold-comete-color-background-default` | color | #2c7ee4 | = | `background.comete.bold.default` | 0 / 0 | ok | Fond de la carte bold comete au repos. Texte en card.bold.comete.color.text. |
-| `--card-bold-comete-color-background-hovered` | color | #2467d1 | #429aef | `background.comete.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.comete.color.background.default. |
-| `--card-bold-comete-color-background-pressed` | color | #2354aa | #66b8f4 | `background.comete.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.comete.color.background.default. |
-| `--card-bold-comete-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold comete, dans les deux thèmes. |
-| `--card-bold-comete-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold comete, dans les deux thèmes. |
-| `--card-bold-brand-color-background-default` | color | #2467d1 | #2c7ee4 | `background.brand.bold.default` | 0 / 0 | ok | Fond de la carte bold brand au repos. Texte en card.bold.brand.color.text. |
-| `--card-bold-brand-color-background-hovered` | color | #2354aa | #429aef | `background.brand.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.brand.color.background.default. |
-| `--card-bold-brand-color-background-pressed` | color | #224986 | #66b8f4 | `background.brand.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.brand.color.background.default. |
-| `--card-bold-brand-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold brand, dans les deux thèmes. |
-| `--card-bold-brand-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold brand, dans les deux thèmes. |
-| `--card-bold-success-color-background-default` | color | #00784d | = | `background.success.bold.default` | 0 / 0 | ok | Fond de la carte bold success au repos. Texte en card.bold.success.color.text. |
-| `--card-bold-success-color-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.success.color.background.default. |
-| `--card-bold-success-color-background-pressed` | color | #245041 | #0abf76 | `background.success.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.success.color.background.default. |
-| `--card-bold-success-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold success, dans les deux thèmes. |
-| `--card-bold-success-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold success, dans les deux thèmes. |
-| `--card-bold-warning-color-background-default` | color | #feb939 | = | `background.warning.bold.default` | 0 / 0 | ok | Fond de la carte bold warning au repos. Texte en card.bold.warning.color.text. |
-| `--card-bold-warning-color-background-hovered` | color | #fca013 | #ffd672 | `background.warning.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.warning.color.background.default. |
-| `--card-bold-warning-color-background-pressed` | color | #f68909 | #ffe8a9 | `background.warning.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.warning.color.background.default. |
-| `--card-bold-warning-color-text` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold warning, dans les deux thèmes. |
-| `--card-bold-warning-color-icon` | color | #252a2c | = | `icon.on-light-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold warning, dans les deux thèmes. |
-| `--card-bold-critical-color-background-default` | color | #e12121 | = | `background.critical.bold.default` | 0 / 0 | ok | Fond de la carte bold critical au repos. Texte en card.bold.critical.color.text. |
-| `--card-bold-critical-color-background-hovered` | color | #be1717 | #f44040 | `background.critical.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.critical.color.background.default. |
-| `--card-bold-critical-color-background-pressed` | color | #9d1717 | #fc6d6d | `background.critical.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.critical.color.background.default. |
-| `--card-bold-critical-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold critical, dans les deux thèmes. |
-| `--card-bold-critical-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold critical, dans les deux thèmes. |
-| `--card-bold-information-color-background-default` | color | #0076d8 | = | `background.information.bold.default` | 0 / 0 | ok | Fond de la carte bold information au repos. Texte en card.bold.information.color.text. |
-| `--card-bold-information-color-background-hovered` | color | #0060b0 | #009bfe | `background.information.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.information.color.background.default. |
-| `--card-bold-information-color-background-pressed` | color | #005391 | #26b5ff | `background.information.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.information.color.background.default. |
-| `--card-bold-information-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold information, dans les deux thèmes. |
-| `--card-bold-information-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold information, dans les deux thèmes. |
-| `--card-bold-accent-purple-color-background-default` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 0 / 0 | ok | Fond de la carte bold accent purple au repos. Texte en card.bold.accent.purple.color.text. |
-| `--card-bold-accent-purple-color-background-hovered` | color | #5e4db2 | #8270db | `background.accent.purple.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.accent.purple.color.background.default. |
-| `--card-bold-accent-purple-color-background-pressed` | color | #453d72 | #9897e2 | `background.accent.purple.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.accent.purple.color.background.default. |
-| `--card-bold-accent-purple-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold accent purple, dans les deux thèmes. |
-| `--card-bold-accent-purple-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold accent purple, dans les deux thèmes. |
-| `--card-bold-accent-teal-color-background-default` | color | #1c759e | #1f92bb | `background.accent.teal.bold.default` | 0 / 0 | ok | Fond de la carte bold accent teal au repos. Texte en card.bold.accent.teal.color.text. |
-| `--card-bold-accent-teal-color-background-hovered` | color | #1e6080 | #42b2d7 | `background.accent.teal.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.accent.teal.color.background.default. |
-| `--card-bold-accent-teal-color-background-pressed` | color | #215069 | #79cee7 | `background.accent.teal.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.accent.teal.color.background.default. |
-| `--card-bold-accent-teal-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold accent teal, dans les deux thèmes. |
-| `--card-bold-accent-teal-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold accent teal, dans les deux thèmes. |
-| `--card-bold-accent-turquoise-color-background-default` | color | #00b7b1 | = | `background.accent.turquoise.bold.default` | 0 / 0 | ok | Fond de la carte bold accent turquoise au repos. Texte en card.bold.accent.turquoise.color.text. |
-| `--card-bold-accent-turquoise-color-background-hovered` | color | #00918d | #00e2d5 | `background.accent.turquoise.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.accent.turquoise.color.background.default. |
-| `--card-bold-accent-turquoise-color-background-pressed` | color | #007271 | #00ffef | `background.accent.turquoise.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.accent.turquoise.color.background.default. |
-| `--card-bold-accent-turquoise-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
-| `--card-bold-accent-turquoise-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
-| `--card-bold-accent-magenta-color-background-default` | color | #c63c8a | = | `background.accent.magenta.bold.default` | 0 / 0 | ok | Fond de la carte bold accent magenta au repos. Texte en card.bold.accent.magenta.color.text. |
-| `--card-bold-accent-magenta-color-background-hovered` | color | #aa2c6f | #da62ac | `background.accent.magenta.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.accent.magenta.color.background.default. |
-| `--card-bold-accent-magenta-color-background-pressed` | color | #8d275d | #e581c1 | `background.accent.magenta.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.accent.magenta.color.background.default. |
-| `--card-bold-accent-magenta-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold accent magenta, dans les deux thèmes. |
-| `--card-bold-accent-magenta-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold accent magenta, dans les deux thèmes. |
-| `--card-bold-accent-blue-grey-color-background-default` | color | #455d84 | = | `background.accent.blue-grey.bold.default` | 0 / 0 | ok | Fond de la carte bold accent blue-grey au repos. Texte en card.bold.accent.blue-grey.color.text. |
-| `--card-bold-accent-blue-grey-color-background-hovered` | color | #384b6c | #58759f | `background.accent.blue-grey.bold.hovered` | 0 / 0 | ok | État survolé de card.bold.accent.blue-grey.color.background.default. |
-| `--card-bold-accent-blue-grey-color-background-pressed` | color | #32415a | #7993b7 | `background.accent.blue-grey.bold.pressed` | 0 / 0 | ok | État pressé de card.bold.accent.blue-grey.color.background.default. |
-| `--card-bold-accent-blue-grey-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | ok | Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. |
-| `--card-bold-accent-blue-grey-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 0 / 0 | ok | Icônes posées sur la carte bold accent blue-grey, dans les deux thèmes. |
-| `--card-bold-elevation` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = | `elevation.xsmall` | 0 / 0 | ok | Ombre de la carte bold, constante dans tous ses états. |
-| `--card-drag-handle-color-icon` | color | #6f8488 | = | `icon.neutral.subtlest` | 0 / 0 | ok | Icône de la poignée de glissement d’une carte. |
-| `--card-drag-handle-size-icon` | dimension | 16px | = | `Size200` | 0 / 0 | ok | Taille de l’icône de la poignée de glissement d’une carte. |
-| `--card-skeleton-spacing-gap` | dimension | 8px | = | `Space100` | 0 / 0 | ok | Écart entre les squelettes d’une carte en chargement. |
-| `--card-skeleton-spacing-padding` | dimension | 16px | = | `Space200` | 0 / 0 | ok | Marge intérieure d’une carte en chargement. |
+| `--card-radius` | dimension | 8px | = | `Radius100` | 2 / 0 | ok | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
+| `--card-border-width-default` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Épaisseur de la bordure de la carte outlined. |
+| `--card-border-width-selected` | dimension | 2px | = | `Size025` | 1 / 0 | ok | Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. |
+| `--card-color-border-selected` | color | #429aef | #66b8f4 | `border.selected.default` | 1 / 0 | ok | Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. |
+| `--card-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité d’une carte désactivée, posée sur la carte entière. |
+| `--card-elevation-dragged` | shadow | ["{shadow.key.4}","{shadow.ambiant.4}"] | = | `elevation.large` | 1 / 0 | ok | Ombre d’une carte en cours de glissement, toutes apparences. |
+| `--card-duration-transition` | duration | 100ms | = | `duration.fast` | 1 / 0 | ok | Durée des transitions de couleur et d’ombre d’une carte actionnable. |
+| `--card-easing-transition` | other | cubic-bezier(0.2, 0, 0.38, 0.9) | = | `easing.default` | 1 / 0 | ok | Courbe des transitions de couleur et d’ombre d’une carte actionnable. |
+| `--card-outlined-neutral-color-border` | color | #d8dedf | #49585b | `border.neutral.subtle` | 1 / 0 | ok | Bordure de la carte outlined neutral. |
+| `--card-outlined-comete-color-border` | color | #224986 | #dceefd | `border.comete.primary.bold` | 1 / 0 | ok | Bordure de la carte outlined comete. |
+| `--card-outlined-brand-color-border` | color | #224986 | #dceefd | `border.brand.bold` | 1 / 0 | ok | Bordure de la carte outlined brand. |
+| `--card-outlined-success-color-border` | color | #009b60 | #0abf76 | `border.success.bold` | 1 / 0 | ok | Bordure de la carte outlined success. |
+| `--card-outlined-warning-color-border` | color | #f68909 | #fca013 | `border.warning.bold` | 1 / 0 | ok | Bordure de la carte outlined warning. |
+| `--card-outlined-critical-color-border` | color | #e12121 | #f44040 | `border.critical.bold` | 1 / 0 | ok | Bordure de la carte outlined critical. |
+| `--card-outlined-information-color-border` | color | #0076d8 | #009bfe | `border.information.bold` | 1 / 0 | ok | Bordure de la carte outlined information. |
+| `--card-outlined-accent-purple-color-border` | color | #8270db | = | `border.accent.purple.bold` | 1 / 0 | ok | Bordure de la carte outlined accent purple. |
+| `--card-outlined-accent-teal-color-border` | color | #1f92bb | = | `border.accent.teal.bold` | 1 / 0 | ok | Bordure de la carte outlined accent teal. |
+| `--card-outlined-accent-turquoise-color-border` | color | #00e2d5 | = | `border.accent.turquoise.bold` | 1 / 0 | ok | Bordure de la carte outlined accent turquoise. |
+| `--card-outlined-accent-magenta-color-border` | color | #da62ac | = | `border.accent.magenta.bold` | 1 / 0 | ok | Bordure de la carte outlined accent magenta. |
+| `--card-outlined-accent-blue-grey-color-border` | color | #58759f | = | `border.accent.blue-grey.bold` | 1 / 0 | ok | Bordure de la carte outlined accent blue-grey. |
+| `--card-outlined-elevation-hovered` | shadow | ["{shadow.key.2}","{shadow.ambiant.2}"] | = | `elevation.small` | 1 / 0 | ok | Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence. |
+| `--card-outlined-elevation-pressed` | shadow | ["{shadow.key.0}","{shadow.ambiant.0}"] | = | `elevation.none` | 1 / 0 | ok | Ombre à l’appui d’une carte outlined actionnable. |
+| `--card-raised-color-surface-default` | color | #ffffff | #303134 | `surface.raise.default` | 1 / 0 | ok | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
+| `--card-raised-color-surface-hovered` | color | #f8f8f8 | #3d3f43 | `surface.raise.hovered` | 1 / 0 | ok | État survolé de card.raised.color.surface.default. |
+| `--card-raised-color-surface-pressed` | color | #f4f4f4 | #63666b | `surface.raise.pressed` | 1 / 0 | ok | État pressé de card.raised.color.surface.default. |
+| `--card-raised-elevation` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = | `elevation.xsmall` | 1 / 0 | ok | Ombre de la carte raised, constante dans tous ses états. |
+| `--card-subtle-neutral-color-background-default` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle neutral au repos. |
+| `--card-subtle-neutral-color-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.neutral.color.background.default. |
+| `--card-subtle-neutral-color-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.neutral.color.background.default. |
+| `--card-subtle-comete-color-background-default` | color | #dceefd | #224986 | `background.comete.primary.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle comete au repos. |
+| `--card-subtle-comete-color-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.primary.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.comete.color.background.default. |
+| `--card-subtle-comete-color-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.primary.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.comete.color.background.default. |
+| `--card-subtle-brand-color-background-default` | color | #dceefd | #224986 | `background.brand.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle brand au repos. |
+| `--card-subtle-brand-color-background-hovered` | color | #c1e3fc | #2354aa | `background.brand.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.brand.color.background.default. |
+| `--card-subtle-brand-color-background-pressed` | color | #97d2f9 | #2467d1 | `background.brand.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.brand.color.background.default. |
+| `--card-subtle-success-color-background-default` | color | #d0fbe2 | #245041 | `background.success.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle success au repos. |
+| `--card-subtle-success-color-background-hovered` | color | #a4f6ca | #036240 | `background.success.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.success.color.background.default. |
+| `--card-subtle-success-color-background-pressed` | color | #6aebae | #00784d | `background.success.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.success.color.background.default. |
+| `--card-subtle-warning-color-background-default` | color | #fff6d4 | #7e4210 | `background.warning.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle warning au repos. |
+| `--card-subtle-warning-color-background-hovered` | color | #ffe8a9 | #9c4f10 | `background.warning.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.warning.color.background.default. |
+| `--card-subtle-warning-color-background-pressed` | color | #ffd672 | #c56509 | `background.warning.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.warning.color.background.default. |
+| `--card-subtle-critical-color-background-default` | color | #ffe1e1 | #821a1a | `background.critical.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle critical au repos. |
+| `--card-subtle-critical-color-background-hovered` | color | #ffc8c8 | #9d1717 | `background.critical.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.critical.color.background.default. |
+| `--card-subtle-critical-color-background-pressed` | color | #ffa2a2 | #be1717 | `background.critical.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.critical.color.background.default. |
+| `--card-subtle-information-color-background-default` | color | #ddf1ff | #034477 | `background.information.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle information au repos. |
+| `--card-subtle-information-color-background-hovered` | color | #b4e3ff | #005391 | `background.information.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.information.color.background.default. |
+| `--card-subtle-information-color-background-pressed` | color | #71cdff | #0060b0 | `background.information.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.information.color.background.default. |
+| `--card-subtle-accent-purple-color-background-default` | color | #e6e8f9 | #453d72 | `background.accent.purple.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle accent purple au repos. |
+| `--card-subtle-accent-purple-color-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.accent.purple.color.background.default. |
+| `--card-subtle-accent-purple-color-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.accent.purple.color.background.default. |
+| `--card-subtle-accent-teal-color-background-default` | color | #d5f1f8 | #1f435a | `background.accent.teal.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle accent teal au repos. |
+| `--card-subtle-accent-teal-color-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.accent.teal.color.background.default. |
+| `--card-subtle-accent-teal-color-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.accent.teal.color.background.default. |
+| `--card-subtle-accent-turquoise-color-background-default` | color | #c0fffc | #045d5d | `background.accent.turquoise.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle accent turquoise au repos. |
+| `--card-subtle-accent-turquoise-color-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.accent.turquoise.color.background.default. |
+| `--card-subtle-accent-turquoise-color-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.accent.turquoise.color.background.default. |
+| `--card-subtle-accent-magenta-color-background-default` | color | #f9eaf5 | #762550 | `background.accent.magenta.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle accent magenta au repos. |
+| `--card-subtle-accent-magenta-color-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.accent.magenta.color.background.default. |
+| `--card-subtle-accent-magenta-color-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.accent.magenta.color.background.default. |
+| `--card-subtle-accent-blue-grey-color-background-default` | color | #eaedf4 | #2c374b | `background.accent.blue-grey.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle accent blue-grey au repos. |
+| `--card-subtle-accent-blue-grey-color-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.accent.blue-grey.color.background.default. |
+| `--card-subtle-accent-blue-grey-color-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | ok | État pressé de card.subtle.accent.blue-grey.color.background.default. |
+| `--card-bold-neutral-color-background-default` | color | #49585b | #596b70 | `background.neutral.bold.default` | 1 / 0 | ok | Fond de la carte bold neutral au repos. Texte en card.bold.neutral.color.text. |
+| `--card-bold-neutral-color-background-hovered` | color | #3f4a4d | #6f8488 | `background.neutral.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.neutral.color.background.default. |
+| `--card-bold-neutral-color-background-pressed` | color | #374043 | #8d9fa3 | `background.neutral.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.neutral.color.background.default. |
+| `--card-bold-neutral-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold neutral, dans les deux thèmes. |
+| `--card-bold-neutral-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold neutral, dans les deux thèmes. |
+| `--card-bold-comete-color-background-default` | color | #2467d1 | = | `background.comete.primary.bold.default` | 1 / 0 | ok | Fond de la carte bold comete au repos. Texte en card.bold.comete.color.text. |
+| `--card-bold-comete-color-background-hovered` | color | #2354aa | #2c7ee4 | `background.comete.primary.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.comete.color.background.default. |
+| `--card-bold-comete-color-background-pressed` | color | #224986 | #429aef | `background.comete.primary.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.comete.color.background.default. |
+| `--card-bold-comete-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold comete, dans les deux thèmes. |
+| `--card-bold-comete-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold comete, dans les deux thèmes. |
+| `--card-bold-brand-color-background-default` | color | #2467d1 | #2c7ee4 | `background.brand.bold.default` | 1 / 0 | ok | Fond de la carte bold brand au repos. Texte en card.bold.brand.color.text. |
+| `--card-bold-brand-color-background-hovered` | color | #2354aa | #429aef | `background.brand.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.brand.color.background.default. |
+| `--card-bold-brand-color-background-pressed` | color | #224986 | #66b8f4 | `background.brand.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.brand.color.background.default. |
+| `--card-bold-brand-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold brand, dans les deux thèmes. |
+| `--card-bold-brand-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold brand, dans les deux thèmes. |
+| `--card-bold-success-color-background-default` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | ok | Fond de la carte bold success au repos. Texte en card.bold.success.color.text. |
+| `--card-bold-success-color-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.success.color.background.default. |
+| `--card-bold-success-color-background-pressed` | color | #245041 | #0abf76 | `background.success.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.success.color.background.default. |
+| `--card-bold-success-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold success, dans les deux thèmes. |
+| `--card-bold-success-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold success, dans les deux thèmes. |
+| `--card-bold-warning-color-background-default` | color | #feb939 | = | `background.warning.bold.default` | 1 / 0 | ok | Fond de la carte bold warning au repos. Texte en card.bold.warning.color.text. |
+| `--card-bold-warning-color-background-hovered` | color | #fca013 | #ffd672 | `background.warning.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.warning.color.background.default. |
+| `--card-bold-warning-color-background-pressed` | color | #f68909 | #ffe8a9 | `background.warning.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.warning.color.background.default. |
+| `--card-bold-warning-color-text` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold warning, dans les deux thèmes. |
+| `--card-bold-warning-color-icon` | color | #252a2c | = | `icon.on-light-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold warning, dans les deux thèmes. |
+| `--card-bold-critical-color-background-default` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | ok | Fond de la carte bold critical au repos. Texte en card.bold.critical.color.text. |
+| `--card-bold-critical-color-background-hovered` | color | #be1717 | #f44040 | `background.critical.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.critical.color.background.default. |
+| `--card-bold-critical-color-background-pressed` | color | #9d1717 | #fc6d6d | `background.critical.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.critical.color.background.default. |
+| `--card-bold-critical-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold critical, dans les deux thèmes. |
+| `--card-bold-critical-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold critical, dans les deux thèmes. |
+| `--card-bold-information-color-background-default` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | ok | Fond de la carte bold information au repos. Texte en card.bold.information.color.text. |
+| `--card-bold-information-color-background-hovered` | color | #0060b0 | #009bfe | `background.information.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.information.color.background.default. |
+| `--card-bold-information-color-background-pressed` | color | #005391 | #26b5ff | `background.information.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.information.color.background.default. |
+| `--card-bold-information-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold information, dans les deux thèmes. |
+| `--card-bold-information-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold information, dans les deux thèmes. |
+| `--card-bold-accent-purple-color-background-default` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | ok | Fond de la carte bold accent purple au repos. Texte en card.bold.accent.purple.color.text. |
+| `--card-bold-accent-purple-color-background-hovered` | color | #5e4db2 | #8270db | `background.accent.purple.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.accent.purple.color.background.default. |
+| `--card-bold-accent-purple-color-background-pressed` | color | #453d72 | #9897e2 | `background.accent.purple.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.accent.purple.color.background.default. |
+| `--card-bold-accent-purple-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold accent purple, dans les deux thèmes. |
+| `--card-bold-accent-purple-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold accent purple, dans les deux thèmes. |
+| `--card-bold-accent-teal-color-background-default` | color | #1c759e | #1f92bb | `background.accent.teal.bold.default` | 1 / 0 | ok | Fond de la carte bold accent teal au repos. Texte en card.bold.accent.teal.color.text. |
+| `--card-bold-accent-teal-color-background-hovered` | color | #1e6080 | #42b2d7 | `background.accent.teal.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.accent.teal.color.background.default. |
+| `--card-bold-accent-teal-color-background-pressed` | color | #215069 | #79cee7 | `background.accent.teal.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.accent.teal.color.background.default. |
+| `--card-bold-accent-teal-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold accent teal, dans les deux thèmes. |
+| `--card-bold-accent-teal-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold accent teal, dans les deux thèmes. |
+| `--card-bold-accent-turquoise-color-background-default` | color | #00b7b1 | = | `background.accent.turquoise.bold.default` | 1 / 0 | ok | Fond de la carte bold accent turquoise au repos. Texte en card.bold.accent.turquoise.color.text. |
+| `--card-bold-accent-turquoise-color-background-hovered` | color | #00918d | #00e2d5 | `background.accent.turquoise.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.accent.turquoise.color.background.default. |
+| `--card-bold-accent-turquoise-color-background-pressed` | color | #007271 | #00ffef | `background.accent.turquoise.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.accent.turquoise.color.background.default. |
+| `--card-bold-accent-turquoise-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
+| `--card-bold-accent-turquoise-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
+| `--card-bold-accent-magenta-color-background-default` | color | #c63c8a | = | `background.accent.magenta.bold.default` | 1 / 0 | ok | Fond de la carte bold accent magenta au repos. Texte en card.bold.accent.magenta.color.text. |
+| `--card-bold-accent-magenta-color-background-hovered` | color | #aa2c6f | #da62ac | `background.accent.magenta.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.accent.magenta.color.background.default. |
+| `--card-bold-accent-magenta-color-background-pressed` | color | #8d275d | #e581c1 | `background.accent.magenta.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.accent.magenta.color.background.default. |
+| `--card-bold-accent-magenta-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold accent magenta, dans les deux thèmes. |
+| `--card-bold-accent-magenta-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold accent magenta, dans les deux thèmes. |
+| `--card-bold-accent-blue-grey-color-background-default` | color | #455d84 | = | `background.accent.blue-grey.bold.default` | 1 / 0 | ok | Fond de la carte bold accent blue-grey au repos. Texte en card.bold.accent.blue-grey.color.text. |
+| `--card-bold-accent-blue-grey-color-background-hovered` | color | #384b6c | #58759f | `background.accent.blue-grey.bold.hovered` | 1 / 0 | ok | État survolé de card.bold.accent.blue-grey.color.background.default. |
+| `--card-bold-accent-blue-grey-color-background-pressed` | color | #32415a | #7993b7 | `background.accent.blue-grey.bold.pressed` | 1 / 0 | ok | État pressé de card.bold.accent.blue-grey.color.background.default. |
+| `--card-bold-accent-blue-grey-color-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. |
+| `--card-bold-accent-blue-grey-color-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icônes posées sur la carte bold accent blue-grey, dans les deux thèmes. |
+| `--card-bold-elevation` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = | `elevation.xsmall` | 1 / 0 | ok | Ombre de la carte bold, constante dans tous ses états. |
+| `--card-drag-handle-color-icon` | color | #6f8488 | = | `icon.neutral.subtlest` | 1 / 0 | ok | Icône de la poignée de glissement d’une carte. |
+| `--card-drag-handle-size-icon` | dimension | 16px | = | `Size200` | 2 / 0 | ok | Taille de l’icône de la poignée de glissement d’une carte. |
+| `--card-skeleton-spacing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Écart entre les squelettes d’une carte en chargement. |
+| `--card-skeleton-spacing-padding` | dimension | 16px | = | `Space200` | 1 / 0 | ok | Marge intérieure d’une carte en chargement. |
 | `--page-spacing-gutter-mobile` | dimension | 12px | = | `Space150` | 1 / 1 | ok | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et… |
 | `--page-spacing-gutter-laptop` | dimension | 24px | = | `Space300` | 1 / 1 | ok | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body |
 | `--page-spacing-body-padding-top` | dimension | 8px | = | `Space100` | 1 / 1 | ok | Retrait haut du Body, sous la toolbar. Pas de retrait bas |

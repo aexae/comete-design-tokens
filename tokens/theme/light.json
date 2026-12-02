@@ -286,7 +286,8 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{green.100}"
+          "$value": "{green.100}",
+          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s'imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -302,7 +303,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{green.200}"
+          "$value": "{green.200}",
+          "$description": "Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -318,7 +320,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{green.700}"
+          "$value": "{green.700}",
+          "$description": "Fond succès plein, pour une réussite ou un statut validé qui doit ressortir. Exemples : Button contained success, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -353,7 +356,8 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{orange.100}"
+          "$value": "{orange.100}",
+          "$description": "Fond avertissement le plus léger, pour signaler un point d'attention non bloquant sans s'imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -369,7 +373,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{orange.200}"
+          "$value": "{orange.200}",
+          "$description": "Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -385,7 +390,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{orange.400}"
+          "$value": "{orange.400}",
+          "$description": "Fond avertissement plein, pour un point d'attention non bloquant qui doit ressortir. Exemples : Button contained warning, Banner, Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -420,7 +426,8 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{red.100}"
+          "$value": "{red.100}",
+          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s'imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -436,7 +443,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{red.200}"
+          "$value": "{red.200}",
+          "$description": "Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -452,7 +460,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{red.600}"
+          "$value": "{red.600}",
+          "$description": "Fond critique plein, pour une erreur, un danger ou une action destructrice qui doit ressortir. Exemples : Button contained critical, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -487,7 +496,8 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{blue.100}"
+          "$value": "{blue.100}",
+          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s'imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -503,7 +513,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{blue.200}"
+          "$value": "{blue.200}",
+          "$description": "Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -519,7 +530,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{blue.600}"
+          "$value": "{blue.600}",
+          "$description": "Fond information plein, pour une information neutre ou une aide qui doit ressortir. Exemples : Button contained information, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -555,7 +567,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{purple.100}"
+            "$value": "{purple.100}",
+            "$description": "Fond de l'accent purple le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -571,7 +584,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{purple.200}"
+            "$value": "{purple.200}",
+            "$description": "Fond de l'accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -587,7 +601,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{purple.600}"
+            "$value": "{purple.600}",
+            "$description": "Fond de l'accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner announcement, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -622,7 +637,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{teal.100}"
+            "$value": "{teal.100}",
+            "$description": "Fond de l'accent teal le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -638,7 +654,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{teal.200}"
+            "$value": "{teal.200}",
+            "$description": "Fond de l'accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -654,7 +671,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{teal.600}"
+            "$value": "{teal.600}",
+            "$description": "Fond de l'accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -689,7 +707,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.100}"
+            "$value": "{turquoise.100}",
+            "$description": "Fond de l'accent turquoise le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -705,7 +724,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.200}"
+            "$value": "{turquoise.200}",
+            "$description": "Fond de l'accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -721,7 +741,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.600}"
+            "$value": "{turquoise.600}",
+            "$description": "Fond de l'accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -756,7 +777,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.100}"
+            "$value": "{magenta.100}",
+            "$description": "Fond de l'accent magenta le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -772,7 +794,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.200}"
+            "$value": "{magenta.200}",
+            "$description": "Fond de l'accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -788,7 +811,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.600}"
+            "$value": "{magenta.600}",
+            "$description": "Fond de l'accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -823,7 +847,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.100}"
+            "$value": "{blue-grey.100}",
+            "$description": "Fond de l'accent blue-grey le plus léger, pour marquer une catégorie sans s'imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -839,7 +864,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.200}"
+            "$value": "{blue-grey.200}",
+            "$description": "Fond de l'accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -855,7 +881,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.600}"
+            "$value": "{blue-grey.600}",
+            "$description": "Fond de l'accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -891,7 +918,7 @@
       "default": {
         "$type": "color",
         "$value": "{black.10}",
-        "$deprecated": "Déprécié : le disabled passe par l'opacité (<composant>/opacity/disabled, alias de opacity.disabled). Ne plus l'utiliser, il sera supprimé quand les derniers composants auront migré.",
+        "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
       }
     },
@@ -908,19 +935,19 @@
           "default": {
             "$type": "color",
             "$value": "{blue.50}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "hovered": {
             "$type": "color",
             "$value": "{blue.100}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "pressed": {
             "$type": "color",
             "$value": "{blue.200}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           }
         },
@@ -928,19 +955,19 @@
           "default": {
             "$type": "color",
             "$value": "{blue.700}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "hovered": {
             "$type": "color",
             "$value": "{blue.800}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "pressed": {
             "$type": "color",
             "$value": "{blue.900}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           }
         }
@@ -950,19 +977,19 @@
           "default": {
             "$type": "color",
             "$value": "{orange.50}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "hovered": {
             "$type": "color",
             "$value": "{orange.100}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "pressed": {
             "$type": "color",
             "$value": "{orange.200}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           }
         },
@@ -970,19 +997,19 @@
           "default": {
             "$type": "color",
             "$value": "{orange.400}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "hovered": {
             "$type": "color",
             "$value": "{orange.500}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           },
           "pressed": {
             "$type": "color",
             "$value": "{orange.600}",
-            "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+            "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
             "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct."
           }
         }
@@ -1123,7 +1150,7 @@
       "default": {
         "$type": "color",
         "$value": "{text.default.boldest.default}",
-        "$deprecated": "Renommé en `text.default.boldest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.boldest.default."
       },
       "subtlest": {
@@ -1197,13 +1224,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.default.boldest.hovered}",
-        "$deprecated": "Renommé en `text.default.boldest.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.boldest.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.default.boldest.pressed}",
-        "$deprecated": "Renommé en `text.default.boldest.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.boldest.pressed."
       }
     },
@@ -1211,19 +1238,19 @@
       "default": {
         "$type": "color",
         "$value": "{text.default.subtlest.default}",
-        "$deprecated": "Renommé en `text.default.subtlest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.subtlest.default."
       },
       "hovered": {
         "$type": "color",
         "$value": "{text.default.subtlest.hovered}",
-        "$deprecated": "Renommé en `text.default.subtlest.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.subtlest.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.default.subtlest.pressed}",
-        "$deprecated": "Renommé en `text.default.subtlest.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.subtlest.pressed."
       }
     },
@@ -1231,19 +1258,19 @@
       "default": {
         "$type": "color",
         "$value": "{text.default.subtle.default}",
-        "$deprecated": "Renommé en `text.default.subtle.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.subtle.default."
       },
       "hovered": {
         "$type": "color",
         "$value": "{text.default.subtle.hovered}",
-        "$deprecated": "Renommé en `text.default.subtle.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.subtle.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.default.subtle.pressed}",
-        "$deprecated": "Renommé en `text.default.subtle.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.default.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.default.subtle.pressed."
       }
     },
@@ -1251,7 +1278,7 @@
       "default": {
         "$type": "color",
         "$value": "{text.inverted.boldest.default}",
-        "$deprecated": "Renommé en `text.inverted.boldest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.inverted.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.inverted.boldest.default."
       },
       "subtlest": {
@@ -1325,13 +1352,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.inverted.boldest.hovered}",
-        "$deprecated": "Renommé en `text.inverted.boldest.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.inverted.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.inverted.boldest.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.inverted.boldest.pressed}",
-        "$deprecated": "Renommé en `text.inverted.boldest.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.inverted.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.inverted.boldest.pressed."
       }
     },
@@ -1339,13 +1366,14 @@
       "default": {
         "$type": "color",
         "$value": "{text.comete.bold.default}",
-        "$deprecated": "Renommé en `text.comete.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.comete.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.comete.bold.default."
       },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.500}"
+          "$value": "{comete.blue.500}",
+          "$description": "Texte Comète tertiaire, pour une mention discrète. Pas pour un texte essentiel."
         },
         "hovered": {
           "$type": "color",
@@ -1361,7 +1389,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.600}"
+          "$value": "{comete.blue.600}",
+          "$description": "Texte Comète secondaire, aux côtés de text.comete.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -1377,7 +1406,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.700}"
+          "$value": "{comete.blue.700}",
+          "$description": "Texte interactif Comète : lien, action textuelle. Exemple : Button link comete. Pour la charte du client, utiliser text.brand.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -1394,7 +1424,7 @@
         "$root": {
           "$type": "color",
           "$value": "{text.comete.boldest.default}",
-          "$deprecated": "Renommé en `text.comete.boldest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.comete.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.comete.boldest.default."
         },
         "default": {
@@ -1416,13 +1446,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.comete.bold.hovered}",
-        "$deprecated": "Renommé en `text.comete.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.comete.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.comete.bold.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.comete.bold.pressed}",
-        "$deprecated": "Renommé en `text.comete.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.comete.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.comete.bold.pressed."
       }
     },
@@ -1430,13 +1460,14 @@
       "default": {
         "$type": "color",
         "$value": "{text.brand.bold.default}",
-        "$deprecated": "Renommé en `text.brand.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.brand.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.brand.bold.default."
       },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.500}"
+          "$value": "{comete.blue.500}",
+          "$description": "Miroir de text.comete.subtlest.default pour la charte du client, surchargé par BrandProvider."
         },
         "hovered": {
           "$type": "color",
@@ -1452,7 +1483,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.600}"
+          "$value": "{comete.blue.600}",
+          "$description": "Miroir de text.comete.subtle.default pour la charte du client, surchargé par BrandProvider."
         },
         "hovered": {
           "$type": "color",
@@ -1468,7 +1500,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.700}"
+          "$value": "{comete.blue.700}",
+          "$description": "Miroir de text.comete.bold.default pour la charte du client, surchargé par BrandProvider."
         },
         "hovered": {
           "$type": "color",
@@ -1485,7 +1518,7 @@
         "$root": {
           "$type": "color",
           "$value": "{text.brand.boldest.default}",
-          "$deprecated": "Renommé en `text.brand.boldest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.brand.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.brand.boldest.default."
         },
         "default": {
@@ -1507,13 +1540,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.brand.bold.hovered}",
-        "$deprecated": "Renommé en `text.brand.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.brand.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.brand.bold.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.brand.bold.pressed}",
-        "$deprecated": "Renommé en `text.brand.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.brand.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.brand.bold.pressed."
       }
     },
@@ -1521,7 +1554,7 @@
       "$root": {
         "$type": "color",
         "$value": "{text.selected.default}",
-        "$deprecated": "Renommé en `text.selected.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.selected.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.selected.default."
       },
       "default": {
@@ -1534,13 +1567,14 @@
       "default": {
         "$type": "color",
         "$value": "{text.success.bold.default}",
-        "$deprecated": "Renommé en `text.success.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.success.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.success.bold.default."
       },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{green.500}"
+          "$value": "{green.500}",
+          "$description": "Texte succès tertiaire, pour une mention discrète. Pas pour un texte essentiel."
         },
         "hovered": {
           "$type": "color",
@@ -1556,7 +1590,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{green.600}"
+          "$value": "{green.600}",
+          "$description": "Texte succès secondaire, aux côtés de text.success.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -1572,7 +1607,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{green.700}"
+          "$value": "{green.700}",
+          "$description": "Texte de statut succès de référence, pour une réussite ou un statut validé. Exemples : texte d'un message succès, Tag success. Sur un fond success plein, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1588,7 +1624,8 @@
       "boldest": {
         "default": {
           "$type": "color",
-          "$value": "{green.800}"
+          "$value": "{green.800}",
+          "$description": "Texte succès le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart success."
         },
         "hovered": {
           "$type": "color",
@@ -1604,13 +1641,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.success.bold.hovered}",
-        "$deprecated": "Renommé en `text.success.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.success.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.success.bold.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.success.bold.pressed}",
-        "$deprecated": "Renommé en `text.success.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.success.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.success.bold.pressed."
       }
     },
@@ -1618,13 +1655,14 @@
       "default": {
         "$type": "color",
         "$value": "{text.warning.bold.default}",
-        "$deprecated": "Renommé en `text.warning.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.warning.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.warning.bold.default."
       },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{orange.500}"
+          "$value": "{orange.500}",
+          "$description": "Texte avertissement tertiaire, pour une mention discrète. Pas pour un texte essentiel."
         },
         "hovered": {
           "$type": "color",
@@ -1640,7 +1678,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{orange.600}"
+          "$value": "{orange.600}",
+          "$description": "Texte avertissement secondaire, aux côtés de text.warning.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -1656,7 +1695,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{orange.700}"
+          "$value": "{orange.700}",
+          "$description": "Texte de statut avertissement de référence, pour un point d'attention non bloquant. Exemples : texte d'un message avertissement, Tag warning. Sur un fond warning plein, utiliser text.on-light-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1672,7 +1712,8 @@
       "boldest": {
         "default": {
           "$type": "color",
-          "$value": "{orange.800}"
+          "$value": "{orange.800}",
+          "$description": "Texte avertissement le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart warning."
         },
         "hovered": {
           "$type": "color",
@@ -1688,13 +1729,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.warning.bold.hovered}",
-        "$deprecated": "Renommé en `text.warning.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.warning.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.warning.bold.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.warning.bold.pressed}",
-        "$deprecated": "Renommé en `text.warning.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.warning.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.warning.bold.pressed."
       }
     },
@@ -1702,13 +1743,14 @@
       "default": {
         "$type": "color",
         "$value": "{text.critical.bold.default}",
-        "$deprecated": "Renommé en `text.critical.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.critical.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.critical.bold.default."
       },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{red.500}"
+          "$value": "{red.500}",
+          "$description": "Texte critique tertiaire, pour une mention discrète. Pas pour un texte essentiel."
         },
         "hovered": {
           "$type": "color",
@@ -1724,7 +1766,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{red.600}"
+          "$value": "{red.600}",
+          "$description": "Texte critique secondaire, aux côtés de text.critical.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -1740,7 +1783,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{red.700}"
+          "$value": "{red.700}",
+          "$description": "Texte de statut critique de référence, pour une erreur, un danger ou une action destructrice. Exemples : message d'erreur d'un champ, Tag critical. Sur un fond critical plein, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1756,7 +1800,8 @@
       "boldest": {
         "default": {
           "$type": "color",
-          "$value": "{red.800}"
+          "$value": "{red.800}",
+          "$description": "Texte critique le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart critical."
         },
         "hovered": {
           "$type": "color",
@@ -1772,13 +1817,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.critical.bold.hovered}",
-        "$deprecated": "Renommé en `text.critical.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.critical.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.critical.bold.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.critical.bold.pressed}",
-        "$deprecated": "Renommé en `text.critical.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.critical.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.critical.bold.pressed."
       }
     },
@@ -1786,13 +1831,14 @@
       "default": {
         "$type": "color",
         "$value": "{text.information.bold.default}",
-        "$deprecated": "Renommé en `text.information.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.information.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.information.bold.default."
       },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{blue.500}"
+          "$value": "{blue.500}",
+          "$description": "Texte information tertiaire, pour une mention discrète. Pas pour un texte essentiel."
         },
         "hovered": {
           "$type": "color",
@@ -1808,7 +1854,8 @@
       "subtle": {
         "default": {
           "$type": "color",
-          "$value": "{blue.600}"
+          "$value": "{blue.600}",
+          "$description": "Texte information secondaire, aux côtés de text.information.bold.default."
         },
         "hovered": {
           "$type": "color",
@@ -1824,7 +1871,8 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{blue.700}"
+          "$value": "{blue.700}",
+          "$description": "Texte de statut information de référence, pour une information neutre ou une aide. Exemples : texte d'un message information, Tag information. Sur un fond information plein, utiliser text.on-dark-surface.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
@@ -1840,7 +1888,8 @@
       "boldest": {
         "default": {
           "$type": "color",
-          "$value": "{blue.800}"
+          "$value": "{blue.800}",
+          "$description": "Texte information le plus contrasté, pour un titre ou un texte d'emphase. Exemple : titre d'un encart information."
         },
         "hovered": {
           "$type": "color",
@@ -1856,13 +1905,13 @@
       "hovered": {
         "$type": "color",
         "$value": "{text.information.bold.hovered}",
-        "$deprecated": "Renommé en `text.information.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.information.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.information.bold.hovered."
       },
       "pressed": {
         "$type": "color",
         "$value": "{text.information.bold.pressed}",
-        "$deprecated": "Renommé en `text.information.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.information.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.information.bold.pressed."
       }
     },
@@ -1871,13 +1920,14 @@
         "default": {
           "$type": "color",
           "$value": "{text.accent.purple.bold.default}",
-          "$deprecated": "Renommé en `text.accent.purple.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.purple.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.purple.bold.default."
         },
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{purple.500}"
+            "$value": "{purple.500}",
+            "$description": "Texte de l'accent purple tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -1893,7 +1943,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{purple.600}"
+            "$value": "{purple.600}",
+            "$description": "Texte de l'accent purple secondaire, aux côtés de text.accent.purple.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -1909,7 +1960,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{purple.700}"
+            "$value": "{purple.700}",
+            "$description": "Texte de l'accent purple, catégoriel, sans sens de statut. Exemples : Tag purple, libellé d'une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -1925,7 +1977,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{purple.800}"
+            "$value": "{purple.800}",
+            "$description": "Texte de l'accent purple le plus contrasté. Exemples : initiales de l'Avatar purple, titre d'un encart purple."
           },
           "hovered": {
             "$type": "color",
@@ -1941,13 +1994,13 @@
         "hovered": {
           "$type": "color",
           "$value": "{text.accent.purple.bold.hovered}",
-          "$deprecated": "Renommé en `text.accent.purple.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.purple.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.purple.bold.hovered."
         },
         "pressed": {
           "$type": "color",
           "$value": "{text.accent.purple.bold.pressed}",
-          "$deprecated": "Renommé en `text.accent.purple.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.purple.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.purple.bold.pressed."
         }
       },
@@ -1955,13 +2008,14 @@
         "default": {
           "$type": "color",
           "$value": "{text.accent.teal.bold.default}",
-          "$deprecated": "Renommé en `text.accent.teal.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.teal.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.teal.bold.default."
         },
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{teal.500}"
+            "$value": "{teal.500}",
+            "$description": "Texte de l'accent teal tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -1977,7 +2031,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{teal.600}"
+            "$value": "{teal.600}",
+            "$description": "Texte de l'accent teal secondaire, aux côtés de text.accent.teal.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -1993,7 +2048,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{teal.700}"
+            "$value": "{teal.700}",
+            "$description": "Texte de l'accent teal, catégoriel, sans sens de statut. Exemples : Tag teal, libellé d'une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2009,7 +2065,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{teal.800}"
+            "$value": "{teal.800}",
+            "$description": "Texte de l'accent teal le plus contrasté. Exemples : initiales de l'Avatar teal, titre d'un encart teal."
           },
           "hovered": {
             "$type": "color",
@@ -2025,13 +2082,13 @@
         "hovered": {
           "$type": "color",
           "$value": "{text.accent.teal.bold.hovered}",
-          "$deprecated": "Renommé en `text.accent.teal.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.teal.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.teal.bold.hovered."
         },
         "pressed": {
           "$type": "color",
           "$value": "{text.accent.teal.bold.pressed}",
-          "$deprecated": "Renommé en `text.accent.teal.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.teal.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.teal.bold.pressed."
         }
       },
@@ -2039,13 +2096,14 @@
         "default": {
           "$type": "color",
           "$value": "{text.accent.turquoise.bold.default}",
-          "$deprecated": "Renommé en `text.accent.turquoise.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.turquoise.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.turquoise.bold.default."
         },
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.500}"
+            "$value": "{turquoise.500}",
+            "$description": "Texte de l'accent turquoise tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2061,7 +2119,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.600}"
+            "$value": "{turquoise.600}",
+            "$description": "Texte de l'accent turquoise secondaire, aux côtés de text.accent.turquoise.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2077,7 +2136,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.700}"
+            "$value": "{turquoise.700}",
+            "$description": "Texte de l'accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d'une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2093,7 +2153,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.800}"
+            "$value": "{turquoise.800}",
+            "$description": "Texte de l'accent turquoise le plus contrasté. Exemples : initiales de l'Avatar turquoise, titre d'un encart turquoise."
           },
           "hovered": {
             "$type": "color",
@@ -2109,13 +2170,13 @@
         "hovered": {
           "$type": "color",
           "$value": "{text.accent.turquoise.bold.hovered}",
-          "$deprecated": "Renommé en `text.accent.turquoise.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.turquoise.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.turquoise.bold.hovered."
         },
         "pressed": {
           "$type": "color",
           "$value": "{text.accent.turquoise.bold.pressed}",
-          "$deprecated": "Renommé en `text.accent.turquoise.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.turquoise.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.turquoise.bold.pressed."
         }
       },
@@ -2123,13 +2184,14 @@
         "default": {
           "$type": "color",
           "$value": "{text.accent.magenta.bold.default}",
-          "$deprecated": "Renommé en `text.accent.magenta.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.magenta.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.magenta.bold.default."
         },
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.500}"
+            "$value": "{magenta.500}",
+            "$description": "Texte de l'accent magenta tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2145,7 +2207,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.600}"
+            "$value": "{magenta.600}",
+            "$description": "Texte de l'accent magenta secondaire, aux côtés de text.accent.magenta.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2161,7 +2224,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.700}"
+            "$value": "{magenta.700}",
+            "$description": "Texte de l'accent magenta, catégoriel, sans sens de statut. Exemples : Tag magenta, libellé d'une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2177,7 +2241,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.800}"
+            "$value": "{magenta.800}",
+            "$description": "Texte de l'accent magenta le plus contrasté. Exemples : initiales de l'Avatar magenta, titre d'un encart magenta."
           },
           "hovered": {
             "$type": "color",
@@ -2193,13 +2258,13 @@
         "hovered": {
           "$type": "color",
           "$value": "{text.accent.magenta.bold.hovered}",
-          "$deprecated": "Renommé en `text.accent.magenta.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.magenta.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.magenta.bold.hovered."
         },
         "pressed": {
           "$type": "color",
           "$value": "{text.accent.magenta.bold.pressed}",
-          "$deprecated": "Renommé en `text.accent.magenta.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.magenta.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.magenta.bold.pressed."
         }
       },
@@ -2207,13 +2272,14 @@
         "default": {
           "$type": "color",
           "$value": "{text.accent.blue-grey.bold.default}",
-          "$deprecated": "Renommé en `text.accent.blue-grey.bold.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.blue-grey.bold.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.blue-grey.bold.default."
         },
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.500}"
+            "$value": "{blue-grey.500}",
+            "$description": "Texte de l'accent blue-grey tertiaire, pour une mention discrète. Pas pour un texte essentiel."
           },
           "hovered": {
             "$type": "color",
@@ -2229,7 +2295,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.600}"
+            "$value": "{blue-grey.600}",
+            "$description": "Texte de l'accent blue-grey secondaire, aux côtés de text.accent.blue-grey.bold.default."
           },
           "hovered": {
             "$type": "color",
@@ -2245,7 +2312,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.700}"
+            "$value": "{blue-grey.700}",
+            "$description": "Texte de l'accent blue-grey, catégoriel, sans sens de statut. Exemples : Tag blue-grey, libellé d'une catégorie."
           },
           "hovered": {
             "$type": "color",
@@ -2261,7 +2329,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.800}"
+            "$value": "{blue-grey.800}",
+            "$description": "Texte de l'accent blue-grey le plus contrasté. Exemples : initiales de l'Avatar blue-grey, titre d'un encart blue-grey."
           },
           "hovered": {
             "$type": "color",
@@ -2277,13 +2346,13 @@
         "hovered": {
           "$type": "color",
           "$value": "{text.accent.blue-grey.bold.hovered}",
-          "$deprecated": "Renommé en `text.accent.blue-grey.bold.hovered` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.blue-grey.bold.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.blue-grey.bold.hovered."
         },
         "pressed": {
           "$type": "color",
           "$value": "{text.accent.blue-grey.bold.pressed}",
-          "$deprecated": "Renommé en `text.accent.blue-grey.bold.pressed` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+          "$deprecated": "Remplacé par `text.accent.blue-grey.bold.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
           "$description": "DEPRECATED : utiliser text.accent.blue-grey.bold.pressed."
         }
       }
@@ -2291,40 +2360,40 @@
     "disabled": {
       "$type": "color",
       "$value": "{black.40}",
-      "$deprecated": "Déprécié : le disabled passe par l'opacité (<composant>/opacity/disabled, alias de opacity.disabled). Ne plus l'utiliser, il sera supprimé quand les derniers composants auront migré.",
+      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
     },
     "link": {
       "default": {
         "$type": "color",
         "$value": "{blue.600}",
-        "$deprecated": "Déprécié : un lien est un Button link (comete-design-system, `<Button appearance=\"link\">`, inline dans un paragraphe avec `isInline`), en texte courant souligné (button.color.link.*). Ne plus l'utiliser, il sera supprimé quand les apps consommatrices auront migré.",
+        "$deprecated": "Sans remplaçant direct : un lien est un Button link (button.color.link.*). Supprimé quand les apps consommatrices auront migré.",
         "$description": "DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrices."
       },
       "hovered": {
         "$type": "color",
         "$value": "{blue.700}",
-        "$deprecated": "Déprécié : un lien est un Button link (comete-design-system, `<Button appearance=\"link\">`, inline dans un paragraphe avec `isInline`), en texte courant souligné (button.color.link.*). Ne plus l'utiliser, il sera supprimé quand les apps consommatrices auront migré.",
+        "$deprecated": "Sans remplaçant direct : un lien est un Button link (button.color.link.*). Supprimé quand les apps consommatrices auront migré.",
         "$description": "DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrices."
       },
       "pressed": {
         "$type": "color",
         "$value": "{blue.800}",
-        "$deprecated": "Déprécié : un lien est un Button link (comete-design-system, `<Button appearance=\"link\">`, inline dans un paragraphe avec `isInline`), en texte courant souligné (button.color.link.*). Ne plus l'utiliser, il sera supprimé quand les apps consommatrices auront migré.",
+        "$deprecated": "Sans remplaçant direct : un lien est un Button link (button.color.link.*). Supprimé quand les apps consommatrices auront migré.",
         "$description": "DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrices."
       }
     },
     "subtle-inverted": {
       "$type": "color",
       "$value": "{text.inverted.subtle.default}",
-      "$deprecated": "Renommé en `text.inverted.subtle.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `text.inverted.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser text.inverted.subtle.default."
     },
     "on-light-surface": {
       "$root": {
         "$type": "color",
         "$value": "{text.on-light-surface.neutral.boldest.default}",
-        "$deprecated": "Renommé en `text.on-light-surface.neutral.boldest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.on-light-surface.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.on-light-surface.neutral.boldest.default."
       },
       "neutral": {
@@ -2401,7 +2470,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.500}"
+            "$value": "{comete.blue.500}",
+            "$description": "Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2417,7 +2487,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.600}"
+            "$value": "{comete.blue.600}",
+            "$description": "Texte Comète fixe secondaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2433,7 +2504,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.700}"
+            "$value": "{comete.blue.700}",
+            "$description": "Texte Comète fixe de référence sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2449,7 +2521,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.800}"
+            "$value": "{comete.blue.800}",
+            "$description": "Texte Comète fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2467,7 +2540,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.500}"
+            "$value": "{comete.blue.500}",
+            "$description": "Miroir de text.on-light-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -2483,7 +2557,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.600}"
+            "$value": "{comete.blue.600}",
+            "$description": "Miroir de text.on-light-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -2499,7 +2574,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.700}"
+            "$value": "{comete.blue.700}",
+            "$description": "Miroir de text.on-light-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -2515,7 +2591,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.800}"
+            "$value": "{comete.blue.800}",
+            "$description": "Miroir de text.on-light-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -2533,7 +2610,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{green.500}"
+            "$value": "{green.500}",
+            "$description": "Texte succès fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2549,7 +2627,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{green.600}"
+            "$value": "{green.600}",
+            "$description": "Texte succès fixe secondaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2565,7 +2644,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{green.700}"
+            "$value": "{green.700}",
+            "$description": "Texte succès fixe de référence sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2581,7 +2661,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{green.800}"
+            "$value": "{green.800}",
+            "$description": "Texte succès fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2599,7 +2680,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{orange.500}"
+            "$value": "{orange.500}",
+            "$description": "Texte avertissement fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2615,7 +2697,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{orange.600}"
+            "$value": "{orange.600}",
+            "$description": "Texte avertissement fixe secondaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2631,7 +2714,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{orange.700}"
+            "$value": "{orange.700}",
+            "$description": "Texte avertissement fixe de référence sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2647,7 +2731,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{orange.800}"
+            "$value": "{orange.800}",
+            "$description": "Texte avertissement fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2665,7 +2750,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{red.500}"
+            "$value": "{red.500}",
+            "$description": "Texte critique fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2681,7 +2767,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{red.600}"
+            "$value": "{red.600}",
+            "$description": "Texte critique fixe secondaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2697,7 +2784,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{red.700}"
+            "$value": "{red.700}",
+            "$description": "Texte critique fixe de référence sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2713,7 +2801,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{red.800}"
+            "$value": "{red.800}",
+            "$description": "Texte critique fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2731,7 +2820,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{blue.500}"
+            "$value": "{blue.500}",
+            "$description": "Texte information fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2747,7 +2837,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{blue.600}"
+            "$value": "{blue.600}",
+            "$description": "Texte information fixe secondaire sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2763,7 +2854,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{blue.700}"
+            "$value": "{blue.700}",
+            "$description": "Texte information fixe de référence sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2779,7 +2871,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{blue.800}"
+            "$value": "{blue.800}",
+            "$description": "Texte information fixe le plus contrasté sur une surface claire fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -2798,7 +2891,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{purple.500}"
+              "$value": "{purple.500}",
+              "$description": "Texte de l'accent purple tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2814,7 +2908,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{purple.600}"
+              "$value": "{purple.600}",
+              "$description": "Texte de l'accent purple secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2830,7 +2925,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{purple.700}"
+              "$value": "{purple.700}",
+              "$description": "Texte de l'accent purple de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2846,7 +2942,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{purple.800}"
+              "$value": "{purple.800}",
+              "$description": "Texte de l'accent purple le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2864,7 +2961,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{teal.500}"
+              "$value": "{teal.500}",
+              "$description": "Texte de l'accent teal tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2880,7 +2978,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{teal.600}"
+              "$value": "{teal.600}",
+              "$description": "Texte de l'accent teal secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2896,7 +2995,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{teal.700}"
+              "$value": "{teal.700}",
+              "$description": "Texte de l'accent teal de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2912,7 +3012,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{teal.800}"
+              "$value": "{teal.800}",
+              "$description": "Texte de l'accent teal le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2930,7 +3031,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.500}"
+              "$value": "{turquoise.500}",
+              "$description": "Texte de l'accent turquoise tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2946,7 +3048,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.600}"
+              "$value": "{turquoise.600}",
+              "$description": "Texte de l'accent turquoise secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2962,7 +3065,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.700}"
+              "$value": "{turquoise.700}",
+              "$description": "Texte de l'accent turquoise de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2978,7 +3082,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.800}"
+              "$value": "{turquoise.800}",
+              "$description": "Texte de l'accent turquoise le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -2996,7 +3101,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.500}"
+              "$value": "{magenta.500}",
+              "$description": "Texte de l'accent magenta tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3012,7 +3118,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.600}"
+              "$value": "{magenta.600}",
+              "$description": "Texte de l'accent magenta secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3028,7 +3135,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.700}"
+              "$value": "{magenta.700}",
+              "$description": "Texte de l'accent magenta de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3044,7 +3152,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.800}"
+              "$value": "{magenta.800}",
+              "$description": "Texte de l'accent magenta le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3062,7 +3171,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.500}"
+              "$value": "{blue-grey.500}",
+              "$description": "Texte de l'accent blue-grey tertiaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3078,7 +3188,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.600}"
+              "$value": "{blue-grey.600}",
+              "$description": "Texte de l'accent blue-grey secondaire fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3094,7 +3205,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.700}"
+              "$value": "{blue-grey.700}",
+              "$description": "Texte de l'accent blue-grey de référence fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3110,7 +3222,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.800}"
+              "$value": "{blue-grey.800}",
+              "$description": "Texte de l'accent blue-grey le plus contrasté fixe sur une surface claire fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3130,7 +3243,7 @@
       "$root": {
         "$type": "color",
         "$value": "{text.on-dark-surface.neutral.boldest.default}",
-        "$deprecated": "Renommé en `text.on-dark-surface.neutral.boldest.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `text.on-dark-surface.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser text.on-dark-surface.neutral.boldest.default."
       },
       "neutral": {
@@ -3207,7 +3320,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.600}"
+            "$value": "{comete.blue.600}",
+            "$description": "Texte Comète fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3223,7 +3337,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.500}"
+            "$value": "{comete.blue.500}",
+            "$description": "Texte Comète fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3239,7 +3354,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.400}"
+            "$value": "{comete.blue.400}",
+            "$description": "Texte Comète fixe de référence sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3255,7 +3371,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.300}"
+            "$value": "{comete.blue.300}",
+            "$description": "Texte Comète fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3273,7 +3390,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.600}"
+            "$value": "{comete.blue.600}",
+            "$description": "Miroir de text.on-dark-surface.comete.subtlest.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -3289,7 +3407,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.500}"
+            "$value": "{comete.blue.500}",
+            "$description": "Miroir de text.on-dark-surface.comete.subtle.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -3305,7 +3424,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.400}"
+            "$value": "{comete.blue.400}",
+            "$description": "Miroir de text.on-dark-surface.comete.bold.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -3321,7 +3441,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{comete.blue.300}"
+            "$value": "{comete.blue.300}",
+            "$description": "Miroir de text.on-dark-surface.comete.boldest.default pour la charte du client, surchargé par BrandProvider."
           },
           "hovered": {
             "$type": "color",
@@ -3339,7 +3460,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{green.600}"
+            "$value": "{green.600}",
+            "$description": "Texte succès fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3355,7 +3477,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{green.500}"
+            "$value": "{green.500}",
+            "$description": "Texte succès fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3371,7 +3494,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{green.400}"
+            "$value": "{green.400}",
+            "$description": "Texte succès fixe de référence sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3387,7 +3511,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{green.300}"
+            "$value": "{green.300}",
+            "$description": "Texte succès fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3405,7 +3530,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{orange.600}"
+            "$value": "{orange.600}",
+            "$description": "Texte avertissement fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3421,7 +3547,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{orange.500}"
+            "$value": "{orange.500}",
+            "$description": "Texte avertissement fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3437,7 +3564,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{orange.400}"
+            "$value": "{orange.400}",
+            "$description": "Texte avertissement fixe de référence sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3453,7 +3581,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{orange.300}"
+            "$value": "{orange.300}",
+            "$description": "Texte avertissement fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3471,7 +3600,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{red.600}"
+            "$value": "{red.600}",
+            "$description": "Texte critique fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3487,7 +3617,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{red.500}"
+            "$value": "{red.500}",
+            "$description": "Texte critique fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3503,7 +3634,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{red.400}"
+            "$value": "{red.400}",
+            "$description": "Texte critique fixe de référence sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3519,7 +3651,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{red.300}"
+            "$value": "{red.300}",
+            "$description": "Texte critique fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3537,7 +3670,8 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{blue.600}"
+            "$value": "{blue.600}",
+            "$description": "Texte information fixe tertiaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3553,7 +3687,8 @@
         "subtle": {
           "default": {
             "$type": "color",
-            "$value": "{blue.500}"
+            "$value": "{blue.500}",
+            "$description": "Texte information fixe secondaire sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3569,7 +3704,8 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{blue.400}"
+            "$value": "{blue.400}",
+            "$description": "Texte information fixe de référence sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3585,7 +3721,8 @@
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{blue.300}"
+            "$value": "{blue.300}",
+            "$description": "Texte information fixe le plus contrasté sur une surface sombre fixe, identique dans les deux thèmes."
           },
           "hovered": {
             "$type": "color",
@@ -3604,7 +3741,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{purple.600}"
+              "$value": "{purple.600}",
+              "$description": "Texte de l'accent purple tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3620,7 +3758,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{purple.500}"
+              "$value": "{purple.500}",
+              "$description": "Texte de l'accent purple secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3636,7 +3775,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{purple.400}"
+              "$value": "{purple.400}",
+              "$description": "Texte de l'accent purple de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3652,7 +3792,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{purple.300}"
+              "$value": "{purple.300}",
+              "$description": "Texte de l'accent purple le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3670,7 +3811,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{teal.600}"
+              "$value": "{teal.600}",
+              "$description": "Texte de l'accent teal tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3686,7 +3828,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{teal.500}"
+              "$value": "{teal.500}",
+              "$description": "Texte de l'accent teal secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3702,7 +3845,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{teal.400}"
+              "$value": "{teal.400}",
+              "$description": "Texte de l'accent teal de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3718,7 +3862,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{teal.300}"
+              "$value": "{teal.300}",
+              "$description": "Texte de l'accent teal le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3736,7 +3881,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.600}"
+              "$value": "{turquoise.600}",
+              "$description": "Texte de l'accent turquoise tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3752,7 +3898,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.500}"
+              "$value": "{turquoise.500}",
+              "$description": "Texte de l'accent turquoise secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3768,7 +3915,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.400}"
+              "$value": "{turquoise.400}",
+              "$description": "Texte de l'accent turquoise de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3784,7 +3932,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{turquoise.300}"
+              "$value": "{turquoise.300}",
+              "$description": "Texte de l'accent turquoise le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3802,7 +3951,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.600}"
+              "$value": "{magenta.600}",
+              "$description": "Texte de l'accent magenta tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3818,7 +3968,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.500}"
+              "$value": "{magenta.500}",
+              "$description": "Texte de l'accent magenta secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3834,7 +3985,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.400}"
+              "$value": "{magenta.400}",
+              "$description": "Texte de l'accent magenta de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3850,7 +4002,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{magenta.300}"
+              "$value": "{magenta.300}",
+              "$description": "Texte de l'accent magenta le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3868,7 +4021,8 @@
           "subtlest": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.600}"
+              "$value": "{blue-grey.600}",
+              "$description": "Texte de l'accent blue-grey tertiaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3884,7 +4038,8 @@
           "subtle": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.500}"
+              "$value": "{blue-grey.500}",
+              "$description": "Texte de l'accent blue-grey secondaire fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3900,7 +4055,8 @@
           "bold": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.400}"
+              "$value": "{blue-grey.400}",
+              "$description": "Texte de l'accent blue-grey de référence fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3916,7 +4072,8 @@
           "boldest": {
             "default": {
               "$type": "color",
-              "$value": "{blue-grey.300}"
+              "$value": "{blue-grey.300}",
+              "$description": "Texte de l'accent blue-grey le plus contrasté fixe sur une surface sombre fixe, identique dans les deux thèmes."
             },
             "hovered": {
               "$type": "color",
@@ -3938,7 +4095,7 @@
       "$root": {
         "$type": "color",
         "$value": "{border.neutral.boldest}",
-        "$deprecated": "Renommé en `border.neutral.boldest` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `border.neutral.boldest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser border.neutral.boldest."
       },
       "subtlest": {
@@ -3965,19 +4122,19 @@
     "default": {
       "$type": "color",
       "$value": "{border.neutral.subtle}",
-      "$deprecated": "Renommé en `border.neutral.subtle` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `border.neutral.subtle` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser border.neutral.subtle."
     },
     "subtle": {
       "$type": "color",
       "$value": "{border.neutral.subtlest}",
-      "$deprecated": "Renommé en `border.neutral.subtlest` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `border.neutral.subtlest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser border.neutral.subtlest."
     },
     "bold": {
       "$type": "color",
       "$value": "{border.neutral.bold}",
-      "$deprecated": "Renommé en `border.neutral.bold` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `border.neutral.bold` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser border.neutral.bold."
     },
     "inverted": {
@@ -3988,11 +4145,13 @@
     "comete": {
       "subtle": {
         "$type": "color",
-        "$value": "{comete.blue.200}"
+        "$value": "{comete.blue.200}",
+        "$description": "Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.subtlest.default. Décorative : ne porte pas seule une information."
       },
       "bold": {
         "$type": "color",
-        "$value": "{comete.blue.900}"
+        "$value": "{comete.blue.900}",
+        "$description": "Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l'anneau de focus (utiliser border.focused.default)."
       },
       "boldest": {
         "$type": "color",
@@ -4003,11 +4162,13 @@
     "brand": {
       "subtle": {
         "$type": "color",
-        "$value": "{comete.blue.200}"
+        "$value": "{comete.blue.200}",
+        "$description": "Miroir de border.comete.subtle pour la charte du client, surchargé par BrandProvider."
       },
       "bold": {
         "$type": "color",
-        "$value": "{comete.blue.900}"
+        "$value": "{comete.blue.900}",
+        "$description": "Miroir de border.comete.bold pour la charte du client, surchargé par BrandProvider."
       },
       "boldest": {
         "$type": "color",
@@ -4019,7 +4180,7 @@
       "$root": {
         "$type": "color",
         "$value": "{border.selected.default}",
-        "$deprecated": "Renommé en `border.selected.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `border.selected.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser border.selected.default."
       },
       "default": {
@@ -4036,112 +4197,130 @@
     "success": {
       "subtle": {
         "$type": "color",
-        "$value": "{green.200}"
+        "$value": "{green.200}",
+        "$description": "Bordure succès discrète, pour un conteneur teinté. Exemple : encart sur background.success.subtlest.default. Décorative : ne porte pas seule une information."
       },
       "bold": {
         "$type": "color",
-        "$value": "{green.600}"
+        "$value": "{green.600}",
+        "$description": "Bordure succès appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined success. Pas pour l'anneau de focus (utiliser border.focused.default)."
       }
     },
     "warning": {
       "subtle": {
         "$type": "color",
-        "$value": "{orange.200}"
+        "$value": "{orange.200}",
+        "$description": "Bordure avertissement discrète, pour un conteneur teinté. Exemple : encart sur background.warning.subtlest.default. Décorative : ne porte pas seule une information."
       },
       "bold": {
         "$type": "color",
-        "$value": "{orange.600}"
+        "$value": "{orange.600}",
+        "$description": "Bordure avertissement appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined warning. Pas pour l'anneau de focus (utiliser border.focused.default)."
       }
     },
     "critical": {
       "subtle": {
         "$type": "color",
-        "$value": "{red.200}"
+        "$value": "{red.200}",
+        "$description": "Bordure critique discrète, pour un conteneur teinté. Exemple : encart sur background.critical.subtlest.default. Décorative : ne porte pas seule une information."
       },
       "bold": {
         "$type": "color",
-        "$value": "{red.600}"
+        "$value": "{red.600}",
+        "$description": "Bordure critique appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemples : Button outlined critical, champ en erreur. Pas pour l'anneau de focus (utiliser border.focused.default)."
       }
     },
     "information": {
       "subtle": {
         "$type": "color",
-        "$value": "{blue.200}"
+        "$value": "{blue.200}",
+        "$description": "Bordure information discrète, pour un conteneur teinté. Exemple : encart sur background.information.subtlest.default. Décorative : ne porte pas seule une information."
       },
       "bold": {
         "$type": "color",
-        "$value": "{blue.600}"
+        "$value": "{blue.600}",
+        "$description": "Bordure information appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined information. Pas pour l'anneau de focus (utiliser border.focused.default)."
       }
     },
     "accent": {
       "purple": {
         "subtle": {
           "$type": "color",
-          "$value": "{purple.200}"
+          "$value": "{purple.200}",
+          "$description": "Bordure de l'accent purple discrète, pour un conteneur teinté. Exemple : encart sur background.accent.purple.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
-          "$value": "{purple.500}"
+          "$value": "{purple.500}",
+          "$description": "Bordure de l'accent purple appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
         }
       },
       "teal": {
         "subtle": {
           "$type": "color",
-          "$value": "{teal.200}"
+          "$value": "{teal.200}",
+          "$description": "Bordure de l'accent teal discrète, pour un conteneur teinté. Exemple : encart sur background.accent.teal.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
-          "$value": "{teal.500}"
+          "$value": "{teal.500}",
+          "$description": "Bordure de l'accent teal appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
         }
       },
       "turquoise": {
         "subtle": {
           "$type": "color",
-          "$value": "{turquoise.200}"
+          "$value": "{turquoise.200}",
+          "$description": "Bordure de l'accent turquoise discrète, pour un conteneur teinté. Exemple : encart sur background.accent.turquoise.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
-          "$value": "{turquoise.500}"
+          "$value": "{turquoise.500}",
+          "$description": "Bordure de l'accent turquoise appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
         }
       },
       "magenta": {
         "subtle": {
           "$type": "color",
-          "$value": "{magenta.200}"
+          "$value": "{magenta.200}",
+          "$description": "Bordure de l'accent magenta discrète, pour un conteneur teinté. Exemple : encart sur background.accent.magenta.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
-          "$value": "{magenta.500}"
+          "$value": "{magenta.500}",
+          "$description": "Bordure de l'accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
         }
       },
       "blue-grey": {
         "subtle": {
           "$type": "color",
-          "$value": "{blue-grey.200}"
+          "$value": "{blue-grey.200}",
+          "$description": "Bordure de l'accent blue-grey discrète, pour un conteneur teinté. Exemple : encart sur background.accent.blue-grey.subtlest.default. Décorative : ne porte pas seule une information."
         },
         "bold": {
           "$type": "color",
-          "$value": "{blue-grey.500}"
+          "$value": "{blue-grey.500}",
+          "$description": "Bordure de l'accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l'anneau de focus (utiliser border.focused.default)."
         }
       }
     },
     "disabled": {
       "$type": "color",
       "$value": "{black.20}",
-      "$deprecated": "Déprécié : le disabled passe par l'opacité (<composant>/opacity/disabled, alias de opacity.disabled). Ne plus l'utiliser, il sera supprimé quand les derniers composants auront migré.",
+      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
     },
     "night": {
       "subtle": {
         "$type": "color",
         "$value": "{blue.300}",
-        "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct."
       },
       "bold": {
         "$type": "color",
         "$value": "{blue.600}",
-        "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct."
       }
     },
@@ -4149,13 +4328,13 @@
       "subtle": {
         "$type": "color",
         "$value": "{orange.100}",
-        "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct."
       },
       "bold": {
         "$type": "color",
         "$value": "{orange.600}",
-        "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct."
       }
     },
@@ -4163,7 +4342,7 @@
       "$root": {
         "$type": "color",
         "$value": "{border.focused.default}",
-        "$deprecated": "Renommé en `border.focused.default` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `border.focused.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser border.focused.default."
       },
       "default": {
@@ -4308,7 +4487,7 @@
     "focus-inverted": {
       "$type": "color",
       "$value": "{border.focused.inverted}",
-      "$deprecated": "Renommé en `border.focused.inverted` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `border.focused.inverted` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser border.focused.inverted."
     },
     "invisible": {
@@ -4343,25 +4522,25 @@
     "default": {
       "$type": "color",
       "$value": "{icon.neutral.bold}",
-      "$deprecated": "Renommé en `icon.neutral.bold` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `icon.neutral.bold` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser icon.neutral.bold."
     },
     "subtlest": {
       "$type": "color",
       "$value": "{icon.neutral.subtlest}",
-      "$deprecated": "Renommé en `icon.neutral.subtlest` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `icon.neutral.subtlest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser icon.neutral.subtlest."
     },
     "subtle": {
       "$type": "color",
       "$value": "{icon.neutral.subtle}",
-      "$deprecated": "Renommé en `icon.neutral.subtle` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `icon.neutral.subtle` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser icon.neutral.subtle."
     },
     "bold": {
       "$type": "color",
       "$value": "{icon.neutral.boldest}",
-      "$deprecated": "Renommé en `icon.neutral.boldest` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Remplacé par `icon.neutral.boldest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser icon.neutral.boldest."
     },
     "inverted": {
@@ -4378,14 +4557,14 @@
       "default": {
         "$type": "color",
         "$value": "{icon.comete.$root}",
-        "$deprecated": "Renommé en `icon.comete` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `icon.comete` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser icon.comete."
       },
       "boldest": {
         "$type": "color",
         "$value": "{comete.blue.950}",
         "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct.",
-        "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré."
+        "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
       }
     },
     "brand": {
@@ -4397,14 +4576,14 @@
       "default": {
         "$type": "color",
         "$value": "{icon.brand.$root}",
-        "$deprecated": "Renommé en `icon.brand` (tokens 0.52.0, calage sur Figma). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+        "$deprecated": "Remplacé par `icon.brand` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
         "$description": "DEPRECATED : utiliser icon.brand."
       },
       "boldest": {
         "$type": "color",
         "$value": "{comete.blue.950}",
         "$description": "DEPRECATED : déprécié dans Figma, sans remplaçant direct.",
-        "$deprecated": "Déprécié dans Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré."
+        "$deprecated": "Sans remplaçant direct : déprécié dans Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré."
       }
     },
     "selected": {
@@ -4414,58 +4593,67 @@
     },
     "success": {
       "$type": "color",
-      "$value": "{green.600}"
+      "$value": "{green.600}",
+      "$description": "Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l'information : l'accompagner d'un libellé."
     },
     "warning": {
       "$type": "color",
-      "$value": "{orange.800}"
+      "$value": "{orange.800}",
+      "$description": "Icône de statut avertissement, pour un point d'attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l'information : l'accompagner d'un libellé."
     },
     "critical": {
       "$type": "color",
-      "$value": "{red.600}"
+      "$value": "{red.600}",
+      "$description": "Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l'information : l'accompagner d'un libellé."
     },
     "information": {
       "$type": "color",
-      "$value": "{blue.600}"
+      "$value": "{blue.600}",
+      "$description": "Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l'information : l'accompagner d'un libellé."
     },
     "accent": {
       "purple": {
         "$type": "color",
-        "$value": "{purple.500}"
+        "$value": "{purple.500}",
+        "$description": "Icône de l'accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple."
       },
       "teal": {
         "$type": "color",
-        "$value": "{teal.500}"
+        "$value": "{teal.500}",
+        "$description": "Icône de l'accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal."
       },
       "turquoise": {
         "$type": "color",
-        "$value": "{turquoise.600}"
+        "$value": "{turquoise.600}",
+        "$description": "Icône de l'accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise."
       },
       "magenta": {
         "$type": "color",
-        "$value": "{magenta.500}"
+        "$value": "{magenta.500}",
+        "$description": "Icône de l'accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta."
       },
       "blue-grey": {
         "$type": "color",
-        "$value": "{blue-grey.500}"
+        "$value": "{blue-grey.500}",
+        "$description": "Icône de l'accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey."
       }
     },
     "disabled": {
       "$type": "color",
       "$value": "{black.40}",
-      "$deprecated": "Déprécié : le disabled passe par l'opacité (<composant>/opacity/disabled, alias de opacity.disabled). Ne plus l'utiliser, il sera supprimé quand les derniers composants auront migré.",
+      "$deprecated": "Sans remplaçant direct : le disabled passe par l'opacité (opacity.disabled ou <composant>.opacity.disabled). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants."
     },
     "night": {
       "$type": "color",
       "$value": "{blue.600}",
-      "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct."
     },
     "day": {
       "$type": "color",
       "$value": "{orange.600}",
-      "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré.",
+      "$deprecated": "Sans remplaçant direct : retiré de Figma (tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
       "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct."
     },
     "on-light-surface": {
@@ -4476,48 +4664,59 @@
       },
       "comete": {
         "$type": "color",
-        "$value": "{comete.blue.800}"
+        "$value": "{comete.blue.800}",
+        "$description": "Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.comete.bold.default."
       },
       "brand": {
         "$type": "color",
-        "$value": "{comete.blue.800}"
+        "$value": "{comete.blue.800}",
+        "$description": "Miroir de icon.on-light-surface.comete pour la charte du client, surchargé par BrandProvider."
       },
       "success": {
         "$type": "color",
-        "$value": "{green.600}"
+        "$value": "{green.600}",
+        "$description": "Icône succès fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.success.bold.default."
       },
       "warning": {
         "$type": "color",
-        "$value": "{orange.800}"
+        "$value": "{orange.800}",
+        "$description": "Icône avertissement fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.warning.bold.default."
       },
       "critical": {
         "$type": "color",
-        "$value": "{red.600}"
+        "$value": "{red.600}",
+        "$description": "Icône critique fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.critical.bold.default."
       },
       "information": {
         "$type": "color",
-        "$value": "{blue.600}"
+        "$value": "{blue.600}",
+        "$description": "Icône information fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.information.bold.default."
       },
       "accent": {
         "purple": {
           "$type": "color",
-          "$value": "{purple.500}"
+          "$value": "{purple.500}",
+          "$description": "Icône de l'accent purple fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.purple.bold.default."
         },
         "teal": {
           "$type": "color",
-          "$value": "{teal.500}"
+          "$value": "{teal.500}",
+          "$description": "Icône de l'accent teal fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.teal.bold.default."
         },
         "turquoise": {
           "$type": "color",
-          "$value": "{turquoise.600}"
+          "$value": "{turquoise.600}",
+          "$description": "Icône de l'accent turquoise fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.turquoise.bold.default."
         },
         "magenta": {
           "$type": "color",
-          "$value": "{magenta.500}"
+          "$value": "{magenta.500}",
+          "$description": "Icône de l'accent magenta fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.magenta.bold.default."
         },
         "blue-grey": {
           "$type": "color",
-          "$value": "{blue-grey.500}"
+          "$value": "{blue-grey.500}",
+          "$description": "Icône de l'accent blue-grey fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.accent.blue-grey.bold.default."
         }
       }
     },
@@ -4529,48 +4728,59 @@
       },
       "comete": {
         "$type": "color",
-        "$value": "{comete.blue.200}"
+        "$value": "{comete.blue.200}",
+        "$description": "Icône Comète fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.comete.bold.default."
       },
       "brand": {
         "$type": "color",
-        "$value": "{comete.blue.200}"
+        "$value": "{comete.blue.200}",
+        "$description": "Miroir de icon.on-dark-surface.comete pour la charte du client, surchargé par BrandProvider."
       },
       "success": {
         "$type": "color",
-        "$value": "{green.400}"
+        "$value": "{green.400}",
+        "$description": "Icône succès fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.success.bold.default."
       },
       "warning": {
         "$type": "color",
-        "$value": "{orange.300}"
+        "$value": "{orange.300}",
+        "$description": "Icône avertissement fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.warning.bold.default."
       },
       "critical": {
         "$type": "color",
-        "$value": "{red.300}"
+        "$value": "{red.300}",
+        "$description": "Icône critique fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.critical.bold.default."
       },
       "information": {
         "$type": "color",
-        "$value": "{blue.300}"
+        "$value": "{blue.300}",
+        "$description": "Icône information fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.information.bold.default."
       },
       "accent": {
         "purple": {
           "$type": "color",
-          "$value": "{purple.300}"
+          "$value": "{purple.300}",
+          "$description": "Icône de l'accent purple fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.purple.bold.default."
         },
         "teal": {
           "$type": "color",
-          "$value": "{teal.300}"
+          "$value": "{teal.300}",
+          "$description": "Icône de l'accent teal fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.teal.bold.default."
         },
         "turquoise": {
           "$type": "color",
-          "$value": "{turquoise.300}"
+          "$value": "{turquoise.300}",
+          "$description": "Icône de l'accent turquoise fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.turquoise.bold.default."
         },
         "magenta": {
           "$type": "color",
-          "$value": "{magenta.300}"
+          "$value": "{magenta.300}",
+          "$description": "Icône de l'accent magenta fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.magenta.bold.default."
         },
         "blue-grey": {
           "$type": "color",
-          "$value": "{blue-grey.300}"
+          "$value": "{blue-grey.300}",
+          "$description": "Icône de l'accent blue-grey fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.blue-grey.bold.default."
         }
       }
     }
@@ -4579,7 +4789,8 @@
     "comete": {
       "neutral": {
         "$type": "color",
-        "$value": "{comete.blue.900}"
+        "$value": "{comete.blue.900}",
+        "$description": "Couleur du logo Comète en apparence neutral, monochrome, qui suit le thème."
       },
       "default": {
         "$type": "color",
@@ -4588,23 +4799,28 @@
       },
       "subtle": {
         "$type": "color",
-        "$value": "{cool-grey.600}"
+        "$value": "{cool-grey.600}",
+        "$description": "Couleur du logo Comète en apparence subtle, effacée, pour une signature discrète."
       },
       "inverted": {
         "$type": "color",
-        "$value": "{comete.blue.50}"
+        "$value": "{comete.blue.50}",
+        "$description": "Couleur du logo Comète en apparence inverted, sur surface.inverted ou un fond qui s'inverse avec le thème."
       },
       "subtle-inverted": {
         "$type": "color",
-        "$value": "{cool-grey.300}"
+        "$value": "{cool-grey.300}",
+        "$description": "Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s'inverse avec le thème."
       },
       "gradient-dark": {
         "$type": "color",
-        "$value": "{comete.yellow.500}"
+        "$value": "{comete.yellow.500}",
+        "$description": "Teinte foncée du dégradé du logo Comète (apparence gradient)."
       },
       "gradient-light": {
         "$type": "color",
-        "$value": "{comete.yellow.300}"
+        "$value": "{comete.yellow.300}",
+        "$description": "Teinte claire du dégradé du logo Comète (apparence gradient)."
       }
     }
   }

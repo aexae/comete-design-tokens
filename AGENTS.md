@@ -17,7 +17,10 @@ section « Descriptions des tokens (règle) ». Elle fait foi. En résumé :
 - États `hovered` et `pressed` : « État survolé de <token default>. »
 - Composant : composant, variante et état, puis seulement ce qui s'ajoute à l'alias.
 - Déprécié : `$description` commence par `DEPRECATED : ` (marqueur lu par les gardes du DS),
-  puis « utiliser <remplaçant>. » ou « sans remplaçant direct, … ».
+  puis « utiliser <remplaçant>. » ou « sans remplaçant direct, … ». `$deprecated` dit
+  « Remplacé par `<remplaçant>` (raison, version). » ou « Sans remplaçant direct : raison. ».
+  Accents graves, jamais `{…}` : Style Dictionary le résoudrait en valeur.
+- Tout token non déprécié a une description, primitives comprises (phrase commune à la famille).
 - Même texte dans `light.json` et `dark.json`, et dans la description de la variable Figma.
 
 ### Pourquoi cette règle (constats de l'audit de 11 design systems, 2026-12-02)

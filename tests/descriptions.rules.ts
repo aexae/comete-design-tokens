@@ -17,6 +17,8 @@ export interface DescribedToken {
   file: string;
   description: string | undefined;
   deprecated: boolean;
+  /** Texte de `$deprecated` quand c'est une chaîne. */
+  deprecatedText: string | undefined;
 }
 
 function walk(node: Node, prefix: string[], file: string, out: DescribedToken[]): void {
@@ -30,6 +32,7 @@ function walk(node: Node, prefix: string[], file: string, out: DescribedToken[])
         file,
         description: typeof child.$description === "string" ? child.$description : undefined,
         deprecated: Boolean(child.$deprecated),
+        deprecatedText: typeof child.$deprecated === "string" ? child.$deprecated : undefined,
       });
       continue;
     }
@@ -61,6 +64,8 @@ const RULES: Record<string, string> = {
   "deprecated-prefix": "un token déprécié commence par « DEPRECATED : »",
   "prefix-not-deprecated": "« DEPRECATED : » réservé aux tokens dépréciés",
   replacement: "le remplaçant cité existe et n'est pas déprécié",
+  missing: "description obligatoire sur tout token non déprécié",
+  "deprecated-reason": "$deprecated commence par « Remplacé par `token` » (le même que la description) ou « Sans remplaçant direct »",
   themes: "même description dans les deux thèmes",
 };
 
@@ -110,7 +115,7 @@ export function findViolations(tokens: DescribedToken[]): string[] {
       byTheme.set(token.path, set);
     }
     if (text === undefined) {
-      if (token.deprecated) out.add(`deprecated-prefix ${token.path}`);
+      out.add(`${token.deprecated ? "deprecated-prefix" : "missing"} ${token.path}`);
       continue;
     }
     const add = (rule: string): void => void out.add(`${rule} ${token.path}`);
@@ -140,6 +145,14 @@ export function findViolations(tokens: DescribedToken[]): string[] {
           ? [...known].some(([path, dep]) => path.startsWith(`${target}.`) && !dep)
           : known.has(target) && !known.get(target);
         if (!valid) add("replacement");
+      }
+      const reason = token.deprecatedText ?? "";
+      const replaced = /^Remplacé par `([^`]+)`/.exec(reason)?.[1];
+      if (replaced) {
+        if (replaced !== target || !known.has(replaced) || known.get(replaced)) add("deprecated-reason");
+      } else if (!reason.startsWith("Sans remplaçant direct") || (target?.includes(".") && !match?.[2])) {
+        // « Sans remplaçant direct » : la description ne peut citer qu'une famille (`x.*`), pas un token précis.
+        add("deprecated-reason");
       }
     }
   }

@@ -13,7 +13,7 @@ type TokenNode = { $value?: unknown; [key: string]: unknown };
 
 function flatten(node: TokenNode, prefix: string[] = [], out: Record<string, unknown> = {}): Record<string, unknown> {
   for (const [key, value] of Object.entries(node)) {
-    if (key.startsWith("$") || value === null || typeof value !== "object") {
+    if ((key.startsWith("$") && key !== "$root") || value === null || typeof value !== "object") {
       continue;
     }
 

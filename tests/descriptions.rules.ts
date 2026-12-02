@@ -1,0 +1,118 @@
+/**
+ * Règle de rédaction des `$description` (README, « Descriptions des tokens »,
+ * validée par Axel le 2026-12-02). Partagée par `descriptions.test.ts` et par
+ * `scripts/descriptions-baseline.ts`.
+ */
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+export const MAX_LENGTH = 240;
+
+type Node = { [key: string]: unknown };
+
+export interface DescribedToken {
+  /** Chemin à points, `$root` exclu (`border.on-dark-surface`). */
+  path: string;
+  /** Fichier source relatif à `tokens/`. */
+  file: string;
+  description: string | undefined;
+  deprecated: boolean;
+}
+
+function walk(node: Node, prefix: string[], file: string, out: DescribedToken[]): void {
+  for (const [key, value] of Object.entries(node)) {
+    if ((key.startsWith("$") && key !== "$root") || value === null || typeof value !== "object") continue;
+    const child = value as Node;
+    const path = key === "$root" ? prefix : [...prefix, key];
+    if ("$value" in child) {
+      out.push({
+        path: path.join("."),
+        file,
+        description: typeof child.$description === "string" ? child.$description : undefined,
+        deprecated: Boolean(child.$deprecated),
+      });
+      continue;
+    }
+    walk(child, path, file, out);
+  }
+}
+
+/** Tous les tokens de `tokens/**` (les deux thèmes compris). */
+export function readTokens(root = join(process.cwd(), "tokens")): DescribedToken[] {
+  const out: DescribedToken[] = [];
+  for (const entry of readdirSync(root, { recursive: true })) {
+    const file = String(entry);
+    if (!file.endsWith(".json")) continue;
+    walk(JSON.parse(readFileSync(join(root, file), "utf-8")) as Node, [], file, out);
+  }
+  return out;
+}
+
+const RULES: Record<string, string> = {
+  hex: "pas de valeur hexadécimale",
+  px: "pas de valeur en px",
+  theme: "pas de valeur par thème (« en clair », « en sombre »)",
+  version: "pas de numéro de version ni d'historique",
+  length: `${MAX_LENGTH} caractères au plus`,
+  name: "pas une simple reprise du nom",
+  "deprecated-prefix": "un token déprécié commence par « DEPRECATED : »",
+  "prefix-not-deprecated": "« DEPRECATED : » réservé aux tokens dépréciés",
+  replacement: "le remplaçant cité existe et n'est pas déprécié",
+  themes: "même description dans les deux thèmes",
+};
+
+export function ruleLabel(id: string): string {
+  return RULES[id] ?? id;
+}
+
+const normalize = (text: string): string =>
+  text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+/** Écarts à la règle, sous la forme `"<règle> <chemin>"`, triés et sans doublon. */
+export function findViolations(tokens: DescribedToken[]): string[] {
+  const out = new Set<string>();
+  const known = new Map<string, boolean>();
+  for (const token of tokens) known.set(token.path, (known.get(token.path) ?? false) || token.deprecated);
+
+  const byTheme = new Map<string, Set<string>>();
+  for (const token of tokens) {
+    const text = token.description;
+    if (/^theme[\\/]/.test(token.file)) {
+      const set = byTheme.get(token.path) ?? new Set<string>();
+      set.add(text ?? "");
+      byTheme.set(token.path, set);
+    }
+    if (text === undefined) {
+      if (token.deprecated) out.add(`deprecated-prefix ${token.path}`);
+      continue;
+    }
+    const add = (rule: string): void => void out.add(`${rule} ${token.path}`);
+    if (/#[0-9a-f]{3,8}\b/i.test(text)) add("hex");
+    if (/\d\s?px\b/i.test(text)) add("px");
+    if (/\ben (clair|sombre)\b/i.test(text)) add("theme");
+    if (/\b(tokens? )?\d+\.\d+\.\d+\b/i.test(text)) add("version");
+    if (text.length > MAX_LENGTH) add("length");
+    if (normalize(text) === normalize(token.path)) add("name");
+    const prefixed = text.startsWith("DEPRECATED : ");
+    if (token.deprecated && !prefixed) add("deprecated-prefix");
+    if (!token.deprecated && /^DEPRECATED/i.test(text)) add("prefix-not-deprecated");
+    if (token.deprecated && prefixed) {
+      // « utiliser text.default.subtle.default » ou une famille « button.color.link.* ».
+      const match = /\butiliser ([\w.-]+[\w-])(\.\*)?/i.exec(text);
+      const target = match?.[1];
+      if (target?.includes(".")) {
+        const valid = match?.[2]
+          ? [...known].some(([path, dep]) => path.startsWith(`${target}.`) && !dep)
+          : known.has(target) && !known.get(target);
+        if (!valid) add("replacement");
+      }
+    }
+  }
+  for (const [path, set] of byTheme) if (set.size > 1) out.add(`themes ${path}`);
+  return [...out].sort();
+}

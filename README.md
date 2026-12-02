@@ -38,9 +38,9 @@ Les fichiers JSON sources sont également exposés : `@aexae/comete-design-token
 
 ```css
 .component {
-  color: var(--text-default);
-  background: var(--background-neutral-default);
-  border: 1px solid var(--border-default);
+  color: var(--text-default-boldest-default);
+  background: var(--background-neutral-subtle-default);
+  border: 1px solid var(--border-neutral-subtle);
   border-radius: var(--radius075);
   padding: var(--space100) var(--space200);
   box-shadow: var(--elevation-small);
@@ -62,13 +62,13 @@ Trois niveaux de résolution :
 
 ## Contenu
 
-Un fichier CSS — `build/css/comete-tokens.css` — contenant **640 custom properties** : 396 primitives et 244 tokens sémantiques (déclinés light + dark).
+Un fichier CSS — `build/css/comete-tokens.css` — contenant **629 custom properties** : 385 primitives et 244 tokens sémantiques (déclinés light + dark).
 
 ### Primitives
 
 | Groupe | Contenu |
 |---|---|
-| Couleur | 16 palettes chromatiques : `comete-blue`, `comete-yellow`, `blue`, `blue-grey`, `cool-grey`, `green`, `lime`, `magenta`, `orange`, `purple`, `red`, `teal`, `turquoise`, `yellow`, `grey-solid`, `dark-grey-solid` — échelle 50 → 950 ; plus `black` et `white` en échelle d'opacité (0 → 100) |
+| Couleur | 15 palettes chromatiques : `comete-blue`, `comete-yellow`, `blue`, `blue-grey`, `cool-grey`, `green`, `lime`, `magenta`, `orange`, `purple`, `red`, `teal`, `turquoise`, `grey-solid`, `dark-grey-solid` — échelle 50 → 950 ; plus `black` et `white` en échelle d'opacité (0 → 100) |
 | Typographie | 2 familles (`--font-family-primary` = Noto Sans, `--font-family-code` = Noto Sans Mono), 4 graisses, 2 échelles de taille (`ui-*` et `hero-*`), line-heights, letter-spacings, paragraph spacing / indent |
 | Espacement | `--space0` → `--space1600` |
 | Sizing | `--size0` → `--size12800` |
@@ -76,7 +76,7 @@ Un fichier CSS — `build/css/comete-tokens.css` — contenant **640 custom prop
 | Ombres | `--shadow-key-0..6`, `--shadow-ambiant-0..6` et les composites `--elevation-none/xsmall/small/medium/large/xlarge/xxlarge` |
 | Animation | `--duration-*` (instant → slower), `--easing-*` (default, entrance, exit, linear) |
 | Contrôles | `--control-{height,radius,padding-x,icon}-{compact,default,touch}` — densité partagée par les composants interactifs |
-| Divers | `--z-index-*` (hide → toast), `--opacity-*`, breakpoints `--breakpoint-{sm,md,lg}` (600 / 900 / 1200 px, miroir de `BREAKPOINTS` du DS) |
+| Divers | `--z-index-*` (hide → toast), `--opacity-*`, breakpoints `--breakpoint-{watch,mobile,tablet,laptop,desktop,tv}` (0 / 280 / 600 / 1200 / 1536 / 1920 px, miroir de `BREAKPOINTS` du DS) |
 
 #### Échelle d'espacement (`--space*`)
 
@@ -97,17 +97,16 @@ Base : `--space100` vaut **8 px**. Chaque cran suit la formule `(numéro / 100) 
 
 ### Sémantiques
 
-Sept familles (plus `surface`), déclinées par **intention** puis par **état** (`default`, `hovered`, `pressed`, `disabled`, `selected`) :
+Six familles (plus `surface`), déclinées par **intention**, puis par **niveau** (`subtlest`, `subtle`, `bold`, `boldest`), puis par **état** (`default`, `hovered`, `pressed`). Les noms suivent les variables Figma de la collection `semantics`. Les compteurs excluent les tokens dépréciés, gardés comme alias le temps de la migration :
 
 | Famille | Intentions |
 |---|---|
-| `--background-*` (135) | `field`, `neutral`, `comete`, `brand`, `selected`, `focused`, `disabled`, `success`, `warning`, `critical`, `information`, `accent`, `cycle` |
-| `--surface-*` (20) | `default`, `sunken`, `raise`, `overlay`, `mask`, `comete`, `inverted` (voir la doctrine background vs surface) |
-| `--border-*` (39) | `default`, `neutral`, `subtle`, `bold`, `focused`, `focus-inverted`, `selected`, `selected-inverted`, `inverted`, `invisible`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `day`, `night`, `disabled` |
-| `--text-*` (53) | `default`, `subtle`, `subtlest`, `inverted`, `subtle-inverted`, `link`, `selected`, `disabled`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-light-surface`, `on-dark-surface` |
-| `--icon-*` (24) | `default`, `bold`, `subtle`, `subtlest`, `inverted`, `selected`, `disabled`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `day`, `night`, `on-light-surface`, `on-dark-surface` |
+| `--background-*` (158) | `field`, `neutral`, `inverted`, `comete`, `brand`, `selected`, `focused`, `success`, `warning`, `critical`, `information`, `accent` |
+| `--surface-*` (22) | `default`, `sunken`, `raise`, `overlay`, `mask`, `comete`, `inverted` (voir la doctrine background vs surface) |
+| `--border-*` (34) | `neutral` (`subtlest` à `boldest`), `focused` et `selected` (`default`, `inverted`), `inverted`, `invisible`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent` |
+| `--text-*` (445) | `default`, `inverted`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, chacun en `subtlest` / `subtle` / `bold` / `boldest` × état. `on-dark-surface` et `on-light-surface` reprennent la même grille pour `neutral` et chaque couleur. `selected`, `link` (déprécié) |
+| `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
 | `--logo-*` (7) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark` |
-| `--blanket-*` (1) | voile plein écran des couches modales (le voile local est `--surface-mask-*`) |
 
 #### `comete-*` vs `brand-*`
 
@@ -168,6 +167,41 @@ Exemples :
 | `side-nav.rail.item.size.min-height` | variante (rail) puis enfant |
 | `button.contained.critical.color.background.hovered` | variantes (apparence, couleur) puis catégorie |
 | `avatar.xsmall.size.container` | variante de taille |
+
+### Descriptions des tokens (règle)
+
+Règle validée par Axel le 2026-12-02, après un audit de 11 design systems (Atlassian, Primer, Polaris, Carbon, SLDS 2, Spectrum, Material 3, Fluent 2, DSFR, Codex, spécification DTCG). Elle vaut pour le `$description` des fichiers `tokens/**` et pour la description des variables Figma, qui doivent rester identiques. Le test `tests/descriptions.test.ts` la vérifie.
+
+**Pour tous les tokens**
+
+- En français, au présent. 1 à 3 phrases courtes, **240 caractères au plus** (lisible dans l'Inspect de Figma). Sans tiret cadratin ni point-virgule.
+- Les autres tokens sont cités en notation à points : `text.inverted.boldest.default`.
+- Ordre fixe, une phrase par partie :
+  1. **Rôle et usage** : où et pour quoi employer le token, jamais à quoi il ressemble.
+  2. **Exemples** : « Exemples : carte, tuile. » avec de vrais composants du DS.
+  3. **Appariement**, s'il existe : « Texte en text.on-dark-surface.neutral.boldest.default. », « À combiner avec une élévation. »
+  4. **Exclusion**, seulement si une confusion est probable : « Pas pour … (utiliser …). »
+- **Ne jamais écrire** :
+  - la valeur : hex, px, palier de primitive, « X en clair, Y en sombre ». La valeur change, la description resterait fausse ;
+  - l'historique ou la justification d'un choix (« aligné sur… », « était… », numéro de version) : c'est le rôle du CHANGELOG et de `DECISIONS.md` ;
+  - une simple reprise du nom (« Texte subtlest »).
+
+**Par niveau**
+
+| Niveau | Contenu | Exemple |
+|---|---|---|
+| Primitive (`base/*`) | Une phrase commune à la famille, qui renvoie vers les sémantiques. Le contexte va dans la `$description` du groupe. | `cool-grey.500` : « Gris froid de la palette Comète. Primitive à ne pas appliquer directement : passer par un token de texte, de fond ou de bordure. » |
+| Sémantique, état `default` | Les quatre parties dans l'ordre. | `surface.raise.default` : « Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). » |
+| Sémantique, états `hovered` et `pressed` | Une phrase type. | « État survolé de background.comete.bold.default. » |
+| Composant | Composant, variante et état, puis seulement ce qui s'ajoute à l'alias. Ne pas recopier la description de l'alias. | `button.color.contained.comete.background.default` : « Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default. » |
+| Déprécié | `$description` commence par `DEPRECATED : ` (marqueur lu par les gardes du DS dans le commentaire CSS), puis l'action : « utiliser X. » ou « sans remplaçant direct, … ». `$deprecated` donne la raison. | « DEPRECATED : utiliser text.default.subtle.default. » |
+
+Autres exemples :
+
+- `text.default.subtlest.default` : « Texte tertiaire. Exemples : métadonnées, horodatage, aide sous un champ, placeholder. Pas pour un texte essentiel ni pour un texte désactivé. »
+- `border.focused.default` : « Anneau de focus clavier des éléments interactifs. Pas pour indiquer une sélection ou un survol seul. Sur fond sombre ou inversé, utiliser border.focused.inverted. »
+
+**Ce que le test vérifie** : pas de hex, pas de valeur en px, pas de « en clair » ni « en sombre », pas de numéro de version, 240 caractères au plus, pas de texte identique au nom, préfixe `DEPRECATED : ` exactement sur les tokens dépréciés, et un remplaçant cité qui existe et n'est pas lui-même déprécié. Les écarts antérieurs à la règle sont figés dans `tests/descriptions.baseline.json` : la liste ne peut que diminuer. Une description corrigée doit être retirée de la liste, sinon le test échoue aussi.
 
 ## Architecture
 
@@ -252,9 +286,9 @@ Le même workflow crée la **GitHub Release** du tag et y attache `comete-tokens
 2. Un token sémantique doit référencer une primitive (`"$value": "{Comete.blue.500}"`), jamais une valeur littérale
 3. Toute modification sémantique doit être faite **dans les deux thèmes**
 4. Un token de composant (`tokens/component/<composant>/tokens.json`) suit la règle de nommage ci-dessus, et le composant est ajouté à `COMPONENTS` dans `build.ts`
-5. `pnpm build && pnpm test`
-6. Committer les sources **et** `build/css/comete-tokens.css`
-7. Décrire le token (`$description`) : usage, texte ou icône à poser dessus, token à préférer dans les cas voisins. 160 caractères au plus (70 pour un état, « État survolé de <token>. »). Pas de fait d'inventaire ni de ratio chiffré : la classe de contraste suffit (« AA texte », « AA composant », « sous AA », « décorative »). Un lot se pose avec `pnpm inventory && pnpm descriptions:apply <lot.json>` (`{ "--nom-css": "description" }`).
+5. Toute `$description` créée ou modifiée suit la règle « Descriptions des tokens » ci-dessus, et la description de la variable Figma reçoit le même texte
+6. `pnpm build && pnpm test`
+7. Committer les sources **et** `build/css/comete-tokens.css`
 
 ## Stack
 

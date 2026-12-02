@@ -1,6 +1,6 @@
 {
   "name": "@aexae/comete-design-tokens",
-  "version": "0.51.1",
+  "version": "0.57.0",
   "author": "Comète",
   "type": "module",
   "license": "AGPL-3.0-only",
@@ -26,6 +26,7 @@
     "lint": "eslint .",
     "test": "vitest run",
     "inventory": "tsx scripts/inventory.ts",
+    "descriptions:baseline": "tsx scripts/descriptions-baseline.ts",
     "descriptions:apply": "tsx scripts/set-descriptions.ts"
   },
   "devDependencies": {

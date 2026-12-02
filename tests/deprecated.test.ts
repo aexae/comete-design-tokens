@@ -13,7 +13,7 @@ type TokenNode = { $value?: unknown; $deprecated?: unknown; [key: string]: unkno
 
 function walk(node: TokenNode, prefix: string[], visit: (path: string, token: TokenNode) => void): void {
   for (const [key, value] of Object.entries(node)) {
-    if (key.startsWith("$") || value === null || typeof value !== "object") continue;
+    if ((key.startsWith("$") && key !== "$root") || value === null || typeof value !== "object") continue;
     const child = value as TokenNode;
     const path = [...prefix, key];
     if ("$value" in child) {

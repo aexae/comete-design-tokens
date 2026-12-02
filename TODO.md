@@ -2,6 +2,52 @@
 
 > Failles, faiblesses et pistes d'amélioration signalées au fil des échanges.
 
+## Descriptions des tokens, audit du 2026-12-02 (règle validée, README)
+
+- **Écarts figés à résorber** : 171 valeurs en px (surtout espacements, rayons, tailles), 18 valeurs par thème, 2 descriptions trop longues. Voir `tests/descriptions.baseline.json`, à vider par lots.
+- **Couverture** : la garde ne rend pas la description obligatoire. À ajouter quand les lots de rédaction auront rattrapé le retard (sémantiques d'abord).
+
+- **Valeurs dans les descriptions** : espacements et rayons répètent la valeur (« Spacing 025 (2 px) », « Radius0 (0 px) »), plusieurs sémantiques citent leurs paliers par thème (« 950 en clair, 200 en sombre »). Elles dériveront au prochain réglage.
+- **Historique dans les descriptions** : certains tokens de Button racontent un choix (« Aligné sur le rendu réel… »). Sa place est dans CHANGELOG ou DECISIONS.
+- **Couverture** : 165 descriptions sémantiques sur 808, 5 sur 279 pour Button, 0 sur 183 primitives de couleur.
+- **Dépréciés** : `$deprecated` et `$description` répètent la même information sous deux formes (166 tokens).
+- ~~**Garde à prévoir**~~ : FAIT (`tests/descriptions.test.ts`, 191 écarts figés à résorber). Pour mémoire : refuser `#hex`, `\d+ px` et « en clair / en sombre » dans `$description`, et un texte identique au nom. Vérifier la qualité, pas seulement la présence (Carbon a 100 descriptions vides sur 235 malgré une description obligatoire).
+
+## Audit code ↔ Figma après 0.53.0 (2026-12-02)
+
+Comparaison des 2 470 variables Figma (hors `DEPRECATED-components`) avec `build/css/comete-tokens.css` 0.53.0 : valeurs résolues en clair et en sombre pour le sémantique, cible d'alias pour les composants. Tout le reste est aligné.
+
+- ~~**`dark-grey.solid` 50, 100 et 200**~~ : FAIT en 0.54.0.
+- ~~**`bottom-nav.spacing.padding-x`**~~ : FAIT en 0.54.0.
+- **4 tokens disabled dépréciés** : le DS passe à l'opacité (0.54.0, demande d'Axel). Les tokens restent tant que Comète SQL lit `textDisabled` et `backgroundDisabledDefault`. Dans Figma, Checkbox, TextField, Tabs (et sans doute d'autres) lient encore leur disabled aux variables `DEPRECATED-*` : à repasser en opacité pour que Figma et le code rendent pareil.
+- **Breakpoints** : Figma `watch` → `tv`, code 0.53.0 encore `sm` / `md` / `lg`. ~~Couvert par la PR #11~~ : FAIT en 0.56.0.
+- **Absent de Figma** : `easing.emphasized`. À créer dans Figma ou à déprécier. ~~Palette `yellow`~~ supprimée en 0.54.0.
+- **Figma, code syntax manquante** : `base/typography/font-family/noto-sans-mono` n'a pas de syntaxe WEB (`var(--font-family-noto-sans-mono)`), alors que `font-family/code` l'aliase.
+- **Attendus, rien à faire** : 71 alias dépréciés de migration n'existent que dans le code. `quick-actions-menu.item.elevation` n'existe que dans le code (l'élévation fait exception, le code fait foi). ~~`blanket.*` dans le thème~~ : passé en token de composant en 0.54.0.
+
+## Audit Figma ↔ 0.54.0 et contrastes (2026-12-02, session remap-comete-button-colors)
+
+- ~~**Banner, Figma modifié après 0.54.0**~~ : FAIT en 0.55.0. `banner.color.{announcement,success,information}.{text,icon}` pointent dans Figma sur `text.on-dark-surface.neutral.boldest.default` et `icon.on-dark-surface` (blanc fixe), le code sur `text.inverted.boldest.default` et `icon.inverted`. À reporter. Banner success en sombre : blanc sur `#009b60` à 3,59:1. FAIT en 0.57.0 : `background.success.bold` sombre passe à 700/600/500 (blanc sur `#00784d` à 5,0:1), comme Figma.
+- ~~**Boutons contained survolés et pressés en sombre**~~ : ASSUMÉ par Axel (2026-12-02), rien à faire. le texte reste blanc alors que les fonds s'éclaircissent (500 puis 400). 116 paires d'état sous AA, par exemple turquoise 1,27, success 1,85, comete et brand 2,16, information 2,3. Outlined et subtle survolés en sombre aussi : critical 2,27, warning 2,33, accents vers 2,5.
+- **`icon.inverted` sur `comete.bold` sombre** : 2,64:1, sous 3:1 (comete.bold sombre est à 600, le 3,4 à 3,6 noté plus bas datait du palier 500). Touche l'icône du bouton d'action de la BottomNav.
+- ~~**Libellés en `text.subtlest`**~~ : FAIT en 0.57.0, passés en `text.default.subtle.default` (Figma et code). (label par défaut de la BottomNav, sous-titre de la SideNav, description de l'état vide) : 3,94:1 en clair, 4,27:1 en sombre. Ce sont de vrais libellés.
+- ~~**Sélection à 4,49:1 en clair**~~ : FAIT en 0.57.0, `text.selected.default` clair passe à comete-blue.800 (Figma et code). Avatar comete couvert par le passage en `boldest` (0.55.0). (comete 700 sur comete 100) : label sélectionné de la BottomNav, item sélectionné de la SideNav, Avatar comete et selected. Il manque un cran.
+- **Avatar** (mesures avant le passage des textes en `boldest`, 0.55.0, à refaire) : texte accent purple 3,63, magenta 3,83, blue-grey 3,8 en sombre, turquoise 3,49 en clair. Icônes turquoise 2,25 et magenta 2,86 en clair.
+- **Texte bold sur fonds subtle et subtlest de sa famille** (tags, callouts) : warning 3,7 (subtlest clair) et 3,3 (subtle clair), critical 2,94 (subtle sombre), comete et brand 3,33 (subtle sombre), accents 3,0 à 3,8 en sombre. `text.link` sur sunken clair : 4,31.
+
+## Suites du calage textes, icônes et bordures sur Figma (0.52.0, 2026-12-01)
+
+- ~~**PR #11 (breakpoints)**~~ : fusionnée et publiée en 0.56.0.
+
+- **Texte blanc des boutons contained sur bold, sous AA au repos** (0.53.0) : comete 4,0:1 dans les deux thèmes (comete.bold à 600), brand 4,0:1 en sombre, success et teal 3,6:1 en sombre, turquoise 2,5:1 partout. Libellé de 14 px, donc 4,5:1 requis. Pistes : comete.bold clair à 700 (comme brand), success et teal sombres à 700/600, turquoise en texte foncé (`on-light-surface`, 5,8:1 en sombre). Arbitrage Axel.
+- **Textes subtlest et subtle sous AA** : au niveau bold, warning (4,0) et turquoise (3,9) en clair, critical (4,3) et blue-grey (3,8) en on-dark-surface. subtlest et subtle sont sous 4,5 dans la plupart des familles, attendu pour des niveaux secondaires mais à documenter.
+- **DS à migrer au bump** : 693 `var(--…)` du DS (src et stories) visent un token déprécié, dont environ 620 nouveaux. Principaux : `--text-default-default` (112), `--text-subtlest-default` (90), `--text-subtle-default` (73), `--border-default` (65), `--text-inverted-default` (48), `--border-focused` (28), `--border-subtle` (26). Les gardes de tokens dépréciés du DS échoueront tant que la migration n'est pas faite. Plus `generateBrandTheme.ts` (brand bold et textes brand).
+- **Comète SQL (Omnis)** : `oTheme` lit 18 clés dépréciées (`textDefaultDefault`, `borderDefault`, `borderSubtle`, `textSelected`, `backgroundCycle*`…). Elles existent toujours, à remplacer avant leur suppression.
+- **416 tokens créés sans description** : la grille des textes, les icônes on-surface et les bordures renommées n'ont pas de `$description`. À écrire (usage, jamais la valeur).
+- **Variables Figma** : `logo/comete/inverted` et `subtle-inverted` sont masqués à la publication. L'alias cassé de `component/quick-actions-menu/color/blanket` est réparé (2026-12-02). Corrigé par Axel le 2026-12-02 : `text/inverted/subtle/default` publié, `text/link` préfixé `DEPRECATED-`.
+- **Élévation sombre plate** : `surface.default`, `surface.raise.default` et `surface.overlay.default` valent tous `dark-grey.solid.100` en sombre. Seules les ombres distinguent les niveaux.
+- **`$root`** : convention DTCG, mais Style Dictionary 5 ne la gère pas nativement (nom en `-root`, `outputReferences` non converti). Contournée dans `build.ts`. À retirer si une version de Style Dictionary la prend en charge.
+
 ## Suites du renommage `subtler` → `subtle` (0.50.0, 2026-11-27)
 
 - **Comète SQL (Omnis)** : les clés `background*Subtler*`, `backgroundSelectedSubtlest*` et `backgroundCycle*Subtlest*` n'existent plus dans la sortie Omnis. La classe `oTheme` doit lire les nouvelles clés avant de consommer la 0.50.0, sinon les couleurs concernées reviennent vides.
@@ -19,18 +65,13 @@
 - ~~Texte sur `bold` en sombre, Button contained, Figma à aligner~~ : FAIT en 0.51.0, sauf neutral (voir ci-dessus).
 - ~~DS à adapter au bump 0.45.0~~ : FAIT en DS alpha.203 (session Button). Reste pour 0.51.0 : `generateBrandTheme.ts`, brand bold sombre 500/400/300.
 
-## Descriptions des tokens : faits sortis des descriptions (2026-11-25)
-
-- **Tokens de thème sans consommateur dans le DS** (à confirmer ou supprimer) : `surface.sunken.pressed`, `surface.overlay.{critical,success,information,warning}`, `surface.overlay.accent.*` (surfaces à arbitrer vs background, voir la philosophie globale consolidée), `text.subtle-inverted`, `border.selected-inverted`, `border.focus-inverted` (FocusRing n'a pas de variante inversée), `border.invisible`.
-- **Ratios de contraste** : retirés des descriptions (classes AA à la place). À publier dans `docs/inventaire-tokens.md` via `pnpm inventory` si on veut les garder visibles.
-
 ## Suites de `icon.on-comete` et des voiles (2026-11-20)
 
 - ~~**`icon.on-warning` : dérive Figma ↔ repo**~~ : FAIT en 0.33.0, `icon.on-light-surface` (ex `icon.on-warning`) vaut cool-grey.950 partout.
 - ~~**comete-icons** : `IconColor` n'a pas de valeur `on-comete`~~ : FAIT, `on-dark-surface` en comete-icons 0.13.0.
 - ~~**Cadre « Dark background » de la page Spinner (Figma)**~~ : FAIT, relié à `surface/default` en mode sombre (Axel), `DEPRECATED-background/alpha/default` supprimée.
 - ~~**background vs surface**~~ : FAIT, doctrine dans le README et DECISIONS (0.34.0).
-- ~~**Lot A**~~ : FAIT dans la PR #9 (rebasée sur 0.42.0, chemins `surface.*`, tokens supprimés retirés). Les descriptions de `blanket`, `surface.mask.*` sont désormais sur main ; retirer du lot A celles des tokens supprimés (`interaction.*`, `alpha.default`, `surface.critical`) et reprendre les chemins `surface.*` (0.34.0).
+- **Lot A** : les descriptions de `blanket`, `surface.mask.*` sont désormais sur main ; retirer du lot A celles des tokens supprimés (`interaction.*`, `alpha.default`, `surface.critical`) et reprendre les chemins `surface.*` (0.34.0).
 - **`surface.comete`** : une surface qui porte la marque (navy) est à la frontière de la doctrine (une surface ne porte pas de sens). Tolérée parce que non interactive et sans état ; si un second cas apparaît (surface critical, surface brand), préférer un `background.*.boldest` et ne pas étendre `surface`.
 - ~~**`background.default.*`** : nom trompeur depuis la doctrine~~ : FAIT en 0.36.0, `background.field.default` et `surface.inverted`.
 - **Badge** (DS) : l'anneau de découpe (`box-shadow`) et la bordure d'AvatarGroup gardent `--surface-default` parce qu'ils imitent la surface sous l'élément. Documenter dans la description de `surface.default`.
@@ -210,7 +251,7 @@ les développeurs. Aucune écriture effectuée.
 
 - Sans tokens de couleur alors qu'ils en auraient besoin : Accordion, Banner,
   BottomNav, Drawer, Divider, Field / InputContainer, Hero, IconTile, List,
-  Popover, ProgressBar, ProgressIndicator, QuickActions, SearchField, SideNav,
+  Popover, ProgressBar, ProgressIndicator, ~~QuickActions~~ (famille `quick-actions-menu` depuis 0.48.0), SearchField, SideNav,
   Skeleton, Spotlight, Stepper, Switch, Table, TimePicker, DatePicker,
   (AvatarGroup fait le 2026-11-19 : `border-width` et `spacing.overlap`.)
 - Légitimement sans tokens de couleur (primitives de layout) : Bleed, Cluster,

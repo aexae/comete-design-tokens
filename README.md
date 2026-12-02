@@ -194,14 +194,14 @@ Règle validée par Axel le 2026-12-02, après un audit de 11 design systems (At
 | Sémantique, état `default` | Les quatre parties dans l'ordre. | `surface.raise.default` : « Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). » |
 | Sémantique, états `hovered` et `pressed` | Une phrase type. | « État survolé de background.comete.bold.default. » |
 | Composant | Composant, variante et état, puis seulement ce qui s'ajoute à l'alias. Ne pas recopier la description de l'alias. | `button.color.contained.comete.background.default` : « Fond au repos du bouton contained comete. Texte en button.color.contained.comete.text.default. » |
-| Déprécié | `$description` commence par `DEPRECATED : ` (marqueur lu par les gardes du DS dans le commentaire CSS), puis l'action : « utiliser X. » ou « sans remplaçant direct, … ». `$deprecated` donne la raison. | « DEPRECATED : utiliser text.default.subtle.default. » |
+| Déprécié | `$description` commence par `DEPRECATED : ` (marqueur lu par les gardes du DS dans le commentaire CSS), puis l'action : « utiliser X. » ou « sans remplaçant direct, … ». `$deprecated` nomme le remplaçant : « Remplacé par `X` (raison, version). » ou « Sans remplaçant direct : raison. ». Accents graves et pas d'accolades : Style Dictionary résoudrait `{X}` en valeur. | `$description` : « DEPRECATED : utiliser text.default.subtle.default. » `$deprecated` : « Remplacé par `text.default.subtle.default` (renommage, tokens 0.52.0). » |
 
 Autres exemples :
 
 - `text.default.subtlest.default` : « Texte tertiaire. Exemples : métadonnées, horodatage, aide sous un champ, placeholder. Pas pour un texte essentiel ni pour un texte désactivé. »
 - `border.focused.default` : « Anneau de focus clavier des éléments interactifs. Pas pour indiquer une sélection ou un survol seul. Sur fond sombre ou inversé, utiliser border.focused.inverted. »
 
-**Ce que le test vérifie** : pas de hex, pas de valeur en px, pas de « en clair » ni « en sombre », pas de numéro de version, 240 caractères au plus, pas de texte identique au nom, préfixe `DEPRECATED : ` exactement sur les tokens dépréciés, et un remplaçant cité qui existe et n'est pas lui-même déprécié. Les écarts antérieurs à la règle sont figés dans `tests/descriptions.baseline.json` : la liste ne peut que diminuer. Une description corrigée doit être retirée de la liste, sinon le test échoue aussi.
+**Ce que le test vérifie** : une description sur tout token non déprécié, primitives comprises, pas de hex, pas de valeur (px, rem, %, nombre seul), pas de nom de couleur (jaune, rouge, vert, bleu, navy…), pas de tiret cadratin ni de point-virgule, des tokens cités qui existent et ne sont pas dépréciés, pas de « en clair » ni « en sombre », pas de numéro de version, 240 caractères au plus, pas de texte identique au nom, préfixe `DEPRECATED : ` exactement sur les tokens dépréciés, un remplaçant cité qui existe et n'est pas lui-même déprécié, et un `$deprecated` qui nomme le même remplaçant (ou « Sans remplaçant direct »). Les écarts antérieurs à la règle sont figés dans `tests/descriptions.baseline.json` : la liste ne peut que diminuer. Une description corrigée doit être retirée de la liste, sinon le test échoue aussi.
 
 ## Architecture
 

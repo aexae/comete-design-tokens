@@ -2,6 +2,17 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Descriptions du lot A réécrites selon la règle (PR #9)
+
+- **Décision** (Axel) : « refais une passe sur la PR #9 avec ces règles ». Les 73 descriptions du lot A (rédigées le 2026-11-25 avec l'ancienne règle) sont réécrites sur les noms actuels (0.52.0 et suivants) : 66 tokens par défaut des familles neutres, Comète, brand, sélection, focus, champ, surfaces, textes et icônes neutres, inversés et on-surface, bordures.
+- **Retiré des textes** : classes et ratios de contraste (« AA texte », « sous AA »), valeurs par thème (« encre en clair, blanc en sombre »), faits d'inventaire. Les exemples citent les composants qui lisent réellement le token dans le DS.
+- **États** : tous les `hovered` et `pressed` non dépréciés du thème (406) prennent la phrase type « État survolé de <token>.default. », en clair comme en sombre.
+- **Abandonné de la PR** : sa règle (160 caractères, classes AA), remplacée par celle du README. Gardé : l'outil `pnpm descriptions:apply`.
+- **Toutes les descriptions revues** (Axel : « revérifie bien toutes les descriptions, j'en vois encore qui contiennent des valeurs ») : 254 descriptions de plus nettoyées, hors lot A. Primitives (espacement, rayons, tailles, contrôles, typographie, breakpoints) en phrase de famille, composants sans leur valeur en px, fonds `boldest` des statuts et accents sans paliers, Banner sans nom de couleur, `logo.comete.default` sans ses deux renvois vers des tokens inexistants.
+- **Description obligatoire** (Axel : « je vois les descriptions sur les états mais pas sur leurs valeurs par défaut ») : 996 descriptions ajoutées, dont les tokens par défaut de toutes les familles de couleur (statuts, accents, Comète, brand, on-surface), Button, Avatar et toutes les primitives (phrase de famille). Les 3 349 variables du CSS ont un commentaire. Le test exige désormais une description sur tout token non déprécié.
+- **`$deprecated` harmonisé** : « Remplacé par `X` (renommage, tokens 0.52.0). » ou « Sans remplaçant direct : raison. ». Le test vérifie que le remplaçant est le même que dans la description. Accents graves plutôt que `{X}` recommandé par DTCG : Style Dictionary 5 résout les références jusque dans `$deprecated` et y aurait écrit une valeur.
+- **Garde durcie** : valeurs en rem, en % et nombre seul, noms de couleur (jaune, rouge, vert, bleu, navy…), tiret cadratin et point-virgule, et tout token cité doit exister sans être déprécié. `tests/descriptions.baseline.json` est vide : toute description fautive fait échouer la CI.
+
 ## 2026-12-02 — Règle de rédaction des descriptions de tokens
 
 - **Décision** (Axel) : « valide la règle, consigne-la et ajoute le test ». La règle est dans le README, section « Descriptions des tokens (règle) ». Elle vaut aussi pour les descriptions des variables Figma, qui doivent porter le même texte.

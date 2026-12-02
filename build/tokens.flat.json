@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.64.0",
- "count": 1922,
+ "version": "0.65.0",
+ "count": 1925,
  "groups": [
   {
    "path": "background",
@@ -177,6 +177,11 @@
    "path": "border.neutral",
    "tier": "theme",
    "description": "Bordures neutres, du séparateur discret (subtlest) au contour le plus marqué (boldest)."
+  },
+  {
+   "path": "border.surface",
+   "tier": "theme",
+   "description": "Contour d’une surface surélevée ou d’une couche modale, pour la détacher de la page quand l’ombre ne suffit pas."
   },
   {
    "path": "border.comete",
@@ -13857,6 +13862,28 @@
    "deprecated": null
   },
   {
+   "path": "border.surface.raise",
+   "css": "--border-surface-raise",
+   "tier": "theme",
+   "type": "color",
+   "light": "#d8dedf",
+   "dark": "rgba(255, 255, 255, 0)",
+   "alias": "border.neutral.subtle",
+   "description": "Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface.",
+   "deprecated": null
+  },
+  {
+   "path": "border.surface.overlay",
+   "css": "--border-surface-overlay",
+   "tier": "theme",
+   "type": "color",
+   "light": "#d8dedf",
+   "dark": "rgba(255, 255, 255, 0)",
+   "alias": "border.neutral.subtle",
+   "description": "Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche.",
+   "deprecated": null
+  },
+  {
    "path": "border.default",
    "css": "--border-default",
    "tier": "theme",
@@ -20312,6 +20339,17 @@
    "dark": "#63666b",
    "alias": "surface.raise.pressed",
    "description": "État pressé de card.raised.color.surface.default.",
+   "deprecated": null
+  },
+  {
+   "path": "card.raised.color.border",
+   "css": "--card-raised-color-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#d8dedf",
+   "dark": "rgba(255, 255, 255, 0)",
+   "alias": "border.surface.raise",
+   "description": "Contour de la carte raised.",
    "deprecated": null
   },
   {

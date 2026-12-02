@@ -5476,6 +5476,19 @@
         "$description": "Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined."
       }
     },
+    "surface": {
+      "$description": "Contour d’une surface surélevée ou d’une couche modale, pour la détacher de la page quand l’ombre ne suffit pas.",
+      "raise": {
+        "$type": "color",
+        "$value": "{white.0}",
+        "$description": "Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface."
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{white.0}",
+        "$description": "Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche."
+      }
+    },
     "default": {
       "$type": "color",
       "$value": "{border.neutral.subtle}",

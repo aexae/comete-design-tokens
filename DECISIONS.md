@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — `border.surface.raise` et `border.surface.overlay` (0.65.0)
+
+- **Décision** (Axel) : « en raise et overlay theme light, ajoute un border subtle ». Depuis 0.58.0, `surface.raise` et `surface.overlay` sont blanches sur une page blanche en clair : seule l’ombre les détache.
+- **Tokens** : `border.surface.raise` et `border.surface.overlay` valent `border.neutral.subtle` en clair et `white.0` (transparent) en sombre, où la différence de surface suffit. Un composant ne peut pas écrire une couleur par thème, d’où un token sémantique. `card.raised.color.border` pointe vers `border.surface.raise`.
+- **Consommateurs** : Card raised, Popover, panneaux de DatePicker, MonthPicker, WeekPicker, YearPicker et TimePicker (raise), ModalDialog, Drawer et Spotlight (overlay).
+
 ## 2026-12-02 — Contrastes calculés et descriptions de groupes (0.64.0)
 
 - **Contrastes** (Axel, « ok pour les trois temps ») : 1. les fonds déclarent leurs paires (`$extensions["fr.aexae.comete"].pairs`), générées depuis les descriptions (« Texte en X, icône en Y ») puis complétées par règle de niveau (subtlest avec le texte bold de la famille, subtle avec le boldest, bold avec le texte on-surface, boldest avec le texte inversé), 124 fonds. 2. Le build calcule 826 ratios en clair et en sombre, états compris, publiés dans `tokens.flat.json` et `TOKENS.md`. 3. `tests/contrast.test.ts` refuse toute régression : les 315 écarts actuels (dont 60 à l’état par défaut) sont figés dans `tests/contrast.baseline.json`.

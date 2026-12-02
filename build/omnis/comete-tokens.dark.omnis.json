@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.64.0",
+ "version": "0.65.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1121,6 +1121,8 @@
   "borderNeutralSubtle": 5986377,
   "borderNeutralBold": 8946799,
   "borderNeutralBoldest": 16053492,
+  "borderSurfaceRaise": 2039069,
+  "borderSurfaceOverlay": 2039069,
   "borderDefault": 5986377,
   "borderSubtle": 5065279,
   "borderBold": 8946799,
@@ -1684,6 +1686,7 @@
   "cardRaisedColorSurfaceDefault": 3420464,
   "cardRaisedColorSurfaceHovered": 4407101,
   "cardRaisedColorSurfacePressed": 7038563,
+  "cardRaisedColorBorder": 2039069,
   "cardSubtleNeutralColorBackgroundDefault": 4407351,
   "cardSubtleNeutralColorBackgroundHovered": 5065279,
   "cardSubtleNeutralColorBackgroundPressed": 5986377,
@@ -7611,6 +7614,16 @@
    "tier": "theme"
   },
   {
+   "name": "borderSurfaceRaise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderSurfaceOverlay",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
    "name": "borderDefault",
    "type": "color",
    "tier": "theme"
@@ -10422,6 +10435,11 @@
   },
   {
    "name": "cardRaisedColorSurfacePressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardRaisedColorBorder",
    "type": "color",
    "tier": "component"
   },

@@ -1,10 +1,10 @@
-# Tokens Comète 0.64.0
+# Tokens Comète 0.65.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
 > Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).
 
-## Sémantiques (768)
+## Sémantiques (770)
 
 ### background
 
@@ -717,6 +717,7 @@ Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, 
 Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et statuts. Une bordure décorative ne porte jamais seule une information.
 
 - `border.neutral` : Bordures neutres, du séparateur discret (subtlest) au contour le plus marqué (boldest).
+- `border.surface` : Contour d’une surface surélevée ou d’une couche modale, pour la détacher de la page quand l’ombre ne suffit pas.
 - `border.comete` : Bordures Comète.
 - `border.brand` : Bordures de la charte du client, miroir des bordures Comète.
 - `border.selected` : Bordure ou trait de l’élément sélectionné.
@@ -736,6 +737,8 @@ Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et
 | `border.neutral.subtle` | `--border-neutral-subtle` | `#d8dedf` | `#49585b` | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. |
 | `border.neutral.bold` | `--border-neutral-bold` | `#b5c1c4` | `#6f8488` | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. |
 | `border.neutral.boldest` | `--border-neutral-boldest` | `#374043` | `#f4f4f4` | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
+| `border.surface.raise` | `--border-surface-raise` | `#d8dedf` | `rgba(255, 255, 255, 0)` | Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. |
+| `border.surface.overlay` | `--border-surface-overlay` | `#d8dedf` | `rgba(255, 255, 255, 0)` | Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. |
 | `border.inverted` | `--border-inverted` | `#ffffff` | `#252a2c` | Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. |
 | `border.comete.primary.subtle` | `--border-comete-primary-subtle` | `#c1e3fc` | `#2354aa` | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.default. Décorative : ne porte pas seule une information. |
 | `border.comete.primary.bold` | `--border-comete-primary-bold` | `#224986` | `#dceefd` | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). |
@@ -874,7 +877,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (622)
+## Composants (623)
 
 ### autosave-indicator
 
@@ -1357,6 +1360,7 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.raised.color.surface.default` | `--card-raised-color-surface-default` | `#ffffff` | `#303134` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
 | `card.raised.color.surface.hovered` | `--card-raised-color-surface-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de card.raised.color.surface.default. |
 | `card.raised.color.surface.pressed` | `--card-raised-color-surface-pressed` | `#f4f4f4` | `#63666b` | État pressé de card.raised.color.surface.default. |
+| `card.raised.color.border` | `--card-raised-color-border` | `#d8dedf` | `rgba(255, 255, 255, 0)` | Contour de la carte raised. |
 | `card.raised.elevation` | `--card-raised-elevation` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte raised, constante dans tous ses états. |
 | `card.subtle.neutral.color.background.default` | `--card-subtle-neutral-color-background-default` | `#f7f8f8` | `#374043` | Fond de la carte subtle neutral au repos. |
 | `card.subtle.neutral.color.background.hovered` | `--card-subtle-neutral-color-background-hovered` | `#eaedee` | `#3f4a4d` | État survolé de card.subtle.neutral.color.background.default. |

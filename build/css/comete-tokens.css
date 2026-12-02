@@ -1178,6 +1178,8 @@
   --border-neutral-subtle: #d8dedf; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #b5c1c4; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #374043; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
+  --border-surface-raise: #d8dedf; /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
+  --border-surface-overlay: #d8dedf; /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
   --border-default: #d8dedf; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #eaedee; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #b5c1c4; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -2098,6 +2100,8 @@
   --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
+  --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
+  --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
   --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -3016,6 +3020,8 @@
     --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
     --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
     --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
+    --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
+    --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
     --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
     --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
     --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -3784,5 +3790,6 @@
   --button-radius-compact: var(--control-radius-compact); /** Rayon des coins du bouton en densité compact. */
   --button-radius-default: var(--control-radius-default); /** Rayon des coins du bouton en densité default. */
   --button-radius-touch: var(--control-radius-touch); /** Rayon des coins du bouton en densité touch. */
+  --card-raised-color-border: var(--border-surface-raise); /** Contour de la carte raised. */
   --quick-actions-menu-color-blanket: var(--blanket-default); /** Voile plein écran sous les items */
 }

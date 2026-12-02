@@ -97,6 +97,7 @@ const COMPONENTS = new Set([
   "bottom-nav",
   "quick-actions-menu",
   "blanket",
+  "card",
 ]);
 const isComponentToken = (token: { path: string[] }) => COMPONENTS.has(token.path[0] ?? "");
 const componentSD = new StyleDictionary({

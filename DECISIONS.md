@@ -2,6 +2,19 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Tokens de composant `card` (0.59.0)
+
+- **Décision** (Axel, après l'audit des Card de 11 DS) : 127 tokens `card.*` créés selon la règle de nommage.
+  - Communs : rayon, épaisseurs de bordure, bordure sélectionnée, opacité désactivée, ombre de glissement, durée et courbe de transition.
+  - `outlined` : bordure par couleur, ombre seule au survol.
+  - `raised` : `surface.raise.*` avec ombre `xsmall` constante, survol par la couleur.
+  - `subtle` : `background.<couleur>.subtlest.*`.
+  - `bold` : `background.<couleur>.bold.*`, comete et brand compris (plus de navy). Texte et icônes en blanc fixe (`on-dark-surface`), sauf warning en `on-light-surface`. Ombre `xsmall` constante.
+  - Enfants : `drag-handle`, `skeleton`.
+- **Règle de nommage étendue** : catégories `duration` et `easing` (les tokens d'animation existent, la liste avait été faite sur les tokens de composant de l'époque), état `dragged`.
+- **Test de nommage** : `tests/component-naming.test.ts` ajouté, appliqué aux familles conformes (`card`). Le README l'annonçait mais il n'existait pas.
+- **Contrastes assumés** (Axel) : bold comete et brand comme le Button contained (texte blanc à 4,03:1 au repos), turquoise à 2,5:1, teal à 3,6:1 en sombre.
+
 ## 2026-12-02 — Descriptions synchronisées vers Figma
 
 - **Décision** (Axel) : « merge la PR #9 et synchronise Figma ». Les 1 631 variables Figma qui ont un équivalent dans le code (hors collection `DEPRECATED-components`) portent la même description que le `$description` du JSON. Vérification par empreinte de chaque texte : 1 631 concordent.

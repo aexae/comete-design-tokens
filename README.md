@@ -140,7 +140,7 @@ Règle : pour tout nouveau token ou composant disabled, réutiliser ces primitiv
 
 ### Tokens de composant : nommage (règle)
 
-Règle décidée par Axel le 2026-11-26. Tout token de `tokens/component/**` la respecte. Le test `tests/component-naming.test.ts` la vérifie.
+Règle décidée par Axel le 2026-11-26. Tout token de `tokens/component/**` la respecte. Le test `tests/component-naming.test.ts` la vérifie sur les familles déjà conformes (`card`). Les autres le rejoindront avec le renommage global.
 
 ```
 composant . [enfant…] . [variante…] . catégorie . propriété . état
@@ -150,9 +150,9 @@ composant . [enfant…] . [variante…] . catégorie . propriété . état
 - **Enfant** : sous-élément du composant, du plus englobant au plus fin (`side-nav.rail.item`, `quick-actions-menu.item`). Les tokens de la racine du composant (la barre, le panneau, le voile) n'ont pas d'enfant : `bottom-nav.color.surface`, `quick-actions-menu.color.blanket`.
 - **Variante** : apparence, couleur, taille, densité, breakpoint (`button.contained.critical`, `avatar.xsmall`, `page.laptop`). Comme l'enfant, elle passe **avant** la catégorie.
 - **Élément nommé** : un morceau visuel qui a sa propre forme (pastille, anneau, pastille d'icône) devient un enfant nommé, à la Material 3 : `bottom-nav.item.indicator`, `bottom-nav.action.cradle`, `side-nav.empty.icon`. On ne le traduit pas en état artificiel (`radius.item-selected`).
-- **Catégorie** : `color`, `size`, `spacing`, `radius`, `border-width`, `opacity`, `elevation`. Une seule par token.
+- **Catégorie** : `color`, `size`, `spacing`, `radius`, `border-width`, `opacity`, `elevation`, `duration`, `easing`. Une seule par token.
 - **Propriété** : pour `color`, la **famille sémantique** de l'alias, premier segment de sa référence : `background`, `text`, `icon`, `border`, `surface`, `blanket`, `logo` (jamais `label`, `title`, `fill`, ni la propriété CSS). Un séparateur peint en `background` CSS mais aliasé sur `border.subtle` s'appelle `color.border`, une barre aliasée sur `surface.default` s'appelle `color.surface`.
-- **État** : toujours en **feuille**, après la propriété, avec le vocabulaire des sémantiques : `default`, `hovered`, `pressed`, `selected`, `disabled`, `focus`. Les états combinés sont composés : `selected-hovered`, `selected-pressed`, `focus-inverted`.
+- **État** : toujours en **feuille**, après la propriété, avec le vocabulaire des sémantiques : `default`, `hovered`, `pressed`, `selected`, `disabled`, `focus`, `dragged`. Les états combinés sont composés : `selected-hovered`, `selected-pressed`, `focus-inverted`.
 
 Un token de composant se lit comme l'alias qu'il pointe : `button.contained.critical.color.background.hovered` → `{background.critical.bold.hovered}`.
 
@@ -168,6 +168,8 @@ Exemples :
 | `side-nav.rail.item.size.min-height` | variante (rail) puis enfant |
 | `button.contained.critical.color.background.hovered` | variantes (apparence, couleur) puis catégorie |
 | `avatar.xsmall.size.container` | variante de taille |
+| `card.raised.color.surface.hovered` | variante puis catégorie, propriété (famille de l’alias), état |
+| `card.elevation.dragged` | état `dragged` en feuille |
 
 ### Descriptions des tokens (règle)
 

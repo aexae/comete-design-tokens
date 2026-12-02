@@ -1151,7 +1151,30 @@
   --border-focused: #429aef; /** DEPRECATED : utiliser border.focused.default. */
   --border-focused-default: #429aef;
   --border-focused-inverted: #dceefd;
-  --border-on-dark-surface: #ffffff; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
+  --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. */
+  --border-on-dark-surface-comete: #dceefd; /** Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-brand: #dceefd; /** Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-success: #0abf76; /** Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-warning: #fca013; /** Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-critical: #f44040; /** Bordure critical fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-information: #009bfe; /** Bordure information fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-purple: #8270db; /** Bordure accent purple fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-teal: #1f92bb; /** Bordure accent teal fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. */
+  --border-on-light-surface-comete: #224986; /** Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-brand: #224986; /** Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-success: #009b60; /** Bordure success fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-warning: #f68909; /** Bordure warning fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-critical: #e12121; /** Bordure critical fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-information: #0076d8; /** Bordure information fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-purple: #8270db; /** Bordure accent purple fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-teal: #1f92bb; /** Bordure accent teal fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-focus-inverted: #dceefd; /** DEPRECATED : utiliser border.focused.inverted. */
   --border-invisible: #ffffff;
   --icon-neutral-subtlest: #6f8488;
@@ -1959,7 +1982,30 @@
   --border-focused: #66b8f4; /** DEPRECATED : utiliser border.focused.default. */
   --border-focused-default: #66b8f4;
   --border-focused-inverted: #224986;
-  --border-on-dark-surface: #ffffff; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
+  --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. */
+  --border-on-dark-surface-comete: #dceefd; /** Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-brand: #dceefd; /** Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-success: #0abf76; /** Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-warning: #fca013; /** Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-critical: #f44040; /** Bordure critical fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-information: #009bfe; /** Bordure information fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-purple: #8270db; /** Bordure accent purple fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-teal: #1f92bb; /** Bordure accent teal fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-dark-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. */
+  --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. */
+  --border-on-light-surface-comete: #224986; /** Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-brand: #224986; /** Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-success: #009b60; /** Bordure success fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-warning: #f68909; /** Bordure warning fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-critical: #e12121; /** Bordure critical fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-information: #0076d8; /** Bordure information fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-purple: #8270db; /** Bordure accent purple fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-teal: #1f92bb; /** Bordure accent teal fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface claire fixe, dans les deux thèmes. */
+  --border-on-light-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-focus-inverted: #224986; /** DEPRECATED : utiliser border.focused.inverted. */
   --border-invisible: #252a2c;
   --icon-neutral-subtlest: #6f8488;
@@ -2765,7 +2811,30 @@
     --border-focused: #66b8f4; /** DEPRECATED : utiliser border.focused.default. */
     --border-focused-default: #66b8f4;
     --border-focused-inverted: #224986;
-    --border-on-dark-surface: #ffffff; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
+    --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. */
+    --border-on-dark-surface-comete: #dceefd; /** Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-brand: #dceefd; /** Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-success: #0abf76; /** Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-warning: #fca013; /** Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-critical: #f44040; /** Bordure critical fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-information: #009bfe; /** Bordure information fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-accent-purple: #8270db; /** Bordure accent purple fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-accent-teal: #1f92bb; /** Bordure accent teal fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-dark-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. */
+    --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. */
+    --border-on-light-surface-comete: #224986; /** Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-brand: #224986; /** Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-success: #009b60; /** Bordure success fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-warning: #f68909; /** Bordure warning fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-critical: #e12121; /** Bordure critical fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-information: #0076d8; /** Bordure information fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-accent-purple: #8270db; /** Bordure accent purple fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-accent-teal: #1f92bb; /** Bordure accent teal fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface claire fixe, dans les deux thèmes. */
+    --border-on-light-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. */
     --border-focus-inverted: #224986; /** DEPRECATED : utiliser border.focused.inverted. */
     --border-invisible: #252a2c;
     --icon-neutral-subtlest: #6f8488;
@@ -2965,7 +3034,6 @@
   --bottom-nav-color-item-background-selected: var(--background-selected-subtle-default); /** Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus */
   --bottom-nav-color-action-background: var(--background-comete-bold-default); /** Fond du bouton d'action central (FAB). Bleu action Comète fixe, jamais la charte client */
   --bottom-nav-color-action-icon: var(--icon-inverted); /** Icône du bouton d'action central */
-  --bottom-nav-color-action-cradle: var(--background-field-default); /** Anneau (cradle) autour de la moitié haute du bouton d'action */
   --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre (4 px) */
   --bottom-nav-spacing-padding-x: var(--space050); /** Marges intérieures gauche et droite de la barre (4 px) */
   --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS (24 px) */
@@ -2993,11 +3061,11 @@
   --button-color-contained-subtlest-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained subtlest : même gris que contained neutral (background.neutral.subtle.default), seul le texte diffère. Aligné sur le rendu réel (le navigateur affichait son gris par défaut faute de token). */
   --button-color-contained-subtlest-background-hovered: var(--background-neutral-subtle-hovered);
   --button-color-contained-subtlest-background-pressed: var(--background-neutral-subtle-pressed);
-  --button-color-contained-comete-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-comete-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-comete-background-default: var(--background-comete-bold-default);
   --button-color-contained-comete-background-hovered: var(--background-comete-bold-hovered);
   --button-color-contained-comete-background-pressed: var(--background-comete-bold-pressed);
-  --button-color-contained-success-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-success-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-success-background-default: var(--background-success-bold-default);
   --button-color-contained-success-background-hovered: var(--background-success-bold-hovered);
   --button-color-contained-success-background-pressed: var(--background-success-bold-pressed);
@@ -3009,34 +3077,34 @@
   --button-color-contained-warning-background-default: var(--background-warning-bold-default);
   --button-color-contained-warning-background-hovered: var(--background-warning-bold-hovered);
   --button-color-contained-warning-background-pressed: var(--background-warning-bold-pressed);
-  --button-color-contained-information-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-information-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-information-background-default: var(--background-information-bold-default);
   --button-color-contained-information-background-hovered: var(--background-information-bold-hovered);
   --button-color-contained-information-background-pressed: var(--background-information-bold-pressed);
   --button-color-contained-brand-background-default: var(--background-brand-bold-default);
   --button-color-contained-brand-background-hovered: var(--background-brand-bold-hovered);
   --button-color-contained-brand-background-pressed: var(--background-brand-bold-pressed);
-  --button-color-contained-brand-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-brand-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-accent-purple-background-default: var(--background-accent-purple-bold-default);
   --button-color-contained-accent-purple-background-hovered: var(--background-accent-purple-bold-hovered);
   --button-color-contained-accent-purple-background-pressed: var(--background-accent-purple-bold-pressed);
-  --button-color-contained-accent-purple-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-accent-purple-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-accent-teal-background-default: var(--background-accent-teal-bold-default);
   --button-color-contained-accent-teal-background-hovered: var(--background-accent-teal-bold-hovered);
   --button-color-contained-accent-teal-background-pressed: var(--background-accent-teal-bold-pressed);
-  --button-color-contained-accent-teal-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-accent-teal-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-accent-turquoise-background-default: var(--background-accent-turquoise-bold-default);
   --button-color-contained-accent-turquoise-background-hovered: var(--background-accent-turquoise-bold-hovered);
   --button-color-contained-accent-turquoise-background-pressed: var(--background-accent-turquoise-bold-pressed);
-  --button-color-contained-accent-turquoise-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-accent-turquoise-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-accent-magenta-background-default: var(--background-accent-magenta-bold-default);
   --button-color-contained-accent-magenta-background-hovered: var(--background-accent-magenta-bold-hovered);
   --button-color-contained-accent-magenta-background-pressed: var(--background-accent-magenta-bold-pressed);
-  --button-color-contained-accent-magenta-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-accent-magenta-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-contained-accent-blue-grey-background-default: var(--background-accent-blue-grey-bold-default);
   --button-color-contained-accent-blue-grey-background-hovered: var(--background-accent-blue-grey-bold-hovered);
   --button-color-contained-accent-blue-grey-background-pressed: var(--background-accent-blue-grey-bold-pressed);
-  --button-color-contained-accent-blue-grey-text-default: var(--text-inverted-boldest-default);
+  --button-color-contained-accent-blue-grey-text-default: var(--text-on-dark-surface-neutral-boldest-default);
   --button-color-outlined-neutral-text-default: var(--text-default-boldest-default);
   --button-color-outlined-neutral-border-default: var(--border-neutral-bold);
   --button-color-outlined-neutral-background-hovered: var(--background-neutral-subtlest-hovered);
@@ -3320,6 +3388,7 @@
   --spinner-color-inverted: var(--icon-inverted); /** Spinner sur fond foncé (appearance inverted) */
   --spinner-color-comete-light: var(--logo-comete-gradient-light); /** Dégradé comète, pointe de la queue (repris du logo) */
   --spinner-color-comete-dark: var(--logo-comete-gradient-dark); /** Dégradé comète, tête (repris du logo) */
+  --bottom-nav-color-action-cradle: var(--bottom-nav-color-background); /** Anneau (cradle) autour de la moitié haute du bouton d'action */
   --button-spacing-compact-padding-x: var(--control-padding-x-compact);
   --button-spacing-default-padding-x: var(--control-padding-x-default);
   --button-spacing-touch-padding-x: var(--control-padding-x-touch);

@@ -2,6 +2,14 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Bordures on-surface, texte blanc des boutons pleins (0.53.0)
+
+- **Bordures on-surface** (Axel) : « il nous faut les tokens border on-dark-surface et on-light-surface, recréé-les comme pour icon ». Créés dans Figma puis dans le code : `border.on-dark-surface` (blanc) et `border.on-light-surface` (cool-grey.950), plus une variante par couleur (comete, brand, statuts, 5 accents). La variante on-dark prend la valeur sombre de `border.<couleur>.bold`, on-light sa valeur claire, fixes dans les deux thèmes. `border.on-dark-surface` n'est plus déprécié.
+- **Boutons contained colorés** : le texte passe de `text.inverted.boldest` à `text.on-dark-surface.neutral.boldest` (blanc fixe), comme dans la collection Figma `component` (comete, brand, success, information, 5 accents). warning garde `on-light-surface`, critical était déjà en blanc.
+- **Bottom nav** : `bottom-nav.color.action.cradle` aliase `bottom-nav.color.background`, comme dans Figma (était `background.field.default`).
+- **Figma** : l'alias cassé de `quick-actions-menu/color/blanket` pointe sur `blanket/default`.
+- **Vérification** : la collection Figma `component` (couleurs) a été comparée aux tokens de composant du code, plus aucun écart.
+
 ## 2026-12-01 — Textes, icônes et bordures calés sur la collection Figma `semantics` (0.52.0)
 
 - **Décision** (Axel) : « recheck bien tous les tokens figma et reporte dans le code ». Figma fait foi, sauf pour ce qu'il ne gère pas (élévation). Les 708 variables non dépréciées de `semantics` sont reprises à l'identique, noms et valeurs (vérifié par empreintes contre Figma : 0 écart).

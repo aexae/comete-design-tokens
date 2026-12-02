@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.52.0",
+ "version": "0.53.0",
  "theme": "dark",
  "backdrop": "#242528",
  "tokens": {
@@ -1095,6 +1095,29 @@
   "borderFocusedDefault": 16037990,
   "borderFocusedInverted": 8800546,
   "borderOnDarkSurface": 16777215,
+  "borderOnDarkSurfaceComete": 16641756,
+  "borderOnDarkSurfaceBrand": 16641756,
+  "borderOnDarkSurfaceSuccess": 7782154,
+  "borderOnDarkSurfaceWarning": 1286396,
+  "borderOnDarkSurfaceCritical": 4210932,
+  "borderOnDarkSurfaceInformation": 16685824,
+  "borderOnDarkSurfaceAccentPurple": 14381186,
+  "borderOnDarkSurfaceAccentTeal": 12292639,
+  "borderOnDarkSurfaceAccentTurquoise": 14017024,
+  "borderOnDarkSurfaceAccentMagenta": 11297498,
+  "borderOnDarkSurfaceAccentBlueGrey": 10450264,
+  "borderOnLightSurface": 2894373,
+  "borderOnLightSurfaceComete": 8800546,
+  "borderOnLightSurfaceBrand": 8800546,
+  "borderOnLightSurfaceSuccess": 6331136,
+  "borderOnLightSurfaceWarning": 625142,
+  "borderOnLightSurfaceCritical": 2171361,
+  "borderOnLightSurfaceInformation": 14185984,
+  "borderOnLightSurfaceAccentPurple": 14381186,
+  "borderOnLightSurfaceAccentTeal": 12292639,
+  "borderOnLightSurfaceAccentTurquoise": 14017024,
+  "borderOnLightSurfaceAccentMagenta": 11297498,
+  "borderOnLightSurfaceAccentBlueGrey": 10450264,
   "borderFocusInverted": 8800546,
   "borderInvisible": 2894373,
   "iconNeutralSubtlest": 8946799,
@@ -1260,7 +1283,7 @@
   "bottomNavColorItemBackgroundSelected": 6370846,
   "bottomNavColorActionBackground": 14974508,
   "bottomNavColorActionIcon": 4407351,
-  "bottomNavColorActionCradle": 2894373,
+  "bottomNavColorActionCradle": 2630948,
   "bottomNavSizeItemIcon": 24,
   "bottomNavSizeActionContainer": 56,
   "bottomNavSizeActionIcon": 28,
@@ -1294,11 +1317,11 @@
   "buttonColorContainedSubtlestBackgroundDefault": 5065279,
   "buttonColorContainedSubtlestBackgroundHovered": 5986377,
   "buttonColorContainedSubtlestBackgroundPressed": 7367513,
-  "buttonColorContainedCometeTextDefault": 2894373,
+  "buttonColorContainedCometeTextDefault": 16777215,
   "buttonColorContainedCometeBackgroundDefault": 14974508,
   "buttonColorContainedCometeBackgroundHovered": 15702594,
   "buttonColorContainedCometeBackgroundPressed": 16037990,
-  "buttonColorContainedSuccessTextDefault": 2894373,
+  "buttonColorContainedSuccessTextDefault": 16777215,
   "buttonColorContainedSuccessBackgroundDefault": 6331136,
   "buttonColorContainedSuccessBackgroundHovered": 7782154,
   "buttonColorContainedSuccessBackgroundPressed": 9361455,
@@ -1310,34 +1333,34 @@
   "buttonColorContainedWarningBackgroundDefault": 3783166,
   "buttonColorContainedWarningBackgroundHovered": 7526143,
   "buttonColorContainedWarningBackgroundPressed": 11135231,
-  "buttonColorContainedInformationTextDefault": 2894373,
+  "buttonColorContainedInformationTextDefault": 16777215,
   "buttonColorContainedInformationBackgroundDefault": 14185984,
   "buttonColorContainedInformationBackgroundHovered": 16685824,
   "buttonColorContainedInformationBackgroundPressed": 16758054,
   "buttonColorContainedBrandBackgroundDefault": 14974508,
   "buttonColorContainedBrandBackgroundHovered": 15702594,
   "buttonColorContainedBrandBackgroundPressed": 16037990,
-  "buttonColorContainedBrandTextDefault": 2894373,
+  "buttonColorContainedBrandTextDefault": 16777215,
   "buttonColorContainedAccentPurpleBackgroundDefault": 13000046,
   "buttonColorContainedAccentPurpleBackgroundHovered": 14381186,
   "buttonColorContainedAccentPurpleBackgroundPressed": 14849944,
-  "buttonColorContainedAccentPurpleTextDefault": 2894373,
+  "buttonColorContainedAccentPurpleTextDefault": 16777215,
   "buttonColorContainedAccentTealBackgroundDefault": 12292639,
   "buttonColorContainedAccentTealBackgroundHovered": 14135874,
   "buttonColorContainedAccentTealBackgroundPressed": 15191673,
-  "buttonColorContainedAccentTealTextDefault": 2894373,
+  "buttonColorContainedAccentTealTextDefault": 16777215,
   "buttonColorContainedAccentTurquoiseBackgroundDefault": 11646720,
   "buttonColorContainedAccentTurquoiseBackgroundHovered": 14017024,
   "buttonColorContainedAccentTurquoiseBackgroundPressed": 15728384,
-  "buttonColorContainedAccentTurquoiseTextDefault": 2894373,
+  "buttonColorContainedAccentTurquoiseTextDefault": 16777215,
   "buttonColorContainedAccentMagentaBackgroundDefault": 9059526,
   "buttonColorContainedAccentMagentaBackgroundHovered": 11297498,
   "buttonColorContainedAccentMagentaBackgroundPressed": 12681701,
-  "buttonColorContainedAccentMagentaTextDefault": 2894373,
+  "buttonColorContainedAccentMagentaTextDefault": 16777215,
   "buttonColorContainedAccentBlueGreyBackgroundDefault": 8674629,
   "buttonColorContainedAccentBlueGreyBackgroundHovered": 10450264,
   "buttonColorContainedAccentBlueGreyBackgroundPressed": 12030841,
-  "buttonColorContainedAccentBlueGreyTextDefault": 2894373,
+  "buttonColorContainedAccentBlueGreyTextDefault": 16777215,
   "buttonColorOutlinedNeutralTextDefault": 16316663,
   "buttonColorOutlinedNeutralBorderDefault": 8946799,
   "buttonColorOutlinedNeutralBackgroundHovered": 5065279,
@@ -1731,7 +1754,6 @@
   "borderDaySubtle",
   "borderDayBold",
   "borderFocused",
-  "borderOnDarkSurface",
   "borderFocusInverted",
   "iconDefault",
   "iconSubtlest",
@@ -7198,6 +7220,121 @@
   },
   {
    "name": "borderOnDarkSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceInformation",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentPurple",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentTeal",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentTurquoise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentMagenta",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentBlueGrey",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceInformation",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentPurple",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentTeal",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentTurquoise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentMagenta",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentBlueGrey",
    "type": "color",
    "tier": "theme"
   },

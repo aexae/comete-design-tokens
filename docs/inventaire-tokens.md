@@ -1,6 +1,6 @@
 # Inventaire des tokens
 
-> Généré par `pnpm inventory` le 2026-12-01. Ne pas éditer à la main : la source est `tokens/**/*.json`.
+> Généré par `pnpm inventory` le 2026-12-02. Ne pas éditer à la main : la source est `tokens/**/*.json`.
 
 Usages = occurrences de `var(--token)` dans le design system (`src/` hors tests, puis `storybook/stories/`).
 Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**, **dépréciée**, ok.
@@ -9,17 +9,17 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Lot | Tokens | Décrits (ok) | À écrire ou réécrire | Non consommés par le DS |
 |---|---:|---:|---:|---:|
-| A | 436 | 24 (6 %) | 377 | 384 |
+| A | 459 | 48 (10 %) | 377 | 407 |
 | B | 120 | 12 (10 %) | 96 | 85 |
 | C | 244 | 29 (12 %) | 170 | 182 |
 | D | 196 | 26 (13 %) | 170 | 75 |
 | E | 200 | 0 (0 %) | 200 | 197 |
 | F | 492 | 173 (35 %) | 319 | 8 |
-| **Total** | **1688** | **264 (16 %)** | **1332** | **931** |
+| **Total** | **1711** | **288 (17 %)** | **1332** | **954** |
 
 ## Lot A — sémantique neutre : text, background, border, icon (default, neutral, surface, selected…)
 
-436 tokens.
+459 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
@@ -418,7 +418,30 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-focused` | color | #429aef | #66b8f4 | `border.focused.default` | 18 / 10 | dépréciée | DEPRECATED : utiliser border.focused.default. |
 | `--border-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 0 / 0 | absente |  |
 | `--border-focused-inverted` | color | #dceefd | #224986 | `comete.blue.100` | 0 / 0 | absente |  |
-| `--border-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 3 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
+| `--border-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 3 | ok | Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. |
+| `--border-on-dark-surface-comete` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-brand` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-success` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-warning` | color | #fca013 | = | `orange.500` | 0 / 0 | ok | Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-critical` | color | #f44040 | = | `red.500` | 0 / 0 | ok | Bordure critical fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-information` | color | #009bfe | = | `blue.500` | 0 / 0 | ok | Bordure information fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-accent-purple` | color | #8270db | = | `purple.500` | 0 / 0 | ok | Bordure accent purple fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-accent-teal` | color | #1f92bb | = | `teal.500` | 0 / 0 | ok | Bordure accent teal fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-accent-turquoise` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | ok | Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-dark-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. |
+| `--border-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 0 / 0 | ok | Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. |
+| `--border-on-light-surface-comete` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-brand` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Bordure success fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-warning` | color | #f68909 | = | `orange.600` | 0 / 0 | ok | Bordure warning fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-critical` | color | #e12121 | = | `red.600` | 0 / 0 | ok | Bordure critical fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-information` | color | #0076d8 | = | `blue.600` | 0 / 0 | ok | Bordure information fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-accent-purple` | color | #8270db | = | `purple.500` | 0 / 0 | ok | Bordure accent purple fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-accent-teal` | color | #1f92bb | = | `teal.500` | 0 / 0 | ok | Bordure accent teal fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-accent-turquoise` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | ok | Bordure accent turquoise fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Bordure accent magenta fixe sur une surface claire fixe, dans les deux thèmes. |
+| `--border-on-light-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. |
 | `--border-focus-inverted` | color | #dceefd | #224986 | `border.focused.inverted` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.focused.inverted. |
 | `--border-invisible` | color | #ffffff | #252a2c | `white.100` | 0 / 0 | absente |  |
 | `--icon-neutral-subtlest` | color | #6f8488 | = | `cool-grey.500` | 0 / 0 | absente |  |
@@ -1355,7 +1378,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--bottom-nav-color-item-background-selected` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé … |
 | `--bottom-nav-color-action-background` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond du bouton d'action central (FAB). Bleu action Comète fixe, jamais la charte client |
 | `--bottom-nav-color-action-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône du bouton d'action central |
-| `--bottom-nav-color-action-cradle` | color | #ffffff | #252a2c | `background.field.default` | 1 / 0 | ok | Anneau (cradle) autour de la moitié haute du bouton d'action |
+| `--bottom-nav-color-action-cradle` | color | #ffffff | #242528 | `bottom-nav.color.background` | 1 / 0 | ok | Anneau (cradle) autour de la moitié haute du bouton d'action |
 | `--bottom-nav-size-item-icon` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Icône d'un item (24 px) |
 | `--bottom-nav-size-action-container` | dimension | 56px | = | `Size700` | 4 / 0 | ok | Diamètre du bouton d'action central (56 px) |
 | `--bottom-nav-size-action-icon` | dimension | 28px | = | `Size350` | 2 / 0 | ok | Icône du bouton d'action central (28 px) |
@@ -1389,11 +1412,11 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-contained-subtlest-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtlest : même gris que contained neutral (background.neutral.subtle.defau… |
 | `--button-color-contained-subtlest-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-subtlest-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-comete-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-comete-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-comete-background-default` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-comete-background-hovered` | color | #2467d1 | #429aef | `background.comete.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-comete-background-pressed` | color | #2354aa | #66b8f4 | `background.comete.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-success-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-success-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-success-background-default` | color | #00784d | #009b60 | `background.success.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-success-background-hovered` | color | #036240 | #0abf76 | `background.success.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-success-background-pressed` | color | #245041 | #2fd88e | `background.success.bold.pressed` | 1 / 0 | absente |  |
@@ -1405,34 +1428,34 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-contained-warning-background-default` | color | #feb939 | = | `background.warning.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-warning-background-hovered` | color | #fca013 | #ffd672 | `background.warning.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-warning-background-pressed` | color | #f68909 | #ffe8a9 | `background.warning.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-information-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-information-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-information-background-default` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-information-background-hovered` | color | #0060b0 | #009bfe | `background.information.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-information-background-pressed` | color | #005391 | #26b5ff | `background.information.bold.pressed` | 1 / 0 | absente |  |
 | `--button-color-contained-brand-background-default` | color | #2467d1 | #2c7ee4 | `background.brand.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-brand-background-hovered` | color | #2354aa | #429aef | `background.brand.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-brand-background-pressed` | color | #224986 | #66b8f4 | `background.brand.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-brand-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-brand-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-purple-background-default` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-purple-background-hovered` | color | #5e4db2 | #8270db | `background.accent.purple.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-purple-background-pressed` | color | #453d72 | #9897e2 | `background.accent.purple.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-purple-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-accent-purple-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-teal-background-default` | color | #1c759e | #1f92bb | `background.accent.teal.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-teal-background-hovered` | color | #1e6080 | #42b2d7 | `background.accent.teal.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-teal-background-pressed` | color | #215069 | #79cee7 | `background.accent.teal.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-teal-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-accent-teal-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-turquoise-background-default` | color | #00b7b1 | = | `background.accent.turquoise.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-turquoise-background-hovered` | color | #00918d | #00e2d5 | `background.accent.turquoise.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-turquoise-background-pressed` | color | #007271 | #00ffef | `background.accent.turquoise.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-turquoise-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-accent-turquoise-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-magenta-background-default` | color | #c63c8a | = | `background.accent.magenta.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-magenta-background-hovered` | color | #aa2c6f | #da62ac | `background.accent.magenta.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-magenta-background-pressed` | color | #8d275d | #e581c1 | `background.accent.magenta.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-magenta-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-accent-magenta-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-blue-grey-background-default` | color | #455d84 | = | `background.accent.blue-grey.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-blue-grey-background-hovered` | color | #384b6c | #58759f | `background.accent.blue-grey.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-accent-blue-grey-background-pressed` | color | #32415a | #7993b7 | `background.accent.blue-grey.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-accent-blue-grey-text-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | absente |  |
+| `--button-color-contained-accent-blue-grey-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-outlined-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
 | `--button-color-outlined-neutral-border-default` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 1 / 0 | absente |  |
 | `--button-color-outlined-neutral-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | absente |  |

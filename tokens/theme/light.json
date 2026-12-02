@@ -3748,10 +3748,132 @@
       }
     },
     "on-dark-surface": {
-      "$type": "color",
-      "$value": "{white.100}",
-      "$description": "DEPRECATED : retiré de Figma, sans remplaçant direct.",
-      "$deprecated": "Retiré de Figma (tokens 0.52.0). Ne plus l'utiliser, il sera supprimé quand le DS et les apps auront migré."
+      "$root": {
+        "$type": "color",
+        "$value": "{white.100}",
+        "$description": "Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes."
+      },
+      "comete": {
+        "$type": "color",
+        "$value": "{comete.blue.100}",
+        "$description": "Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{comete.blue.100}",
+        "$description": "Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes."
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{green.500}",
+        "$description": "Bordure success fixe sur une surface sombre fixe, dans les deux thèmes."
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{orange.500}",
+        "$description": "Bordure warning fixe sur une surface sombre fixe, dans les deux thèmes."
+      },
+      "critical": {
+        "$type": "color",
+        "$value": "{red.500}",
+        "$description": "Bordure critical fixe sur une surface sombre fixe, dans les deux thèmes."
+      },
+      "information": {
+        "$type": "color",
+        "$value": "{blue.500}",
+        "$description": "Bordure information fixe sur une surface sombre fixe, dans les deux thèmes."
+      },
+      "accent": {
+        "purple": {
+          "$type": "color",
+          "$value": "{purple.500}",
+          "$description": "Bordure accent purple fixe sur une surface sombre fixe, dans les deux thèmes."
+        },
+        "teal": {
+          "$type": "color",
+          "$value": "{teal.500}",
+          "$description": "Bordure accent teal fixe sur une surface sombre fixe, dans les deux thèmes."
+        },
+        "turquoise": {
+          "$type": "color",
+          "$value": "{turquoise.500}",
+          "$description": "Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes."
+        },
+        "magenta": {
+          "$type": "color",
+          "$value": "{magenta.500}",
+          "$description": "Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes."
+        },
+        "blue-grey": {
+          "$type": "color",
+          "$value": "{blue-grey.500}",
+          "$description": "Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes."
+        }
+      }
+    },
+    "on-light-surface": {
+      "$root": {
+        "$type": "color",
+        "$value": "{cool-grey.950}",
+        "$description": "Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes."
+      },
+      "comete": {
+        "$type": "color",
+        "$value": "{comete.blue.900}",
+        "$description": "Bordure comete fixe sur une surface claire fixe, dans les deux thèmes."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{comete.blue.900}",
+        "$description": "Bordure brand fixe sur une surface claire fixe, dans les deux thèmes."
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{green.600}",
+        "$description": "Bordure success fixe sur une surface claire fixe, dans les deux thèmes."
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{orange.600}",
+        "$description": "Bordure warning fixe sur une surface claire fixe, dans les deux thèmes."
+      },
+      "critical": {
+        "$type": "color",
+        "$value": "{red.600}",
+        "$description": "Bordure critical fixe sur une surface claire fixe, dans les deux thèmes."
+      },
+      "information": {
+        "$type": "color",
+        "$value": "{blue.600}",
+        "$description": "Bordure information fixe sur une surface claire fixe, dans les deux thèmes."
+      },
+      "accent": {
+        "purple": {
+          "$type": "color",
+          "$value": "{purple.500}",
+          "$description": "Bordure accent purple fixe sur une surface claire fixe, dans les deux thèmes."
+        },
+        "teal": {
+          "$type": "color",
+          "$value": "{teal.500}",
+          "$description": "Bordure accent teal fixe sur une surface claire fixe, dans les deux thèmes."
+        },
+        "turquoise": {
+          "$type": "color",
+          "$value": "{turquoise.500}",
+          "$description": "Bordure accent turquoise fixe sur une surface claire fixe, dans les deux thèmes."
+        },
+        "magenta": {
+          "$type": "color",
+          "$value": "{magenta.500}",
+          "$description": "Bordure accent magenta fixe sur une surface claire fixe, dans les deux thèmes."
+        },
+        "blue-grey": {
+          "$type": "color",
+          "$value": "{blue-grey.500}",
+          "$description": "Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes."
+        }
+      }
     },
     "focus-inverted": {
       "$type": "color",

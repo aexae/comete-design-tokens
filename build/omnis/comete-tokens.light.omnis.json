@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.52.0",
+ "version": "0.53.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1095,6 +1095,29 @@
   "borderFocusedDefault": 15702594,
   "borderFocusedInverted": 16641756,
   "borderOnDarkSurface": 16777215,
+  "borderOnDarkSurfaceComete": 16641756,
+  "borderOnDarkSurfaceBrand": 16641756,
+  "borderOnDarkSurfaceSuccess": 7782154,
+  "borderOnDarkSurfaceWarning": 1286396,
+  "borderOnDarkSurfaceCritical": 4210932,
+  "borderOnDarkSurfaceInformation": 16685824,
+  "borderOnDarkSurfaceAccentPurple": 14381186,
+  "borderOnDarkSurfaceAccentTeal": 12292639,
+  "borderOnDarkSurfaceAccentTurquoise": 14017024,
+  "borderOnDarkSurfaceAccentMagenta": 11297498,
+  "borderOnDarkSurfaceAccentBlueGrey": 10450264,
+  "borderOnLightSurface": 2894373,
+  "borderOnLightSurfaceComete": 8800546,
+  "borderOnLightSurfaceBrand": 8800546,
+  "borderOnLightSurfaceSuccess": 6331136,
+  "borderOnLightSurfaceWarning": 625142,
+  "borderOnLightSurfaceCritical": 2171361,
+  "borderOnLightSurfaceInformation": 14185984,
+  "borderOnLightSurfaceAccentPurple": 14381186,
+  "borderOnLightSurfaceAccentTeal": 12292639,
+  "borderOnLightSurfaceAccentTurquoise": 14017024,
+  "borderOnLightSurfaceAccentMagenta": 11297498,
+  "borderOnLightSurfaceAccentBlueGrey": 10450264,
   "borderFocusInverted": 16641756,
   "borderInvisible": 16777215,
   "iconNeutralSubtlest": 8946799,
@@ -1731,7 +1754,6 @@
   "borderDaySubtle",
   "borderDayBold",
   "borderFocused",
-  "borderOnDarkSurface",
   "borderFocusInverted",
   "iconDefault",
   "iconSubtlest",
@@ -7198,6 +7220,121 @@
   },
   {
    "name": "borderOnDarkSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceInformation",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentPurple",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentTeal",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentTurquoise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentMagenta",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnDarkSurfaceAccentBlueGrey",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurface",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceComete",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceBrand",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceSuccess",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceCritical",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceInformation",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentPurple",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentTeal",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentTurquoise",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentMagenta",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "borderOnLightSurfaceAccentBlueGrey",
    "type": "color",
    "tier": "theme"
   },

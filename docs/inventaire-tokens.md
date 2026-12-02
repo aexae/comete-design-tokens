@@ -12,10 +12,10 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | A | 458 | 314 (69 %) | 110 | 411 |
 | B | 120 | 68 (57 %) | 40 | 85 |
 | C | 244 | 133 (55 %) | 66 | 182 |
-| D | 199 | 29 (15 %) | 170 | 77 |
+| D | 199 | 116 (58 %) | 83 | 77 |
 | E | 189 | 0 (0 %) | 189 | 186 |
-| F | 495 | 176 (36 %) | 319 | 12 |
-| **Total** | **1705** | **720 (42 %)** | **894** | **953** |
+| F | 495 | 177 (36 %) | 318 | 12 |
+| **Total** | **1705** | **808 (47 %)** | **806** | **953** |
 
 ## Lot A — sémantique neutre : text, background, border, icon (default, neutral, surface, selected…)
 
@@ -420,7 +420,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-focused` | color | #429aef | #66b8f4 | `border.focused.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.focused.default. |
 | `--border-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 18 / 10 | ok | Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pou… |
 | `--border-focused-inverted` | color | #dceefd | #224986 | `comete.blue.100` | 0 / 0 | ok | Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border… |
-| `--border-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 3 | ok | Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. |
+| `--border-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 3 | ok | Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, … |
 | `--border-on-dark-surface-comete` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-brand` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-success` | color | #0abf76 | = | `green.500` | 0 / 0 | ok | Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. |
@@ -432,7 +432,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-on-dark-surface-accent-turquoise` | color | #00e2d5 | = | `turquoise.500` | 0 / 0 | ok | Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | ok | Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. |
 | `--border-on-dark-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. |
-| `--border-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 0 / 0 | ok | Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. |
+| `--border-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 0 / 0 | ok | Bordure foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemple : fond warning bold. |
 | `--border-on-light-surface-comete` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. |
 | `--border-on-light-surface-brand` | color | #224986 | = | `comete.blue.900` | 0 / 0 | ok | Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. |
 | `--border-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | ok | Bordure success fixe sur une surface claire fixe, dans les deux thèmes. |
@@ -457,7 +457,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-inverted` | color | #f7f8f8 | #374043 | `cool-grey.50` | 4 / 0 | ok | Icône sur un fond qui s'inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner… |
 | `--icon-selected` | color | #2c7ee4 | #97d2f9 | `comete.blue.600` | 2 / 0 | ok | Icône de l'élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avata… |
 | `--icon-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
-| `--icon-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 3 / 0 | ok | Icône foncée fixe sur les surfaces claires fixes (fond warning bold, orange), identique en clair et en sombre… |
+| `--icon-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 3 / 0 | ok | Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Butt… |
 | `--icon-on-light-surface-comete` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
 | `--icon-on-light-surface-brand` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
 | `--icon-on-light-surface-success` | color | #009b60 | = | `green.600` | 0 / 0 | absente |  |
@@ -469,7 +469,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-on-light-surface-accent-turquoise` | color | #00b7b1 | = | `turquoise.600` | 0 / 0 | absente |  |
 | `--icon-on-light-surface-accent-magenta` | color | #da62ac | = | `magenta.500` | 0 / 0 | absente |  |
 | `--icon-on-light-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | absente |  |
-| `--icon-on-dark-surface` | color | #ffffff | = | `white.100` | 3 / 0 | ok | Icône blanche fixe sur une surface sombre fixe (surface.comete, critical.bold), dans les deux thèmes. Pendant… |
+| `--icon-on-dark-surface` | color | #ffffff | = | `white.100` | 3 / 0 | ok | Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button con… |
 | `--icon-on-dark-surface-comete` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | absente |  |
 | `--icon-on-dark-surface-brand` | color | #c1e3fc | = | `comete.blue.200` | 0 / 0 | absente |  |
 | `--icon-on-dark-surface-success` | color | #2fd88e | = | `green.400` | 0 / 0 | absente |  |
@@ -497,7 +497,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-success-bold-default` | color | #00784d | = | `green.700` | 8 / 2 | absente |  |
 | `--background-success-bold-hovered` | color | #036240 | #009b60 | `green.800` | 2 / 0 | ok | État survolé de background.success.bold.default. |
 | `--background-success-bold-pressed` | color | #245041 | #0abf76 | `green.900` | 2 / 0 | ok | État pressé de background.success.bold.default. |
-| `--background-success-boldest-default` | color | #036240 | #a4f6ca | `green.800` | 0 / 0 | ok | Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.… |
+| `--background-success-boldest-default` | color | #036240 | #a4f6ca | `green.800` | 0 / 0 | ok | Fond succès le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Tex… |
 | `--background-success-boldest-hovered` | color | #245041 | #d0fbe2 | `green.900` | 0 / 0 | ok | État survolé de background.success.boldest.default. |
 | `--background-success-boldest-pressed` | color | #0e2d24 | #ebfef4 | `green.950` | 0 / 0 | ok | État pressé de background.success.boldest.default. |
 | `--background-warning-subtlest-default` | color | #fff6d4 | #7e4210 | `orange.100` | 7 / 3 | absente |  |
@@ -509,7 +509,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-warning-bold-default` | color | #feb939 | = | `orange.400` | 8 / 4 | absente |  |
 | `--background-warning-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 2 / 0 | ok | État survolé de background.warning.bold.default. |
 | `--background-warning-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 2 / 0 | ok | État pressé de background.warning.bold.default. |
-| `--background-warning-boldest-default` | color | #9c4f10 | #ffe8a9 | `orange.800` | 0 / 0 | ok | Fond avertissement le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, w… |
+| `--background-warning-boldest-default` | color | #9c4f10 | #ffe8a9 | `orange.800` | 0 / 0 | ok | Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bande… |
 | `--background-warning-boldest-hovered` | color | #7e4210 | #fff6d4 | `orange.900` | 0 / 0 | ok | État survolé de background.warning.boldest.default. |
 | `--background-warning-boldest-pressed` | color | #441f06 | #fffbed | `orange.950` | 0 / 0 | ok | État pressé de background.warning.boldest.default. |
 | `--background-critical-subtlest-default` | color | #ffe1e1 | #821a1a | `red.100` | 7 / 1 | absente |  |
@@ -521,7 +521,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-critical-bold-default` | color | #e12121 | = | `red.600` | 10 / 2 | absente |  |
 | `--background-critical-bold-hovered` | color | #be1717 | #f44040 | `red.700` | 4 / 0 | ok | État survolé de background.critical.bold.default. |
 | `--background-critical-bold-pressed` | color | #9d1717 | #fc6d6d | `red.800` | 4 / 0 | ok | État pressé de background.critical.bold.default. |
-| `--background-critical-boldest-default` | color | #9d1717 | #ffc8c8 | `red.800` | 0 / 0 | ok | Fond critique le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, critic… |
+| `--background-critical-boldest-default` | color | #9d1717 | #ffc8c8 | `red.800` | 0 / 0 | ok | Fond critique le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. T… |
 | `--background-critical-boldest-hovered` | color | #821a1a | #ffe1e1 | `red.900` | 0 / 0 | ok | État survolé de background.critical.boldest.default. |
 | `--background-critical-boldest-pressed` | color | #2e1717 | #fef2f2 | `red.950` | 0 / 0 | ok | État pressé de background.critical.boldest.default. |
 | `--background-information-subtlest-default` | color | #ddf1ff | #034477 | `blue.100` | 6 / 1 | absente |  |
@@ -533,7 +533,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-information-bold-default` | color | #0076d8 | = | `blue.600` | 8 / 0 | absente |  |
 | `--background-information-bold-hovered` | color | #0060b0 | #009bfe | `blue.700` | 4 / 0 | ok | État survolé de background.information.bold.default. |
 | `--background-information-bold-pressed` | color | #005391 | #26b5ff | `blue.800` | 4 / 0 | ok | État pressé de background.information.bold.default. |
-| `--background-information-boldest-default` | color | #005391 | #b4e3ff | `blue.800` | 0 / 0 | ok | Fond information le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, inf… |
+| `--background-information-boldest-default` | color | #005391 | #b4e3ff | `blue.800` | 0 / 0 | ok | Fond information le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau… |
 | `--background-information-boldest-hovered` | color | #034477 | #ddf1ff | `blue.900` | 0 / 0 | ok | État survolé de background.information.boldest.default. |
 | `--background-information-boldest-pressed` | color | #023059 | #eff8ff | `blue.950` | 0 / 0 | ok | État pressé de background.information.boldest.default. |
 | `--text-success-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.default. |
@@ -648,7 +648,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-accent-purple-bold-default` | color | #6e5dc6 | = | `purple.600` | 6 / 1 | absente |  |
 | `--background-accent-purple-bold-hovered` | color | #5e4db2 | #8270db | `purple.700` | 2 / 0 | ok | État survolé de background.accent.purple.bold.default. |
 | `--background-accent-purple-bold-pressed` | color | #453d72 | #9897e2 | `purple.900` | 2 / 0 | ok | État pressé de background.accent.purple.bold.default. |
-| `--background-accent-purple-boldest-default` | color | #51458e | #d1d4f4 | `purple.800` | 0 / 0 | ok | Fond accent purple le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, a… |
+| `--background-accent-purple-boldest-default` | color | #51458e | #d1d4f4 | `purple.800` | 0 / 0 | ok | Fond de l'accent purple le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, … |
 | `--background-accent-purple-boldest-hovered` | color | #453d72 | #e6e8f9 | `purple.900` | 0 / 0 | ok | État survolé de background.accent.purple.boldest.default. |
 | `--background-accent-purple-boldest-pressed` | color | #292442 | #f3f0ff | `purple.950` | 0 / 0 | ok | État pressé de background.accent.purple.boldest.default. |
 | `--background-accent-teal-subtlest-default` | color | #d5f1f8 | #1f435a | `teal.100` | 6 / 0 | absente |  |
@@ -660,7 +660,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-accent-teal-bold-default` | color | #1c759e | #1f92bb | `teal.600` | 4 / 0 | absente |  |
 | `--background-accent-teal-bold-hovered` | color | #1e6080 | #42b2d7 | `teal.700` | 2 / 0 | ok | État survolé de background.accent.teal.bold.default. |
 | `--background-accent-teal-bold-pressed` | color | #215069 | #79cee7 | `teal.800` | 2 / 0 | ok | État pressé de background.accent.teal.bold.default. |
-| `--background-accent-teal-boldest-default` | color | #215069 | #afe3f2 | `teal.800` | 0 / 0 | ok | Fond accent teal le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, acc… |
+| `--background-accent-teal-boldest-default` | color | #215069 | #afe3f2 | `teal.800` | 0 / 0 | ok | Fond de l'accent teal le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, ba… |
 | `--background-accent-teal-boldest-hovered` | color | #1f435a | #d5f1f8 | `teal.900` | 0 / 0 | ok | État survolé de background.accent.teal.boldest.default. |
 | `--background-accent-teal-boldest-pressed` | color | #0f2b3d | #eefafd | `teal.950` | 0 / 0 | ok | État pressé de background.accent.teal.boldest.default. |
 | `--background-accent-turquoise-subtlest-default` | color | #c0fffc | #045d5d | `turquoise.100` | 6 / 0 | absente |  |
@@ -672,7 +672,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-accent-turquoise-bold-default` | color | #00b7b1 | = | `turquoise.600` | 4 / 0 | absente |  |
 | `--background-accent-turquoise-bold-hovered` | color | #00918d | #00e2d5 | `turquoise.700` | 2 / 0 | ok | État survolé de background.accent.turquoise.bold.default. |
 | `--background-accent-turquoise-bold-pressed` | color | #007271 | #00ffef | `turquoise.800` | 2 / 0 | ok | État pressé de background.accent.turquoise.bold.default. |
-| `--background-accent-turquoise-boldest-default` | color | #007271 | #81fffb | `turquoise.800` | 0 / 0 | ok | Fond accent turquoise le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle… |
+| `--background-accent-turquoise-boldest-default` | color | #007271 | #81fffb | `turquoise.800` | 0 / 0 | ok | Fond de l'accent turquoise le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bol… |
 | `--background-accent-turquoise-boldest-hovered` | color | #045d5d | #c0fffc | `turquoise.900` | 0 / 0 | ok | État survolé de background.accent.turquoise.boldest.default. |
 | `--background-accent-turquoise-boldest-pressed` | color | #00373a | #edfffd | `turquoise.950` | 0 / 0 | ok | État pressé de background.accent.turquoise.boldest.default. |
 | `--background-accent-magenta-subtlest-default` | color | #f9eaf5 | #762550 | `magenta.100` | 6 / 0 | absente |  |
@@ -684,7 +684,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-accent-magenta-bold-default` | color | #c63c8a | = | `magenta.600` | 4 / 0 | absente |  |
 | `--background-accent-magenta-bold-hovered` | color | #aa2c6f | #da62ac | `magenta.700` | 2 / 0 | ok | État survolé de background.accent.magenta.bold.default. |
 | `--background-accent-magenta-bold-pressed` | color | #8d275d | #e581c1 | `magenta.800` | 2 / 0 | ok | État pressé de background.accent.magenta.bold.default. |
-| `--background-accent-magenta-boldest-default` | color | #8d275d | #f6d4eb | `magenta.800` | 0 / 0 | ok | Fond accent magenta le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, … |
+| `--background-accent-magenta-boldest-default` | color | #8d275d | #f6d4eb | `magenta.800` | 0 / 0 | ok | Fond de l'accent magenta le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold,… |
 | `--background-accent-magenta-boldest-hovered` | color | #762550 | #f9eaf5 | `magenta.900` | 0 / 0 | ok | État survolé de background.accent.magenta.boldest.default. |
 | `--background-accent-magenta-boldest-pressed` | color | #47102d | #fcf3f9 | `magenta.950` | 0 / 0 | ok | État pressé de background.accent.magenta.boldest.default. |
 | `--background-accent-blue-grey-subtlest-default` | color | #eaedf4 | #2c374b | `blue-grey.100` | 6 / 0 | absente |  |
@@ -696,7 +696,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-accent-blue-grey-bold-default` | color | #455d84 | = | `blue-grey.600` | 4 / 0 | absente |  |
 | `--background-accent-blue-grey-bold-hovered` | color | #384b6c | #58759f | `blue-grey.700` | 2 / 0 | ok | État survolé de background.accent.blue-grey.bold.default. |
 | `--background-accent-blue-grey-bold-pressed` | color | #32415a | #7993b7 | `blue-grey.800` | 2 / 0 | ok | État pressé de background.accent.blue-grey.bold.default. |
-| `--background-accent-blue-grey-boldest-default` | color | #32415a | #d1d9e6 | `blue-grey.800` | 0 / 0 | ok | Fond accent blue-grey le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle… |
+| `--background-accent-blue-grey-boldest-default` | color | #32415a | #d1d9e6 | `blue-grey.800` | 0 / 0 | ok | Fond de l'accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bol… |
 | `--background-accent-blue-grey-boldest-hovered` | color | #2c374b | #eaedf4 | `blue-grey.900` | 0 / 0 | ok | État survolé de background.accent.blue-grey.boldest.default. |
 | `--background-accent-blue-grey-boldest-pressed` | color | #1e2533 | #f5f7fa | `blue-grey.950` | 0 / 0 | ok | État pressé de background.accent.blue-grey.boldest.default. |
 | `--background-cycle-night-subtle-default` | color | #eff8ff | #023059 | `blue.50` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
@@ -723,7 +723,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-comete-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.comete.bold.default. |
 | `--text-comete-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.comete.bold.default. |
 | `--text-comete-boldest` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.boldest.default. |
-| `--text-comete-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Texte navy Comète pour les titres d'identité sur fond clair. Pas pour les liens ni les contrôles (text.comete… |
+| `--text-comete-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Texte Comète le plus contrasté, pour un titre ou un repère d'identité. Pas pour un lien ni un contrôle (utili… |
 | `--text-comete-boldest-hovered` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État survolé de text.comete.boldest.default. |
 | `--text-comete-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | ok | État pressé de text.comete.boldest.default. |
 | `--text-comete-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.hovered. |
@@ -739,7 +739,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-brand-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | État survolé de text.brand.bold.default. |
 | `--text-brand-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État pressé de text.brand.bold.default. |
 | `--text-brand-boldest` | color | #2354aa | #97d2f9 | `text.brand.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.boldest.default. |
-| `--text-brand-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Miroir de text.comete.bold.boldest pour la charte du client (BrandProvider). |
+| `--text-brand-boldest-default` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | ok | Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider. |
 | `--text-brand-boldest-hovered` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | ok | État survolé de text.brand.boldest.default. |
 | `--text-brand-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | ok | État pressé de text.brand.boldest.default. |
 | `--text-brand-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.hovered. |
@@ -821,7 +821,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-accent-blue-grey-pressed` | color | #2c374b | #d1d9e6 | `text.accent.blue-grey.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.pressed. |
 | `--border-comete-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | absente |  |
 | `--border-comete-bold` | color | #224986 | #dceefd | `comete.blue.900` | 8 / 3 | absente |  |
-| `--border-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Bordure navy Comète, accent d'identité le plus appuyé. Pas pour les contrôles (border.comete.bold). |
+| `--border-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Bordure Comète la plus appuyée, pour un accent d'identité. Pas pour un contrôle (utiliser border.comete.bold). |
 | `--border-brand-subtle` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | absente |  |
 | `--border-brand-bold` | color | #224986 | #dceefd | `comete.blue.900` | 2 / 0 | absente |  |
 | `--border-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | ok | Miroir de border.comete.boldest pour la charte du client (BrandProvider). |
@@ -839,7 +839,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-night-bold` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--border-day-subtle` | color | #fff6d4 | #7e4210 | `orange.100` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--border-day-bold` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
-| `--icon-comete` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Icône bleu Comète sur fond clair : iconographie d'identité et tuiles comete. |
+| `--icon-comete` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Icône aux couleurs Comète, pour une iconographie d'identité. Exemples : IconTile et Avatar comete. Pour la ch… |
 | `--icon-comete-default` | color | #2354aa | #c1e3fc | `icon.comete.$root` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.comete. |
 | `--icon-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
 | `--icon-brand` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 1 | ok | Miroir de icon.comete pour la charte du client (BrandProvider). |
@@ -853,7 +853,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-night` | color | #0076d8 | #26b5ff | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--icon-day` | color | #f68909 | #feb939 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : retiré de Figma, sans remplaçant direct. |
 | `--logo-comete-neutral` | color | #224986 | #f0f8fe | `comete.blue.900` | 0 / 0 | absente |  |
-| `--logo-comete-default` | color | #1e3661 | #ffffff | `comete.blue.950` | 0 / 0 | ok | Couleur principale du logo Comète : navy en thème clair, blanc en thème sombre (aligné sur Figma). Ne pas uti… |
+| `--logo-comete-default` | color | #1e3661 | #ffffff | `comete.blue.950` | 0 / 0 | ok | Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.bo… |
 | `--logo-comete-subtle` | color | #596b70 | #d8dedf | `cool-grey.600` | 0 / 0 | absente |  |
 | `--logo-comete-inverted` | color | #f0f8fe | #1e3661 | `comete.blue.50` | 0 / 0 | absente |  |
 | `--logo-comete-subtle-inverted` | color | #b5c1c4 | #596b70 | `cool-grey.300` | 0 / 0 | absente |  |
@@ -876,12 +876,12 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--easing-exit` | other | cubic-bezier(0.2, 0, 1, 0.9) | = |  | 5 / 0 | ok | Elements leaving the screen |
 | `--easing-emphasized` | other | cubic-bezier(0.23, 1, 0.32, 1) | = |  | 3 / 0 | ok | Strong ease-out: fast start, long soft landing (selection indicators, state changes that must feel instant) |
 | `--easing-linear` | other | linear | = |  | 1 / 0 | ok | Constant speed (spinners, progress) |
-| `--breakpoint-watch` | dimension | 0px | = |  | 0 / 0 | ok | Montres connectées (0 px et plus). Miroir de BREAKPOINTS.watch. |
-| `--breakpoint-mobile` | dimension | 280px | = |  | 0 / 0 | ok | Smartphones, écran externe des pliants compris (280 px et plus). Miroir de BREAKPOINTS.mobile. |
-| `--breakpoint-tablet` | dimension | 600px | = |  | 0 / 0 | ok | Tablette, smartphone en paysage (600 px et plus). Miroir de BREAKPOINTS.tablet : Grid tablet, Table hideBelow… |
-| `--breakpoint-laptop` | dimension | 1200px | = |  | 0 / 0 | ok | Ordinateur portable (1200 px et plus). Miroir de BREAKPOINTS.laptop : Grid laptop, Table hideBelow laptop, Si… |
-| `--breakpoint-desktop` | dimension | 1536px | = |  | 0 / 0 | ok | Ordinateur fixe, à partir du petit desktop (1536 px et plus). Miroir de BREAKPOINTS.desktop. |
-| `--breakpoint-tv` | dimension | 1920px | = |  | 0 / 0 | ok | TV et vidéoprojecteurs, démos et présentations (1920 px et plus). Les moniteurs de bureau 1920 correspondent … |
+| `--breakpoint-watch` | dimension | 0px | = |  | 0 / 0 | ok | Montres connectées, à partir de ce seuil. Miroir de BREAKPOINTS.watch. |
+| `--breakpoint-mobile` | dimension | 280px | = |  | 0 / 0 | ok | Smartphones, écran externe des pliants compris, à partir de ce seuil. Miroir de BREAKPOINTS.mobile. |
+| `--breakpoint-tablet` | dimension | 600px | = |  | 0 / 0 | ok | Tablette et smartphone en paysage, à partir de ce seuil. Miroir de BREAKPOINTS.tablet : Grid tablet, Table hi… |
+| `--breakpoint-laptop` | dimension | 1200px | = |  | 0 / 0 | ok | Ordinateur portable, à partir de ce seuil. Miroir de BREAKPOINTS.laptop : Grid laptop, Table hideBelow laptop… |
+| `--breakpoint-desktop` | dimension | 1536px | = |  | 0 / 0 | ok | Ordinateur fixe, à partir du petit desktop. Miroir de BREAKPOINTS.desktop. |
+| `--breakpoint-tv` | dimension | 1920px | = |  | 0 / 0 | ok | TV et vidéoprojecteurs, démos et présentations, à partir de ce seuil. Les moniteurs de bureau en pleine HD l'… |
 | `--dark-grey-alpha-500-a` | color | #9bb4ca80 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-alpha-400-a` | color | #bfdbf847 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-alpha-300-a` | color | #a6c5e229 | = |  | 0 / 0 | absente |  |
@@ -898,18 +898,18 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--dark-grey-solid-800` | color | #a9abaf | = |  | 0 / 0 | absente |  |
 | `--dark-grey-solid-900` | color | #bfc1c4 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-solid-950` | color | #cecfd2 | = |  | 0 / 0 | absente |  |
-| `--control-height-compact` | dimension | 24px | = | `Size300` | 1 / 0 | ok | Hauteur contrôle — compact (24 px) |
-| `--control-height-default` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Hauteur contrôle — default (32 px) |
-| `--control-height-touch` | dimension | 48px | = | `Size600` | 3 / 0 | ok | Hauteur contrôle — touch (48 px) |
-| `--control-radius-compact` | dimension | 4px | = | `Radius050` | 1 / 0 | ok | Radius contrôle — compact (4 px) |
-| `--control-radius-default` | dimension | 6px | = | `Radius075` | 1 / 0 | ok | Radius contrôle — default (6 px) |
-| `--control-radius-touch` | dimension | 8px | = | `Radius100` | 1 / 0 | ok | Radius contrôle — touch (8 px) |
-| `--control-padding-x-compact` | dimension | 4px | = | `Space050` | 2 / 0 | ok | Padding horizontal contrôle — compact (4 px) |
-| `--control-padding-x-default` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Padding horizontal contrôle — default (8 px) |
-| `--control-padding-x-touch` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Padding horizontal contrôle — touch (16 px) |
-| `--control-icon-compact` | dimension | 16px | = | `Size200` | 0 / 0 | ok | Taille icône contrôle — compact (16 px) |
-| `--control-icon-default` | dimension | 24px | = | `Size300` | 0 / 0 | ok | Taille icône contrôle — default (24 px) |
-| `--control-icon-touch` | dimension | 32px | = | `Size400` | 0 / 0 | ok | Taille icône contrôle — touch (32 px) |
+| `--control-height-compact` | dimension | 24px | = | `Size300` | 1 / 0 | ok | Hauteur des contrôles en densité compact. Exemples : Button, champ, Select. |
+| `--control-height-default` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Hauteur des contrôles en densité default. Exemples : Button, champ, Select. |
+| `--control-height-touch` | dimension | 48px | = | `Size600` | 3 / 0 | ok | Hauteur des contrôles en densité touch. Exemples : Button, champ, Select. |
+| `--control-radius-compact` | dimension | 4px | = | `Radius050` | 1 / 0 | ok | Rayon des contrôles en densité compact. Exemples : Button, champ, Select. |
+| `--control-radius-default` | dimension | 6px | = | `Radius075` | 1 / 0 | ok | Rayon des contrôles en densité default. Exemples : Button, champ, Select. |
+| `--control-radius-touch` | dimension | 8px | = | `Radius100` | 1 / 0 | ok | Rayon des contrôles en densité touch. Exemples : Button, champ, Select. |
+| `--control-padding-x-compact` | dimension | 4px | = | `Space050` | 2 / 0 | ok | Marge intérieure horizontale des contrôles en densité compact. Exemples : Button, champ, Select. |
+| `--control-padding-x-default` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Marge intérieure horizontale des contrôles en densité default. Exemples : Button, champ, Select. |
+| `--control-padding-x-touch` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Marge intérieure horizontale des contrôles en densité touch. Exemples : Button, champ, Select. |
+| `--control-icon-compact` | dimension | 16px | = | `Size200` | 0 / 0 | ok | Taille d'icône des contrôles en densité compact. Exemples : Button, champ, Select. |
+| `--control-icon-default` | dimension | 24px | = | `Size300` | 0 / 0 | ok | Taille d'icône des contrôles en densité default. Exemples : Button, champ, Select. |
+| `--control-icon-touch` | dimension | 32px | = | `Size400` | 0 / 0 | ok | Taille d'icône des contrôles en densité touch. Exemples : Button, champ, Select. |
 | `--opacity-0` | number | 0 | = |  | 0 / 0 | absente |  |
 | `--opacity-25` | number | 0.25 | = |  | 0 / 1 | absente |  |
 | `--opacity-50` | number | 0.5 | = |  | 0 / 3 | absente |  |
@@ -917,19 +917,19 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--opacity-100` | number | 1 | = |  | 1 / 0 | absente |  |
 | `--opacity-disabled` | number | 0.38 | = |  | 22 / 2 | absente |  |
 | `--opacity-overlay` | number | 0.5 | = |  | 0 / 0 | absente |  |
-| `--radius0` | dimension | 0px | = | `Size0` | 0 / 0 | tautologique | Radius0 (0 px) |
-| `--radius0125` | dimension | 1px | = | `Size0125` | 1 / 0 | tautologique | Radius0125 (1 px) |
-| `--radius025` | dimension | 2px | = | `Size025` | 4 / 0 | tautologique | Radius025 (2 px) |
-| `--radius0375` | dimension | 3px | = | `Size0375` | 28 / 7 | tautologique | Radius0375 (3 px) |
-| `--radius050` | dimension | 4px | = | `Size050` | 27 / 7 | tautologique | Radius050 (4 px) |
-| `--radius0625` | dimension | 5px | = | `Size0625` | 1 / 0 | tautologique | Radius0625 (5 px) |
-| `--radius075` | dimension | 6px | = | `Size075` | 3 / 1 | tautologique | Radius075 (6 px) |
-| `--radius100` | dimension | 8px | = | `Size100` | 4 / 5 | tautologique | Radius100 (8 px) |
-| `--radius125` | dimension | 10px | = | `Size125` | 0 / 0 | tautologique | Radius125 (10 px) |
-| `--radius150` | dimension | 12px | = | `Size150` | 1 / 3 | tautologique | Radius150 (12 px) |
-| `--radius200` | dimension | 16px | = | `Size200` | 1 / 11 | tautologique | Radius200 (16 px) |
-| `--radius300` | dimension | 24px | = | `Size300` | 2 / 0 | tautologique | Radius300 (24 px) |
-| `--radius-round` | dimension | 1024px | = | `Size12800` | 24 / 5 | trop courte | RadiusROUND (1024 px) |
+| `--radius0` | dimension | 0px | = | `Size0` | 0 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius0125` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius025` | dimension | 2px | = | `Size025` | 4 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius0375` | dimension | 3px | = | `Size0375` | 28 / 7 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius050` | dimension | 4px | = | `Size050` | 27 / 7 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius0625` | dimension | 5px | = | `Size0625` | 1 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius075` | dimension | 6px | = | `Size075` | 3 / 1 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius100` | dimension | 8px | = | `Size100` | 4 / 5 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius125` | dimension | 10px | = | `Size125` | 0 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius150` | dimension | 12px | = | `Size150` | 1 / 3 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius200` | dimension | 16px | = | `Size200` | 1 / 11 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius300` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. |
+| `--radius-round` | dimension | 1024px | = | `Size12800` | 24 / 5 | ok | Arrondi complet, pour une forme de pilule ou de cercle. Exemples : Avatar, Badge, item du QuickActionsMenu. |
 | `--shadow-key-0` | shadow | {"offsetX":"0px","offsetY":"0px","blur":"0px","spread":"0px","color":"#00000000"} | = |  | 0 / 0 | absente |  |
 | `--shadow-key-1` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"2px","spread":"0px","color":"#1e36610d"} | = |  | 0 / 0 | absente |  |
 | `--shadow-key-2` | shadow | {"offsetX":"0px","offsetY":"1px","blur":"2px","spread":"0px","color":"#1e366114"} | = |  | 0 / 0 | absente |  |
@@ -951,63 +951,63 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--elevation-large` | shadow | ["{shadow.key.4}","{shadow.ambiant.4}"] | = |  | 7 / 0 | absente |  |
 | `--elevation-xlarge` | shadow | ["{shadow.key.5}","{shadow.ambiant.5}"] | = |  | 2 / 1 | absente |  |
 | `--elevation-xxlarge` | shadow | ["{shadow.key.6}","{shadow.ambiant.6}"] | = |  | 0 / 0 | absente |  |
-| `--size0` | dimension | 0px | = |  | 1 / 0 | tautologique | 0 |
-| `--size0125` | dimension | 1px | = |  | 16 / 1 | tautologique | 1 |
-| `--size025` | dimension | 2px | = |  | 21 / 0 | tautologique | 2 |
-| `--size0375` | dimension | 3px | = |  | 2 / 0 | tautologique | 3 |
-| `--size050` | dimension | 4px | = |  | 12 / 1 | tautologique | 4 |
-| `--size0625` | dimension | 5px | = |  | 2 / 0 | tautologique | 5 |
-| `--size075` | dimension | 6px | = |  | 3 / 0 | tautologique | 6 |
-| `--size100` | dimension | 8px | = |  | 9 / 0 | tautologique | 8 |
-| `--size125` | dimension | 10px | = |  | 2 / 0 | tautologique | 10 |
-| `--size150` | dimension | 12px | = |  | 3 / 0 | tautologique | 12 |
-| `--size175` | dimension | 14px | = |  | 2 / 0 | tautologique | 14 |
-| `--size200` | dimension | 16px | = |  | 6 / 0 | tautologique | 16 |
-| `--size225` | dimension | 18px | = |  | 0 / 0 | tautologique | 18 |
-| `--size250` | dimension | 20px | = |  | 2 / 0 | tautologique | 20 |
-| `--size300` | dimension | 24px | = |  | 29 / 3 | tautologique | 24 |
-| `--size350` | dimension | 28px | = |  | 5 / 0 | tautologique | 28 |
-| `--size400` | dimension | 32px | = |  | 22 / 2 | tautologique | 32 |
-| `--size500` | dimension | 40px | = |  | 9 / 1 | tautologique | 40 |
-| `--size600` | dimension | 48px | = |  | 5 / 0 | tautologique | 48 |
-| `--size700` | dimension | 56px | = |  | 0 / 0 | tautologique | 56 |
-| `--size800` | dimension | 64px | = |  | 1 / 1 | tautologique | 64 |
-| `--size1000` | dimension | 80px | = |  | 0 / 2 | tautologique | 80 |
-| `--size1200` | dimension | 96px | = |  | 1 / 1 | tautologique | 96 |
-| `--size1600` | dimension | 128px | = |  | 1 / 0 | tautologique | 128 |
-| `--size3200` | dimension | 256px | = |  | 2 / 4 | tautologique | 256 |
-| `--size6400` | dimension | 512px | = |  | 1 / 2 | tautologique | 512 |
-| `--size12800` | dimension | 1024px | = |  | 0 / 0 | tautologique | 1024 |
-| `--space0` | dimension | 0px | = | `Size0` | 0 / 0 | tautologique | Spacing 0 (0 px) |
-| `--space025` | dimension | 2px | = | `Size025` | 16 / 0 | tautologique | Spacing 025 (2 px) |
-| `--space0375` | dimension | 3px | = | `Size0375` | 0 / 0 | tautologique | Spacing 0375 (3 px) |
-| `--space050` | dimension | 4px | = | `Size050` | 50 / 14 | tautologique | Spacing 050 (4 px) |
-| `--space075` | dimension | 6px | = | `Size075` | 34 / 11 | tautologique | Spacing 075 (6 px) |
-| `--space100` | dimension | 8px | = | `Size100` | 60 / 45 | tautologique | Spacing 100 (8 px) |
-| `--space150` | dimension | 12px | = | `Size150` | 22 / 38 | tautologique | Spacing 150 (12 px) |
-| `--space200` | dimension | 16px | = | `Size200` | 40 / 76 | tautologique | Spacing 200 (16 px) |
-| `--space125` | dimension | 10px | = | `Size125` | 3 / 7 | tautologique | Spacing 125 (10 px) |
-| `--space250` | dimension | 20px | = | `Size250` | 2 / 3 | tautologique | Spacing 250 (20 px) |
-| `--space300` | dimension | 24px | = | `Size300` | 20 / 36 | tautologique | Spacing 300 (24 px) |
-| `--space350` | dimension | 28px | = | `Size350` | 0 / 0 | tautologique | Spacing 350 (28 px) |
-| `--space400` | dimension | 32px | = | `Size400` | 2 / 15 | tautologique | Spacing 400 (32 px) |
-| `--space500` | dimension | 40px | = | `Size500` | 0 / 0 | tautologique | Spacing 500 (40 px) |
-| `--space600` | dimension | 48px | = | `Size600` | 4 / 5 | tautologique | Spacing 600 (48 px) |
-| `--space700` | dimension | 56px | = | `Size700` | 0 / 0 | tautologique | Spacing 700 (56 px) |
-| `--space800` | dimension | 64px | = | `Size800` | 1 / 1 | tautologique | Spacing 800 (64 px) |
-| `--space1000` | dimension | 80px | = | `Size1000` | 0 / 0 | tautologique | Spacing 1000 (80 px) |
-| `--space1200` | dimension | 96px | = | `Size1200` | 0 / 0 | tautologique | Spacing 1200 (96 px) |
-| `--space1600` | dimension | 128px | = | `Size1600` | 0 / 0 | tautologique | Spacing 1600 (128 px) |
+| `--size0` | dimension | 0px | = |  | 1 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size0125` | dimension | 1px | = |  | 16 / 1 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size025` | dimension | 2px | = |  | 21 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size0375` | dimension | 3px | = |  | 2 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size050` | dimension | 4px | = |  | 12 / 1 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size0625` | dimension | 5px | = |  | 2 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size075` | dimension | 6px | = |  | 3 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size100` | dimension | 8px | = |  | 9 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size125` | dimension | 10px | = |  | 2 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size150` | dimension | 12px | = |  | 3 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size175` | dimension | 14px | = |  | 2 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size200` | dimension | 16px | = |  | 6 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size225` | dimension | 18px | = |  | 0 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size250` | dimension | 20px | = |  | 2 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size300` | dimension | 24px | = |  | 29 / 3 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size350` | dimension | 28px | = |  | 5 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size400` | dimension | 32px | = |  | 22 / 2 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size500` | dimension | 40px | = |  | 9 / 1 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size600` | dimension | 48px | = |  | 5 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size700` | dimension | 56px | = |  | 0 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size800` | dimension | 64px | = |  | 1 / 1 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size1000` | dimension | 80px | = |  | 0 / 2 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size1200` | dimension | 96px | = |  | 1 / 1 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size1600` | dimension | 128px | = |  | 1 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size3200` | dimension | 256px | = |  | 2 / 4 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size6400` | dimension | 512px | = |  | 1 / 2 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--size12800` | dimension | 1024px | = |  | 0 / 0 | ok | Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou… |
+| `--space0` | dimension | 0px | = | `Size0` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space025` | dimension | 2px | = | `Size025` | 16 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space0375` | dimension | 3px | = | `Size0375` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space050` | dimension | 4px | = | `Size050` | 50 / 14 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space075` | dimension | 6px | = | `Size075` | 34 / 11 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space100` | dimension | 8px | = | `Size100` | 60 / 45 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space150` | dimension | 12px | = | `Size150` | 22 / 38 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space200` | dimension | 16px | = | `Size200` | 40 / 76 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space125` | dimension | 10px | = | `Size125` | 3 / 7 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space250` | dimension | 20px | = | `Size250` | 2 / 3 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space300` | dimension | 24px | = | `Size300` | 20 / 36 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space350` | dimension | 28px | = | `Size350` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space400` | dimension | 32px | = | `Size400` | 2 / 15 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space500` | dimension | 40px | = | `Size500` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space600` | dimension | 48px | = | `Size600` | 4 / 5 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space700` | dimension | 56px | = | `Size700` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space800` | dimension | 64px | = | `Size800` | 1 / 1 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space1000` | dimension | 80px | = | `Size1000` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space1200` | dimension | 96px | = | `Size1200` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
+| `--space1600` | dimension | 128px | = | `Size1600` | 0 / 0 | ok | Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de… |
 | `--font-family-code` | text | Noto Sans Mono | = | `font-family.noto-sans-mono` | 1 / 23 | absente |  |
 | `--font-family-primary` | text | Noto Sans | = | `font-family.noto-sans` | 107 / 55 | absente |  |
 | `--font-family-noto-sans` | text | Noto Sans | = |  | 0 / 1 | absente |  |
 | `--font-family-noto-sans-mono` | text | Noto Sans Mono | = |  | 0 / 1 | absente |  |
 | `--font-style-italic` | text | Italic | = |  | 0 / 0 | absente |  |
 | `--font-style-normal` | text | normal | = |  | 0 / 0 | absente |  |
-| `--font-weight-regular` | number | 400 | = |  | 29 / 4 | ok | pour les paragraphes génériques afin de contraster avec les titres, et pour le texte de longueur moyenne dans… |
+| `--font-weight-regular` | number | 400 | = |  | 29 / 4 | ok | Graisse du texte courant : paragraphes et textes des composants, qui contrastent ainsi avec les titres. |
 | `--font-weight-medium` | number | 500 | = |  | 36 / 1 | ok | Pour l'alignement avec l'iconographie. Utilisez cette épaisseur dans la plupart des composants et chaque fois… |
 | `--font-weight-semibold` | number | 600 | = |  | 23 / 12 | ok | Pour les titres ou pour souligner certains chiffres (widgets de métriques) |
-| `--font-weight-bold` | number | 700 | = |  | 9 / 2 | ok | Pour des cas particuliers où un texte doit être différencié ou davantage mis en valeur. Utilisez cette pondér… |
+| `--font-weight-bold` | number | 700 | = |  | 9 / 2 | ok | Graisse d'emphase, pour un texte à différencier ou à mettre en valeur. À utiliser avec parcimonie. |
 | `--line-height-ui-xxl` | dimension | 40px | = |  | 3 / 1 | absente |  |
 | `--line-height-ui-xl` | dimension | 32px | = |  | 1 / 0 | absente |  |
 | `--line-height-ui-l` | dimension | 32px | = |  | 1 / 0 | absente |  |
@@ -1023,38 +1023,38 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--line-height-hero-s` | dimension | 64px | = |  | 1 / 0 | absente |  |
 | `--line-height-hero-xs` | dimension | 56px | = |  | 1 / 1 | absente |  |
 | `--line-height-hero-xxs` | dimension | 48px | = |  | 1 / 0 | absente |  |
-| `--font-size-ui-xxl` | dimension | 32px | = |  | 4 / 1 | tautologique | 2 rem / 32 px |
-| `--font-size-ui-xl` | dimension | 28px | = |  | 2 / 0 | tautologique | 1.75 rem / 28 px |
-| `--font-size-ui-l` | dimension | 24px | = |  | 1 / 0 | tautologique | 1.5 rem / 24 px |
-| `--font-size-ui-m` | dimension | 20px | = |  | 7 / 3 | tautologique | 1.25 rem / 20 px |
-| `--font-size-ui-s` | dimension | 16px | = |  | 16 / 11 | tautologique | 1 rem / 16 px |
-| `--font-size-ui-xs` | dimension | 14px | = |  | 53 / 36 | tautologique | 0.875 rem / 14 px |
-| `--font-size-ui-xxs` | dimension | 12px | = |  | 25 / 4 | tautologique | 0.75 rem / 12 px |
-| `--font-size-ui-xxxs` | dimension | 10px | = |  | 8 / 1 | tautologique | 0.625 rem / 10 px |
-| `--font-size-hero-xxl` | dimension | 96px | = |  | 1 / 0 | tautologique | 12 rem / 96 px |
-| `--font-size-hero-xl` | dimension | 80px | = |  | 1 / 0 | tautologique | 10 rem / 80 px |
-| `--font-size-hero-l` | dimension | 72px | = |  | 1 / 0 | tautologique | 9 rem / 72 px |
-| `--font-size-hero-m` | dimension | 64px | = |  | 1 / 1 | tautologique | 8 rem / 64 px |
-| `--font-size-hero-s` | dimension | 56px | = |  | 1 / 0 | tautologique | 7 rem / 56 px |
-| `--font-size-hero-xs` | dimension | 48px | = |  | 1 / 1 | tautologique | 6 rem / 48 px |
-| `--font-size-hero-xxs` | dimension | 40px | = |  | 1 / 0 | tautologique | 5 rem / 40 px |
+| `--font-size-ui-xxl` | dimension | 32px | = |  | 4 / 1 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-xl` | dimension | 28px | = |  | 2 / 0 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-l` | dimension | 24px | = |  | 1 / 0 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-m` | dimension | 20px | = |  | 7 / 3 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-s` | dimension | 16px | = |  | 16 / 11 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-xs` | dimension | 14px | = |  | 53 / 36 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-xxs` | dimension | 12px | = |  | 25 / 4 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-ui-xxxs` | dimension | 10px | = |  | 8 / 1 | ok | Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. |
+| `--font-size-hero-xxl` | dimension | 96px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
+| `--font-size-hero-xl` | dimension | 80px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
+| `--font-size-hero-l` | dimension | 72px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
+| `--font-size-hero-m` | dimension | 64px | = |  | 1 / 1 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
+| `--font-size-hero-s` | dimension | 56px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
+| `--font-size-hero-xs` | dimension | 48px | = |  | 1 / 1 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
+| `--font-size-hero-xxs` | dimension | 40px | = |  | 1 / 0 | ok | Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.… |
 | `--letter-spacing-negative-tight` | dimension | -0.5px | = |  | 40 / 2 | absente |  |
 | `--letter-spacing-negative-extra-tight` | dimension | -1px | = |  | 4 / 2 | absente |  |
 | `--letter-spacing-normal` | dimension | 0px | = |  | 8 / 0 | absente |  |
 | `--letter-spacing-positive-extra-wide` | dimension | 0.5px | = |  | 0 / 1 | absente |  |
 | `--letter-spacing-positive-wide` | dimension | 0.2px | = |  | 0 / 0 | absente |  |
-| `--paragraph-spacing-xxl` | dimension | 40px | = |  | 0 / 0 | tautologique | 2.5rem / 40 px |
-| `--paragraph-spacing-xl` | dimension | 32px | = |  | 0 / 0 | tautologique | 2rem / 32 px |
-| `--paragraph-spacing-l` | dimension | 24px | = |  | 0 / 0 | tautologique | 1.5rem / 24 px |
-| `--paragraph-spacing-m` | dimension | 16px | = |  | 0 / 0 | tautologique | 1rem / 16 px |
-| `--paragraph-spacing-s` | dimension | 12px | = |  | 0 / 0 | tautologique | 0.75rem / 12 px |
-| `--paragraph-spacing-xs` | dimension | 8px | = |  | 0 / 0 | tautologique | 0.5rem / 8 px |
-| `--paragraph-spacing-xxs` | dimension | 4px | = |  | 0 / 0 | tautologique | 0.25rem / 4 px |
-| `--paragraph-spacing-none` | dimension | 0px | = |  | 0 / 0 | tautologique | 0rem / 0 px |
-| `--paragraph-indent-l` | dimension | 32px | = |  | 0 / 0 | trop courte | 2rem / 32px |
-| `--paragraph-indent-m` | dimension | 24px | = |  | 0 / 0 | trop courte | 1.5rem / 24px |
-| `--paragraph-indent-s` | dimension | 16px | = |  | 0 / 0 | trop courte | 1rem / 16px |
-| `--paragraph-indent-none` | dimension | 0px | = |  | 0 / 0 | trop courte | 0rem / 0px |
+| `--paragraph-spacing-xxl` | dimension | 40px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-xl` | dimension | 32px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-l` | dimension | 24px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-m` | dimension | 16px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-s` | dimension | 12px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-xs` | dimension | 8px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-xxs` | dimension | 4px | = |  | 0 / 0 | ok | Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. |
+| `--paragraph-spacing-none` | dimension | 0px | = |  | 0 / 0 | ok | Aucun espace entre les paragraphes. |
+| `--paragraph-indent-l` | dimension | 32px | = |  | 0 / 0 | ok | Retrait de la première ligne d'un paragraphe. |
+| `--paragraph-indent-m` | dimension | 24px | = |  | 0 / 0 | ok | Retrait de la première ligne d'un paragraphe. |
+| `--paragraph-indent-s` | dimension | 16px | = |  | 0 / 0 | ok | Retrait de la première ligne d'un paragraphe. |
+| `--paragraph-indent-none` | dimension | 0px | = |  | 0 / 0 | ok | Aucun retrait de première ligne. |
 | `--z-index-hide` | number | -1 | = |  | 0 / 0 | absente |  |
 | `--z-index-base` | number | 0 | = |  | 0 / 0 | absente |  |
 | `--z-index-raised` | number | 1 | = |  | 1 / 0 | absente |  |
@@ -1274,7 +1274,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--autosave-indicator-color-success-icon` | color | #009b60 | #2fd88e | `icon.success` | 0 / 0 | ok | Icône ou spinner de l'état success |
 | `--autosave-indicator-color-critical-text` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 0 / 0 | ok | Libellé de l'état critical |
 | `--autosave-indicator-color-critical-icon` | color | #e12121 | #ffa2a2 | `icon.critical` | 0 / 0 | ok | Icône ou spinner de l'état critical |
-| `--autosave-indicator-spacing-gap` | dimension | 2px | = | `Space025` | 0 / 0 | ok | Espace entre l'icône et le libellé (2 px) |
+| `--autosave-indicator-spacing-gap` | dimension | 2px | = | `Space025` | 0 / 0 | ok | Espace entre l'icône et le libellé |
 | `--avatar-color-neutral-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 2 / 0 | absente |  |
 | `--avatar-color-neutral-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 2 / 0 | absente |  |
 | `--avatar-color-neutral-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 2 / 0 | absente |  |
@@ -1313,20 +1313,20 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--avatar-color-selected-background` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Fond de l'avatar sélectionné, prime sur la couleur et les états |
 | `--avatar-color-selected-text` | color | #2354aa | #c1e3fc | `text.selected.default` | 2 / 0 | ok | Initiales de l'avatar sélectionné |
 | `--avatar-color-selected-icon` | color | #2c7ee4 | #97d2f9 | `icon.selected` | 1 / 0 | ok | Icône de l'avatar sélectionné |
-| `--avatar-size-xsmall-container` | dimension | 16px | = | `Size200` | 2 / 0 | trop courte | Avatar xsmall (16 px) |
-| `--avatar-size-xsmall-icon` | dimension | 10px | = | `Size125` | 1 / 0 | ok | Icône de l'avatar xsmall (10 px) |
-| `--avatar-size-small-container` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Avatar small (24 px) |
-| `--avatar-size-small-icon` | dimension | 14px | = | `Size175` | 1 / 0 | ok | Icône de l'avatar small (14 px) |
-| `--avatar-size-medium-container` | dimension | 32px | = | `Size400` | 2 / 0 | trop courte | Avatar medium (32 px) |
-| `--avatar-size-medium-icon` | dimension | 16px | = | `Size200` | 1 / 0 | ok | Icône de l'avatar medium (16 px) |
-| `--avatar-size-large-container` | dimension | 40px | = | `Size500` | 2 / 0 | trop courte | Avatar large (40 px) |
-| `--avatar-size-large-icon` | dimension | 20px | = | `Size250` | 1 / 0 | ok | Icône de l'avatar large (20 px) |
-| `--avatar-size-xlarge-container` | dimension | 64px | = | `Size800` | 2 / 0 | trop courte | Avatar xlarge (64 px) |
-| `--avatar-size-xlarge-icon` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Icône de l'avatar xlarge (32 px) |
-| `--avatar-size-xxlarge-container` | dimension | 96px | = | `Size1200` | 2 / 0 | trop courte | Avatar xxlarge (96 px) |
-| `--avatar-size-xxlarge-icon` | dimension | 48px | = | `Size600` | 1 / 0 | ok | Icône de l'avatar xxlarge (48 px) |
-| `--avatar-size-xxxlarge-container` | dimension | 128px | = | `Size1600` | 2 / 0 | trop courte | Avatar xxxlarge (128 px) |
-| `--avatar-size-xxxlarge-icon` | dimension | 64px | = | `Size800` | 1 / 0 | ok | Icône de l'avatar xxxlarge (64 px) |
+| `--avatar-size-xsmall-container` | dimension | 16px | = | `Size200` | 2 / 0 | ok | Diamètre de l'avatar xsmall. |
+| `--avatar-size-xsmall-icon` | dimension | 10px | = | `Size125` | 1 / 0 | trop courte | Icône de l'avatar xsmall |
+| `--avatar-size-small-container` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Diamètre de l'avatar small. |
+| `--avatar-size-small-icon` | dimension | 14px | = | `Size175` | 1 / 0 | trop courte | Icône de l'avatar small |
+| `--avatar-size-medium-container` | dimension | 32px | = | `Size400` | 2 / 0 | ok | Diamètre de l'avatar medium. |
+| `--avatar-size-medium-icon` | dimension | 16px | = | `Size200` | 1 / 0 | trop courte | Icône de l'avatar medium |
+| `--avatar-size-large-container` | dimension | 40px | = | `Size500` | 2 / 0 | ok | Diamètre de l'avatar large. |
+| `--avatar-size-large-icon` | dimension | 20px | = | `Size250` | 1 / 0 | trop courte | Icône de l'avatar large |
+| `--avatar-size-xlarge-container` | dimension | 64px | = | `Size800` | 2 / 0 | ok | Diamètre de l'avatar xlarge. |
+| `--avatar-size-xlarge-icon` | dimension | 32px | = | `Size400` | 1 / 0 | trop courte | Icône de l'avatar xlarge |
+| `--avatar-size-xxlarge-container` | dimension | 96px | = | `Size1200` | 2 / 0 | ok | Diamètre de l'avatar xxlarge. |
+| `--avatar-size-xxlarge-icon` | dimension | 48px | = | `Size600` | 1 / 0 | ok | Icône de l'avatar xxlarge |
+| `--avatar-size-xxxlarge-container` | dimension | 128px | = | `Size1600` | 2 / 0 | ok | Diamètre de l'avatar xxxlarge. |
+| `--avatar-size-xxxlarge-icon` | dimension | 64px | = | `Size800` | 1 / 0 | ok | Icône de l'avatar xxxlarge |
 | `--avatar-radius` | dimension | 1024px | = | `RadiusRound` | 1 / 0 | ok | Coin de l'avatar, toujours rond |
 | `--avatar-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité de l'avatar désactivé |
 | `--avatar-group-border-width-xsmall` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Anneau de séparation des avatars xsmall empilés (couleur du conteneur, prop borderColor) |
@@ -1336,31 +1336,31 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--avatar-group-border-width-xlarge` | dimension | 2px | = | `Size025` | 1 / 0 | ok | Anneau de séparation des avatars xlarge empilés (couleur du conteneur, prop borderColor) |
 | `--avatar-group-border-width-xxlarge` | dimension | 3px | = | `Size0375` | 1 / 0 | ok | Anneau de séparation des avatars xxlarge empilés (couleur du conteneur, prop borderColor) |
 | `--avatar-group-border-width-xxxlarge` | dimension | 4px | = | `Size050` | 1 / 0 | ok | Anneau de séparation des avatars xxxlarge empilés (couleur du conteneur, prop borderColor) |
-| `--avatar-group-spacing-overlap-xsmall` | dimension | -4px | = |  | 1 / 0 | ok | Chevauchement des avatars xsmall empilés (marge négative, 25 % du diamètre) |
-| `--avatar-group-spacing-overlap-small` | dimension | -6px | = |  | 1 / 0 | ok | Chevauchement des avatars small empilés (marge négative, 25 % du diamètre) |
-| `--avatar-group-spacing-overlap-medium` | dimension | -8px | = |  | 1 / 0 | ok | Chevauchement des avatars medium empilés (marge négative, 25 % du diamètre) |
-| `--avatar-group-spacing-overlap-large` | dimension | -10px | = |  | 1 / 0 | ok | Chevauchement des avatars large empilés (marge négative, 25 % du diamètre) |
-| `--avatar-group-spacing-overlap-xlarge` | dimension | -16px | = |  | 1 / 0 | ok | Chevauchement des avatars xlarge empilés (marge négative, 25 % du diamètre) |
-| `--avatar-group-spacing-overlap-xxlarge` | dimension | -24px | = |  | 1 / 0 | ok | Chevauchement des avatars xxlarge empilés (marge négative, 25 % du diamètre) |
-| `--avatar-group-spacing-overlap-xxxlarge` | dimension | -32px | = |  | 1 / 0 | ok | Chevauchement des avatars xxxlarge empilés (marge négative, 25 % du diamètre) |
-| `--banner-color-warning-background` | color | #feb939 | = | `background.warning.bold.default` | 1 / 0 | ok | Fond du bandeau warning (jaune) |
-| `--banner-color-warning-text` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau warning (texte sombre fixe, lisible sur le jaune) |
+| `--avatar-group-spacing-overlap-xsmall` | dimension | -4px | = |  | 1 / 0 | ok | Chevauchement des avatars xsmall empilés, en marge négative proportionnelle au diamètre. |
+| `--avatar-group-spacing-overlap-small` | dimension | -6px | = |  | 1 / 0 | ok | Chevauchement des avatars small empilés, en marge négative proportionnelle au diamètre. |
+| `--avatar-group-spacing-overlap-medium` | dimension | -8px | = |  | 1 / 0 | ok | Chevauchement des avatars medium empilés, en marge négative proportionnelle au diamètre. |
+| `--avatar-group-spacing-overlap-large` | dimension | -10px | = |  | 1 / 0 | ok | Chevauchement des avatars large empilés, en marge négative proportionnelle au diamètre. |
+| `--avatar-group-spacing-overlap-xlarge` | dimension | -16px | = |  | 1 / 0 | ok | Chevauchement des avatars xlarge empilés, en marge négative proportionnelle au diamètre. |
+| `--avatar-group-spacing-overlap-xxlarge` | dimension | -24px | = |  | 1 / 0 | ok | Chevauchement des avatars xxlarge empilés, en marge négative proportionnelle au diamètre. |
+| `--avatar-group-spacing-overlap-xxxlarge` | dimension | -32px | = |  | 1 / 0 | ok | Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. |
+| `--banner-color-warning-background` | color | #feb939 | = | `background.warning.bold.default` | 1 / 0 | ok | Fond du bandeau warning. Texte en banner.color.warning.text. |
+| `--banner-color-warning-text` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau warning, foncé fixe pour rester lisible sur le fond warning. |
 | `--banner-color-warning-icon` | color | #252a2c | = | `icon.on-light-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau warning |
-| `--banner-color-critical-background` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | ok | Fond du bandeau critical (rouge) |
+| `--banner-color-critical-background` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | ok | Fond du bandeau critical. Texte en banner.color.critical.text. |
 | `--banner-color-critical-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau critical (texte inversé) |
 | `--banner-color-critical-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau critical |
-| `--banner-color-announcement-background` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | ok | Fond du bandeau announcement (violet accent : nouveauté, mise à jour majeure) |
+| `--banner-color-announcement-background` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | ok | Fond du bandeau announcement, aux couleurs Comète. Texte en banner.color.announcement.text. |
 | `--banner-color-announcement-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau announcement (texte inversé) |
 | `--banner-color-announcement-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau announcement |
-| `--banner-color-success-background` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | ok | Fond du bandeau success (vert) |
+| `--banner-color-success-background` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | ok | Fond du bandeau success. Texte en banner.color.success.text. |
 | `--banner-color-success-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau success (texte inversé) |
 | `--banner-color-success-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau success |
-| `--banner-color-information-background` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | ok | Fond du bandeau information (bleu) |
+| `--banner-color-information-background` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | ok | Fond du bandeau information. Texte en banner.color.information.text. |
 | `--banner-color-information-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau information (texte inversé) |
 | `--banner-color-information-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau information |
-| `--banner-spacing-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Espace entre l'icône et le message (12 px) |
-| `--banner-spacing-padding` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Marge intérieure du bandeau sur les quatre côtés (12 px) |
-| `--banner-size-icon` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Largeur et hauteur de l'icône du bandeau (24 px) |
+| `--banner-spacing-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Espace entre l'icône et le message |
+| `--banner-spacing-padding` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Marge intérieure du bandeau sur les quatre côtés |
+| `--banner-size-icon` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Largeur et hauteur de l'icône du bandeau |
 | `--blanket-default` | color | #050c1f7d | = | `surface.mask.default` | 4 / 0 | ok | Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fo… |
 | `--blanket-hovered` | color | #080f214f | = | `surface.mask.hovered` | 0 / 0 | ok | État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
 | `--blanket-pressed` | color | #0b120e24 | = | `surface.mask.pressed` | 0 / 0 | ok | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
@@ -1370,23 +1370,23 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--bottom-nav-color-item-icon-default` | color | #6f8488 | = | `icon.neutral.subtlest` | 1 / 0 | trop courte | Icône d'un item au repos |
 | `--bottom-nav-color-item-icon-selected` | color | #2c7ee4 | #97d2f9 | `icon.selected` | 1 / 0 | ok | Icône d'un item sélectionné, et croix de fermeture d'un item ouvert |
 | `--bottom-nav-color-item-background-selected` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 0 / 0 | ok | Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé … |
-| `--bottom-nav-color-action-background` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond du bouton d'action central (FAB). Bleu action Comète fixe, jamais la charte client |
+| `--bottom-nav-color-action-background` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond du bouton d'action central (FAB), aux couleurs Comète. Jamais la charte du client. |
 | `--bottom-nav-color-action-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône du bouton d'action central |
 | `--bottom-nav-color-action-cradle` | color | #ffffff | #1d1d1f | `bottom-nav.color.background` | 1 / 0 | ok | Anneau (cradle) autour de la moitié haute du bouton d'action |
-| `--bottom-nav-size-item-icon` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Icône d'un item (24 px) |
-| `--bottom-nav-size-action-container` | dimension | 56px | = | `Size700` | 4 / 0 | ok | Diamètre du bouton d'action central (56 px) |
-| `--bottom-nav-size-action-icon` | dimension | 28px | = | `Size350` | 2 / 0 | ok | Icône du bouton d'action central (28 px) |
-| `--bottom-nav-size-action-offset` | dimension | 14px | = | `Size175` | 2 / 0 | ok | Dépassement du bouton d'action au-dessus du bord haut de la barre (14 px) |
-| `--bottom-nav-size-action-cradle-ring` | dimension | 6px | = | `Size075` | 3 / 0 | ok | Épaisseur de l'anneau autour du bouton d'action (6 px). Le cradle mesure container + 2 × cradle-ring |
-| `--bottom-nav-spacing-padding-top` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Marge intérieure haute de la barre (4 px) |
-| `--bottom-nav-spacing-padding-x` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Marges intérieures gauche et droite de la barre (12 px) |
-| `--bottom-nav-spacing-padding-bottom` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Marge intérieure basse de la barre, réserve la zone du home indicator iOS (24 px) |
-| `--bottom-nav-spacing-item-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge verticale de la cellule d'un item (8 px) |
-| `--bottom-nav-spacing-item-content-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge verticale de la pastille (icône et libellé) d'un item (8 px) |
-| `--bottom-nav-spacing-item-gap` | dimension | 2px | = | `Space025` | 1 / 0 | ok | Espace entre l'icône et le libellé (2 px) |
-| `--bottom-nav-spacing-item-badge-offset-top` | dimension | 6px | = | `Space075` | 1 / 0 | ok | Remontée du badge au-dessus de l'icône (6 px, appliqué en négatif) |
-| `--bottom-nav-spacing-item-badge-offset-start` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Décalage du badge depuis le bord gauche de l'icône (12 px) |
-| `--bottom-nav-radius-item` | dimension | 12px | = | `Radius150` | 1 / 0 | ok | Coins de la cellule d'un item (12 px, visibles au focus) |
+| `--bottom-nav-size-item-icon` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Icône d'un item |
+| `--bottom-nav-size-action-container` | dimension | 56px | = | `Size700` | 4 / 0 | ok | Diamètre du bouton d'action central |
+| `--bottom-nav-size-action-icon` | dimension | 28px | = | `Size350` | 2 / 0 | ok | Icône du bouton d'action central |
+| `--bottom-nav-size-action-offset` | dimension | 14px | = | `Size175` | 2 / 0 | ok | Dépassement du bouton d'action au-dessus du bord haut de la barre |
+| `--bottom-nav-size-action-cradle-ring` | dimension | 6px | = | `Size075` | 3 / 0 | ok | Épaisseur de l'anneau autour du bouton d'action. Le cradle mesure container + 2 × cradle-ring |
+| `--bottom-nav-spacing-padding-top` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Marge intérieure haute de la barre |
+| `--bottom-nav-spacing-padding-x` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Marges intérieures gauche et droite de la barre |
+| `--bottom-nav-spacing-padding-bottom` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Marge intérieure basse de la barre, réserve la zone du home indicator iOS |
+| `--bottom-nav-spacing-item-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge verticale de la cellule d'un item |
+| `--bottom-nav-spacing-item-content-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge verticale de la pastille (icône et libellé) d'un item |
+| `--bottom-nav-spacing-item-gap` | dimension | 2px | = | `Space025` | 1 / 0 | ok | Espace entre l'icône et le libellé |
+| `--bottom-nav-spacing-item-badge-offset-top` | dimension | 6px | = | `Space075` | 1 / 0 | ok | Remontée du badge au-dessus de l'icône (appliqué en négatif) |
+| `--bottom-nav-spacing-item-badge-offset-start` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Décalage du badge depuis le bord gauche de l'icône |
+| `--bottom-nav-radius-item` | dimension | 12px | = | `Radius150` | 1 / 0 | ok | Coins de la cellule d'un item (visibles au focus) |
 | `--bottom-nav-radius-item-selected` | dimension | 1024px | = | `RadiusRound` | 0 / 0 | ok | Pastille d'un item sélectionné ou ouvert |
 | `--bottom-nav-radius-action` | dimension | 1024px | = | `RadiusRound` | 2 / 0 | ok | Bouton d'action central et son anneau |
 | `--bottom-nav-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité d'un item désactivé |
@@ -1399,11 +1399,11 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-contained-inverted-background-hovered` | color | #ffffff33 | #0b120e24 | `background.inverted.subtle.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-inverted-background-pressed` | color | #ffffff4d | #080f214f | `background.inverted.subtle.pressed` | 1 / 0 | absente |  |
 | `--button-color-contained-subtle-text-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | absente |  |
-| `--button-color-contained-subtle-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtle : même gris que contained neutral (background.neutral.subtle.default… |
+| `--button-color-contained-subtle-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtle. Même fond que contained neutral, seul le texte diffère. |
 | `--button-color-contained-subtle-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-subtle-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | absente |  |
 | `--button-color-contained-subtlest-text-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-subtlest-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtlest : même gris que contained neutral (background.neutral.subtle.defau… |
+| `--button-color-contained-subtlest-background-default` | color | #eaedee | #3f4a4d | `background.neutral.subtle.default` | 1 / 0 | ok | Fond au repos du bouton contained subtlest. Même fond que contained neutral, seul le texte diffère. |
 | `--button-color-contained-subtlest-background-hovered` | color | #d8dedf | #49585b | `background.neutral.subtle.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-subtlest-background-pressed` | color | #b5c1c4 | #596b70 | `background.neutral.subtle.pressed` | 1 / 0 | absente |  |
 | `--button-color-contained-comete-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
@@ -1414,7 +1414,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-contained-success-background-default` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-success-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-success-background-pressed` | color | #245041 | #0abf76 | `background.success.bold.pressed` | 1 / 0 | absente |  |
-| `--button-color-contained-critical-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte blanc fixe : background.critical.bold reste red 600 en sombre |
+| `--button-color-contained-critical-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte du bouton contained critical, blanc fixe sur le fond critique dans les deux thèmes. |
 | `--button-color-contained-critical-background-default` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-critical-background-hovered` | color | #be1717 | #f44040 | `background.critical.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-critical-background-pressed` | color | #9d1717 | #fc6d6d | `background.critical.bold.pressed` | 1 / 0 | absente |  |
@@ -1670,38 +1670,38 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-radius-touch` | dimension | 8px | = | `Control.Radius.Touch` | 2 / 0 | absente |  |
 | `--button-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité du bouton désactivé (couleur conservée, estompée) |
 | `--page-spacing-gutter-mobile` | dimension | 12px | = | `Space150` | 1 / 1 | ok | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et… |
-| `--page-spacing-gutter-laptop` | dimension | 24px | = | `Space300` | 1 / 1 | ok | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body (24 px) |
-| `--page-spacing-body-padding-top` | dimension | 8px | = | `Space100` | 1 / 1 | ok | Retrait haut du Body, sous la toolbar (8 px). Pas de retrait bas |
-| `--page-spacing-state-padding-y` | dimension | 48px | = | `Space600` | 1 / 0 | ok | Marge verticale de l'état vide ou erreur centré dans le Body (48 px) |
-| `--page-spacing-skeleton-gap` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Espace entre les blocs du squelette de chargement du Body (24 px) |
+| `--page-spacing-gutter-laptop` | dimension | 24px | = | `Space300` | 1 / 1 | ok | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body |
+| `--page-spacing-body-padding-top` | dimension | 8px | = | `Space100` | 1 / 1 | ok | Retrait haut du Body, sous la toolbar. Pas de retrait bas |
+| `--page-spacing-state-padding-y` | dimension | 48px | = | `Space600` | 1 / 0 | ok | Marge verticale de l'état vide ou erreur centré dans le Body |
+| `--page-spacing-skeleton-gap` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Espace entre les blocs du squelette de chargement du Body |
 | `--page-bar-color-title` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Titre de la barre de page |
 | `--page-bar-color-compact-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | ok | Fond de la barre compacte, épinglée en haut au défilement |
 | `--page-bar-color-compact-border` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 2 / 0 | ok | Filet bas de la barre compacte |
-| `--page-bar-size-compact-min-height` | dimension | 56px | = | `Size700` | 1 / 0 | ok | Hauteur minimale de la barre compacte (56 px), hors zone de sécurité iOS |
-| `--page-bar-spacing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre les zones leading, titre et trailing (8 px) |
-| `--page-bar-spacing-trailing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre les actions de la zone trailing (8 px) |
-| `--page-bar-spacing-large-padding-y` | dimension | 16px | = | `Space200` | 3 / 0 | ok | Retrait vertical de la barre large (16 px) |
-| `--page-bar-spacing-compact-padding-y` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Retrait vertical de la barre compacte (8 px), plus la zone de sécurité iOS en haut |
-| `--page-bar-spacing-title-padding-y` | dimension | 2px | = | `Space025` | 1 / 0 | ok | Retrait vertical du titre pour ne pas rogner les jambages tronqués (2 px) |
-| `--page-bar-border-width-compact` | dimension | 1px | = | `Size0125` | 2 / 0 | ok | Épaisseur du filet bas de la barre compacte (1 px) |
-| `--page-toolbar-spacing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre recherche, filtres, start et end (8 px) |
-| `--page-toolbar-spacing-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Retrait vertical de la toolbar (8 px) |
-| `--page-toolbar-spacing-group-gap` | dimension | 8px | = | `Space100` | 3 / 0 | ok | Espace entre les éléments des zones filters, start et end (8 px) |
-| `--page-toolbar-size-search-min-width` | dimension | 160px | = |  | 1 / 0 | ok | Largeur minimale du champ de recherche (160 px, placeholder lisible). Valeur brute : aucun token d'échelle |
-| `--page-toolbar-size-search-max-width` | dimension | 240px | = |  | 1 / 0 | ok | Largeur maximale du champ de recherche (240 px). Valeur brute : aucun token d'échelle |
+| `--page-bar-size-compact-min-height` | dimension | 56px | = | `Size700` | 1 / 0 | ok | Hauteur minimale de la barre compacte, hors zone de sécurité iOS |
+| `--page-bar-spacing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre les zones leading, titre et trailing |
+| `--page-bar-spacing-trailing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre les actions de la zone trailing |
+| `--page-bar-spacing-large-padding-y` | dimension | 16px | = | `Space200` | 3 / 0 | ok | Retrait vertical de la barre large |
+| `--page-bar-spacing-compact-padding-y` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Retrait vertical de la barre compacte, plus la zone de sécurité iOS en haut |
+| `--page-bar-spacing-title-padding-y` | dimension | 2px | = | `Space025` | 1 / 0 | ok | Retrait vertical du titre pour ne pas rogner les jambages tronqués |
+| `--page-bar-border-width-compact` | dimension | 1px | = | `Size0125` | 2 / 0 | ok | Épaisseur du filet bas de la barre compacte |
+| `--page-toolbar-spacing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre recherche, filtres, start et end |
+| `--page-toolbar-spacing-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Retrait vertical de la toolbar |
+| `--page-toolbar-spacing-group-gap` | dimension | 8px | = | `Space100` | 3 / 0 | ok | Espace entre les éléments des zones filters, start et end |
+| `--page-toolbar-size-search-min-width` | dimension | 160px | = |  | 1 / 0 | ok | Largeur minimale du champ de recherche (placeholder lisible). |
+| `--page-toolbar-size-search-max-width` | dimension | 240px | = |  | 1 / 0 | ok | Largeur maximale du champ de recherche. |
 | `--quick-actions-menu-color-blanket` | color | #050c1f7d | = | `blanket.default` | 1 / 0 | ok | Voile plein écran sous les items |
-| `--quick-actions-menu-list-spacing-padding` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Marge intérieure de la liste, en haut et sur les côtés (16 px) |
-| `--quick-actions-menu-list-spacing-padding-bottom` | dimension | 128px | = | `Space1600` | 1 / 0 | ok | Place réservée en bas de la liste au bouton d'action et à la barre (128 px), hors zone de sécurité |
-| `--quick-actions-menu-list-spacing-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Écart entre deux items (12 px) |
+| `--quick-actions-menu-list-spacing-padding` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Marge intérieure de la liste, en haut et sur les côtés |
+| `--quick-actions-menu-list-spacing-padding-bottom` | dimension | 128px | = | `Space1600` | 1 / 0 | ok | Place réservée en bas de la liste au bouton d'action et à la barre, hors zone de sécurité |
+| `--quick-actions-menu-list-spacing-gap` | dimension | 12px | = | `Space150` | 1 / 0 | trop courte | Écart entre deux items |
 | `--quick-actions-menu-item-color-background-default` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 1 / 0 | ok | Fond d'un item. Toujours neutre : le ton de l'action ne va que sur la pastille d'icône (IconTile) |
 | `--quick-actions-menu-item-color-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | trop courte | Fond d'un item survolé |
 | `--quick-actions-menu-item-color-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | trop courte | Fond d'un item pressé |
 | `--quick-actions-menu-item-color-text` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | trop courte | Libellé d'un item |
-| `--quick-actions-menu-item-size-min-height` | dimension | 56px | = | `Size700` | 1 / 0 | ok | Hauteur minimale d'un item (56 px) : pastille de 40 px et padding vertical de 8 px |
-| `--quick-actions-menu-item-spacing-gap` | dimension | 16px | = | `Space200` | 1 / 0 | ok | Écart entre la pastille d'icône et le libellé (16 px) |
-| `--quick-actions-menu-item-spacing-padding-y` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Marge intérieure verticale d'un item (8 px) |
-| `--quick-actions-menu-item-spacing-padding-start` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge intérieure côté pastille (8 px), égale au vertical pour centrer la pastille dans l'arrondi |
-| `--quick-actions-menu-item-spacing-padding-end` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Marge intérieure côté libellé (24 px) |
+| `--quick-actions-menu-item-size-min-height` | dimension | 56px | = | `Size700` | 1 / 0 | ok | Hauteur minimale d'un item, qui contient la pastille d'icône et son padding vertical. |
+| `--quick-actions-menu-item-spacing-gap` | dimension | 16px | = | `Space200` | 1 / 0 | ok | Écart entre la pastille d'icône et le libellé |
+| `--quick-actions-menu-item-spacing-padding-y` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Marge intérieure verticale d'un item |
+| `--quick-actions-menu-item-spacing-padding-start` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge intérieure côté pastille, égale au vertical pour centrer la pastille dans l'arrondi |
+| `--quick-actions-menu-item-spacing-padding-end` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Marge intérieure côté libellé |
 | `--quick-actions-menu-item-radius` | dimension | 1024px | = | `RadiusRound` | 1 / 0 | trop courte | Coins d'un item (pilule) |
 | `--quick-actions-menu-item-elevation` | shadow | ["{shadow.key.3}","{shadow.ambiant.3}"] | = | `elevation.medium` | 1 / 0 | ok | Ombre d'un item, qui flotte au-dessus du voile |
 | `--side-nav-color-surface-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | ok | Fond du panneau de navigation (aussi le fond au survol d'un item désactivé) |
@@ -1720,46 +1720,46 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--side-nav-color-empty-icon-background` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 1 / 0 | ok | Pastille de l'icône de l'état vide |
 | `--side-nav-color-empty-title` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | trop courte | Titre de l'état vide |
 | `--side-nav-color-empty-description` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Description de l'état vide |
-| `--side-nav-size-rail-width` | dimension | 80px | = | `Size1000` | 1 / 0 | ok | Largeur du panneau en mode rail (80 px) |
-| `--side-nav-size-item-icon` | dimension | 24px | = | `Size300` | 7 / 0 | ok | Icône d'item (24 px), fixe aussi la hauteur de ligne : hauteur d'item = icône + 2 × spacing.item.padding-y (3… |
-| `--side-nav-size-rail-item-min-height` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Hauteur minimale d'un item en rail (32 px) |
-| `--side-nav-size-header-logo` | dimension | 40px | = | `Size500` | 2 / 0 | ok | Hauteur maximale du logo de l'en-tête (40 px) |
-| `--side-nav-size-header-min-height` | dimension | 72px | = |  | 2 / 0 | ok | Hauteur minimale de l'en-tête (72 px). Valeur brute : aucun token d'échelle à 72 px |
-| `--side-nav-size-footer-brand` | dimension | 24px | = | `Size300` | 1 / 0 | ok | Hauteur maximale de la marque du pied (24 px) |
-| `--side-nav-size-empty-icon` | dimension | 40px | = | `Size500` | 2 / 0 | ok | Pastille de l'icône de l'état vide (40 px) |
-| `--side-nav-size-width` | dimension | 240px | = |  | 1 / 0 | ok | Largeur du panneau déployé (240 px). Valeur brute : aucun token d'échelle à 240 px |
-| `--side-nav-spacing-gutter` | dimension | 8px | = | `Space100` | 3 / 0 | ok | Gouttière horizontale du panneau (8 px), reprise à droite par la zone défilante |
-| `--side-nav-spacing-inset` | dimension | 12px | = | `Space150` | 13 / 0 | ok | Retrait horizontal commun de l'en-tête, des items, titres de section, séparateurs et pied (12 px) |
-| `--side-nav-spacing-header-gap` | dimension | 12px | = | `Space150` | 2 / 0 | ok | Espace entre le logo, le nom et le bouton de bascule (12 px) |
-| `--side-nav-spacing-header-padding-top` | dimension | 24px | = | `Space300` | 2 / 0 | ok | Marge haute de l'en-tête (24 px) |
-| `--side-nav-spacing-header-padding-bottom` | dimension | 8px | = | `Space100` | 2 / 0 | ok | Marge basse de l'en-tête (8 px) |
-| `--side-nav-spacing-item-gap` | dimension | 12px | = | `Space150` | 3 / 0 | ok | Espace entre l'icône et le libellé (12 px) |
-| `--side-nav-spacing-item-padding-y` | dimension | 4px | = | `Space050` | 6 / 0 | ok | Padding vertical d'un item (4 px) : hauteur 32 px avec l'icône de 24 px |
-| `--side-nav-spacing-rail-padding-x` | dimension | 4px | = | `Space050` | 2 / 0 | ok | Retrait horizontal des items et titres de section en rail (4 px) |
-| `--side-nav-spacing-rail-item-gap` | dimension | 2px | = | `Space025` | 2 / 0 | ok | Espace entre l'icône et le libellé court en rail (2 px) |
-| `--side-nav-spacing-section-title-padding-top` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Marge au-dessus d'un titre de section (16 px) |
-| `--side-nav-spacing-section-title-padding-bottom` | dimension | 2px | = | `Space025` | 2 / 0 | ok | Marge sous un titre de section (2 px) |
-| `--side-nav-spacing-divider-margin-y` | dimension | 6px | = | `Space075` | 1 / 0 | ok | Marge verticale du séparateur (6 px) |
-| `--side-nav-spacing-footer-padding-y` | dimension | 16px | = | `Space200` | 1 / 0 | ok | Marge verticale du pied (16 px) |
-| `--side-nav-spacing-empty-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Espace entre l'icône, le texte et l'action de l'état vide (12 px) |
-| `--side-nav-spacing-empty-padding-y` | dimension | 32px | = | `Space400` | 1 / 0 | ok | Marge verticale de l'état vide (32 px) |
-| `--side-nav-spacing-empty-padding-x` | dimension | 16px | = | `Space200` | 1 / 0 | ok | Marge horizontale de l'état vide (16 px) |
-| `--side-nav-spacing-empty-text-gap` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Espace entre le titre et la description de l'état vide (4 px) |
-| `--side-nav-spacing-empty-action` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge au-dessus de l'action de l'état vide (8 px) |
-| `--side-nav-spacing-skeleton-gap` | dimension | 6px | = | `Space075` | 2 / 0 | ok | Espace entre les lignes d'un placeholder de chargement (6 px) |
-| `--side-nav-radius-item` | dimension | 3px | = | `Radius0375` | 2 / 0 | trop courte | Coins d'un item (3 px) |
-| `--side-nav-radius-divider` | dimension | 1px | = | `Radius0125` | 1 / 0 | ok | Coins du séparateur (1 px) |
+| `--side-nav-size-rail-width` | dimension | 80px | = | `Size1000` | 1 / 0 | ok | Largeur du panneau en mode rail |
+| `--side-nav-size-item-icon` | dimension | 24px | = | `Size300` | 7 / 0 | ok | Icône d'un item. Fixe aussi la hauteur de ligne : hauteur d'item = icône + 2 × spacing.item.padding-y. |
+| `--side-nav-size-rail-item-min-height` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Hauteur minimale d'un item en rail |
+| `--side-nav-size-header-logo` | dimension | 40px | = | `Size500` | 2 / 0 | ok | Hauteur maximale du logo de l'en-tête |
+| `--side-nav-size-header-min-height` | dimension | 72px | = |  | 2 / 0 | ok | Hauteur minimale de l'en-tête. |
+| `--side-nav-size-footer-brand` | dimension | 24px | = | `Size300` | 1 / 0 | ok | Hauteur maximale de la marque du pied |
+| `--side-nav-size-empty-icon` | dimension | 40px | = | `Size500` | 2 / 0 | ok | Pastille de l'icône de l'état vide |
+| `--side-nav-size-width` | dimension | 240px | = |  | 1 / 0 | ok | Largeur du panneau déployé. |
+| `--side-nav-spacing-gutter` | dimension | 8px | = | `Space100` | 3 / 0 | ok | Gouttière horizontale du panneau, reprise à droite par la zone défilante |
+| `--side-nav-spacing-inset` | dimension | 12px | = | `Space150` | 13 / 0 | ok | Retrait horizontal commun de l'en-tête, des items, titres de section, séparateurs et pied |
+| `--side-nav-spacing-header-gap` | dimension | 12px | = | `Space150` | 2 / 0 | ok | Espace entre le logo, le nom et le bouton de bascule |
+| `--side-nav-spacing-header-padding-top` | dimension | 24px | = | `Space300` | 2 / 0 | trop courte | Marge haute de l'en-tête |
+| `--side-nav-spacing-header-padding-bottom` | dimension | 8px | = | `Space100` | 2 / 0 | trop courte | Marge basse de l'en-tête |
+| `--side-nav-spacing-item-gap` | dimension | 12px | = | `Space150` | 3 / 0 | ok | Espace entre l'icône et le libellé |
+| `--side-nav-spacing-item-padding-y` | dimension | 4px | = | `Space050` | 6 / 0 | ok | Padding vertical d'un item. Avec l'icône, il fixe la hauteur de l'item. |
+| `--side-nav-spacing-rail-padding-x` | dimension | 4px | = | `Space050` | 2 / 0 | ok | Retrait horizontal des items et titres de section en rail |
+| `--side-nav-spacing-rail-item-gap` | dimension | 2px | = | `Space025` | 2 / 0 | ok | Espace entre l'icône et le libellé court en rail |
+| `--side-nav-spacing-section-title-padding-top` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Marge au-dessus d'un titre de section |
+| `--side-nav-spacing-section-title-padding-bottom` | dimension | 2px | = | `Space025` | 2 / 0 | ok | Marge sous un titre de section |
+| `--side-nav-spacing-divider-margin-y` | dimension | 6px | = | `Space075` | 1 / 0 | ok | Marge verticale du séparateur |
+| `--side-nav-spacing-footer-padding-y` | dimension | 16px | = | `Space200` | 1 / 0 | trop courte | Marge verticale du pied |
+| `--side-nav-spacing-empty-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Espace entre l'icône, le texte et l'action de l'état vide |
+| `--side-nav-spacing-empty-padding-y` | dimension | 32px | = | `Space400` | 1 / 0 | ok | Marge verticale de l'état vide |
+| `--side-nav-spacing-empty-padding-x` | dimension | 16px | = | `Space200` | 1 / 0 | ok | Marge horizontale de l'état vide |
+| `--side-nav-spacing-empty-text-gap` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Espace entre le titre et la description de l'état vide |
+| `--side-nav-spacing-empty-action` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge au-dessus de l'action de l'état vide |
+| `--side-nav-spacing-skeleton-gap` | dimension | 6px | = | `Space075` | 2 / 0 | ok | Espace entre les lignes d'un placeholder de chargement |
+| `--side-nav-radius-item` | dimension | 3px | = | `Radius0375` | 2 / 0 | trop courte | Coins d'un item |
+| `--side-nav-radius-divider` | dimension | 1px | = | `Radius0125` | 1 / 0 | trop courte | Coins du séparateur |
 | `--side-nav-radius-empty-icon` | dimension | 1024px | = | `RadiusRound` | 1 / 0 | ok | Pastille ronde de l'état vide |
-| `--side-nav-border-width-surface` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Bordure droite du panneau (1 px) |
-| `--side-nav-border-width-divider` | dimension | 2px | = | `Size025` | 1 / 0 | ok | Épaisseur du séparateur (2 px) |
+| `--side-nav-border-width-surface` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Bordure droite du panneau |
+| `--side-nav-border-width-divider` | dimension | 2px | = | `Size025` | 1 / 0 | trop courte | Épaisseur du séparateur |
 | `--side-nav-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité d'un item désactivé (standard disabled par opacité) |
-| `--side-nav-opacity-footer-brand` | number | 0.5 | = | `opacity.50` | 1 / 0 | ok | Opacité de la marque du pied (0,5) |
-| `--spinner-size-xsmall` | dimension | 8px | = | `Size100` | 2 / 0 | trop courte | Spinner xsmall (8 px) |
-| `--spinner-size-small` | dimension | 16px | = | `Size200` | 2 / 0 | trop courte | Spinner small (16 px) |
-| `--spinner-size-medium` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Spinner medium (24 px) |
-| `--spinner-size-large` | dimension | 48px | = | `Size600` | 2 / 0 | trop courte | Spinner large (48 px) |
-| `--spinner-size-xlarge` | dimension | 96px | = | `Size1200` | 2 / 0 | trop courte | Spinner xlarge (96 px) |
-| `--spinner-color-default` | color | #49585b | #eaedee | `icon.neutral.bold` | 0 / 0 | ok | Spinner sur fond clair (appearance inherit hors contexte) |
+| `--side-nav-opacity-footer-brand` | number | 0.5 | = | `opacity.50` | 1 / 0 | ok | Opacité de la marque du pied, pour l'estomper. |
+| `--spinner-size-xsmall` | dimension | 8px | = | `Size100` | 2 / 0 | ok | Diamètre du spinner xsmall. |
+| `--spinner-size-small` | dimension | 16px | = | `Size200` | 2 / 0 | ok | Diamètre du spinner small. |
+| `--spinner-size-medium` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Diamètre du spinner medium. |
+| `--spinner-size-large` | dimension | 48px | = | `Size600` | 2 / 0 | ok | Diamètre du spinner large. |
+| `--spinner-size-xlarge` | dimension | 96px | = | `Size1200` | 2 / 0 | ok | Diamètre du spinner xlarge. |
+| `--spinner-color-default` | color | #49585b | #eaedee | `icon.neutral.bold` | 0 / 0 | ok | Couleur du spinner posé sur la page, quand l'apparence inherit n'a pas de couleur à hériter. |
 | `--spinner-color-inverted` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Spinner sur fond foncé (appearance inverted) |
 | `--spinner-color-comete-light` | color | #fff146 | = | `logo.comete.gradient-light` | 1 / 0 | ok | Dégradé comète, pointe de la queue (repris du logo) |
 | `--spinner-color-comete-dark` | color | #f8bf01 | = | `logo.comete.gradient-dark` | 1 / 0 | ok | Dégradé comète, tête (repris du logo) |

@@ -50,8 +50,11 @@ export function readTokens(root = join(process.cwd(), "tokens")): DescribedToken
 
 const RULES: Record<string, string> = {
   hex: "pas de valeur hexadécimale",
-  px: "pas de valeur en px",
+  px: "pas de valeur (px, rem, %, nombre seul)",
   theme: "pas de valeur par thème (« en clair », « en sombre »)",
+  ref: "les tokens cités existent et ne sont pas dépréciés",
+  color: "pas de nom de couleur (jaune, rouge, vert, bleu, navy…), le rôle plutôt que l'apparence",
+  punctuation: "pas de tiret cadratin ni de point-virgule",
   version: "pas de numéro de version ni d'historique",
   length: `${MAX_LENGTH} caractères au plus`,
   name: "pas une simple reprise du nom",
@@ -73,12 +76,31 @@ const normalize = (text: string): string =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
+/** Noms de tokens cités en notation à points (`text.default.boldest.default`, `button.color.link.*`). */
+function tokenReferences(text: string, roots: Set<string>): string[] {
+  const out: string[] = [];
+  for (const match of text.matchAll(/\b([a-z][\w-]*)((?:\.[\w-]+)+)(\.\*)?/gi)) {
+    const root = match[1] ?? "";
+    if (!roots.has(root)) continue;
+    out.push(`${root}${match[2] ?? ""}${match[3] ?? ""}`.replace(/\.$/, ""));
+  }
+  return out;
+}
+
+/** Un nom cité est valide s'il désigne un token, une famille (préfixe) ou `famille.*`, non dépréciés. */
+function referenceExists(ref: string, known: Map<string, boolean>): boolean {
+  const base = ref.endsWith(".*") ? ref.slice(0, -2) : ref;
+  if (known.has(base)) return !known.get(base);
+  return [...known].some(([path, deprecated]) => path.startsWith(`${base}.`) && !deprecated);
+}
+
 /** Écarts à la règle, sous la forme `"<règle> <chemin>"`, triés et sans doublon. */
 export function findViolations(tokens: DescribedToken[]): string[] {
   const out = new Set<string>();
   const known = new Map<string, boolean>();
   for (const token of tokens) known.set(token.path, (known.get(token.path) ?? false) || token.deprecated);
 
+  const roots = new Set([...known.keys()].map((path) => path.split(".")[0] ?? ""));
   const byTheme = new Map<string, Set<string>>();
   for (const token of tokens) {
     const text = token.description;
@@ -93,8 +115,16 @@ export function findViolations(tokens: DescribedToken[]): string[] {
     }
     const add = (rule: string): void => void out.add(`${rule} ${token.path}`);
     if (/#[0-9a-f]{3,8}\b/i.test(text)) add("hex");
-    if (/\d\s?px\b/i.test(text)) add("px");
-    if (/\ben (clair|sombre)\b/i.test(text)) add("theme");
+    if (/\d\s?(px|rem)\b|\d\s?%|^[\d\s.,/]+$/i.test(text)) add("px");
+    if (/\ben (thème )?(clair|sombre)\b/i.test(text)) add("theme");
+    const prose = text.replace(/\b[a-z][\w-]*(?:\.[\w*-]+)+/gi, "");
+    if (/\b(jaune|rouge|verte?|bleue?|navy|violet|violette|orange)\b/i.test(prose)) add("color");
+    if (/[—;]/.test(text)) add("punctuation");
+    if (!token.deprecated) {
+      for (const ref of tokenReferences(text, roots)) {
+        if (!referenceExists(ref, known)) add("ref");
+      }
+    }
     if (/\b(tokens? )?\d+\.\d+\.\d+\b/i.test(text)) add("version");
     if (text.length > MAX_LENGTH) add("length");
     if (normalize(text) === normalize(token.path)) add("name");

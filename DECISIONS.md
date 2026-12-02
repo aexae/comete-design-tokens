@@ -8,6 +8,8 @@
 - **Retiré des textes** : classes et ratios de contraste (« AA texte », « sous AA »), valeurs par thème (« encre en clair, blanc en sombre »), faits d'inventaire. Les exemples citent les composants qui lisent réellement le token dans le DS.
 - **États** : tous les `hovered` et `pressed` non dépréciés du thème (406) prennent la phrase type « État survolé de <token>.default. », en clair comme en sombre.
 - **Abandonné de la PR** : sa règle (160 caractères, classes AA), remplacée par celle du README. Gardé : l'outil `pnpm descriptions:apply`.
+- **Toutes les descriptions revues** (Axel : « revérifie bien toutes les descriptions, j'en vois encore qui contiennent des valeurs ») : 254 descriptions de plus nettoyées, hors lot A. Primitives (espacement, rayons, tailles, contrôles, typographie, breakpoints) en phrase de famille, composants sans leur valeur en px, fonds `boldest` des statuts et accents sans paliers, Banner sans nom de couleur, `logo.comete.default` sans ses deux renvois vers des tokens inexistants.
+- **Garde durcie** : valeurs en rem, en % et nombre seul, noms de couleur (jaune, rouge, vert, bleu, navy…), tiret cadratin et point-virgule, et tout token cité doit exister sans être déprécié. `tests/descriptions.baseline.json` est vide : toute description fautive fait échouer la CI.
 
 ## 2026-12-02 — Règle de rédaction des descriptions de tokens
 

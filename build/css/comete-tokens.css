@@ -25,12 +25,12 @@
   --easing-exit: cubic-bezier(0.2, 0, 1, 0.9); /** Elements leaving the screen */
   --easing-emphasized: cubic-bezier(0.23, 1, 0.32, 1); /** Strong ease-out: fast start, long soft landing (selection indicators, state changes that must feel instant) */
   --easing-linear: linear; /** Constant speed (spinners, progress) */
-  --breakpoint-watch: 0px; /** Montres connectées (0 px et plus). Miroir de BREAKPOINTS.watch. */
-  --breakpoint-mobile: 280px; /** Smartphones, écran externe des pliants compris (280 px et plus). Miroir de BREAKPOINTS.mobile. */
-  --breakpoint-tablet: 600px; /** Tablette, smartphone en paysage (600 px et plus). Miroir de BREAKPOINTS.tablet : Grid tablet, Table hideBelow tablet ; Page.Bar compact, Button collapseLabel et BottomNav (application) en dessous. */
-  --breakpoint-laptop: 1200px; /** Ordinateur portable (1200 px et plus). Miroir de BREAKPOINTS.laptop : Grid laptop, Table hideBelow laptop, SideNav persistante (web), gouttière de Page. */
-  --breakpoint-desktop: 1536px; /** Ordinateur fixe, à partir du petit desktop (1536 px et plus). Miroir de BREAKPOINTS.desktop. */
-  --breakpoint-tv: 1920px; /** TV et vidéoprojecteurs, démos et présentations (1920 px et plus). Les moniteurs de bureau 1920 correspondent aussi. Miroir de BREAKPOINTS.tv. */
+  --breakpoint-watch: 0px; /** Montres connectées, à partir de ce seuil. Miroir de BREAKPOINTS.watch. */
+  --breakpoint-mobile: 280px; /** Smartphones, écran externe des pliants compris, à partir de ce seuil. Miroir de BREAKPOINTS.mobile. */
+  --breakpoint-tablet: 600px; /** Tablette et smartphone en paysage, à partir de ce seuil. Miroir de BREAKPOINTS.tablet : Grid tablet, Table hideBelow tablet. En dessous : Page.Bar compacte, Button collapseLabel, BottomNav. */
+  --breakpoint-laptop: 1200px; /** Ordinateur portable, à partir de ce seuil. Miroir de BREAKPOINTS.laptop : Grid laptop, Table hideBelow laptop, SideNav persistante, gouttière de Page. */
+  --breakpoint-desktop: 1536px; /** Ordinateur fixe, à partir du petit desktop. Miroir de BREAKPOINTS.desktop. */
+  --breakpoint-tv: 1920px; /** TV et vidéoprojecteurs, démos et présentations, à partir de ce seuil. Les moniteurs de bureau en pleine HD l'atteignent aussi. Miroir de BREAKPOINTS.tv. */
   --red-50: #fef2f2;
   --red-100: #ffe1e1;
   --red-200: #ffc8c8;
@@ -257,41 +257,41 @@
   --shadow-ambiant-4: 0px 6px 10px 4px #1e36611f;
   --shadow-ambiant-5: 0px 6px 10px 4px #1e36611f;
   --shadow-ambiant-6: 0px 8px 12px 6px #1e366124;
-  --size0: 0px; /** 0 */
-  --size0125: 1px; /** 1 */
-  --size025: 2px; /** 2 */
-  --size0375: 3px; /** 3 */
-  --size050: 4px; /** 4 */
-  --size0625: 5px; /** 5 */
-  --size075: 6px; /** 6 */
-  --size100: 8px; /** 8 */
-  --size125: 10px; /** 10 */
-  --size150: 12px; /** 12 */
-  --size175: 14px; /** 14 */
-  --size200: 16px; /** 16 */
-  --size225: 18px; /** 18 */
-  --size250: 20px; /** 20 */
-  --size300: 24px; /** 24 */
-  --size350: 28px; /** 28 */
-  --size400: 32px; /** 32 */
-  --size500: 40px; /** 40 */
-  --size600: 48px; /** 48 */
-  --size700: 56px; /** 56 */
-  --size800: 64px; /** 64 */
-  --size1000: 80px; /** 80 */
-  --size1200: 96px; /** 96 */
-  --size1600: 128px; /** 128 */
-  --size3200: 256px; /** 256 */
-  --size6400: 512px; /** 512 */
-  --size12800: 1024px; /** 1024 */
+  --size0: 0px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size0125: 1px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size025: 2px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size0375: 3px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size050: 4px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size0625: 5px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size075: 6px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size100: 8px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size125: 10px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size150: 12px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size175: 14px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size200: 16px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size225: 18px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size250: 20px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size300: 24px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size350: 28px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size400: 32px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size500: 40px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size600: 48px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size700: 56px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size800: 64px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size1000: 80px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size1200: 96px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size1600: 128px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size3200: 256px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size6400: 512px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
+  --size12800: 1024px; /** Pas de l'échelle de tailles, base des espacements et des rayons. Primitive : préférer un token de contrôle ou de composant. */
   --font-family-noto-sans: Noto Sans;
   --font-family-noto-sans-mono: Noto Sans Mono;
   --font-style-italic: Italic;
   --font-style-normal: normal;
-  --font-weight-regular: 400; /** pour les paragraphes génériques afin de contraster avec les titres, et pour le texte de longueur moyenne dans les composants */
+  --font-weight-regular: 400; /** Graisse du texte courant : paragraphes et textes des composants, qui contrastent ainsi avec les titres. */
   --font-weight-medium: 500; /** Pour l'alignement avec l'iconographie. Utilisez cette épaisseur dans la plupart des composants et chaque fois que du texte peut être vu à côté des icônes linéaires. */
   --font-weight-semibold: 600; /** Pour les titres ou pour souligner certains chiffres (widgets de métriques) */
-  --font-weight-bold: 700; /** Pour des cas particuliers où un texte doit être différencié ou davantage mis en valeur. Utilisez cette pondération avec parcimonie. */
+  --font-weight-bold: 700; /** Graisse d'emphase, pour un texte à différencier ou à mettre en valeur. À utiliser avec parcimonie. */
   --line-height-ui-xxl: 40px;
   --line-height-ui-xl: 32px;
   --line-height-ui-l: 32px;
@@ -307,38 +307,38 @@
   --line-height-hero-s: 64px;
   --line-height-hero-xs: 56px;
   --line-height-hero-xxs: 48px;
-  --font-size-ui-xxl: 32px; /** 2 rem / 32 px */
-  --font-size-ui-xl: 28px; /** 1.75 rem / 28 px */
-  --font-size-ui-l: 24px; /** 1.5 rem / 24 px */
-  --font-size-ui-m: 20px; /** 1.25 rem / 20 px */
-  --font-size-ui-s: 16px; /** 1 rem / 16 px */
-  --font-size-ui-xs: 14px; /** 0.875 rem / 14 px */
-  --font-size-ui-xxs: 12px; /** 0.75 rem / 12 px */
-  --font-size-ui-xxxs: 10px; /** 0.625 rem / 10 px */
-  --font-size-hero-xxl: 96px; /** 12 rem / 96 px */
-  --font-size-hero-xl: 80px; /** 10 rem / 80 px */
-  --font-size-hero-l: 72px; /** 9 rem / 72 px */
-  --font-size-hero-m: 64px; /** 8 rem / 64 px */
-  --font-size-hero-s: 56px; /** 7 rem / 56 px */
-  --font-size-hero-xs: 48px; /** 6 rem / 48 px */
-  --font-size-hero-xxs: 40px; /** 5 rem / 40 px */
+  --font-size-ui-xxl: 32px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-xl: 28px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-l: 24px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-m: 20px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-s: 16px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-xs: 14px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-xxs: 12px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-ui-xxxs: 10px; /** Taille de texte de l'échelle d'interface. Pour un titre d'affichage, utiliser font-size.hero.*. */
+  --font-size-hero-xxl: 96px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
+  --font-size-hero-xl: 80px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
+  --font-size-hero-l: 72px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
+  --font-size-hero-m: 64px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
+  --font-size-hero-s: 56px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
+  --font-size-hero-xs: 48px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
+  --font-size-hero-xxs: 40px; /** Taille de texte d'affichage, pour les titres héros (composant Hero). Pour l'interface, utiliser font-size.ui.*. */
   --letter-spacing-negative-tight: -0.5px;
   --letter-spacing-negative-extra-tight: -1px;
   --letter-spacing-normal: 0px;
   --letter-spacing-positive-extra-wide: 0.5px;
   --letter-spacing-positive-wide: 0.2px;
-  --paragraph-spacing-xxl: 40px; /** 2.5rem / 40 px */
-  --paragraph-spacing-xl: 32px; /** 2rem / 32 px */
-  --paragraph-spacing-l: 24px; /** 1.5rem / 24 px */
-  --paragraph-spacing-m: 16px; /** 1rem / 16 px */
-  --paragraph-spacing-s: 12px; /** 0.75rem / 12 px */
-  --paragraph-spacing-xs: 8px; /** 0.5rem / 8 px */
-  --paragraph-spacing-xxs: 4px; /** 0.25rem / 4 px */
-  --paragraph-spacing-none: 0px; /** 0rem / 0 px */
-  --paragraph-indent-l: 32px; /** 2rem / 32px */
-  --paragraph-indent-m: 24px; /** 1.5rem / 24px */
-  --paragraph-indent-s: 16px; /** 1rem / 16px */
-  --paragraph-indent-none: 0px; /** 0rem / 0px */
+  --paragraph-spacing-xxl: 40px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-xl: 32px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-l: 24px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-m: 16px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-s: 12px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-xs: 8px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-xxs: 4px; /** Espace entre deux paragraphes, de l'échelle d'espacement des paragraphes. */
+  --paragraph-spacing-none: 0px; /** Aucun espace entre les paragraphes. */
+  --paragraph-indent-l: 32px; /** Retrait de la première ligne d'un paragraphe. */
+  --paragraph-indent-m: 24px; /** Retrait de la première ligne d'un paragraphe. */
+  --paragraph-indent-s: 16px; /** Retrait de la première ligne d'un paragraphe. */
+  --paragraph-indent-none: 0px; /** Aucun retrait de première ligne. */
   --z-index-hide: -1;
   --z-index-base: 0;
   --z-index-raised: 1;
@@ -349,25 +349,25 @@
   --z-index-popover: 500;
   --z-index-toast: 600;
   --z-index-tooltip: 700;
-  --control-height-compact: var(--size300); /** Hauteur contrôle — compact (24 px) */
-  --control-height-default: var(--size400); /** Hauteur contrôle — default (32 px) */
-  --control-height-touch: var(--size600); /** Hauteur contrôle — touch (48 px) */
-  --control-icon-compact: var(--size200); /** Taille icône contrôle — compact (16 px) */
-  --control-icon-default: var(--size300); /** Taille icône contrôle — default (24 px) */
-  --control-icon-touch: var(--size400); /** Taille icône contrôle — touch (32 px) */
-  --radius0: var(--size0); /** Radius0 (0 px) */
-  --radius0125: var(--size0125); /** Radius0125 (1 px) */
-  --radius025: var(--size025); /** Radius025 (2 px) */
-  --radius0375: var(--size0375); /** Radius0375 (3 px) */
-  --radius050: var(--size050); /** Radius050 (4 px) */
-  --radius0625: var(--size0625); /** Radius0625 (5 px) */
-  --radius075: var(--size075); /** Radius075 (6 px) */
-  --radius100: var(--size100); /** Radius100 (8 px) */
-  --radius125: var(--size125); /** Radius125 (10 px) */
-  --radius150: var(--size150); /** Radius150 (12 px) */
-  --radius200: var(--size200); /** Radius200 (16 px) */
-  --radius300: var(--size300); /** Radius300 (24 px) */
-  --radius-round: var(--size12800); /** RadiusROUND (1024 px) */
+  --control-height-compact: var(--size300); /** Hauteur des contrôles en densité compact. Exemples : Button, champ, Select. */
+  --control-height-default: var(--size400); /** Hauteur des contrôles en densité default. Exemples : Button, champ, Select. */
+  --control-height-touch: var(--size600); /** Hauteur des contrôles en densité touch. Exemples : Button, champ, Select. */
+  --control-icon-compact: var(--size200); /** Taille d'icône des contrôles en densité compact. Exemples : Button, champ, Select. */
+  --control-icon-default: var(--size300); /** Taille d'icône des contrôles en densité default. Exemples : Button, champ, Select. */
+  --control-icon-touch: var(--size400); /** Taille d'icône des contrôles en densité touch. Exemples : Button, champ, Select. */
+  --radius0: var(--size0); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius0125: var(--size0125); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius025: var(--size025); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius0375: var(--size0375); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius050: var(--size050); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius0625: var(--size0625); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius075: var(--size075); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius100: var(--size100); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius125: var(--size125); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius150: var(--size150); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius200: var(--size200); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius300: var(--size300); /** Rayon de l'échelle d'arrondis. Primitive : préférer un token de contrôle ou de composant. */
+  --radius-round: var(--size12800); /** Arrondi complet, pour une forme de pilule ou de cercle. Exemples : Avatar, Badge, item du QuickActionsMenu. */
   --elevation-none: var(--shadow-key-0), var(--shadow-ambiant-0);
   --elevation-xsmall: var(--shadow-key-1), var(--shadow-ambiant-1);
   --elevation-small: var(--shadow-key-2), var(--shadow-ambiant-2);
@@ -375,34 +375,34 @@
   --elevation-large: var(--shadow-key-4), var(--shadow-ambiant-4);
   --elevation-xlarge: var(--shadow-key-5), var(--shadow-ambiant-5);
   --elevation-xxlarge: var(--shadow-key-6), var(--shadow-ambiant-6);
-  --space0: var(--size0); /** Spacing 0 (0 px) */
-  --space025: var(--size025); /** Spacing 025 (2 px) */
-  --space0375: var(--size0375); /** Spacing 0375 (3 px) */
-  --space050: var(--size050); /** Spacing 050 (4 px) */
-  --space075: var(--size075); /** Spacing 075 (6 px) */
-  --space100: var(--size100); /** Spacing 100 (8 px) */
-  --space150: var(--size150); /** Spacing 150 (12 px) */
-  --space200: var(--size200); /** Spacing 200 (16 px) */
-  --space125: var(--size125); /** Spacing 125 (10 px) */
-  --space250: var(--size250); /** Spacing 250 (20 px) */
-  --space300: var(--size300); /** Spacing 300 (24 px) */
-  --space350: var(--size350); /** Spacing 350 (28 px) */
-  --space400: var(--size400); /** Spacing 400 (32 px) */
-  --space500: var(--size500); /** Spacing 500 (40 px) */
-  --space600: var(--size600); /** Spacing 600 (48 px) */
-  --space700: var(--size700); /** Spacing 700 (56 px) */
-  --space800: var(--size800); /** Spacing 800 (64 px) */
-  --space1000: var(--size1000); /** Spacing 1000 (80 px) */
-  --space1200: var(--size1200); /** Spacing 1200 (96 px) */
-  --space1600: var(--size1600); /** Spacing 1600 (128 px) */
+  --space0: var(--size0); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space025: var(--size025); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space0375: var(--size0375); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space050: var(--size050); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space075: var(--size075); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space100: var(--size100); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space150: var(--size150); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space200: var(--size200); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space125: var(--size125); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space250: var(--size250); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space300: var(--size300); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space350: var(--size350); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space400: var(--size400); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space500: var(--size500); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space600: var(--size600); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space700: var(--size700); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space800: var(--size800); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space1000: var(--size1000); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space1200: var(--size1200); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
+  --space1600: var(--size1600); /** Pas de l'échelle d'espacement, pour les marges et les écarts entre éléments. Primitive : préférer un token de contrôle ou de composant. Pas pour une largeur ou une hauteur (utiliser l'échelle size). */
   --font-family-code: var(--font-family-noto-sans-mono);
   --font-family-primary: var(--font-family-noto-sans);
-  --control-radius-compact: var(--radius050); /** Radius contrôle — compact (4 px) */
-  --control-radius-default: var(--radius075); /** Radius contrôle — default (6 px) */
-  --control-radius-touch: var(--radius100); /** Radius contrôle — touch (8 px) */
-  --control-padding-x-compact: var(--space050); /** Padding horizontal contrôle — compact (4 px) */
-  --control-padding-x-default: var(--space100); /** Padding horizontal contrôle — default (8 px) */
-  --control-padding-x-touch: var(--space200); /** Padding horizontal contrôle — touch (16 px) */
+  --control-radius-compact: var(--radius050); /** Rayon des contrôles en densité compact. Exemples : Button, champ, Select. */
+  --control-radius-default: var(--radius075); /** Rayon des contrôles en densité default. Exemples : Button, champ, Select. */
+  --control-radius-touch: var(--radius100); /** Rayon des contrôles en densité touch. Exemples : Button, champ, Select. */
+  --control-padding-x-compact: var(--space050); /** Marge intérieure horizontale des contrôles en densité compact. Exemples : Button, champ, Select. */
+  --control-padding-x-default: var(--space100); /** Marge intérieure horizontale des contrôles en densité default. Exemples : Button, champ, Select. */
+  --control-padding-x-touch: var(--space200); /** Marge intérieure horizontale des contrôles en densité touch. Exemples : Button, champ, Select. */
 }
 
 
@@ -465,7 +465,7 @@
   --background-success-bold-default: #00784d;
   --background-success-bold-hovered: #036240; /** État survolé de background.success.bold.default. */
   --background-success-bold-pressed: #245041; /** État pressé de background.success.bold.default. */
-  --background-success-boldest-default: #036240; /** Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.bold. Texte en text.inverted.boldest. */
+  --background-success-boldest-default: #036240; /** Fond succès le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. */
   --background-success-boldest-hovered: #245041; /** État survolé de background.success.boldest.default. */
   --background-success-boldest-pressed: #0e2d24; /** État pressé de background.success.boldest.default. */
   --background-warning-subtlest-default: #fff6d4;
@@ -477,7 +477,7 @@
   --background-warning-bold-default: #feb939;
   --background-warning-bold-hovered: #fca013; /** État survolé de background.warning.bold.default. */
   --background-warning-bold-pressed: #f68909; /** État pressé de background.warning.bold.default. */
-  --background-warning-boldest-default: #9c4f10; /** Fond avertissement le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, warning.bold. Texte en text.inverted.boldest. */
+  --background-warning-boldest-default: #9c4f10; /** Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. */
   --background-warning-boldest-hovered: #7e4210; /** État survolé de background.warning.boldest.default. */
   --background-warning-boldest-pressed: #441f06; /** État pressé de background.warning.boldest.default. */
   --background-critical-subtlest-default: #ffe1e1;
@@ -489,7 +489,7 @@
   --background-critical-bold-default: #e12121;
   --background-critical-bold-hovered: #be1717; /** État survolé de background.critical.bold.default. */
   --background-critical-bold-pressed: #9d1717; /** État pressé de background.critical.bold.default. */
-  --background-critical-boldest-default: #9d1717; /** Fond critique le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, critical.bold. Texte en text.inverted.boldest. */
+  --background-critical-boldest-default: #9d1717; /** Fond critique le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. */
   --background-critical-boldest-hovered: #821a1a; /** État survolé de background.critical.boldest.default. */
   --background-critical-boldest-pressed: #2e1717; /** État pressé de background.critical.boldest.default. */
   --background-information-subtlest-default: #ddf1ff;
@@ -501,7 +501,7 @@
   --background-information-bold-default: #0076d8;
   --background-information-bold-hovered: #0060b0; /** État survolé de background.information.bold.default. */
   --background-information-bold-pressed: #005391; /** État pressé de background.information.bold.default. */
-  --background-information-boldest-default: #005391; /** Fond information le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, information.bold. Texte en text.inverted.boldest. */
+  --background-information-boldest-default: #005391; /** Fond information le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. */
   --background-information-boldest-hovered: #034477; /** État survolé de background.information.boldest.default. */
   --background-information-boldest-pressed: #023059; /** État pressé de background.information.boldest.default. */
   --background-accent-purple-subtlest-default: #e6e8f9;
@@ -513,7 +513,7 @@
   --background-accent-purple-bold-default: #6e5dc6;
   --background-accent-purple-bold-hovered: #5e4db2; /** État survolé de background.accent.purple.bold.default. */
   --background-accent-purple-bold-pressed: #453d72; /** État pressé de background.accent.purple.bold.default. */
-  --background-accent-purple-boldest-default: #51458e; /** Fond accent purple le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.purple.bold. Texte en text.inverted.boldest. */
+  --background-accent-purple-boldest-default: #51458e; /** Fond de l'accent purple le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. */
   --background-accent-purple-boldest-hovered: #453d72; /** État survolé de background.accent.purple.boldest.default. */
   --background-accent-purple-boldest-pressed: #292442; /** État pressé de background.accent.purple.boldest.default. */
   --background-accent-teal-subtlest-default: #d5f1f8;
@@ -525,7 +525,7 @@
   --background-accent-teal-bold-default: #1c759e;
   --background-accent-teal-bold-hovered: #1e6080; /** État survolé de background.accent.teal.bold.default. */
   --background-accent-teal-bold-pressed: #215069; /** État pressé de background.accent.teal.bold.default. */
-  --background-accent-teal-boldest-default: #215069; /** Fond accent teal le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.teal.bold. Texte en text.inverted.boldest. */
+  --background-accent-teal-boldest-default: #215069; /** Fond de l'accent teal le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. */
   --background-accent-teal-boldest-hovered: #1f435a; /** État survolé de background.accent.teal.boldest.default. */
   --background-accent-teal-boldest-pressed: #0f2b3d; /** État pressé de background.accent.teal.boldest.default. */
   --background-accent-turquoise-subtlest-default: #c0fffc;
@@ -537,7 +537,7 @@
   --background-accent-turquoise-bold-default: #00b7b1;
   --background-accent-turquoise-bold-hovered: #00918d; /** État survolé de background.accent.turquoise.bold.default. */
   --background-accent-turquoise-bold-pressed: #007271; /** État pressé de background.accent.turquoise.bold.default. */
-  --background-accent-turquoise-boldest-default: #007271; /** Fond accent turquoise le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.turquoise.bold. Texte en text.inverted.boldest. */
+  --background-accent-turquoise-boldest-default: #007271; /** Fond de l'accent turquoise le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. */
   --background-accent-turquoise-boldest-hovered: #045d5d; /** État survolé de background.accent.turquoise.boldest.default. */
   --background-accent-turquoise-boldest-pressed: #00373a; /** État pressé de background.accent.turquoise.boldest.default. */
   --background-accent-magenta-subtlest-default: #f9eaf5;
@@ -549,7 +549,7 @@
   --background-accent-magenta-bold-default: #c63c8a;
   --background-accent-magenta-bold-hovered: #aa2c6f; /** État survolé de background.accent.magenta.bold.default. */
   --background-accent-magenta-bold-pressed: #8d275d; /** État pressé de background.accent.magenta.bold.default. */
-  --background-accent-magenta-boldest-default: #8d275d; /** Fond accent magenta le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.magenta.bold. Texte en text.inverted.boldest. */
+  --background-accent-magenta-boldest-default: #8d275d; /** Fond de l'accent magenta le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. */
   --background-accent-magenta-boldest-hovered: #762550; /** État survolé de background.accent.magenta.boldest.default. */
   --background-accent-magenta-boldest-pressed: #47102d; /** État pressé de background.accent.magenta.boldest.default. */
   --background-accent-blue-grey-subtlest-default: #eaedf4;
@@ -561,7 +561,7 @@
   --background-accent-blue-grey-bold-default: #455d84;
   --background-accent-blue-grey-bold-hovered: #384b6c; /** État survolé de background.accent.blue-grey.bold.default. */
   --background-accent-blue-grey-bold-pressed: #32415a; /** État pressé de background.accent.blue-grey.bold.default. */
-  --background-accent-blue-grey-boldest-default: #32415a; /** Fond accent blue-grey le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.blue-grey.bold. Texte en text.inverted.boldest. */
+  --background-accent-blue-grey-boldest-default: #32415a; /** Fond de l'accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default. */
   --background-accent-blue-grey-boldest-hovered: #2c374b; /** État survolé de background.accent.blue-grey.boldest.default. */
   --background-accent-blue-grey-boldest-pressed: #1e2533; /** État pressé de background.accent.blue-grey.boldest.default. */
   --background-disabled-default: rgba(9, 9, 11, 0.1); /** DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants. */
@@ -648,7 +648,7 @@
   --text-comete-bold-hovered: #2354aa; /** État survolé de text.comete.bold.default. */
   --text-comete-bold-pressed: #224986; /** État pressé de text.comete.bold.default. */
   --text-comete-boldest: #2354aa; /** DEPRECATED : utiliser text.comete.boldest.default. */
-  --text-comete-boldest-default: #2354aa; /** Texte navy Comète pour les titres d'identité sur fond clair. Pas pour les liens ni les contrôles (text.comete.bold.default). */
+  --text-comete-boldest-default: #2354aa; /** Texte Comète le plus contrasté, pour un titre ou un repère d'identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default). */
   --text-comete-boldest-hovered: #224986; /** État survolé de text.comete.boldest.default. */
   --text-comete-boldest-pressed: #1e3661; /** État pressé de text.comete.boldest.default. */
   --text-comete-hovered: #2354aa; /** DEPRECATED : utiliser text.comete.bold.hovered. */
@@ -664,7 +664,7 @@
   --text-brand-bold-hovered: #2354aa; /** État survolé de text.brand.bold.default. */
   --text-brand-bold-pressed: #224986; /** État pressé de text.brand.bold.default. */
   --text-brand-boldest: #2354aa; /** DEPRECATED : utiliser text.brand.boldest.default. */
-  --text-brand-boldest-default: #2354aa; /** Miroir de text.comete.bold.boldest pour la charte du client (BrandProvider). */
+  --text-brand-boldest-default: #2354aa; /** Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider. */
   --text-brand-boldest-hovered: #224986; /** État survolé de text.brand.boldest.default. */
   --text-brand-boldest-pressed: #1e3661; /** État pressé de text.brand.boldest.default. */
   --text-brand-hovered: #2354aa; /** DEPRECATED : utiliser text.brand.bold.hovered. */
@@ -1112,7 +1112,7 @@
   --border-inverted: #ffffff; /** Bordure sur un fond qui s'inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. */
   --border-comete-subtle: #c1e3fc;
   --border-comete-bold: #224986;
-  --border-comete-boldest: #1e3661; /** Bordure navy Comète, accent d'identité le plus appuyé. Pas pour les contrôles (border.comete.bold). */
+  --border-comete-boldest: #1e3661; /** Bordure Comète la plus appuyée, pour un accent d'identité. Pas pour un contrôle (utiliser border.comete.bold). */
   --border-brand-subtle: #c1e3fc;
   --border-brand-bold: #224986;
   --border-brand-boldest: #1e3661; /** Miroir de border.comete.boldest pour la charte du client (BrandProvider). */
@@ -1145,7 +1145,7 @@
   --border-focused: #429aef; /** DEPRECATED : utiliser border.focused.default. */
   --border-focused-default: #429aef; /** Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. */
   --border-focused-inverted: #dceefd; /** Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border.focused.default. */
-  --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. */
+  --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, fond bold coloré. */
   --border-on-dark-surface-comete: #dceefd; /** Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-brand: #dceefd; /** Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-success: #0abf76; /** Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. */
@@ -1157,7 +1157,7 @@
   --border-on-dark-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. */
-  --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. */
+  --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemple : fond warning bold. */
   --border-on-light-surface-comete: #224986; /** Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-on-light-surface-brand: #224986; /** Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-on-light-surface-success: #009b60; /** Bordure success fixe sur une surface claire fixe, dans les deux thèmes. */
@@ -1180,7 +1180,7 @@
   --icon-subtle: #596b70; /** DEPRECATED : utiliser icon.neutral.subtle. */
   --icon-bold: #252a2c; /** DEPRECATED : utiliser icon.neutral.boldest. */
   --icon-inverted: #f7f8f8; /** Icône sur un fond qui s'inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface. */
-  --icon-comete: #2354aa; /** Icône bleu Comète sur fond clair : iconographie d'identité et tuiles comete. */
+  --icon-comete: #2354aa; /** Icône aux couleurs Comète, pour une iconographie d'identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand. */
   --icon-comete-default: #2354aa; /** DEPRECATED : utiliser icon.comete. */
   --icon-comete-boldest: #1e3661; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
   --icon-brand: #2354aa; /** Miroir de icon.comete pour la charte du client (BrandProvider). */
@@ -1199,7 +1199,7 @@
   --icon-disabled: rgba(9, 9, 11, 0.4); /** DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants. */
   --icon-night: #0076d8; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
   --icon-day: #f68909; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
-  --icon-on-light-surface: #252a2c; /** Icône foncée fixe sur les surfaces claires fixes (fond warning bold, orange), identique en clair et en sombre. Pendant de text.on-light-surface.neutral.boldest.default. */
+  --icon-on-light-surface: #252a2c; /** Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Button warning. Pendant de text.on-light-surface.neutral.boldest.default. */
   --icon-on-light-surface-comete: #2354aa;
   --icon-on-light-surface-brand: #2354aa;
   --icon-on-light-surface-success: #009b60;
@@ -1211,7 +1211,7 @@
   --icon-on-light-surface-accent-turquoise: #00b7b1;
   --icon-on-light-surface-accent-magenta: #da62ac;
   --icon-on-light-surface-accent-blue-grey: #58759f;
-  --icon-on-dark-surface: #ffffff; /** Icône blanche fixe sur une surface sombre fixe (surface.comete, critical.bold), dans les deux thèmes. Pendant de text.on-dark-surface.neutral.boldest.default. */
+  --icon-on-dark-surface: #ffffff; /** Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button contained coloré. Pendant de text.on-dark-surface.neutral.boldest.default. */
   --icon-on-dark-surface-comete: #c1e3fc;
   --icon-on-dark-surface-brand: #c1e3fc;
   --icon-on-dark-surface-success: #2fd88e;
@@ -1224,7 +1224,7 @@
   --icon-on-dark-surface-accent-magenta: #efb2da;
   --icon-on-dark-surface-accent-blue-grey: #a8b9d1;
   --logo-comete-neutral: #224986;
-  --logo-comete-default: #1e3661; /** Couleur principale du logo Comète : navy en thème clair, blanc en thème sombre (aligné sur Figma). Ne pas utiliser pour du texte ou des fonds (background.surface.comete, text.comete.bold.boldest). */
+  --logo-comete-default: #1e3661; /** Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.boldest.default ou surface.comete). */
   --logo-comete-subtle: #596b70;
   --logo-comete-inverted: #f0f8fe;
   --logo-comete-subtle-inverted: #b5c1c4;
@@ -1295,7 +1295,7 @@
   --background-success-bold-default: #00784d;
   --background-success-bold-hovered: #009b60; /** État survolé de background.success.bold.default. */
   --background-success-bold-pressed: #0abf76; /** État pressé de background.success.bold.default. */
-  --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.bold. Texte en text.inverted.boldest. */
+  --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. */
   --background-success-boldest-hovered: #d0fbe2; /** État survolé de background.success.boldest.default. */
   --background-success-boldest-pressed: #ebfef4; /** État pressé de background.success.boldest.default. */
   --background-warning-subtlest-default: #7e4210;
@@ -1307,7 +1307,7 @@
   --background-warning-bold-default: #feb939;
   --background-warning-bold-hovered: #ffd672; /** État survolé de background.warning.bold.default. */
   --background-warning-bold-pressed: #ffe8a9; /** État pressé de background.warning.bold.default. */
-  --background-warning-boldest-default: #ffe8a9; /** Fond avertissement le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, warning.bold. Texte en text.inverted.boldest. */
+  --background-warning-boldest-default: #ffe8a9; /** Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. */
   --background-warning-boldest-hovered: #fff6d4; /** État survolé de background.warning.boldest.default. */
   --background-warning-boldest-pressed: #fffbed; /** État pressé de background.warning.boldest.default. */
   --background-critical-subtlest-default: #821a1a;
@@ -1319,7 +1319,7 @@
   --background-critical-bold-default: #e12121;
   --background-critical-bold-hovered: #f44040; /** État survolé de background.critical.bold.default. */
   --background-critical-bold-pressed: #fc6d6d; /** État pressé de background.critical.bold.default. */
-  --background-critical-boldest-default: #ffc8c8; /** Fond critique le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, critical.bold. Texte en text.inverted.boldest. */
+  --background-critical-boldest-default: #ffc8c8; /** Fond critique le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. */
   --background-critical-boldest-hovered: #ffe1e1; /** État survolé de background.critical.boldest.default. */
   --background-critical-boldest-pressed: #fef2f2; /** État pressé de background.critical.boldest.default. */
   --background-information-subtlest-default: #034477;
@@ -1331,7 +1331,7 @@
   --background-information-bold-default: #0076d8;
   --background-information-bold-hovered: #009bfe; /** État survolé de background.information.bold.default. */
   --background-information-bold-pressed: #26b5ff; /** État pressé de background.information.bold.default. */
-  --background-information-boldest-default: #b4e3ff; /** Fond information le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, information.bold. Texte en text.inverted.boldest. */
+  --background-information-boldest-default: #b4e3ff; /** Fond information le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. */
   --background-information-boldest-hovered: #ddf1ff; /** État survolé de background.information.boldest.default. */
   --background-information-boldest-pressed: #eff8ff; /** État pressé de background.information.boldest.default. */
   --background-accent-purple-subtlest-default: #453d72;
@@ -1343,7 +1343,7 @@
   --background-accent-purple-bold-default: #6e5dc6;
   --background-accent-purple-bold-hovered: #8270db; /** État survolé de background.accent.purple.bold.default. */
   --background-accent-purple-bold-pressed: #9897e2; /** État pressé de background.accent.purple.bold.default. */
-  --background-accent-purple-boldest-default: #d1d4f4; /** Fond accent purple le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.purple.bold. Texte en text.inverted.boldest. */
+  --background-accent-purple-boldest-default: #d1d4f4; /** Fond de l'accent purple le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. */
   --background-accent-purple-boldest-hovered: #e6e8f9; /** État survolé de background.accent.purple.boldest.default. */
   --background-accent-purple-boldest-pressed: #f3f0ff; /** État pressé de background.accent.purple.boldest.default. */
   --background-accent-teal-subtlest-default: #1f435a;
@@ -1355,7 +1355,7 @@
   --background-accent-teal-bold-default: #1f92bb;
   --background-accent-teal-bold-hovered: #42b2d7; /** État survolé de background.accent.teal.bold.default. */
   --background-accent-teal-bold-pressed: #79cee7; /** État pressé de background.accent.teal.bold.default. */
-  --background-accent-teal-boldest-default: #afe3f2; /** Fond accent teal le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.teal.bold. Texte en text.inverted.boldest. */
+  --background-accent-teal-boldest-default: #afe3f2; /** Fond de l'accent teal le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. */
   --background-accent-teal-boldest-hovered: #d5f1f8; /** État survolé de background.accent.teal.boldest.default. */
   --background-accent-teal-boldest-pressed: #eefafd; /** État pressé de background.accent.teal.boldest.default. */
   --background-accent-turquoise-subtlest-default: #045d5d;
@@ -1367,7 +1367,7 @@
   --background-accent-turquoise-bold-default: #00b7b1;
   --background-accent-turquoise-bold-hovered: #00e2d5; /** État survolé de background.accent.turquoise.bold.default. */
   --background-accent-turquoise-bold-pressed: #00ffef; /** État pressé de background.accent.turquoise.bold.default. */
-  --background-accent-turquoise-boldest-default: #81fffb; /** Fond accent turquoise le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.turquoise.bold. Texte en text.inverted.boldest. */
+  --background-accent-turquoise-boldest-default: #81fffb; /** Fond de l'accent turquoise le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. */
   --background-accent-turquoise-boldest-hovered: #c0fffc; /** État survolé de background.accent.turquoise.boldest.default. */
   --background-accent-turquoise-boldest-pressed: #edfffd; /** État pressé de background.accent.turquoise.boldest.default. */
   --background-accent-magenta-subtlest-default: #762550;
@@ -1379,7 +1379,7 @@
   --background-accent-magenta-bold-default: #c63c8a;
   --background-accent-magenta-bold-hovered: #da62ac; /** État survolé de background.accent.magenta.bold.default. */
   --background-accent-magenta-bold-pressed: #e581c1; /** État pressé de background.accent.magenta.bold.default. */
-  --background-accent-magenta-boldest-default: #f6d4eb; /** Fond accent magenta le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.magenta.bold. Texte en text.inverted.boldest. */
+  --background-accent-magenta-boldest-default: #f6d4eb; /** Fond de l'accent magenta le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. */
   --background-accent-magenta-boldest-hovered: #f9eaf5; /** État survolé de background.accent.magenta.boldest.default. */
   --background-accent-magenta-boldest-pressed: #fcf3f9; /** État pressé de background.accent.magenta.boldest.default. */
   --background-accent-blue-grey-subtlest-default: #2c374b;
@@ -1391,7 +1391,7 @@
   --background-accent-blue-grey-bold-default: #455d84;
   --background-accent-blue-grey-bold-hovered: #58759f; /** État survolé de background.accent.blue-grey.bold.default. */
   --background-accent-blue-grey-bold-pressed: #7993b7; /** État pressé de background.accent.blue-grey.bold.default. */
-  --background-accent-blue-grey-boldest-default: #d1d9e6; /** Fond accent blue-grey le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.blue-grey.bold. Texte en text.inverted.boldest. */
+  --background-accent-blue-grey-boldest-default: #d1d9e6; /** Fond de l'accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default. */
   --background-accent-blue-grey-boldest-hovered: #eaedf4; /** État survolé de background.accent.blue-grey.boldest.default. */
   --background-accent-blue-grey-boldest-pressed: #f5f7fa; /** État pressé de background.accent.blue-grey.boldest.default. */
   --background-disabled-default: rgba(255, 255, 255, 0.1); /** DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants. */
@@ -1478,7 +1478,7 @@
   --text-comete-bold-hovered: #97d2f9; /** État survolé de text.comete.bold.default. */
   --text-comete-bold-pressed: #c1e3fc; /** État pressé de text.comete.bold.default. */
   --text-comete-boldest: #97d2f9; /** DEPRECATED : utiliser text.comete.boldest.default. */
-  --text-comete-boldest-default: #97d2f9; /** Texte navy Comète pour les titres d'identité sur fond clair. Pas pour les liens ni les contrôles (text.comete.bold.default). */
+  --text-comete-boldest-default: #97d2f9; /** Texte Comète le plus contrasté, pour un titre ou un repère d'identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default). */
   --text-comete-boldest-hovered: #c1e3fc; /** État survolé de text.comete.boldest.default. */
   --text-comete-boldest-pressed: #dceefd; /** État pressé de text.comete.boldest.default. */
   --text-comete-hovered: #97d2f9; /** DEPRECATED : utiliser text.comete.bold.hovered. */
@@ -1494,7 +1494,7 @@
   --text-brand-bold-hovered: #97d2f9; /** État survolé de text.brand.bold.default. */
   --text-brand-bold-pressed: #c1e3fc; /** État pressé de text.brand.bold.default. */
   --text-brand-boldest: #97d2f9; /** DEPRECATED : utiliser text.brand.boldest.default. */
-  --text-brand-boldest-default: #97d2f9; /** Miroir de text.comete.bold.boldest pour la charte du client (BrandProvider). */
+  --text-brand-boldest-default: #97d2f9; /** Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider. */
   --text-brand-boldest-hovered: #c1e3fc; /** État survolé de text.brand.boldest.default. */
   --text-brand-boldest-pressed: #dceefd; /** État pressé de text.brand.boldest.default. */
   --text-brand-hovered: #97d2f9; /** DEPRECATED : utiliser text.brand.bold.hovered. */
@@ -1942,7 +1942,7 @@
   --border-inverted: #252a2c; /** Bordure sur un fond qui s'inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. */
   --border-comete-subtle: #2354aa;
   --border-comete-bold: #dceefd;
-  --border-comete-boldest: #f0f8fe; /** Bordure navy Comète, accent d'identité le plus appuyé. Pas pour les contrôles (border.comete.bold). */
+  --border-comete-boldest: #f0f8fe; /** Bordure Comète la plus appuyée, pour un accent d'identité. Pas pour un contrôle (utiliser border.comete.bold). */
   --border-brand-subtle: #2354aa;
   --border-brand-bold: #dceefd;
   --border-brand-boldest: #f0f8fe; /** Miroir de border.comete.boldest pour la charte du client (BrandProvider). */
@@ -1975,7 +1975,7 @@
   --border-focused: #66b8f4; /** DEPRECATED : utiliser border.focused.default. */
   --border-focused-default: #66b8f4; /** Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. */
   --border-focused-inverted: #224986; /** Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border.focused.default. */
-  --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. */
+  --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, fond bold coloré. */
   --border-on-dark-surface-comete: #dceefd; /** Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-brand: #dceefd; /** Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-success: #0abf76; /** Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. */
@@ -1987,7 +1987,7 @@
   --border-on-dark-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. */
   --border-on-dark-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. */
-  --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. */
+  --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemple : fond warning bold. */
   --border-on-light-surface-comete: #224986; /** Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-on-light-surface-brand: #224986; /** Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-on-light-surface-success: #009b60; /** Bordure success fixe sur une surface claire fixe, dans les deux thèmes. */
@@ -2010,7 +2010,7 @@
   --icon-subtle: #8d9fa3; /** DEPRECATED : utiliser icon.neutral.subtle. */
   --icon-bold: #f7f8f8; /** DEPRECATED : utiliser icon.neutral.boldest. */
   --icon-inverted: #374043; /** Icône sur un fond qui s'inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface. */
-  --icon-comete: #c1e3fc; /** Icône bleu Comète sur fond clair : iconographie d'identité et tuiles comete. */
+  --icon-comete: #c1e3fc; /** Icône aux couleurs Comète, pour une iconographie d'identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand. */
   --icon-comete-default: #c1e3fc; /** DEPRECATED : utiliser icon.comete. */
   --icon-comete-boldest: #f0f8fe; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
   --icon-brand: #c1e3fc; /** Miroir de icon.comete pour la charte du client (BrandProvider). */
@@ -2029,7 +2029,7 @@
   --icon-disabled: rgba(255, 255, 255, 0.4); /** DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants. */
   --icon-night: #26b5ff; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
   --icon-day: #feb939; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
-  --icon-on-light-surface: #252a2c; /** Icône foncée fixe sur les surfaces claires fixes (fond warning bold, orange), identique en clair et en sombre. Pendant de text.on-light-surface.neutral.boldest.default. */
+  --icon-on-light-surface: #252a2c; /** Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Button warning. Pendant de text.on-light-surface.neutral.boldest.default. */
   --icon-on-light-surface-comete: #2354aa;
   --icon-on-light-surface-brand: #2354aa;
   --icon-on-light-surface-success: #009b60;
@@ -2041,7 +2041,7 @@
   --icon-on-light-surface-accent-turquoise: #00b7b1;
   --icon-on-light-surface-accent-magenta: #da62ac;
   --icon-on-light-surface-accent-blue-grey: #58759f;
-  --icon-on-dark-surface: #ffffff; /** Icône blanche fixe sur une surface sombre fixe (surface.comete, critical.bold), dans les deux thèmes. Pendant de text.on-dark-surface.neutral.boldest.default. */
+  --icon-on-dark-surface: #ffffff; /** Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button contained coloré. Pendant de text.on-dark-surface.neutral.boldest.default. */
   --icon-on-dark-surface-comete: #c1e3fc;
   --icon-on-dark-surface-brand: #c1e3fc;
   --icon-on-dark-surface-success: #2fd88e;
@@ -2054,7 +2054,7 @@
   --icon-on-dark-surface-accent-magenta: #efb2da;
   --icon-on-dark-surface-accent-blue-grey: #a8b9d1;
   --logo-comete-neutral: #f0f8fe;
-  --logo-comete-default: #ffffff; /** Couleur principale du logo Comète : navy en thème clair, blanc en thème sombre (aligné sur Figma). Ne pas utiliser pour du texte ou des fonds (background.surface.comete, text.comete.bold.boldest). */
+  --logo-comete-default: #ffffff; /** Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.boldest.default ou surface.comete). */
   --logo-comete-subtle: #d8dedf;
   --logo-comete-inverted: #1e3661;
   --logo-comete-subtle-inverted: #596b70;
@@ -2123,7 +2123,7 @@
     --background-success-bold-default: #00784d;
     --background-success-bold-hovered: #009b60; /** État survolé de background.success.bold.default. */
     --background-success-bold-pressed: #0abf76; /** État pressé de background.success.bold.default. */
-    --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.bold. Texte en text.inverted.boldest. */
+    --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. */
     --background-success-boldest-hovered: #d0fbe2; /** État survolé de background.success.boldest.default. */
     --background-success-boldest-pressed: #ebfef4; /** État pressé de background.success.boldest.default. */
     --background-warning-subtlest-default: #7e4210;
@@ -2135,7 +2135,7 @@
     --background-warning-bold-default: #feb939;
     --background-warning-bold-hovered: #ffd672; /** État survolé de background.warning.bold.default. */
     --background-warning-bold-pressed: #ffe8a9; /** État pressé de background.warning.bold.default. */
-    --background-warning-boldest-default: #ffe8a9; /** Fond avertissement le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, warning.bold. Texte en text.inverted.boldest. */
+    --background-warning-boldest-default: #ffe8a9; /** Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. */
     --background-warning-boldest-hovered: #fff6d4; /** État survolé de background.warning.boldest.default. */
     --background-warning-boldest-pressed: #fffbed; /** État pressé de background.warning.boldest.default. */
     --background-critical-subtlest-default: #821a1a;
@@ -2147,7 +2147,7 @@
     --background-critical-bold-default: #e12121;
     --background-critical-bold-hovered: #f44040; /** État survolé de background.critical.bold.default. */
     --background-critical-bold-pressed: #fc6d6d; /** État pressé de background.critical.bold.default. */
-    --background-critical-boldest-default: #ffc8c8; /** Fond critique le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, critical.bold. Texte en text.inverted.boldest. */
+    --background-critical-boldest-default: #ffc8c8; /** Fond critique le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. */
     --background-critical-boldest-hovered: #ffe1e1; /** État survolé de background.critical.boldest.default. */
     --background-critical-boldest-pressed: #fef2f2; /** État pressé de background.critical.boldest.default. */
     --background-information-subtlest-default: #034477;
@@ -2159,7 +2159,7 @@
     --background-information-bold-default: #0076d8;
     --background-information-bold-hovered: #009bfe; /** État survolé de background.information.bold.default. */
     --background-information-bold-pressed: #26b5ff; /** État pressé de background.information.bold.default. */
-    --background-information-boldest-default: #b4e3ff; /** Fond information le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, information.bold. Texte en text.inverted.boldest. */
+    --background-information-boldest-default: #b4e3ff; /** Fond information le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. */
     --background-information-boldest-hovered: #ddf1ff; /** État survolé de background.information.boldest.default. */
     --background-information-boldest-pressed: #eff8ff; /** État pressé de background.information.boldest.default. */
     --background-accent-purple-subtlest-default: #453d72;
@@ -2171,7 +2171,7 @@
     --background-accent-purple-bold-default: #6e5dc6;
     --background-accent-purple-bold-hovered: #8270db; /** État survolé de background.accent.purple.bold.default. */
     --background-accent-purple-bold-pressed: #9897e2; /** État pressé de background.accent.purple.bold.default. */
-    --background-accent-purple-boldest-default: #d1d4f4; /** Fond accent purple le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.purple.bold. Texte en text.inverted.boldest. */
+    --background-accent-purple-boldest-default: #d1d4f4; /** Fond de l'accent purple le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. */
     --background-accent-purple-boldest-hovered: #e6e8f9; /** État survolé de background.accent.purple.boldest.default. */
     --background-accent-purple-boldest-pressed: #f3f0ff; /** État pressé de background.accent.purple.boldest.default. */
     --background-accent-teal-subtlest-default: #1f435a;
@@ -2183,7 +2183,7 @@
     --background-accent-teal-bold-default: #1f92bb;
     --background-accent-teal-bold-hovered: #42b2d7; /** État survolé de background.accent.teal.bold.default. */
     --background-accent-teal-bold-pressed: #79cee7; /** État pressé de background.accent.teal.bold.default. */
-    --background-accent-teal-boldest-default: #afe3f2; /** Fond accent teal le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.teal.bold. Texte en text.inverted.boldest. */
+    --background-accent-teal-boldest-default: #afe3f2; /** Fond de l'accent teal le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. */
     --background-accent-teal-boldest-hovered: #d5f1f8; /** État survolé de background.accent.teal.boldest.default. */
     --background-accent-teal-boldest-pressed: #eefafd; /** État pressé de background.accent.teal.boldest.default. */
     --background-accent-turquoise-subtlest-default: #045d5d;
@@ -2195,7 +2195,7 @@
     --background-accent-turquoise-bold-default: #00b7b1;
     --background-accent-turquoise-bold-hovered: #00e2d5; /** État survolé de background.accent.turquoise.bold.default. */
     --background-accent-turquoise-bold-pressed: #00ffef; /** État pressé de background.accent.turquoise.bold.default. */
-    --background-accent-turquoise-boldest-default: #81fffb; /** Fond accent turquoise le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.turquoise.bold. Texte en text.inverted.boldest. */
+    --background-accent-turquoise-boldest-default: #81fffb; /** Fond de l'accent turquoise le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. */
     --background-accent-turquoise-boldest-hovered: #c0fffc; /** État survolé de background.accent.turquoise.boldest.default. */
     --background-accent-turquoise-boldest-pressed: #edfffd; /** État pressé de background.accent.turquoise.boldest.default. */
     --background-accent-magenta-subtlest-default: #762550;
@@ -2207,7 +2207,7 @@
     --background-accent-magenta-bold-default: #c63c8a;
     --background-accent-magenta-bold-hovered: #da62ac; /** État survolé de background.accent.magenta.bold.default. */
     --background-accent-magenta-bold-pressed: #e581c1; /** État pressé de background.accent.magenta.bold.default. */
-    --background-accent-magenta-boldest-default: #f6d4eb; /** Fond accent magenta le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.magenta.bold. Texte en text.inverted.boldest. */
+    --background-accent-magenta-boldest-default: #f6d4eb; /** Fond de l'accent magenta le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. */
     --background-accent-magenta-boldest-hovered: #f9eaf5; /** État survolé de background.accent.magenta.boldest.default. */
     --background-accent-magenta-boldest-pressed: #fcf3f9; /** État pressé de background.accent.magenta.boldest.default. */
     --background-accent-blue-grey-subtlest-default: #2c374b;
@@ -2219,7 +2219,7 @@
     --background-accent-blue-grey-bold-default: #455d84;
     --background-accent-blue-grey-bold-hovered: #58759f; /** État survolé de background.accent.blue-grey.bold.default. */
     --background-accent-blue-grey-bold-pressed: #7993b7; /** État pressé de background.accent.blue-grey.bold.default. */
-    --background-accent-blue-grey-boldest-default: #d1d9e6; /** Fond accent blue-grey le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, accent.blue-grey.bold. Texte en text.inverted.boldest. */
+    --background-accent-blue-grey-boldest-default: #d1d9e6; /** Fond de l'accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d'emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default. */
     --background-accent-blue-grey-boldest-hovered: #eaedf4; /** État survolé de background.accent.blue-grey.boldest.default. */
     --background-accent-blue-grey-boldest-pressed: #f5f7fa; /** État pressé de background.accent.blue-grey.boldest.default. */
     --background-disabled-default: rgba(255, 255, 255, 0.1); /** DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants. */
@@ -2306,7 +2306,7 @@
     --text-comete-bold-hovered: #97d2f9; /** État survolé de text.comete.bold.default. */
     --text-comete-bold-pressed: #c1e3fc; /** État pressé de text.comete.bold.default. */
     --text-comete-boldest: #97d2f9; /** DEPRECATED : utiliser text.comete.boldest.default. */
-    --text-comete-boldest-default: #97d2f9; /** Texte navy Comète pour les titres d'identité sur fond clair. Pas pour les liens ni les contrôles (text.comete.bold.default). */
+    --text-comete-boldest-default: #97d2f9; /** Texte Comète le plus contrasté, pour un titre ou un repère d'identité. Pas pour un lien ni un contrôle (utiliser text.comete.bold.default). */
     --text-comete-boldest-hovered: #c1e3fc; /** État survolé de text.comete.boldest.default. */
     --text-comete-boldest-pressed: #dceefd; /** État pressé de text.comete.boldest.default. */
     --text-comete-hovered: #97d2f9; /** DEPRECATED : utiliser text.comete.bold.hovered. */
@@ -2322,7 +2322,7 @@
     --text-brand-bold-hovered: #97d2f9; /** État survolé de text.brand.bold.default. */
     --text-brand-bold-pressed: #c1e3fc; /** État pressé de text.brand.bold.default. */
     --text-brand-boldest: #97d2f9; /** DEPRECATED : utiliser text.brand.boldest.default. */
-    --text-brand-boldest-default: #97d2f9; /** Miroir de text.comete.bold.boldest pour la charte du client (BrandProvider). */
+    --text-brand-boldest-default: #97d2f9; /** Miroir de text.comete.boldest.default pour la charte du client, surchargé par BrandProvider. */
     --text-brand-boldest-hovered: #c1e3fc; /** État survolé de text.brand.boldest.default. */
     --text-brand-boldest-pressed: #dceefd; /** État pressé de text.brand.boldest.default. */
     --text-brand-hovered: #97d2f9; /** DEPRECATED : utiliser text.brand.bold.hovered. */
@@ -2770,7 +2770,7 @@
     --border-inverted: #252a2c; /** Bordure sur un fond qui s'inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. */
     --border-comete-subtle: #2354aa;
     --border-comete-bold: #dceefd;
-    --border-comete-boldest: #f0f8fe; /** Bordure navy Comète, accent d'identité le plus appuyé. Pas pour les contrôles (border.comete.bold). */
+    --border-comete-boldest: #f0f8fe; /** Bordure Comète la plus appuyée, pour un accent d'identité. Pas pour un contrôle (utiliser border.comete.bold). */
     --border-brand-subtle: #2354aa;
     --border-brand-bold: #dceefd;
     --border-brand-boldest: #f0f8fe; /** Miroir de border.comete.boldest pour la charte du client (BrandProvider). */
@@ -2803,7 +2803,7 @@
     --border-focused: #66b8f4; /** DEPRECATED : utiliser border.focused.default. */
     --border-focused-default: #66b8f4; /** Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. */
     --border-focused-inverted: #224986; /** Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border.focused.default. */
-    --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. */
+    --border-on-dark-surface: #ffffff; /** Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, fond bold coloré. */
     --border-on-dark-surface-comete: #dceefd; /** Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. */
     --border-on-dark-surface-brand: #dceefd; /** Bordure brand fixe sur une surface sombre fixe, dans les deux thèmes. */
     --border-on-dark-surface-success: #0abf76; /** Bordure success fixe sur une surface sombre fixe, dans les deux thèmes. */
@@ -2815,7 +2815,7 @@
     --border-on-dark-surface-accent-turquoise: #00e2d5; /** Bordure accent turquoise fixe sur une surface sombre fixe, dans les deux thèmes. */
     --border-on-dark-surface-accent-magenta: #da62ac; /** Bordure accent magenta fixe sur une surface sombre fixe, dans les deux thèmes. */
     --border-on-dark-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface sombre fixe, dans les deux thèmes. */
-    --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe (fond warning bold), dans les deux thèmes. */
+    --border-on-light-surface: #252a2c; /** Bordure foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemple : fond warning bold. */
     --border-on-light-surface-comete: #224986; /** Bordure comete fixe sur une surface claire fixe, dans les deux thèmes. */
     --border-on-light-surface-brand: #224986; /** Bordure brand fixe sur une surface claire fixe, dans les deux thèmes. */
     --border-on-light-surface-success: #009b60; /** Bordure success fixe sur une surface claire fixe, dans les deux thèmes. */
@@ -2838,7 +2838,7 @@
     --icon-subtle: #8d9fa3; /** DEPRECATED : utiliser icon.neutral.subtle. */
     --icon-bold: #f7f8f8; /** DEPRECATED : utiliser icon.neutral.boldest. */
     --icon-inverted: #374043; /** Icône sur un fond qui s'inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface. */
-    --icon-comete: #c1e3fc; /** Icône bleu Comète sur fond clair : iconographie d'identité et tuiles comete. */
+    --icon-comete: #c1e3fc; /** Icône aux couleurs Comète, pour une iconographie d'identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand. */
     --icon-comete-default: #c1e3fc; /** DEPRECATED : utiliser icon.comete. */
     --icon-comete-boldest: #f0f8fe; /** DEPRECATED : déprécié dans Figma, sans remplaçant direct. */
     --icon-brand: #c1e3fc; /** Miroir de icon.comete pour la charte du client (BrandProvider). */
@@ -2857,7 +2857,7 @@
     --icon-disabled: rgba(255, 255, 255, 0.4); /** DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composants. */
     --icon-night: #26b5ff; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
     --icon-day: #feb939; /** DEPRECATED : retiré de Figma, sans remplaçant direct. */
-    --icon-on-light-surface: #252a2c; /** Icône foncée fixe sur les surfaces claires fixes (fond warning bold, orange), identique en clair et en sombre. Pendant de text.on-light-surface.neutral.boldest.default. */
+    --icon-on-light-surface: #252a2c; /** Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Button warning. Pendant de text.on-light-surface.neutral.boldest.default. */
     --icon-on-light-surface-comete: #2354aa;
     --icon-on-light-surface-brand: #2354aa;
     --icon-on-light-surface-success: #009b60;
@@ -2869,7 +2869,7 @@
     --icon-on-light-surface-accent-turquoise: #00b7b1;
     --icon-on-light-surface-accent-magenta: #da62ac;
     --icon-on-light-surface-accent-blue-grey: #58759f;
-    --icon-on-dark-surface: #ffffff; /** Icône blanche fixe sur une surface sombre fixe (surface.comete, critical.bold), dans les deux thèmes. Pendant de text.on-dark-surface.neutral.boldest.default. */
+    --icon-on-dark-surface: #ffffff; /** Icône blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : Banner, Button contained coloré. Pendant de text.on-dark-surface.neutral.boldest.default. */
     --icon-on-dark-surface-comete: #c1e3fc;
     --icon-on-dark-surface-brand: #c1e3fc;
     --icon-on-dark-surface-success: #2fd88e;
@@ -2882,7 +2882,7 @@
     --icon-on-dark-surface-accent-magenta: #efb2da;
     --icon-on-dark-surface-accent-blue-grey: #a8b9d1;
     --logo-comete-neutral: #f0f8fe;
-    --logo-comete-default: #ffffff; /** Couleur principale du logo Comète : navy en thème clair, blanc en thème sombre (aligné sur Figma). Ne pas utiliser pour du texte ou des fonds (background.surface.comete, text.comete.bold.boldest). */
+    --logo-comete-default: #ffffff; /** Couleur principale du logo Comète, qui suit le thème. Pas pour du texte ni des fonds (utiliser text.comete.boldest.default ou surface.comete). */
     --logo-comete-subtle: #d8dedf;
     --logo-comete-inverted: #1e3661;
     --logo-comete-subtle-inverted: #596b70;
@@ -2893,17 +2893,17 @@
 
 /* ── Composants (aliasent le sémantique → héritent du thème) ──── */
 :root {
-  --avatar-group-spacing-overlap-xsmall: -4px; /** Chevauchement des avatars xsmall empilés (marge négative, 25 % du diamètre) */
-  --avatar-group-spacing-overlap-small: -6px; /** Chevauchement des avatars small empilés (marge négative, 25 % du diamètre) */
-  --avatar-group-spacing-overlap-medium: -8px; /** Chevauchement des avatars medium empilés (marge négative, 25 % du diamètre) */
-  --avatar-group-spacing-overlap-large: -10px; /** Chevauchement des avatars large empilés (marge négative, 25 % du diamètre) */
-  --avatar-group-spacing-overlap-xlarge: -16px; /** Chevauchement des avatars xlarge empilés (marge négative, 25 % du diamètre) */
-  --avatar-group-spacing-overlap-xxlarge: -24px; /** Chevauchement des avatars xxlarge empilés (marge négative, 25 % du diamètre) */
-  --avatar-group-spacing-overlap-xxxlarge: -32px; /** Chevauchement des avatars xxxlarge empilés (marge négative, 25 % du diamètre) */
-  --page-toolbar-size-search-min-width: 160px; /** Largeur minimale du champ de recherche (160 px, placeholder lisible). Valeur brute : aucun token d'échelle */
-  --page-toolbar-size-search-max-width: 240px; /** Largeur maximale du champ de recherche (240 px). Valeur brute : aucun token d'échelle */
-  --side-nav-size-header-min-height: 72px; /** Hauteur minimale de l'en-tête (72 px). Valeur brute : aucun token d'échelle à 72 px */
-  --side-nav-size-width: 240px; /** Largeur du panneau déployé (240 px). Valeur brute : aucun token d'échelle à 240 px */
+  --avatar-group-spacing-overlap-xsmall: -4px; /** Chevauchement des avatars xsmall empilés, en marge négative proportionnelle au diamètre. */
+  --avatar-group-spacing-overlap-small: -6px; /** Chevauchement des avatars small empilés, en marge négative proportionnelle au diamètre. */
+  --avatar-group-spacing-overlap-medium: -8px; /** Chevauchement des avatars medium empilés, en marge négative proportionnelle au diamètre. */
+  --avatar-group-spacing-overlap-large: -10px; /** Chevauchement des avatars large empilés, en marge négative proportionnelle au diamètre. */
+  --avatar-group-spacing-overlap-xlarge: -16px; /** Chevauchement des avatars xlarge empilés, en marge négative proportionnelle au diamètre. */
+  --avatar-group-spacing-overlap-xxlarge: -24px; /** Chevauchement des avatars xxlarge empilés, en marge négative proportionnelle au diamètre. */
+  --avatar-group-spacing-overlap-xxxlarge: -32px; /** Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. */
+  --page-toolbar-size-search-min-width: 160px; /** Largeur minimale du champ de recherche (placeholder lisible). */
+  --page-toolbar-size-search-max-width: 240px; /** Largeur maximale du champ de recherche. */
+  --side-nav-size-header-min-height: 72px; /** Hauteur minimale de l'en-tête. */
+  --side-nav-size-width: 240px; /** Largeur du panneau déployé. */
   --avatar-group-border-width-xsmall: var(--size0125); /** Anneau de séparation des avatars xsmall empilés (couleur du conteneur, prop borderColor) */
   --avatar-group-border-width-small: var(--size0125); /** Anneau de séparation des avatars small empilés (couleur du conteneur, prop borderColor) */
   --avatar-group-border-width-medium: var(--size025); /** Anneau de séparation des avatars medium empilés (couleur du conteneur, prop borderColor) */
@@ -2911,54 +2911,54 @@
   --avatar-group-border-width-xlarge: var(--size025); /** Anneau de séparation des avatars xlarge empilés (couleur du conteneur, prop borderColor) */
   --avatar-group-border-width-xxlarge: var(--size0375); /** Anneau de séparation des avatars xxlarge empilés (couleur du conteneur, prop borderColor) */
   --avatar-group-border-width-xxxlarge: var(--size050); /** Anneau de séparation des avatars xxxlarge empilés (couleur du conteneur, prop borderColor) */
-  --avatar-size-xsmall-container: var(--size200); /** Avatar xsmall (16 px) */
-  --avatar-size-xsmall-icon: var(--size125); /** Icône de l'avatar xsmall (10 px) */
-  --avatar-size-small-container: var(--size300); /** Avatar small (24 px) */
-  --avatar-size-small-icon: var(--size175); /** Icône de l'avatar small (14 px) */
-  --avatar-size-medium-container: var(--size400); /** Avatar medium (32 px) */
-  --avatar-size-medium-icon: var(--size200); /** Icône de l'avatar medium (16 px) */
-  --avatar-size-large-container: var(--size500); /** Avatar large (40 px) */
-  --avatar-size-large-icon: var(--size250); /** Icône de l'avatar large (20 px) */
-  --avatar-size-xlarge-container: var(--size800); /** Avatar xlarge (64 px) */
-  --avatar-size-xlarge-icon: var(--size400); /** Icône de l'avatar xlarge (32 px) */
-  --avatar-size-xxlarge-container: var(--size1200); /** Avatar xxlarge (96 px) */
-  --avatar-size-xxlarge-icon: var(--size600); /** Icône de l'avatar xxlarge (48 px) */
-  --avatar-size-xxxlarge-container: var(--size1600); /** Avatar xxxlarge (128 px) */
-  --avatar-size-xxxlarge-icon: var(--size800); /** Icône de l'avatar xxxlarge (64 px) */
+  --avatar-size-xsmall-container: var(--size200); /** Diamètre de l'avatar xsmall. */
+  --avatar-size-xsmall-icon: var(--size125); /** Icône de l'avatar xsmall */
+  --avatar-size-small-container: var(--size300); /** Diamètre de l'avatar small. */
+  --avatar-size-small-icon: var(--size175); /** Icône de l'avatar small */
+  --avatar-size-medium-container: var(--size400); /** Diamètre de l'avatar medium. */
+  --avatar-size-medium-icon: var(--size200); /** Icône de l'avatar medium */
+  --avatar-size-large-container: var(--size500); /** Diamètre de l'avatar large. */
+  --avatar-size-large-icon: var(--size250); /** Icône de l'avatar large */
+  --avatar-size-xlarge-container: var(--size800); /** Diamètre de l'avatar xlarge. */
+  --avatar-size-xlarge-icon: var(--size400); /** Icône de l'avatar xlarge */
+  --avatar-size-xxlarge-container: var(--size1200); /** Diamètre de l'avatar xxlarge. */
+  --avatar-size-xxlarge-icon: var(--size600); /** Icône de l'avatar xxlarge */
+  --avatar-size-xxxlarge-container: var(--size1600); /** Diamètre de l'avatar xxxlarge. */
+  --avatar-size-xxxlarge-icon: var(--size800); /** Icône de l'avatar xxxlarge */
   --avatar-opacity-disabled: var(--opacity-disabled); /** Opacité de l'avatar désactivé */
-  --banner-size-icon: var(--size300); /** Largeur et hauteur de l'icône du bandeau (24 px) */
-  --bottom-nav-size-item-icon: var(--size300); /** Icône d'un item (24 px) */
-  --bottom-nav-size-action-container: var(--size700); /** Diamètre du bouton d'action central (56 px) */
-  --bottom-nav-size-action-icon: var(--size350); /** Icône du bouton d'action central (28 px) */
-  --bottom-nav-size-action-offset: var(--size175); /** Dépassement du bouton d'action au-dessus du bord haut de la barre (14 px) */
-  --bottom-nav-size-action-cradle-ring: var(--size075); /** Épaisseur de l'anneau autour du bouton d'action (6 px). Le cradle mesure container + 2 × cradle-ring */
+  --banner-size-icon: var(--size300); /** Largeur et hauteur de l'icône du bandeau */
+  --bottom-nav-size-item-icon: var(--size300); /** Icône d'un item */
+  --bottom-nav-size-action-container: var(--size700); /** Diamètre du bouton d'action central */
+  --bottom-nav-size-action-icon: var(--size350); /** Icône du bouton d'action central */
+  --bottom-nav-size-action-offset: var(--size175); /** Dépassement du bouton d'action au-dessus du bord haut de la barre */
+  --bottom-nav-size-action-cradle-ring: var(--size075); /** Épaisseur de l'anneau autour du bouton d'action. Le cradle mesure container + 2 × cradle-ring */
   --bottom-nav-opacity-disabled: var(--opacity-disabled); /** Opacité d'un item désactivé */
   --button-opacity-disabled: var(--opacity-disabled); /** Opacité du bouton désactivé (couleur conservée, estompée) */
-  --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte (56 px), hors zone de sécurité iOS */
-  --page-bar-border-width-compact: var(--size0125); /** Épaisseur du filet bas de la barre compacte (1 px) */
-  --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d'un item (56 px) : pastille de 40 px et padding vertical de 8 px */
-  --side-nav-size-rail-width: var(--size1000); /** Largeur du panneau en mode rail (80 px) */
-  --side-nav-size-item-icon: var(--size300); /** Icône d'item (24 px), fixe aussi la hauteur de ligne : hauteur d'item = icône + 2 × spacing.item.padding-y (36 px) */
-  --side-nav-size-rail-item-min-height: var(--size400); /** Hauteur minimale d'un item en rail (32 px) */
-  --side-nav-size-header-logo: var(--size500); /** Hauteur maximale du logo de l'en-tête (40 px) */
-  --side-nav-size-footer-brand: var(--size300); /** Hauteur maximale de la marque du pied (24 px) */
-  --side-nav-size-empty-icon: var(--size500); /** Pastille de l'icône de l'état vide (40 px) */
-  --side-nav-border-width-surface: var(--size0125); /** Bordure droite du panneau (1 px) */
-  --side-nav-border-width-divider: var(--size025); /** Épaisseur du séparateur (2 px) */
+  --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte, hors zone de sécurité iOS */
+  --page-bar-border-width-compact: var(--size0125); /** Épaisseur du filet bas de la barre compacte */
+  --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d'un item, qui contient la pastille d'icône et son padding vertical. */
+  --side-nav-size-rail-width: var(--size1000); /** Largeur du panneau en mode rail */
+  --side-nav-size-item-icon: var(--size300); /** Icône d'un item. Fixe aussi la hauteur de ligne : hauteur d'item = icône + 2 × spacing.item.padding-y. */
+  --side-nav-size-rail-item-min-height: var(--size400); /** Hauteur minimale d'un item en rail */
+  --side-nav-size-header-logo: var(--size500); /** Hauteur maximale du logo de l'en-tête */
+  --side-nav-size-footer-brand: var(--size300); /** Hauteur maximale de la marque du pied */
+  --side-nav-size-empty-icon: var(--size500); /** Pastille de l'icône de l'état vide */
+  --side-nav-border-width-surface: var(--size0125); /** Bordure droite du panneau */
+  --side-nav-border-width-divider: var(--size025); /** Épaisseur du séparateur */
   --side-nav-opacity-disabled: var(--opacity-disabled); /** Opacité d'un item désactivé (standard disabled par opacité) */
-  --side-nav-opacity-footer-brand: var(--opacity-50); /** Opacité de la marque du pied (0,5) */
-  --spinner-size-xsmall: var(--size100); /** Spinner xsmall (8 px) */
-  --spinner-size-small: var(--size200); /** Spinner small (16 px) */
-  --spinner-size-medium: var(--size300); /** Spinner medium (24 px) */
-  --spinner-size-large: var(--size600); /** Spinner large (48 px) */
-  --spinner-size-xlarge: var(--size1200); /** Spinner xlarge (96 px) */
+  --side-nav-opacity-footer-brand: var(--opacity-50); /** Opacité de la marque du pied, pour l'estomper. */
+  --spinner-size-xsmall: var(--size100); /** Diamètre du spinner xsmall. */
+  --spinner-size-small: var(--size200); /** Diamètre du spinner small. */
+  --spinner-size-medium: var(--size300); /** Diamètre du spinner medium. */
+  --spinner-size-large: var(--size600); /** Diamètre du spinner large. */
+  --spinner-size-xlarge: var(--size1200); /** Diamètre du spinner xlarge. */
   --autosave-indicator-color-default-text: var(--text-default-boldest-default); /** Libellé de l'état default */
   --autosave-indicator-color-default-icon: var(--icon-neutral-bold); /** Icône ou spinner de l'état default */
   --autosave-indicator-color-success-text: var(--text-success-bold-default); /** Libellé de l'état success */
   --autosave-indicator-color-success-icon: var(--icon-success); /** Icône ou spinner de l'état success */
   --autosave-indicator-color-critical-text: var(--text-critical-bold-default); /** Libellé de l'état critical */
   --autosave-indicator-color-critical-icon: var(--icon-critical); /** Icône ou spinner de l'état critical */
-  --autosave-indicator-spacing-gap: var(--space025); /** Espace entre l'icône et le libellé (2 px) */
+  --autosave-indicator-spacing-gap: var(--space025); /** Espace entre l'icône et le libellé */
   --avatar-color-neutral-background-default: var(--background-neutral-subtle-default);
   --avatar-color-neutral-background-hovered: var(--background-neutral-subtle-hovered);
   --avatar-color-neutral-background-pressed: var(--background-neutral-subtle-pressed);
@@ -2998,23 +2998,23 @@
   --avatar-color-selected-text: var(--text-selected-default); /** Initiales de l'avatar sélectionné */
   --avatar-color-selected-icon: var(--icon-selected); /** Icône de l'avatar sélectionné */
   --avatar-radius: var(--radius-round); /** Coin de l'avatar, toujours rond */
-  --banner-color-warning-background: var(--background-warning-bold-default); /** Fond du bandeau warning (jaune) */
-  --banner-color-warning-text: var(--text-on-light-surface-neutral-boldest-default); /** Message du bandeau warning (texte sombre fixe, lisible sur le jaune) */
+  --banner-color-warning-background: var(--background-warning-bold-default); /** Fond du bandeau warning. Texte en banner.color.warning.text. */
+  --banner-color-warning-text: var(--text-on-light-surface-neutral-boldest-default); /** Message du bandeau warning, foncé fixe pour rester lisible sur le fond warning. */
   --banner-color-warning-icon: var(--icon-on-light-surface); /** Icône contextuelle du bandeau warning */
-  --banner-color-critical-background: var(--background-critical-bold-default); /** Fond du bandeau critical (rouge) */
+  --banner-color-critical-background: var(--background-critical-bold-default); /** Fond du bandeau critical. Texte en banner.color.critical.text. */
   --banner-color-critical-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau critical (texte inversé) */
   --banner-color-critical-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau critical */
-  --banner-color-announcement-background: var(--background-accent-purple-bold-default); /** Fond du bandeau announcement (violet accent : nouveauté, mise à jour majeure) */
+  --banner-color-announcement-background: var(--background-accent-purple-bold-default); /** Fond du bandeau announcement, aux couleurs Comète. Texte en banner.color.announcement.text. */
   --banner-color-announcement-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau announcement (texte inversé) */
   --banner-color-announcement-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau announcement */
-  --banner-color-success-background: var(--background-success-bold-default); /** Fond du bandeau success (vert) */
+  --banner-color-success-background: var(--background-success-bold-default); /** Fond du bandeau success. Texte en banner.color.success.text. */
   --banner-color-success-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau success (texte inversé) */
   --banner-color-success-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau success */
-  --banner-color-information-background: var(--background-information-bold-default); /** Fond du bandeau information (bleu) */
+  --banner-color-information-background: var(--background-information-bold-default); /** Fond du bandeau information. Texte en banner.color.information.text. */
   --banner-color-information-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau information (texte inversé) */
   --banner-color-information-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau information */
-  --banner-spacing-gap: var(--space150); /** Espace entre l'icône et le message (12 px) */
-  --banner-spacing-padding: var(--space150); /** Marge intérieure du bandeau sur les quatre côtés (12 px) */
+  --banner-spacing-gap: var(--space150); /** Espace entre l'icône et le message */
+  --banner-spacing-padding: var(--space150); /** Marge intérieure du bandeau sur les quatre côtés */
   --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
   --blanket-hovered: var(--surface-mask-hovered); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --blanket-pressed: var(--surface-mask-pressed); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
@@ -3024,17 +3024,17 @@
   --bottom-nav-color-item-icon-default: var(--icon-neutral-subtlest); /** Icône d'un item au repos */
   --bottom-nav-color-item-icon-selected: var(--icon-selected); /** Icône d'un item sélectionné, et croix de fermeture d'un item ouvert */
   --bottom-nav-color-item-background-selected: var(--background-selected-subtle-default); /** Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus */
-  --bottom-nav-color-action-background: var(--background-comete-bold-default); /** Fond du bouton d'action central (FAB). Bleu action Comète fixe, jamais la charte client */
+  --bottom-nav-color-action-background: var(--background-comete-bold-default); /** Fond du bouton d'action central (FAB), aux couleurs Comète. Jamais la charte du client. */
   --bottom-nav-color-action-icon: var(--icon-inverted); /** Icône du bouton d'action central */
-  --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre (4 px) */
-  --bottom-nav-spacing-padding-x: var(--space150); /** Marges intérieures gauche et droite de la barre (12 px) */
-  --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS (24 px) */
-  --bottom-nav-spacing-item-padding-y: var(--space100); /** Marge verticale de la cellule d'un item (8 px) */
-  --bottom-nav-spacing-item-content-padding-y: var(--space100); /** Marge verticale de la pastille (icône et libellé) d'un item (8 px) */
-  --bottom-nav-spacing-item-gap: var(--space025); /** Espace entre l'icône et le libellé (2 px) */
-  --bottom-nav-spacing-item-badge-offset-top: var(--space075); /** Remontée du badge au-dessus de l'icône (6 px, appliqué en négatif) */
-  --bottom-nav-spacing-item-badge-offset-start: var(--space150); /** Décalage du badge depuis le bord gauche de l'icône (12 px) */
-  --bottom-nav-radius-item: var(--radius150); /** Coins de la cellule d'un item (12 px, visibles au focus) */
+  --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre */
+  --bottom-nav-spacing-padding-x: var(--space150); /** Marges intérieures gauche et droite de la barre */
+  --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS */
+  --bottom-nav-spacing-item-padding-y: var(--space100); /** Marge verticale de la cellule d'un item */
+  --bottom-nav-spacing-item-content-padding-y: var(--space100); /** Marge verticale de la pastille (icône et libellé) d'un item */
+  --bottom-nav-spacing-item-gap: var(--space025); /** Espace entre l'icône et le libellé */
+  --bottom-nav-spacing-item-badge-offset-top: var(--space075); /** Remontée du badge au-dessus de l'icône (appliqué en négatif) */
+  --bottom-nav-spacing-item-badge-offset-start: var(--space150); /** Décalage du badge depuis le bord gauche de l'icône */
+  --bottom-nav-radius-item: var(--radius150); /** Coins de la cellule d'un item (visibles au focus) */
   --bottom-nav-radius-item-selected: var(--radius-round); /** Pastille d'un item sélectionné ou ouvert */
   --bottom-nav-radius-action: var(--radius-round); /** Bouton d'action central et son anneau */
   --button-color-contained-neutral-text-default: var(--text-default-boldest-default);
@@ -3046,11 +3046,11 @@
   --button-color-contained-inverted-background-hovered: var(--background-inverted-subtle-hovered);
   --button-color-contained-inverted-background-pressed: var(--background-inverted-subtle-pressed);
   --button-color-contained-subtle-text-default: var(--text-default-subtle-default);
-  --button-color-contained-subtle-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained subtle : même gris que contained neutral (background.neutral.subtle.default), seul le texte diffère. Aligné sur le rendu réel (le navigateur affichait son gris par défaut faute de token). */
+  --button-color-contained-subtle-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained subtle. Même fond que contained neutral, seul le texte diffère. */
   --button-color-contained-subtle-background-hovered: var(--background-neutral-subtle-hovered);
   --button-color-contained-subtle-background-pressed: var(--background-neutral-subtle-pressed);
   --button-color-contained-subtlest-text-default: var(--text-default-subtlest-default);
-  --button-color-contained-subtlest-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained subtlest : même gris que contained neutral (background.neutral.subtle.default), seul le texte diffère. Aligné sur le rendu réel (le navigateur affichait son gris par défaut faute de token). */
+  --button-color-contained-subtlest-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained subtlest. Même fond que contained neutral, seul le texte diffère. */
   --button-color-contained-subtlest-background-hovered: var(--background-neutral-subtle-hovered);
   --button-color-contained-subtlest-background-pressed: var(--background-neutral-subtle-pressed);
   --button-color-contained-comete-text-default: var(--text-on-dark-surface-neutral-boldest-default);
@@ -3061,7 +3061,7 @@
   --button-color-contained-success-background-default: var(--background-success-bold-default);
   --button-color-contained-success-background-hovered: var(--background-success-bold-hovered);
   --button-color-contained-success-background-pressed: var(--background-success-bold-pressed);
-  --button-color-contained-critical-text-default: var(--text-on-dark-surface-neutral-boldest-default); /** Texte blanc fixe : background.critical.bold reste red 600 en sombre */
+  --button-color-contained-critical-text-default: var(--text-on-dark-surface-neutral-boldest-default); /** Texte du bouton contained critical, blanc fixe sur le fond critique dans les deux thèmes. */
   --button-color-contained-critical-background-default: var(--background-critical-bold-default);
   --button-color-contained-critical-background-hovered: var(--background-critical-bold-hovered);
   --button-color-contained-critical-background-pressed: var(--background-critical-bold-pressed);
@@ -3312,30 +3312,30 @@
   --page-bar-color-title: var(--text-default-boldest-default); /** Titre de la barre de page */
   --page-bar-color-compact-background: var(--surface-default); /** Fond de la barre compacte, épinglée en haut au défilement */
   --page-bar-color-compact-border: var(--border-neutral-subtlest); /** Filet bas de la barre compacte */
-  --page-bar-spacing-gap: var(--space100); /** Espace entre les zones leading, titre et trailing (8 px) */
-  --page-bar-spacing-trailing-gap: var(--space100); /** Espace entre les actions de la zone trailing (8 px) */
-  --page-bar-spacing-large-padding-y: var(--space200); /** Retrait vertical de la barre large (16 px) */
-  --page-bar-spacing-compact-padding-y: var(--space100); /** Retrait vertical de la barre compacte (8 px), plus la zone de sécurité iOS en haut */
-  --page-bar-spacing-title-padding-y: var(--space025); /** Retrait vertical du titre pour ne pas rogner les jambages tronqués (2 px) */
-  --page-toolbar-spacing-gap: var(--space100); /** Espace entre recherche, filtres, start et end (8 px) */
-  --page-toolbar-spacing-padding-y: var(--space100); /** Retrait vertical de la toolbar (8 px) */
-  --page-toolbar-spacing-group-gap: var(--space100); /** Espace entre les éléments des zones filters, start et end (8 px) */
-  --page-spacing-gutter-mobile: var(--space150); /** Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body (12 px) */
-  --page-spacing-gutter-laptop: var(--space300); /** Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body (24 px) */
-  --page-spacing-body-padding-top: var(--space100); /** Retrait haut du Body, sous la toolbar (8 px). Pas de retrait bas */
-  --page-spacing-state-padding-y: var(--space600); /** Marge verticale de l'état vide ou erreur centré dans le Body (48 px) */
-  --page-spacing-skeleton-gap: var(--space300); /** Espace entre les blocs du squelette de chargement du Body (24 px) */
-  --quick-actions-menu-list-spacing-padding: var(--space200); /** Marge intérieure de la liste, en haut et sur les côtés (16 px) */
-  --quick-actions-menu-list-spacing-padding-bottom: var(--space1600); /** Place réservée en bas de la liste au bouton d'action et à la barre (128 px), hors zone de sécurité */
-  --quick-actions-menu-list-spacing-gap: var(--space150); /** Écart entre deux items (12 px) */
+  --page-bar-spacing-gap: var(--space100); /** Espace entre les zones leading, titre et trailing */
+  --page-bar-spacing-trailing-gap: var(--space100); /** Espace entre les actions de la zone trailing */
+  --page-bar-spacing-large-padding-y: var(--space200); /** Retrait vertical de la barre large */
+  --page-bar-spacing-compact-padding-y: var(--space100); /** Retrait vertical de la barre compacte, plus la zone de sécurité iOS en haut */
+  --page-bar-spacing-title-padding-y: var(--space025); /** Retrait vertical du titre pour ne pas rogner les jambages tronqués */
+  --page-toolbar-spacing-gap: var(--space100); /** Espace entre recherche, filtres, start et end */
+  --page-toolbar-spacing-padding-y: var(--space100); /** Retrait vertical de la toolbar */
+  --page-toolbar-spacing-group-gap: var(--space100); /** Espace entre les éléments des zones filters, start et end */
+  --page-spacing-gutter-mobile: var(--space150); /** Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body */
+  --page-spacing-gutter-laptop: var(--space300); /** Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body */
+  --page-spacing-body-padding-top: var(--space100); /** Retrait haut du Body, sous la toolbar. Pas de retrait bas */
+  --page-spacing-state-padding-y: var(--space600); /** Marge verticale de l'état vide ou erreur centré dans le Body */
+  --page-spacing-skeleton-gap: var(--space300); /** Espace entre les blocs du squelette de chargement du Body */
+  --quick-actions-menu-list-spacing-padding: var(--space200); /** Marge intérieure de la liste, en haut et sur les côtés */
+  --quick-actions-menu-list-spacing-padding-bottom: var(--space1600); /** Place réservée en bas de la liste au bouton d'action et à la barre, hors zone de sécurité */
+  --quick-actions-menu-list-spacing-gap: var(--space150); /** Écart entre deux items */
   --quick-actions-menu-item-color-background-default: var(--background-neutral-subtlest-default); /** Fond d'un item. Toujours neutre : le ton de l'action ne va que sur la pastille d'icône (IconTile) */
   --quick-actions-menu-item-color-background-hovered: var(--background-neutral-subtlest-hovered); /** Fond d'un item survolé */
   --quick-actions-menu-item-color-background-pressed: var(--background-neutral-subtlest-pressed); /** Fond d'un item pressé */
   --quick-actions-menu-item-color-text: var(--text-default-boldest-default); /** Libellé d'un item */
-  --quick-actions-menu-item-spacing-gap: var(--space200); /** Écart entre la pastille d'icône et le libellé (16 px) */
-  --quick-actions-menu-item-spacing-padding-y: var(--space100); /** Marge intérieure verticale d'un item (8 px) */
-  --quick-actions-menu-item-spacing-padding-start: var(--space100); /** Marge intérieure côté pastille (8 px), égale au vertical pour centrer la pastille dans l'arrondi */
-  --quick-actions-menu-item-spacing-padding-end: var(--space300); /** Marge intérieure côté libellé (24 px) */
+  --quick-actions-menu-item-spacing-gap: var(--space200); /** Écart entre la pastille d'icône et le libellé */
+  --quick-actions-menu-item-spacing-padding-y: var(--space100); /** Marge intérieure verticale d'un item */
+  --quick-actions-menu-item-spacing-padding-start: var(--space100); /** Marge intérieure côté pastille, égale au vertical pour centrer la pastille dans l'arrondi */
+  --quick-actions-menu-item-spacing-padding-end: var(--space300); /** Marge intérieure côté libellé */
   --quick-actions-menu-item-radius: var(--radius-round); /** Coins d'un item (pilule) */
   --quick-actions-menu-item-elevation: var(--elevation-medium); /** Ombre d'un item, qui flotte au-dessus du voile */
   --side-nav-color-surface-background: var(--surface-default); /** Fond du panneau de navigation (aussi le fond au survol d'un item désactivé) */
@@ -3354,29 +3354,29 @@
   --side-nav-color-empty-icon-background: var(--background-neutral-subtlest-default); /** Pastille de l'icône de l'état vide */
   --side-nav-color-empty-title: var(--text-default-boldest-default); /** Titre de l'état vide */
   --side-nav-color-empty-description: var(--text-default-subtle-default); /** Description de l'état vide */
-  --side-nav-spacing-gutter: var(--space100); /** Gouttière horizontale du panneau (8 px), reprise à droite par la zone défilante */
-  --side-nav-spacing-inset: var(--space150); /** Retrait horizontal commun de l'en-tête, des items, titres de section, séparateurs et pied (12 px) */
-  --side-nav-spacing-header-gap: var(--space150); /** Espace entre le logo, le nom et le bouton de bascule (12 px) */
-  --side-nav-spacing-header-padding-top: var(--space300); /** Marge haute de l'en-tête (24 px) */
-  --side-nav-spacing-header-padding-bottom: var(--space100); /** Marge basse de l'en-tête (8 px) */
-  --side-nav-spacing-item-gap: var(--space150); /** Espace entre l'icône et le libellé (12 px) */
-  --side-nav-spacing-item-padding-y: var(--space050); /** Padding vertical d'un item (4 px) : hauteur 32 px avec l'icône de 24 px */
-  --side-nav-spacing-rail-padding-x: var(--space050); /** Retrait horizontal des items et titres de section en rail (4 px) */
-  --side-nav-spacing-rail-item-gap: var(--space025); /** Espace entre l'icône et le libellé court en rail (2 px) */
-  --side-nav-spacing-section-title-padding-top: var(--space200); /** Marge au-dessus d'un titre de section (16 px) */
-  --side-nav-spacing-section-title-padding-bottom: var(--space025); /** Marge sous un titre de section (2 px) */
-  --side-nav-spacing-divider-margin-y: var(--space075); /** Marge verticale du séparateur (6 px) */
-  --side-nav-spacing-footer-padding-y: var(--space200); /** Marge verticale du pied (16 px) */
-  --side-nav-spacing-empty-gap: var(--space150); /** Espace entre l'icône, le texte et l'action de l'état vide (12 px) */
-  --side-nav-spacing-empty-padding-y: var(--space400); /** Marge verticale de l'état vide (32 px) */
-  --side-nav-spacing-empty-padding-x: var(--space200); /** Marge horizontale de l'état vide (16 px) */
-  --side-nav-spacing-empty-text-gap: var(--space050); /** Espace entre le titre et la description de l'état vide (4 px) */
-  --side-nav-spacing-empty-action: var(--space100); /** Marge au-dessus de l'action de l'état vide (8 px) */
-  --side-nav-spacing-skeleton-gap: var(--space075); /** Espace entre les lignes d'un placeholder de chargement (6 px) */
-  --side-nav-radius-item: var(--radius0375); /** Coins d'un item (3 px) */
-  --side-nav-radius-divider: var(--radius0125); /** Coins du séparateur (1 px) */
+  --side-nav-spacing-gutter: var(--space100); /** Gouttière horizontale du panneau, reprise à droite par la zone défilante */
+  --side-nav-spacing-inset: var(--space150); /** Retrait horizontal commun de l'en-tête, des items, titres de section, séparateurs et pied */
+  --side-nav-spacing-header-gap: var(--space150); /** Espace entre le logo, le nom et le bouton de bascule */
+  --side-nav-spacing-header-padding-top: var(--space300); /** Marge haute de l'en-tête */
+  --side-nav-spacing-header-padding-bottom: var(--space100); /** Marge basse de l'en-tête */
+  --side-nav-spacing-item-gap: var(--space150); /** Espace entre l'icône et le libellé */
+  --side-nav-spacing-item-padding-y: var(--space050); /** Padding vertical d'un item. Avec l'icône, il fixe la hauteur de l'item. */
+  --side-nav-spacing-rail-padding-x: var(--space050); /** Retrait horizontal des items et titres de section en rail */
+  --side-nav-spacing-rail-item-gap: var(--space025); /** Espace entre l'icône et le libellé court en rail */
+  --side-nav-spacing-section-title-padding-top: var(--space200); /** Marge au-dessus d'un titre de section */
+  --side-nav-spacing-section-title-padding-bottom: var(--space025); /** Marge sous un titre de section */
+  --side-nav-spacing-divider-margin-y: var(--space075); /** Marge verticale du séparateur */
+  --side-nav-spacing-footer-padding-y: var(--space200); /** Marge verticale du pied */
+  --side-nav-spacing-empty-gap: var(--space150); /** Espace entre l'icône, le texte et l'action de l'état vide */
+  --side-nav-spacing-empty-padding-y: var(--space400); /** Marge verticale de l'état vide */
+  --side-nav-spacing-empty-padding-x: var(--space200); /** Marge horizontale de l'état vide */
+  --side-nav-spacing-empty-text-gap: var(--space050); /** Espace entre le titre et la description de l'état vide */
+  --side-nav-spacing-empty-action: var(--space100); /** Marge au-dessus de l'action de l'état vide */
+  --side-nav-spacing-skeleton-gap: var(--space075); /** Espace entre les lignes d'un placeholder de chargement */
+  --side-nav-radius-item: var(--radius0375); /** Coins d'un item */
+  --side-nav-radius-divider: var(--radius0125); /** Coins du séparateur */
   --side-nav-radius-empty-icon: var(--radius-round); /** Pastille ronde de l'état vide */
-  --spinner-color-default: var(--icon-neutral-bold); /** Spinner sur fond clair (appearance inherit hors contexte) */
+  --spinner-color-default: var(--icon-neutral-bold); /** Couleur du spinner posé sur la page, quand l'apparence inherit n'a pas de couleur à hériter. */
   --spinner-color-inverted: var(--icon-inverted); /** Spinner sur fond foncé (appearance inverted) */
   --spinner-color-comete-light: var(--logo-comete-gradient-light); /** Dégradé comète, pointe de la queue (repris du logo) */
   --spinner-color-comete-dark: var(--logo-comete-gradient-dark); /** Dégradé comète, tête (repris du logo) */

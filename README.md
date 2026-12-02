@@ -201,7 +201,7 @@ Autres exemples :
 - `text.default.subtlest.default` : « Texte tertiaire. Exemples : métadonnées, horodatage, aide sous un champ, placeholder. Pas pour un texte essentiel ni pour un texte désactivé. »
 - `border.focused.default` : « Anneau de focus clavier des éléments interactifs. Pas pour indiquer une sélection ou un survol seul. Sur fond sombre ou inversé, utiliser border.focused.inverted. »
 
-**Ce que le test vérifie** : pas de hex, pas de valeur en px, pas de « en clair » ni « en sombre », pas de numéro de version, 240 caractères au plus, pas de texte identique au nom, préfixe `DEPRECATED : ` exactement sur les tokens dépréciés, et un remplaçant cité qui existe et n'est pas lui-même déprécié. Les écarts antérieurs à la règle sont figés dans `tests/descriptions.baseline.json` : la liste ne peut que diminuer. Une description corrigée doit être retirée de la liste, sinon le test échoue aussi.
+**Ce que le test vérifie** : pas de hex, pas de valeur (px, rem, %, nombre seul), pas de nom de couleur (jaune, rouge, vert, bleu, navy…), pas de tiret cadratin ni de point-virgule, des tokens cités qui existent et ne sont pas dépréciés, pas de « en clair » ni « en sombre », pas de numéro de version, 240 caractères au plus, pas de texte identique au nom, préfixe `DEPRECATED : ` exactement sur les tokens dépréciés, et un remplaçant cité qui existe et n'est pas lui-même déprécié. Les écarts antérieurs à la règle sont figés dans `tests/descriptions.baseline.json` : la liste ne peut que diminuer. Une description corrigée doit être retirée de la liste, sinon le test échoue aussi.
 
 ## Architecture
 

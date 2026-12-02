@@ -1,0 +1,138 @@
+{
+  "$description": "Usages des couleurs dans les emails HTML Comète (thème clair seul). Source de la section 2 des « Règles emails Comète ». Régénérer le tableau avec pnpm emails:colors.",
+  "usages": [
+    {
+      "usage": "Fond de page (autour de la carte)",
+      "token": "surface.sunken.default"
+    },
+    {
+      "usage": "Fond de la carte",
+      "token": "surface.default"
+    },
+    {
+      "usage": "Bordure de la carte, séparateurs",
+      "token": "border.neutral.subtlest"
+    },
+    {
+      "usage": "Bordure du mot d’une personne",
+      "token": "border.neutral.subtle"
+    },
+    {
+      "usage": "Bandeau d’en-tête, pied de page",
+      "token": "surface.comete"
+    },
+    {
+      "usage": "Titre sur le bandeau",
+      "token": "text.on-dark-surface.neutral.boldest.default",
+      "on": "surface.comete",
+      "role": "text"
+    },
+    {
+      "usage": "Texte secondaire sur le bandeau",
+      "token": "text.on-dark-surface.comete.primary.boldest.default",
+      "on": "surface.comete",
+      "role": "text"
+    },
+    {
+      "usage": "Texte du pied de page",
+      "token": "text.on-dark-surface.neutral.subtle.default",
+      "on": "surface.comete",
+      "role": "text"
+    },
+    {
+      "usage": "Titres de section (h2) et titres de bloc",
+      "token": "text.comete.primary.boldest.default",
+      "on": "surface.default",
+      "role": "text"
+    },
+    {
+      "usage": "Texte courant",
+      "token": "text.default.boldest.default",
+      "on": "surface.default",
+      "role": "text"
+    },
+    {
+      "usage": "Texte secondaire, mentions",
+      "token": "text.default.subtle.default",
+      "on": "surface.default",
+      "role": "text"
+    },
+    {
+      "usage": "Liens dans le texte (sur la carte blanche uniquement)",
+      "token": "button.color.link.comete.text.default",
+      "on": "surface.default",
+      "role": "text"
+    },
+    {
+      "usage": "Bouton principal (fond)",
+      "token": "background.comete.primary.bold.default"
+    },
+    {
+      "usage": "Bouton principal (texte)",
+      "token": "text.on-dark-surface.neutral.boldest.default",
+      "on": "background.comete.primary.bold.default",
+      "role": "text"
+    },
+    {
+      "usage": "Tuile d’icône, encadré de contact (fond)",
+      "token": "background.comete.primary.subtlest.default"
+    },
+    {
+      "usage": "Texte dans l’encadré de contact",
+      "token": "text.default.boldest.default",
+      "on": "background.comete.primary.subtlest.default",
+      "role": "text"
+    },
+    {
+      "usage": "Icônes (dans la tuile)",
+      "token": "icon.comete.primary",
+      "on": "background.comete.primary.subtlest.default",
+      "role": "icon"
+    },
+    {
+      "usage": "Encadré d’information (fond)",
+      "token": "background.information.subtlest.default"
+    },
+    {
+      "usage": "Encadré d’information (bordure)",
+      "token": "border.information.subtle"
+    },
+    {
+      "usage": "Encadré d’information (titre)",
+      "token": "text.information.bold.default",
+      "on": "background.information.subtlest.default",
+      "role": "text"
+    },
+    {
+      "usage": "Encadré d’avertissement (fond, et surlignage des [À CONFIRMER])",
+      "token": "background.warning.subtlest.default"
+    },
+    {
+      "usage": "Texte de l’encadré d’avertissement",
+      "token": "text.default.boldest.default",
+      "on": "background.warning.subtlest.default",
+      "role": "text"
+    },
+    {
+      "usage": "Accent décoratif (filet, pastille), jamais pour du texte",
+      "token": "background.comete.secondary.bold.default"
+    }
+  ],
+  "forbidden": [
+    {
+      "token": "text.default.subtlest.default",
+      "on": "surface.default",
+      "why": "texte tertiaire"
+    },
+    {
+      "token": "text.warning.bold.default",
+      "on": "background.warning.subtlest.default",
+      "why": "titre d’un encadré d’avertissement"
+    },
+    {
+      "token": "background.comete.secondary.bold.default",
+      "on": "surface.default",
+      "why": "jaune en texte"
+    }
+  ]
+}

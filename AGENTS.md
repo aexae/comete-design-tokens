@@ -68,6 +68,13 @@ ajouter une entrée à `tests/contrast.baseline.json` pour faire passer le test 
 Une famille (groupe DTCG) peut porter une `$description` : la doctrine commune. Même règle que les
 tokens. Elle est publiée dans `TOKENS.md` et `tokens.flat.json`.
 
+## Couleurs des emails
+
+`docs/emails/couleurs.json` associe chaque usage des emails HTML Comète à un token. `pnpm build &&
+pnpm emails:colors` régénère `docs/emails/couleurs-emails.md`, la section « Couleurs » des « Règles
+emails Comète » (OneDrive, Marque & Charte), et échoue sur un token absent ou déprécié ou un
+contraste insuffisant. Après un renommage de token, mettre à jour ce fichier.
+
 ## Lire les tokens sans parser le CSS
 
 `build/tokens.flat.json` (valeurs claire et sombre, alias, description, dépréciation) et

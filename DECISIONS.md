@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Couleurs des emails générées depuis les tokens
+
+- **Décision** (Axel, plan « descriptions », phase 4) : la section « Couleurs » des « Règles emails Comète » est générée (`pnpm emails:colors`) depuis `docs/emails/couleurs.json` (usage → token) et `build/tokens.flat.json`. Valeurs, contrastes et paires interdites suivent les tokens publiés, plus de copie à la main.
+- **Mise à jour des noms** (v4 sur tokens 0.19.0) : primitives et tokens de logo remplacés par des tokens sémantiques (`text.on-dark-surface.comete.primary.boldest.default` pour le texte secondaire du bandeau, `text.comete.primary.boldest.default` pour les titres, `surface.comete` pour le bandeau), tokens dépréciés remplacés (`surface.overlay.information`, `text.link`).
+- **Paire retirée des interdits** : le lien sur fond gris passe à 4,9:1 avec les valeurs actuelles. Le générateur refuse une paire interdite qui passe le seuil.
+
 ## 2026-12-02 — `border.surface.raise` et `border.surface.overlay` (0.65.0)
 
 - **Décision** (Axel) : « en raise et overlay theme light, ajoute un border subtle ». Depuis 0.58.0, `surface.raise` et `surface.overlay` sont blanches sur une page blanche en clair : seule l’ombre les détache.

@@ -12,6 +12,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Historique et tags complets : le build date chaque token (data/since.json).
+          fetch-depth: 0
 
       - uses: pnpm/action-setup@v5
         with:
@@ -36,8 +39,8 @@ jobs:
 
       - name: Verify committed build is up to date
         run: |
-          if ! git diff --exit-code --stat -- build/; then
-            echo "::error::Le CSS committé dans build/ est obsolète. Lancer 'pnpm build' et committer le résultat."
+          if ! git diff --exit-code --stat -- build/ data/; then
+            echo "::error::Le build committé (build/, data/since.json) est obsolète. Lancer 'pnpm build' et committer le résultat."
             exit 1
           fi
 

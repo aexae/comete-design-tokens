@@ -2,6 +2,7 @@ import StyleDictionary from "style-dictionary";
 import { transformGroups, formats } from "style-dictionary/enums";
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { extractVars } from "./src/css-utils.js";
 
 const CSS_DIR = "./build/css";
@@ -272,6 +273,7 @@ interface FlatToken {
   description: string;
   deprecated: string | null;
   pairs?: Record<string, string[]>;
+  since?: string;
 }
 const flatByTheme: Record<string, Map<string, FlatToken>> = {};
 const tokenValue = (value: unknown): string => (typeof value === "string" ? value : JSON.stringify(value));
@@ -325,11 +327,62 @@ const flatTokens: FlatToken[] = [...flatLight.values()].map((token) => ({
   ...token,
   dark: flatDark.get(token.path)?.light ?? token.light,
 }));
+// ─── Version d'introduction de chaque token (since) ───
+// Première version publiée (tag git) dont build/css contient la variable CSS. Un token absent de
+// tous les tags est introduit par la version en cours. Le résultat est committé dans
+// data/since.json, relu tel quel quand les tags ne sont pas disponibles (clone superficiel).
+// Les tags antérieurs au premier CSS committé ne sont pas lus : leurs tokens portent cette version.
+const SINCE_FILE = "data/since.json";
+const semver = (tag: string): number[] | null => {
+  const m = /^v?(\d+)\.(\d+)\.(\d+)$/.exec(tag);
+  return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : null;
+};
+const git = (...args: string[]): string => execFileSync("git", args, { encoding: "utf-8", maxBuffer: 64 * 1024 * 1024 });
+let knownSince: Record<string, string> = {};
+let tags: string[] = [];
+try {
+  tags = git("tag", "--list").split("\n").filter((tag) => semver(tag) !== null);
+} catch {
+  tags = [];
+}
+if (tags.length > 0) {
+  const ordered = tags
+    .map((tag) => ({ tag, v: semver(tag) as number[] }))
+    .sort((a, b) => a.v[0]! - b.v[0]! || a.v[1]! - b.v[1]! || a.v[2]! - b.v[2]!);
+  for (const { tag, v } of ordered) {
+    const files = git("ls-tree", "-r", "--name-only", tag, "--", "build/css")
+      .split("\n")
+      .filter((file) => file.endsWith(".css"));
+    for (const file of files) {
+      for (const match of git("show", `${tag}:${file}`).matchAll(/(--[\w-]+)\s*:/g)) {
+        knownSince[match[1]!] ??= v.join(".");
+      }
+    }
+  }
+} else if (fs.existsSync(SINCE_FILE)) {
+  knownSince = JSON.parse(fs.readFileSync(SINCE_FILE, "utf-8")) as Record<string, string>;
+}
+const sinceEntries: [string, string][] = [];
+for (const token of flatTokens) {
+  token.since = knownSince[token.css] ?? pkg.version;
+  sinceEntries.push([token.css, token.since]);
+}
+fs.mkdirSync(path.dirname(SINCE_FILE), { recursive: true });
+fs.writeFileSync(
+  SINCE_FILE,
+  `${JSON.stringify(Object.fromEntries(sinceEntries.sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))), null, 1)}\n`,
+);
+const compareVersions = (a: string, b: string): number => {
+  const [x, y] = [semver(a) ?? [0, 0, 0], semver(b) ?? [0, 0, 0]];
+  return x[0]! - y[0]! || x[1]! - y[1]! || x[2]! - y[2]!;
+};
+
 // Descriptions de groupes (familles) : Style Dictionary ne les émet pas, on les lit dans les sources.
 interface FlatGroup {
   path: string;
   tier: string;
   description: string;
+  since?: string;
 }
 const flatGroups: FlatGroup[] = [];
 const collectGroups = (node: Record<string, unknown>, prefix: string[], tier: string): void => {
@@ -356,6 +409,14 @@ for (const [tier, pattern] of [
   }
 }
 const groupDescription = new Map(flatGroups.map((group) => [group.path, group.description]));
+// Un groupe est introduit avec son plus ancien token.
+for (const group of flatGroups) {
+  const versions = flatTokens
+    .filter((token) => token.path.startsWith(`${group.path}.`) && token.tier === group.tier)
+    .map((token) => token.since ?? pkg.version)
+    .sort(compareVersions);
+  if (versions[0]) group.since = versions[0];
+}
 
 // ─── Contrastes des paires déclarées ($extensions["fr.aexae.comete"].pairs) ───
 // Chaque fond déclare les textes, icônes et bordures posés dessus. Le ratio WCAG est

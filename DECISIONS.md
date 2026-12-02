@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Version d’introduction des tokens (0.66.0)
+
+- **Décision** (Axel, maquette Figma du Token Explorer, nœud 21625:3631) : l’explorateur affiche « Introduit dans la version X » sous chaque famille. Le champ `since` est ajouté à chaque token et à chaque groupe de `tokens.flat.json`.
+- **Calcul** : première version publiée (tag git) dont `build/css` contient la variable CSS, sinon la version en cours. Committé dans `data/since.json` pour les clones sans tags. La CI récupère l’historique complet et vérifie que le fichier est à jour.
+- **Limites** : un renommage compte comme une introduction. Les tokens antérieurs au premier CSS committé portent 0.14.0. Pas de version dans les descriptions (règle inchangée) : c’est une métadonnée.
+
 ## 2026-12-02 — Couleurs des emails générées depuis les tokens
 
 - **Décision** (Axel, plan « descriptions », phase 4) : la section « Couleurs » des « Règles emails Comète » est générée (`pnpm emails:colors`) depuis `docs/emails/couleurs.json` (usage → token) et `build/tokens.flat.json`. Valeurs, contrastes et paires interdites suivent les tokens publiés, plus de copie à la main.

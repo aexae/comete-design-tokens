@@ -236,7 +236,8 @@ Le build se déroule en quatre passes :
 
 Le build produit aussi deux fichiers pour les consommateurs qui ne lisent pas le CSS (autres langages, outils, assistants IA). Les commentaires `/** … */` du CSS disparaissent à la minification : ces fichiers sont le canal durable des descriptions.
 
-- `build/tokens.flat.json` (export `@aexae/comete-design-tokens/flat`) : un enregistrement par token, `path` (notation à points), `css` (nom de la variable), `tier` (`base`, `theme`, `component`), `type`, `light` et `dark` (valeurs résolues), `alias` (token aliasé directement), `description`, `deprecated` (raison et remplaçant, ou `null`).
+- `build/tokens.flat.json` (export `@aexae/comete-design-tokens/flat`) : un enregistrement par token, `path` (notation à points), `css` (nom de la variable), `tier` (`base`, `theme`, `component`), `type`, `light` et `dark` (valeurs résolues), `alias` (token aliasé directement), `description`, `deprecated` (raison et remplaçant, ou `null`), `since` (version qui a introduit le token sous ce nom). Chaque groupe porte aussi `since`, la version de son plus ancien token.
+- **Version d’introduction (`since`)** : le build lit les tags git (`build/css` de chaque version publiée) et retient la première version qui contient la variable CSS. Un token absent de tous les tags reçoit la version en cours. Le résultat est committé dans `data/since.json`, relu tel quel sans tags (clone superficiel), et vérifié par la CI (historique complet). Un renommage compte comme une introduction. Les tokens déjà présents dans le premier CSS committé (0.14.0) portent cette version, même s’ils sont plus anciens.
 - `build/TOKENS.md` (export `@aexae/comete-design-tokens/TOKENS.md`) : les mêmes tokens en tables Markdown par niveau et par famille, dépréciés à part. Lisible par un humain ou une IA sans outillage.
 
 ### Contrastes : paires déclarées et calculées

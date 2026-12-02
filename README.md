@@ -38,9 +38,9 @@ Les fichiers JSON sources sont également exposés : `@aexae/comete-design-token
 
 ```css
 .component {
-  color: var(--text-default);
-  background: var(--background-neutral-default);
-  border: 1px solid var(--border-default);
+  color: var(--text-default-boldest-default);
+  background: var(--background-neutral-subtle-default);
+  border: 1px solid var(--border-neutral-subtle);
   border-radius: var(--radius075);
   padding: var(--space100) var(--space200);
   box-shadow: var(--elevation-small);
@@ -62,13 +62,13 @@ Trois niveaux de résolution :
 
 ## Contenu
 
-Un fichier CSS — `build/css/comete-tokens.css` — contenant **640 custom properties** : 396 primitives et 244 tokens sémantiques (déclinés light + dark).
+Un fichier CSS — `build/css/comete-tokens.css` — contenant **629 custom properties** : 385 primitives et 244 tokens sémantiques (déclinés light + dark).
 
 ### Primitives
 
 | Groupe | Contenu |
 |---|---|
-| Couleur | 16 palettes chromatiques : `comete-blue`, `comete-yellow`, `blue`, `blue-grey`, `cool-grey`, `green`, `lime`, `magenta`, `orange`, `purple`, `red`, `teal`, `turquoise`, `yellow`, `grey-solid`, `dark-grey-solid` — échelle 50 → 950 ; plus `black` et `white` en échelle d'opacité (0 → 100) |
+| Couleur | 15 palettes chromatiques : `comete-blue`, `comete-yellow`, `blue`, `blue-grey`, `cool-grey`, `green`, `lime`, `magenta`, `orange`, `purple`, `red`, `teal`, `turquoise`, `grey-solid`, `dark-grey-solid` — échelle 50 → 950 ; plus `black` et `white` en échelle d'opacité (0 → 100) |
 | Typographie | 2 familles (`--font-family-primary` = Noto Sans, `--font-family-code` = Noto Sans Mono), 4 graisses, 2 échelles de taille (`ui-*` et `hero-*`), line-heights, letter-spacings, paragraph spacing / indent |
 | Espacement | `--space0` → `--space1600` |
 | Sizing | `--size0` → `--size12800` |
@@ -97,17 +97,16 @@ Base : `--space100` vaut **8 px**. Chaque cran suit la formule `(numéro / 100) 
 
 ### Sémantiques
 
-Sept familles (plus `surface`), déclinées par **intention** puis par **état** (`default`, `hovered`, `pressed`, `disabled`, `selected`) :
+Six familles (plus `surface`), déclinées par **intention**, puis par **niveau** (`subtlest`, `subtle`, `bold`, `boldest`), puis par **état** (`default`, `hovered`, `pressed`). Les noms suivent les variables Figma de la collection `semantics`. Les compteurs excluent les tokens dépréciés, gardés comme alias le temps de la migration :
 
 | Famille | Intentions |
 |---|---|
-| `--background-*` (135) | `field`, `neutral`, `comete`, `brand`, `selected`, `focused`, `disabled`, `success`, `warning`, `critical`, `information`, `accent`, `cycle` |
-| `--surface-*` (20) | `default`, `sunken`, `raise`, `overlay`, `mask`, `comete`, `inverted` (voir la doctrine background vs surface) |
-| `--border-*` (39) | `default`, `neutral`, `subtle`, `bold`, `focused`, `focus-inverted`, `selected`, `selected-inverted`, `inverted`, `invisible`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `day`, `night`, `disabled` |
-| `--text-*` (53) | `default`, `subtle`, `subtlest`, `inverted`, `subtle-inverted`, `link`, `selected`, `disabled`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-light-surface`, `on-dark-surface` |
-| `--icon-*` (24) | `default`, `bold`, `subtle`, `subtlest`, `inverted`, `selected`, `disabled`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `day`, `night`, `on-light-surface`, `on-dark-surface` |
+| `--background-*` (158) | `field`, `neutral`, `inverted`, `comete`, `brand`, `selected`, `focused`, `success`, `warning`, `critical`, `information`, `accent` |
+| `--surface-*` (22) | `default`, `sunken`, `raise`, `overlay`, `mask`, `comete`, `inverted` (voir la doctrine background vs surface) |
+| `--border-*` (34) | `neutral` (`subtlest` à `boldest`), `focused` et `selected` (`default`, `inverted`), `inverted`, `invisible`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent` |
+| `--text-*` (445) | `default`, `inverted`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, chacun en `subtlest` / `subtle` / `bold` / `boldest` × état. `on-dark-surface` et `on-light-surface` reprennent la même grille pour `neutral` et chaque couleur. `selected`, `link` (déprécié) |
+| `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
 | `--logo-*` (7) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark` |
-| `--blanket-*` (1) | voile plein écran des couches modales (le voile local est `--surface-mask-*`) |
 
 #### `comete-*` vs `brand-*`
 

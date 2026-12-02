@@ -2,7 +2,9 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
-## 2026-11-30 — Échelle de breakpoints watch → tv (0.52.0, CASSANT)
+## 2026-12-02 — Échelle de breakpoints watch → tv (0.56.0, CASSANT)
+
+> Décidé le 2026-11-30 (PR #11), publié en 0.56.0 : 0.52.0 à 0.55.0 ont été prises entre-temps.
 
 - **Décision** (Axel) : six breakpoints aux noms explicites, préfixés `breakpoint` :
   `--breakpoint-watch` 0, `--breakpoint-mobile` 280, `--breakpoint-tablet` 600,
@@ -17,6 +19,43 @@
   `base/breakpoints` (code syntax `var(--breakpoint-*)`). Sortie Omnis : `breakpointWatch`…
 - **Limite** : un `@media` / `@container` ne lit pas `var()` ; les CSS du DS recopient les
   valeurs sous la garde de `breakpoints.test.ts`.
+
+## 2026-12-02 — Surfaces surélevées, Banner et Avatar calés sur Figma (0.55.0)
+
+- **Surfaces** (Axel, ajustées dans Figma) : `surface.raise.default` passe à `grey.solid.50` en clair et `dark-grey.solid.300` en sombre (était `white.100` / `dark-grey.solid.100`). Nouveaux `surface.raise.hovered` (`grey.solid.100` / `dark-grey.solid.400`) et `surface.raise.pressed` (`grey.solid.200` / `dark-grey.solid.500`). `surface.overlay.default` sombre passe à `dark-grey.solid.300`. En sombre, raise et overlay se détachent enfin de `surface.default`.
+- **Figma** : la syntaxe de code de `surface/raise/hovered` et `pressed` pointait sur `surface-raise-default`, corrigée.
+- **Banner** (Axel, Figma) : textes et icônes des variantes announcement, success et information en `text.on-dark-surface.neutral.boldest.default` et `icon.on-dark-surface` (blanc fixe), comme critical. Success en sombre reste sous AA (3,6:1, voir TODO).
+- **Avatar** (Axel) : « passe les textes en boldest ». `avatar.color.{comete,accent-*}.text` passent du niveau `bold` à `boldest`, dans Figma et dans le code. neutral l'était déjà, selected reste sur `text.selected`.
+
+## 2026-12-02 — Audit code ↔ Figma, gris sombres, blanket en composant (0.54.0)
+
+- **Gris sombres** (Axel) : « met à jour les trois gris sombres dans le code ». `dark-grey.solid.50/100/200` passent à `#18181a`, `#1d1d1f`, `#202124` comme dans Figma (étaient `#1f1f21`, `#242528`, `#2b2c2f`). Les surfaces sombres (`default`, `raise`, `overlay`, `sunken`) foncent.
+- **Bottom nav** (Axel) : `bottom-nav.spacing.padding-x` passe de `Space050` (4 px) à `Space150` (12 px), changé dans Figma.
+- **QuickActionsMenu** (Axel) : `quick-actions-menu.item.color.background.default` aliase `background.neutral.subtlest.default` (était `surface.default`), comme hovered et pressed. L'élévation de l'item reste `elevation.medium` : Figma l'applique par le style d'effet `elevation/elevation-3`, identique, pas par une variable.
+- **Palette `yellow` supprimée** (Axel) : 11 primitives absentes de Figma depuis le 2026-11-20, plus aliasées par aucun token ni lues par le DS, les icônes ou Comète SQL. Cassant pour un éventuel lecteur direct de `--yellow-*`.
+- **Blanket aligné sur Figma** (Axel) : `blanket.default/hovered/pressed` quittent `theme/{light,dark}.json` pour `tokens/component/blanket/`, comme la variable Figma `component/blanket/*`. Mêmes noms CSS et Omnis, mêmes valeurs (alias de `surface.mask.*`, déclarés en `var()` dans le bloc composants).
+- **Tokens disabled dépréciés** : gardés tels quels (Comète SQL lit encore `textDisabled` et `backgroundDisabledDefault`). Le DS passe à l'opacité, leur remplacement documenté.
+
+## 2026-12-02 — Bordures on-surface, texte blanc des boutons pleins (0.53.0)
+
+- **Bordures on-surface** (Axel) : « il nous faut les tokens border on-dark-surface et on-light-surface, recréé-les comme pour icon ». Créés dans Figma puis dans le code : `border.on-dark-surface` (blanc) et `border.on-light-surface` (cool-grey.950), plus une variante par couleur (comete, brand, statuts, 5 accents). La variante on-dark prend la valeur sombre de `border.<couleur>.bold`, on-light sa valeur claire, fixes dans les deux thèmes. `border.on-dark-surface` n'est plus déprécié.
+- **Boutons contained colorés** : le texte passe de `text.inverted.boldest` à `text.on-dark-surface.neutral.boldest` (blanc fixe), comme dans la collection Figma `component` (comete, brand, success, information, 5 accents). warning garde `on-light-surface`, critical était déjà en blanc.
+- **Bottom nav** : `bottom-nav.color.action.cradle` aliase `bottom-nav.color.background`, comme dans Figma (était `background.field.default`).
+- **Figma** : l'alias cassé de `quick-actions-menu/color/blanket` pointe sur `blanket/default`.
+- **Vérification** : la collection Figma `component` (couleurs) a été comparée aux tokens de composant du code, plus aucun écart.
+
+## 2026-12-01 — Textes, icônes et bordures calés sur la collection Figma `semantics` (0.52.0)
+
+- **Décision** (Axel) : « recheck bien tous les tokens figma et reporte dans le code ». Figma fait foi, sauf pour ce qu'il ne gère pas (élévation). Les 708 variables non dépréciées de `semantics` sont reprises à l'identique, noms et valeurs (vérifié par empreintes contre Figma : 0 écart).
+- **Textes** : grille `text.<famille>.<subtlest|subtle|bold|boldest>.<default|hovered|pressed>` pour `default`, `inverted` et les 11 couleurs (comete, brand, success, warning, critical, information, 5 accents). `on-dark-surface` et `on-light-surface` reprennent la grille pour `neutral` et chaque couleur, avec une valeur fixe dans les deux thèmes. Paliers des couleurs : 500/600/700/800 en clair, 600/500/400/300 en sombre. Neutre clair 500/700/900/950, sombre 500/300/100/50. Les anciens textes deviennent `bold` (couleurs) ou `boldest` (`text.default`, `text.inverted`, `on-*-surface`). `text.selected` passe en `text.selected.default` (700 en clair). `text.link` reste déprécié dans le code.
+- **Icônes** : pas de niveau `default` (`icon.comete`, `icon.success`…). Le neutre passe en `icon.neutral.<subtlest|subtle|bold|boldest>`, cool-grey (`icon.default` était en blue-grey). Nouvelles icônes `icon.on-dark-surface.<couleur>` et `icon.on-light-surface.<couleur>`.
+- **Bordures** : `border.neutral.<subtlest|subtle|bold|boldest>` (ex `border.subtle`, `border.default`, `border.bold`, `border.neutral`), `border.focused.<default|inverted>`, `border.selected.<default|inverted>`. `neutral.bold` sombre à 500.
+- **Fonds et surfaces** : 152 valeurs alignées (bold sombres à 600 ou 500, boldest clairs en 800/900/950, subtlest sombres en 900/800/700, surfaces sombres en `dark-grey.solid`, `surface.mask` sombre en `grey.alpha`).
+- **Dépréciés** (alias gardés, 92 au total) : 64 renommages pointent sur le nouveau nom. `background.cycle.*`, `icon.comete.boldest` et `icon.brand.boldest` sont dépréciés dans Figma. `border.on-dark-surface`, `border.day.*`, `border.night.*`, `icon.day` et `icon.night` ont été retirés de Figma, sans remplaçant.
+- **Blanket** : `blanket.default` aliase `surface.mask.default` comme la variable Figma `component/blanket/default` (le sombre passe de `dark-grey.alpha.500A` à `grey.alpha.500A`). Ajout de `blanket.hovered` et `blanket.pressed`, alias de `surface.mask.hovered` et `pressed`, présents dans Figma.
+- **Figma** : code syntax WEB de toutes les variables `semantics` alignée sur leur nom (bordures, textes on-surface neutres, icônes) et des trois variables `component/blanket/*`.
+- **Build** : un token qui est aussi un groupe (`icon.comete` et `icon.comete.boldest`) s'écrit `"$root"` (convention DTCG). Transform `name/root` pour la CSS et Omnis. Les références `{x.$root}` des tokens de composant sont réécrites en `var(--x)`, garde d'échec si une référence reste brute.
+- **Non cassant** pour les noms : chaque ancien nom CSS et chaque clé Omnis existent encore. Les valeurs changent, y compris derrière les alias (`--text-comete-default` passe de 900 à 700 en clair). Les tokens de composant pointent sur les nouveaux noms (178 références).
 
 ## 2026-11-27 — `accent.turquoise.subtle` en clair calé sur Figma (0.51.1)
 

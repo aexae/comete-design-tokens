@@ -5,6 +5,16 @@ import path from "node:path";
 import { extractVars } from "./src/css-utils.js";
 
 const CSS_DIR = "./build/css";
+
+// Un token qui est aussi un groupe (ex. `icon.comete` et `icon.comete.boldest`) s'écrit
+// `"$root"` dans le JSON (convention DTCG). Son nom de sortie est celui du groupe.
+StyleDictionary.registerTransform({
+  name: "name/root",
+  type: "name",
+  filter: (token) => token.path.at(-1) === "$root",
+  transform: (token) => token.name.replace(/-?[Rr]oot$/, ""),
+});
+const CSS_TRANSFORMS = [...(StyleDictionary.hooks.transformGroups[transformGroups.css] ?? []), "name/root"];
 const semanticPrefixes = [
   "background",
   "surface",
@@ -25,7 +35,7 @@ const baseSD = new StyleDictionary({
   source: ["tokens/base/**/*.json"],
   platforms: {
     css: {
-      transformGroup: transformGroups.css,
+      transforms: CSS_TRANSFORMS,
       buildPath: `${CSS_DIR}/`,
       files: [
         {
@@ -48,7 +58,7 @@ for (const theme of ["light", "dark"]) {
     source: ["tokens/base/**/*.json", `tokens/theme/${theme}.json`],
     platforms: {
       css: {
-        transformGroup: transformGroups.css,
+        transforms: CSS_TRANSFORMS,
         buildPath: `${CSS_DIR}/`,
         files: [
           {
@@ -86,6 +96,7 @@ const COMPONENTS = new Set([
   "side-nav",
   "bottom-nav",
   "quick-actions-menu",
+  "blanket",
 ]);
 const isComponentToken = (token: { path: string[] }) => COMPONENTS.has(token.path[0] ?? "");
 const componentSD = new StyleDictionary({
@@ -97,7 +108,7 @@ const componentSD = new StyleDictionary({
   ],
   platforms: {
     css: {
-      transformGroup: transformGroups.css,
+      transforms: CSS_TRANSFORMS,
       buildPath: `${CSS_DIR}/`,
       files: [
         {
@@ -128,7 +139,7 @@ const pkg = JSON.parse(fs.readFileSync("./package.json", "utf-8")) as { version:
 type TokenNode = { $value?: unknown; [key: string]: unknown };
 const flattenTokens = (node: TokenNode, prefix: string[] = [], out: Record<string, TokenNode> = {}) => {
   for (const [key, value] of Object.entries(node)) {
-    if (key.startsWith("$") || value === null || typeof value !== "object") continue;
+    if ((key.startsWith("$") && key !== "$root") || value === null || typeof value !== "object") continue;
     const child = value as TokenNode;
     if ("$value" in child) out[[...prefix, key].join(".")] = child;
     else flattenTokens(child, [...prefix, key], out);
@@ -226,7 +237,7 @@ for (const theme of ["light", "dark"]) {
     source: ["tokens/base/**/*.json", `tokens/theme/${theme}.json`, "tokens/component/**/*.json"],
     platforms: {
       omnis: {
-        transforms: ["attribute/cti", "name/camel", "color/omnis", "dimension/omnis-px"],
+        transforms: ["attribute/cti", "name/camel", "name/root", "color/omnis", "dimension/omnis-px"],
         backdrop,
         buildPath: `${OMNIS_DIR}/`,
         files: [
@@ -248,7 +259,11 @@ for (const theme of ["light", "dark"]) {
 const primitives = fs.readFileSync(path.join(CSS_DIR, "_primitives.css"), "utf-8");
 const lightCSS = fs.readFileSync(path.join(CSS_DIR, "_semantic.light.css"), "utf-8");
 const darkCSS = fs.readFileSync(path.join(CSS_DIR, "_semantic.dark.css"), "utf-8");
-const componentCSS = fs.readFileSync(path.join(CSS_DIR, "_component.css"), "utf-8");
+// outputReferences ne convertit pas une référence à un `$root` : on la remplace par le var() du groupe.
+const componentCSS = fs
+  .readFileSync(path.join(CSS_DIR, "_component.css"), "utf-8")
+  .replace(/\{([\w.-]+)\.\$root\}/g, (_, ref: string) => `var(--${ref.replaceAll(".", "-")})`);
+if (/\{[\w.$-]+\}/.test(componentCSS)) throw new Error("Référence non résolue dans _component.css");
 
 const unified = `/**
  * Comète Design Tokens

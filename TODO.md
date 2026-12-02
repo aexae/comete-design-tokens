@@ -2,6 +2,41 @@
 
 > Failles, faiblesses et pistes d'amélioration signalées au fil des échanges.
 
+## Audit code ↔ Figma après 0.53.0 (2026-12-02)
+
+Comparaison des 2 470 variables Figma (hors `DEPRECATED-components`) avec `build/css/comete-tokens.css` 0.53.0 : valeurs résolues en clair et en sombre pour le sémantique, cible d'alias pour les composants. Tout le reste est aligné.
+
+- ~~**`dark-grey.solid` 50, 100 et 200**~~ : FAIT en 0.54.0.
+- ~~**`bottom-nav.spacing.padding-x`**~~ : FAIT en 0.54.0.
+- **4 tokens disabled dépréciés** : le DS passe à l'opacité (0.54.0, demande d'Axel). Les tokens restent tant que Comète SQL lit `textDisabled` et `backgroundDisabledDefault`. Dans Figma, Checkbox, TextField, Tabs (et sans doute d'autres) lient encore leur disabled aux variables `DEPRECATED-*` : à repasser en opacité pour que Figma et le code rendent pareil.
+- **Breakpoints** : Figma `watch` → `tv`, code 0.53.0 encore `sm` / `md` / `lg`. ~~Couvert par la PR #11~~ : FAIT en 0.56.0.
+- **Absent de Figma** : `easing.emphasized`. À créer dans Figma ou à déprécier. ~~Palette `yellow`~~ supprimée en 0.54.0.
+- **Figma, code syntax manquante** : `base/typography/font-family/noto-sans-mono` n'a pas de syntaxe WEB (`var(--font-family-noto-sans-mono)`), alors que `font-family/code` l'aliase.
+- **Attendus, rien à faire** : 71 alias dépréciés de migration n'existent que dans le code. `quick-actions-menu.item.elevation` n'existe que dans le code (l'élévation fait exception, le code fait foi). ~~`blanket.*` dans le thème~~ : passé en token de composant en 0.54.0.
+
+## Audit Figma ↔ 0.54.0 et contrastes (2026-12-02, session remap-comete-button-colors)
+
+- ~~**Banner, Figma modifié après 0.54.0**~~ : FAIT en 0.55.0. `banner.color.{announcement,success,information}.{text,icon}` pointent dans Figma sur `text.on-dark-surface.neutral.boldest.default` et `icon.on-dark-surface` (blanc fixe), le code sur `text.inverted.boldest.default` et `icon.inverted`. À reporter. Banner success en sombre : blanc sur `#009b60` à 3,59:1, sous AA (l'encre faisait 4,05:1, sous AA aussi).
+- **Boutons contained survolés et pressés en sombre** : le texte reste blanc alors que les fonds s'éclaircissent (500 puis 400). 116 paires d'état sous AA, par exemple turquoise 1,27, success 1,85, comete et brand 2,16, information 2,3. Outlined et subtle survolés en sombre aussi : critical 2,27, warning 2,33, accents vers 2,5.
+- **`icon.inverted` sur `comete.bold` sombre** : 2,64:1, sous 3:1 (comete.bold sombre est à 600, le 3,4 à 3,6 noté plus bas datait du palier 500). Touche l'icône du bouton d'action de la BottomNav.
+- **Libellés en `text.subtlest`** (label par défaut de la BottomNav, sous-titre de la SideNav, description de l'état vide) : 3,94:1 en clair, 4,27:1 en sombre. Ce sont de vrais libellés.
+- **Sélection à 4,49:1 en clair** (comete 700 sur comete 100) : label sélectionné de la BottomNav, item sélectionné de la SideNav, Avatar comete et selected. Il manque un cran.
+- **Avatar** (mesures avant le passage des textes en `boldest`, 0.55.0, à refaire) : texte accent purple 3,63, magenta 3,83, blue-grey 3,8 en sombre, turquoise 3,49 en clair. Icônes turquoise 2,25 et magenta 2,86 en clair.
+- **Texte bold sur fonds subtle et subtlest de sa famille** (tags, callouts) : warning 3,7 (subtlest clair) et 3,3 (subtle clair), critical 2,94 (subtle sombre), comete et brand 3,33 (subtle sombre), accents 3,0 à 3,8 en sombre. `text.link` sur sunken clair : 4,31.
+
+## Suites du calage textes, icônes et bordures sur Figma (0.52.0, 2026-12-01)
+
+- ~~**PR #11 (breakpoints)**~~ : fusionnée et publiée en 0.56.0.
+
+- **Texte blanc des boutons contained sur bold, sous AA au repos** (0.53.0) : comete 4,0:1 dans les deux thèmes (comete.bold à 600), brand 4,0:1 en sombre, success et teal 3,6:1 en sombre, turquoise 2,5:1 partout. Libellé de 14 px, donc 4,5:1 requis. Pistes : comete.bold clair à 700 (comme brand), success et teal sombres à 700/600, turquoise en texte foncé (`on-light-surface`, 5,8:1 en sombre). Arbitrage Axel.
+- **Textes subtlest et subtle sous AA** : au niveau bold, warning (4,0) et turquoise (3,9) en clair, critical (4,3) et blue-grey (3,8) en on-dark-surface. subtlest et subtle sont sous 4,5 dans la plupart des familles, attendu pour des niveaux secondaires mais à documenter.
+- **DS à migrer au bump** : 693 `var(--…)` du DS (src et stories) visent un token déprécié, dont environ 620 nouveaux. Principaux : `--text-default-default` (112), `--text-subtlest-default` (90), `--text-subtle-default` (73), `--border-default` (65), `--text-inverted-default` (48), `--border-focused` (28), `--border-subtle` (26). Les gardes de tokens dépréciés du DS échoueront tant que la migration n'est pas faite. Plus `generateBrandTheme.ts` (brand bold et textes brand).
+- **Comète SQL (Omnis)** : `oTheme` lit 18 clés dépréciées (`textDefaultDefault`, `borderDefault`, `borderSubtle`, `textSelected`, `backgroundCycle*`…). Elles existent toujours, à remplacer avant leur suppression.
+- **416 tokens créés sans description** : la grille des textes, les icônes on-surface et les bordures renommées n'ont pas de `$description`. À écrire (usage, jamais la valeur).
+- **Variables Figma** : `logo/comete/inverted` et `subtle-inverted` sont masqués à la publication. L'alias cassé de `component/quick-actions-menu/color/blanket` est réparé (2026-12-02). Corrigé par Axel le 2026-12-02 : `text/inverted/subtle/default` publié, `text/link` préfixé `DEPRECATED-`.
+- **Élévation sombre plate** : `surface.default`, `surface.raise.default` et `surface.overlay.default` valent tous `dark-grey.solid.100` en sombre. Seules les ombres distinguent les niveaux.
+- **`$root`** : convention DTCG, mais Style Dictionary 5 ne la gère pas nativement (nom en `-root`, `outputReferences` non converti). Contournée dans `build.ts`. À retirer si une version de Style Dictionary la prend en charge.
+
 ## Suites du renommage `subtler` → `subtle` (0.50.0, 2026-11-27)
 
 - **Comète SQL (Omnis)** : les clés `background*Subtler*`, `backgroundSelectedSubtlest*` et `backgroundCycle*Subtlest*` n'existent plus dans la sortie Omnis. La classe `oTheme` doit lire les nouvelles clés avant de consommer la 0.50.0, sinon les couleurs concernées reviennent vides.

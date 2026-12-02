@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Descriptions synchronisées vers Figma
+
+- **Décision** (Axel) : « merge la PR #9 et synchronise Figma ». Les 1 631 variables Figma qui ont un équivalent dans le code (hors collection `DEPRECATED-components`) portent la même description que le `$description` du JSON. Vérification par empreinte de chaque texte : 1 631 concordent.
+- **Typographie** : Figma réencode `'`, `<` et `>` en entités HTML. Les descriptions passent à l'apostrophe typographique (’) et n'utilisent plus de chevrons, dans le JSON comme dans Figma, pour garder un texte identique. La garde le vérifie.
+- **Méthode** : la correspondance passe par la syntaxe de code WEB des variables (`var(--nom)`). Les états `hovered` et `pressed` sont générés à partir du nom de la variable, puis contrôlés contre le texte du code. Le REST des variables n'est pas utilisable (plan Enterprise requis), la synchro passe par le plugin.
+
 ## 2026-12-02 — Surfaces : états, `raise` et `sunken` en clair, overlays colorés dépréciés (0.58.0)
 
 - **Doctrine amendée** (Axel, audit des Card de 11 DS) : une surface peut porter un état d'interaction quand le contenant entier est la cible (carte, tuile). C'est le modèle d'Atlassian (`elevation.surface.raised.hovered`), de Polaris, de Fluent et de Carbon. Le mélange d'une surface au repos et d'un background en état reste proscrit.

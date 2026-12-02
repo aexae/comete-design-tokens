@@ -4,7 +4,7 @@
 
 ## Après la synchro des descriptions vers Figma (2026-12-02)
 
-- **`logo/placeholder/default`** existe dans Figma (collection `semantics`, syntaxe `var(--logo-placeholder-default)`) mais pas dans le code. À créer dans les tokens ou à supprimer de Figma.
+- ~~**`logo/placeholder/default`**~~ : créé dans le code en 0.60.0.
 - **Sans équivalent Figma** : `easing.emphasized` (à créer dans `base/easing`), `quick-actions-menu.item.elevation` (l'élévation passe par un style d'effet dans Figma, attendu).
 - **17 variables `DEPRECATED-*` de Figma sans syntaxe de code** (`border/success`, `skeleton/default`, `text/day`…) : déjà retirées du code, à supprimer de Figma quand plus aucun nœud ne les lie.
 - **Synchro future** : toute description modifiée dans le JSON doit être recopiée dans Figma. Un script de comparaison (empreintes, comme celui du 2026-12-02) serait à outiller dans `scripts/` pour la rejouer en un geste.

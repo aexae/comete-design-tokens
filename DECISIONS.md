@@ -2,6 +2,10 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — logo.placeholder.default (0.60.0)
+
+- **Décision** (Axel) : « logo/placeholder/default : crée-le dans le code ». Le token reprend la variable Figma : `cool-grey.600` en clair, `cool-grey.200` en sombre. Il colore le logo client neutre des bases de démo (28 nœuds du composant Logo dans Figma). Description réécrite selon la règle et recopiée dans Figma.
+
 ## 2026-12-02 — Tokens de composant `card` (0.59.0)
 
 - **Décision** (Axel, après l'audit des Card de 11 DS) : 127 tokens `card.*` créés selon la règle de nommage.

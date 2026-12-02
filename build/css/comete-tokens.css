@@ -1230,6 +1230,7 @@
   --logo-comete-subtle-inverted: #b5c1c4; /** Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s’inverse avec le thème. */
   --logo-comete-gradient-dark: #f8bf01; /** Teinte foncée du dégradé du logo Comète (apparence gradient). */
   --logo-comete-gradient-light: #fff146; /** Teinte claire du dégradé du logo Comète (apparence gradient). */
+  --logo-placeholder-default: #596b70; /** Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). */
 }
 
 /* ── Semantic (dark) ─────────────────────────────────────────── */
@@ -2060,6 +2061,7 @@
   --logo-comete-subtle-inverted: #596b70; /** Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s’inverse avec le thème. */
   --logo-comete-gradient-dark: #f8bf01; /** Teinte foncée du dégradé du logo Comète (apparence gradient). */
   --logo-comete-gradient-light: #fff146; /** Teinte claire du dégradé du logo Comète (apparence gradient). */
+  --logo-placeholder-default: #d8dedf; /** Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). */
 }
 
 
@@ -2888,6 +2890,7 @@
     --logo-comete-subtle-inverted: #596b70; /** Couleur du logo Comète en apparence subtle-inverted, effacée, sur un fond qui s’inverse avec le thème. */
     --logo-comete-gradient-dark: #f8bf01; /** Teinte foncée du dégradé du logo Comète (apparence gradient). */
     --logo-comete-gradient-light: #fff146; /** Teinte claire du dégradé du logo Comète (apparence gradient). */
+    --logo-placeholder-default: #d8dedf; /** Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). */
   }
 }
 

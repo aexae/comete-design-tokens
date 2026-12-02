@@ -106,7 +106,7 @@ Six familles (plus `surface`), déclinées par **intention**, puis par **niveau*
 | `--border-*` (34) | `neutral` (`subtlest` à `boldest`), `focused` et `selected` (`default`, `inverted`), `inverted`, `invisible`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent` |
 | `--text-*` (445) | `default`, `inverted`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, chacun en `subtlest` / `subtle` / `bold` / `boldest` × état. `on-dark-surface` et `on-light-surface` reprennent la même grille pour `neutral` et chaque couleur. `selected`, `link` (déprécié) |
 | `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
-| `--logo-*` (7) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark` |
+| `--logo-*` (8) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark`. `placeholder.default` : logo client neutre des bases de démo |
 
 #### `comete-*` vs `brand-*`
 

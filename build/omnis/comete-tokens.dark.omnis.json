@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.59.1",
+ "version": "0.60.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1173,6 +1173,7 @@
   "logoCometeSubtleInverted": 7367513,
   "logoCometeGradientDark": 114680,
   "logoCometeGradientLight": 4649471,
+  "logoPlaceholderDefault": 14671576,
   "autosaveIndicatorColorDefaultText": 16316663,
   "autosaveIndicatorColorDefaultIcon": 15658474,
   "autosaveIndicatorColorSuccessText": 9361455,
@@ -7733,6 +7734,11 @@
   },
   {
    "name": "logoCometeGradientLight",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "logoPlaceholderDefault",
    "type": "color",
    "tier": "theme"
   },

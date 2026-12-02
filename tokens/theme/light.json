@@ -4831,6 +4831,13 @@
         "$value": "{comete.yellow.300}",
         "$description": "Teinte claire du dégradé du logo Comète (apparence gradient)."
       }
+    },
+    "placeholder": {
+      "default": {
+        "$type": "color",
+        "$value": "{cool-grey.600}",
+        "$description": "Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default)."
+      }
     }
   }
 }

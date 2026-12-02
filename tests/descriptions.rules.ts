@@ -19,6 +19,8 @@ export interface DescribedToken {
   deprecated: boolean;
   /** Texte de `$deprecated` quand c'est une chaîne. */
   deprecatedText: string | undefined;
+  /** Description de groupe (famille de tokens), pas un token. */
+  group?: boolean;
 }
 
 function walk(node: Node, prefix: string[], file: string, out: DescribedToken[]): void {
@@ -26,6 +28,16 @@ function walk(node: Node, prefix: string[], file: string, out: DescribedToken[])
     if ((key.startsWith("$") && key !== "$root") || value === null || typeof value !== "object") continue;
     const child = value as Node;
     const path = key === "$root" ? prefix : [...prefix, key];
+    if (!("$value" in child) && typeof child.$description === "string") {
+      out.push({
+        path: path.join("."),
+        file,
+        description: child.$description,
+        deprecated: false,
+        deprecatedText: undefined,
+        group: true,
+      });
+    }
     if ("$value" in child) {
       out.push({
         path: path.join("."),
@@ -104,16 +116,19 @@ function referenceExists(ref: string, known: Map<string, boolean>): boolean {
 export function findViolations(tokens: DescribedToken[]): string[] {
   const out = new Set<string>();
   const known = new Map<string, boolean>();
-  for (const token of tokens) known.set(token.path, (known.get(token.path) ?? false) || token.deprecated);
+  for (const token of tokens) {
+    if (!token.group) known.set(token.path, (known.get(token.path) ?? false) || token.deprecated);
+  }
 
   const roots = new Set([...known.keys()].map((path) => path.split(".")[0] ?? ""));
   const byTheme = new Map<string, Set<string>>();
   for (const token of tokens) {
     const text = token.description;
     if (/^theme[\\/]/.test(token.file)) {
-      const set = byTheme.get(token.path) ?? new Set<string>();
+      const key = token.group ? `${token.path} (groupe)` : token.path;
+      const set = byTheme.get(key) ?? new Set<string>();
       set.add(text ?? "");
-      byTheme.set(token.path, set);
+      byTheme.set(key, set);
     }
     if (text === undefined) {
       out.add(`${token.deprecated ? "deprecated-prefix" : "missing"} ${token.path}`);

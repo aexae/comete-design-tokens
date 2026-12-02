@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Contrastes calculés et descriptions de groupes (0.64.0)
+
+- **Contrastes** (Axel, « ok pour les trois temps ») : 1. les fonds déclarent leurs paires (`$extensions["fr.aexae.comete"].pairs`), générées depuis les descriptions (« Texte en X, icône en Y ») puis complétées par règle de niveau (subtlest avec le texte bold de la famille, subtle avec le boldest, bold avec le texte on-surface, boldest avec le texte inversé), 124 fonds. 2. Le build calcule 826 ratios en clair et en sombre, états compris, publiés dans `tokens.flat.json` et `TOKENS.md`. 3. `tests/contrast.test.ts` refuse toute régression : les 315 écarts actuels (dont 60 à l’état par défaut) sont figés dans `tests/contrast.baseline.json`.
+- **Exclus du calcul** : fonds translucides posés sur une surface inversée (`background.inverted.*`, `button.color.contained.inverted.*`), voiles (`surface.mask`), focus de fond.
+- **Descriptions de groupes** (Axel, « ok ») : 104 familles décrites (thème, palettes, primitives, composants), publiées dans `TOKENS.md` et `tokens.flat.json`, vérifiées par le test des descriptions.
+
 ## 2026-12-02 — Export plat des tokens et TOKENS.md (0.62.0)
 
 - **Décision** (Axel, plan « descriptions », phase 4) : le build génère `build/tokens.flat.json` et `build/TOKENS.md`, publiés et exportés (`./flat`, `./TOKENS.md`). Le DS y renvoie depuis ses instructions pour les assistants IA.

@@ -1,4 +1,4 @@
-# Tokens Comète 0.63.0
+# Tokens Comète 0.64.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -7,6 +7,22 @@
 ## Sémantiques (768)
 
 ### background
+
+Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Niveaux subtlest, subtle, bold et boldest, états hovered et pressed. Pour un conteneur sans sens (page, panneau, carte), utiliser surface.
+
+- `background.neutral` : Fonds neutres, sans couleur de rôle. Exemples : Tag et Badge neutres, Button contained neutral, Card neutre.
+- `background.inverted` : Fonds translucides des contrôles posés sur surface.inverted. Pas pour un contrôle posé sur la page.
+- `background.comete` : Fonds Comète, jamais surchargés par la charte du client. primary pour les actions et repères interactifs, secondary pour l’identité Comète. Pour la charte du client, utiliser background.brand.
+- `background.brand` : Fonds de la charte du client, miroir des fonds Comète, surchargés à l’exécution par BrandProvider.
+- `background.selected` : Fonds de l’élément sélectionné : item de liste, de menu, de navigation, option active.
+- `background.success` : Fonds de statut succès, pour une réussite ou un statut validé. Le texte reste lisible sans la couleur : ne jamais porter l’information par la couleur seule.
+- `background.warning` : Fonds de statut avertissement, pour un point d’attention non bloquant.
+- `background.critical` : Fonds de statut critique, pour une erreur, un danger ou une action destructrice.
+- `background.information` : Fonds de statut information, pour une information neutre ou une aide.
+- `background.accent` : Fonds d’accent catégoriels (purple, teal, turquoise, magenta, blue-grey), sans sens de statut. Exemples : catégories, Avatar, Tag.
+- `background.field` : Remplissage des champs et contrôles de saisie.
+- `background.cycle` : Fonds du cycle jour et nuit, pour les plannings et les créneaux horaires.
+- `background.focused` : Indicateur de focus quand il ne peut pas être une bordure.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -192,6 +208,13 @@
 
 ### surface
 
+Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche modale, voile. Pour un fond qui signifie quelque chose, utiliser background.
+
+- `surface.sunken` : Surface en creux sous la surface de base, avec ses états.
+- `surface.raise` : Surface surélevée au-dessus de la page, avec ses états. À combiner avec une élévation.
+- `surface.overlay` : Surface de la couche modale, au plus haut niveau.
+- `surface.mask` : Voiles locaux posés sur un élément. Pour la couche modale plein écran, utiliser blanket.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `surface.default` | `--surface-default` | `#ffffff` | `#1d1d1f` | Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. |
@@ -209,6 +232,22 @@
 | `surface.mask.pressed` | `--surface-mask-pressed` | `rgba(11, 18, 14, 0.14)` | = | État pressé de surface.mask.default (média cliquable). |
 
 ### text
+
+Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, boldest) et des états. Les familles on-dark-surface et on-light-surface restent fixes quel que soit le thème.
+
+- `text.default` : Textes neutres de l’interface, du tertiaire (subtlest) au principal (boldest).
+- `text.inverted` : Textes sur surface.inverted et sur les fonds qui s’inversent avec le thème.
+- `text.comete` : Textes Comète. primary pour les liens et actions textuelles, secondary pour l’identité Comète.
+- `text.brand` : Textes de la charte du client, miroir des textes Comète, surchargés par BrandProvider.
+- `text.selected` : Texte de l’élément sélectionné.
+- `text.success` : Textes de statut succès.
+- `text.warning` : Textes de statut avertissement.
+- `text.critical` : Textes de statut critique : erreur, danger, action destructrice.
+- `text.information` : Textes de statut information.
+- `text.accent` : Textes d’accent catégoriels, sans sens de statut.
+- `text.on-light-surface` : Textes fixes sur une surface claire fixe, identiques dans les deux thèmes. Exemple : fond warning bold.
+- `text.on-dark-surface` : Textes fixes sur une surface sombre fixe, identiques dans les deux thèmes. Exemples : surface.comete, fonds bold colorés, Button contained.
+- `text.cycle` : Textes du cycle jour et nuit.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -675,6 +714,22 @@
 
 ### border
 
+Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et statuts. Une bordure décorative ne porte jamais seule une information.
+
+- `border.neutral` : Bordures neutres, du séparateur discret (subtlest) au contour le plus marqué (boldest).
+- `border.comete` : Bordures Comète.
+- `border.brand` : Bordures de la charte du client, miroir des bordures Comète.
+- `border.selected` : Bordure ou trait de l’élément sélectionné.
+- `border.success` : Bordures de statut succès.
+- `border.warning` : Bordures de statut avertissement.
+- `border.critical` : Bordures de statut critique. Exemple : champ en erreur.
+- `border.information` : Bordures de statut information.
+- `border.accent` : Bordures d’accent catégoriels.
+- `border.focused` : Anneau de focus clavier. Pas pour une sélection ou un survol seul.
+- `border.on-dark-surface` : Bordures fixes sur une surface sombre fixe, identiques dans les deux thèmes.
+- `border.on-light-surface` : Bordures fixes sur une surface claire fixe, identiques dans les deux thèmes.
+- `border.cycle` : Bordures du cycle jour et nuit.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `border.neutral.subtlest` | `--border-neutral-subtlest` | `#eaedee` | `#3f4a4d` | Séparateur discret. Exemples : Divider, filet de List et de Table, Accordion, bord de PageBar et de SideNav. Pour la bordure d’un contrôle, utiliser border.neutral.subtle. |
@@ -744,6 +799,16 @@
 
 ### icon
 
+Couleurs d’icône, pendants des familles de texte. Une icône de statut s’accompagne d’un libellé.
+
+- `icon.neutral` : Icônes neutres, de la décorative (subtlest) à la plus contrastée (boldest).
+- `icon.comete` : Icônes Comète.
+- `icon.brand` : Icônes de la charte du client, miroir des icônes Comète.
+- `icon.accent` : Icônes d’accent catégoriels, sans sens de statut.
+- `icon.on-light-surface` : Icônes fixes sur une surface claire fixe, identiques dans les deux thèmes.
+- `icon.on-dark-surface` : Icônes fixes sur une surface sombre fixe, identiques dans les deux thèmes.
+- `icon.cycle` : Icônes du cycle jour et nuit.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `icon.neutral.subtlest` | `--icon-neutral-subtlest` | `#6f8488` | = | Icône tertiaire et décorative. Exemples : icône d’un champ vide, icône des sélecteurs de date, item de BottomNav au repos. Ne porte pas seule une information. |
@@ -793,6 +858,11 @@
 
 ### logo
 
+Couleurs des logos, par apparence du composant Logo.
+
+- `logo.comete` : Couleurs du logo Comète selon l’apparence : default, neutral, subtle, inverted, gradient.
+- `logo.placeholder` : Couleur du logo client neutre des bases de démo.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `logo.comete.neutral` | `--logo-comete-neutral` | `#224986` | `#f0f8fe` | Couleur du logo Comète en apparence neutral, monochrome, qui suit le thème. |
@@ -808,6 +878,8 @@
 
 ### autosave-indicator
 
+Tokens de l’AutosaveIndicator : libellé et icône par état d’enregistrement.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `autosave-indicator.color.default.text` | `--autosave-indicator-color-default-text` | `#252a2c` | `#f7f8f8` | Libellé de l’état default |
@@ -819,6 +891,8 @@
 | `autosave-indicator.spacing.gap` | `--autosave-indicator-spacing-gap` | `2px` | = | Espace entre l’icône et le libellé |
 
 ### avatar-group
+
+Tokens de l’AvatarGroup : anneau de séparation et chevauchement des avatars empilés.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -838,6 +912,8 @@
 | `avatar-group.spacing.overlap.xxxlarge` | `--avatar-group-spacing-overlap-xxxlarge` | `-32px` | = | Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. |
 
 ### avatar
+
+Tokens de l’Avatar : tailles, couleurs par variante, sélection, opacité désactivée.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -898,6 +974,8 @@
 
 ### banner
 
+Tokens du Banner, bandeau de message en haut de page, par statut.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `banner.color.warning.background` | `--banner-color-warning-background` | `#feb939` | = | Fond du bandeau warning. Texte en banner.color.warning.text. |
@@ -921,6 +999,8 @@
 
 ### blanket
 
+Voile plein écran sous une couche modale. Un seul à la fois.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `blanket.default` | `--blanket-default` | `rgba(5, 12, 31, 0.49)` | = | Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. |
@@ -928,6 +1008,8 @@
 | `blanket.pressed` | `--blanket-pressed` | `rgba(11, 18, 14, 0.14)` | = | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
 
 ### bottom-nav
+
+Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action central.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -959,6 +1041,8 @@
 | `bottom-nav.opacity.disabled` | `--bottom-nav-opacity-disabled` | `0.38` | = | Opacité d’un item désactivé |
 
 ### button
+
+Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons par densité, focus, sélection, opacité désactivée.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1244,6 +1328,8 @@
 
 ### card
 
+Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélection, déplacement.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `card.radius` | `--card-radius` | `8px` | = | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
@@ -1376,6 +1462,8 @@
 
 ### page-bar
 
+Tokens de la PageBar, barre de titre de page, en version large et compacte.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `page-bar.color.title` | `--page-bar-color-title` | `#252a2c` | `#f7f8f8` | Titre de la barre de page |
@@ -1391,6 +1479,8 @@
 
 ### page-toolbar
 
+Tokens de la PageToolbar : recherche, filtres et actions sous la barre de titre.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `page-toolbar.spacing.gap` | `--page-toolbar-spacing-gap` | `8px` | = | Espace entre recherche, filtres, start et end |
@@ -1401,6 +1491,8 @@
 
 ### page
 
+Tokens de la Page : gouttières, retraits du corps, états vides et chargement.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `page.spacing.gutter.mobile` | `--page-spacing-gutter-mobile` | `12px` | = | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body |
@@ -1410,6 +1502,8 @@
 | `page.spacing.skeleton.gap` | `--page-spacing-skeleton-gap` | `24px` | = | Espace entre les blocs du squelette de chargement du Body |
 
 ### quick-actions-menu
+
+Tokens du QuickActionsMenu, liste d’actions ouverte par le bouton central de la BottomNav.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1430,6 +1524,8 @@
 | `quick-actions-menu.item.elevation` | `--quick-actions-menu-item-elevation` | `0px 1px 3px 0px #1e36611c, 0px 4px 8px 3px #1e36611c` | = | Ombre d’un item, qui flotte au-dessus du voile |
 
 ### side-nav
+
+Tokens de la SideNav : panneau, rail, en-tête, items, sections, pied et état vide.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1486,6 +1582,8 @@
 
 ### spinner
 
+Tokens du Spinner : tailles et couleurs.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `spinner.size.xsmall` | `--spinner-size-xsmall` | `8px` | = | Diamètre du spinner xsmall. |
@@ -1502,6 +1600,8 @@
 
 ### duration
 
+Durées d’animation, de l’immédiat au plus lent. À combiner avec une courbe easing.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `duration.instant` | `--duration-instant` | `0ms` | = | Aucune animation, changement immédiat. |
@@ -1511,6 +1611,8 @@
 | `duration.slower` | `--duration-slower` | `500ms` | = | Animations complexes ou en plusieurs temps. |
 
 ### easing
+
+Courbes d’accélération des animations.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1522,6 +1624,8 @@
 
 ### breakpoint
 
+Seuils de largeur, miroir de BREAKPOINTS du DS et de la collection Figma base/breakpoints. Inutilisables dans une condition media query : y écrire la valeur.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `breakpoint.watch` | `--breakpoint-watch` | `0px` | = | Montres connectées, à partir de ce seuil. Miroir de BREAKPOINTS.watch. |
@@ -1532,6 +1636,8 @@
 | `breakpoint.tv` | `--breakpoint-tv` | `1920px` | = | TV et vidéoprojecteurs, démos et présentations, à partir de ce seuil. Les moniteurs de bureau en pleine HD l’atteignent aussi. Miroir de BREAKPOINTS.tv. |
 
 ### red
+
+Palette de base red. Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1549,6 +1655,8 @@
 
 ### green
 
+Palette de base green. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `green.50` | `--green-50` | `#ebfef4` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1564,6 +1672,8 @@
 | `green.950` | `--green-950` | `#0e2d24` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
 
 ### grey
+
+Gris de base, en version pleine (solid) et translucide (alpha). Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1586,6 +1696,8 @@
 
 ### white
 
+Échelle de translucidité du blanc. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `white.0` | `--white-0` | `rgba(255, 255, 255, 0)` | = | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (surface.mask, blanket, background.inverted). |
@@ -1605,6 +1717,8 @@
 | `white.100` | `--white-100` | `#ffffff` | = | Teinte translucide de la palette. Primitive à ne pas appliquer directement : passer par un token sémantique (surface.mask, blanket, background.inverted). |
 
 ### black
+
+Échelle de translucidité du noir. Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1626,6 +1740,8 @@
 
 ### purple
 
+Palette de base purple. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `purple.50` | `--purple-50` | `#f3f0ff` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1641,6 +1757,8 @@
 | `purple.950` | `--purple-950` | `#292442` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
 
 ### cool-grey
+
+Gris froid de base, socle des neutres de l’interface. Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1658,6 +1776,8 @@
 
 ### blue
 
+Palette de base blue, socle du statut information. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `blue.50` | `--blue-50` | `#eff8ff` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1673,6 +1793,8 @@
 | `blue.950` | `--blue-950` | `#023059` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
 
 ### orange
+
+Palette de base du statut avertissement. Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1690,6 +1812,8 @@
 
 ### lime
 
+Palette de base lime. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `lime.50` | `--lime-50` | `#f6faeb` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1705,6 +1829,8 @@
 | `lime.950` | `--lime-950` | `#1a270c` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
 
 ### magenta
+
+Palette de base magenta. Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1722,6 +1848,8 @@
 
 ### teal
 
+Palette de base teal. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `teal.50` | `--teal-50` | `#eefafd` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1738,6 +1866,8 @@
 
 ### turquoise
 
+Palette de base turquoise. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `turquoise.50` | `--turquoise-50` | `#edfffd` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1753,6 +1883,8 @@
 | `turquoise.950` | `--turquoise-950` | `#00373a` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
 
 ### dark-grey
+
+Gris sombres de base, socle des surfaces du thème sombre. Primitive : passer par un token sémantique.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1775,6 +1907,8 @@
 
 ### blue-grey
 
+Palette de base blue-grey. Primitive : passer par un token sémantique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `blue-grey.50` | `--blue-grey-50` | `#f5f7fa` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
@@ -1790,6 +1924,8 @@
 | `blue-grey.950` | `--blue-grey-950` | `#1e2533` | = | Teinte de la palette de base. Primitive à ne pas appliquer directement : passer par un token de fond, de texte, de bordure ou d’icône. |
 
 ### comete
+
+Palettes de marque Comète. Primitive : passer par un token comete ou brand.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1818,6 +1954,8 @@
 
 ### Control
 
+Dimensions partagées des contrôles interactifs (hauteur, rayon, marge, icône) par densité : compact, default, touch.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `Control.Height.Compact` | `--control-height-compact` | `24px` | = | Hauteur des contrôles en densité compact. Exemples : Button, champ, Select. |
@@ -1834,6 +1972,8 @@
 | `Control.Icon.Touch` | `--control-icon-touch` | `32px` | = | Taille d’icône des contrôles en densité touch. Exemples : Button, champ, Select. |
 
 ### opacity
+
+Opacités, dont celle de l’état désactivé.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1925,6 +2065,8 @@
 
 ### shadow
 
+Ombres élémentaires, portée (key) et ambiante, combinées par les élévations. Primitive : utiliser elevation.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `shadow.key.0` | `--shadow-key-0` | `0px 0px 0px 0px #00000000` | = | Ombre portée nette d’une élévation, combinée à l’ombre ambiante de même rang. Primitive : utiliser elevation.*. |
@@ -1943,6 +2085,8 @@
 | `shadow.ambiant.6` | `--shadow-ambiant-6` | `0px 8px 12px 6px #1e366124` | = | Ombre ambiante diffuse d’une élévation, combinée à l’ombre portée de même rang. Primitive : utiliser elevation.*. |
 
 ### elevation
+
+Élévations, combinaison d’une ombre portée et d’une ombre ambiante. Dans Figma : styles d’effet elevation.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -2238,6 +2382,8 @@
 
 ### font-family
 
+Polices de l’interface et du code.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `font-family.code` | `--font-family-code` | `Noto Sans Mono` | = | Police à chasse fixe du code et des valeurs techniques. Exemple : Code. |
@@ -2247,12 +2393,16 @@
 
 ### font-style
 
+Styles de police, droit ou italique.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `font-style.italic` | `--font-style-italic` | `Italic` | = | Style italique, pour une citation ou un terme mis à part. |
 | `font-style.normal` | `--font-style-normal` | `normal` | = | Style droit, par défaut. |
 
 ### font-weight
+
+Graisses de police.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -2262,6 +2412,8 @@
 | `font-weight.bold` | `--font-weight-bold` | `700` | = | Graisse d’emphase, pour un texte à différencier ou à mettre en valeur. À utiliser avec parcimonie. |
 
 ### line-height
+
+Hauteurs de ligne, échelles d’interface (ui) et d’affichage (hero).
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -2283,6 +2435,8 @@
 
 ### font-size
 
+Tailles de texte, échelles d’interface (ui) et d’affichage (hero).
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `font-size.ui.xxl` | `--font-size-ui-xxl` | `32px` | = | Taille de texte de l’échelle d’interface. Pour un titre d’affichage, utiliser font-size.hero.*. |
@@ -2303,6 +2457,8 @@
 
 ### letter-spacing
 
+Interlettrages, resserrés pour les titres, élargis pour les petites capitales.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `letter-spacing.negative.tight` | `--letter-spacing-negative-tight` | `-0.5px` | = | Interlettrage resserré, pour le texte d’interface et les titres moyens. |
@@ -2312,6 +2468,8 @@
 | `letter-spacing.positive.wide` | `--letter-spacing-positive-wide` | `0.2px` | = | Interlettrage élargi, pour un petit texte en capitales. |
 
 ### paragraph-spacing
+
+Espaces entre paragraphes.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -2326,6 +2484,8 @@
 
 ### paragraph-indent
 
+Retraits de première ligne.
+
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `paragraph-indent.l` | `--paragraph-indent-l` | `32px` | = | Retrait de la première ligne d’un paragraphe. |
@@ -2334,6 +2494,8 @@
 | `paragraph-indent.none` | `--paragraph-indent-none` | `0px` | = | Aucun retrait de première ligne. |
 
 ### z-index
+
+Ordre d’empilement des calques, du flux de la page aux infobulles.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -2347,6 +2509,839 @@
 | `z-index.popover` | `--z-index-popover` | `500` | = | Popover posé au-dessus d’une couche modale. |
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
+
+## Contrastes (826 paires, 315 sous le seuil)
+
+Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
+
+| Fond | Posé dessus | Seuil | Clair | Sombre |
+|---|---|---|---|---|
+| `background.neutral.subtlest.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
+| `background.neutral.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `background.neutral.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `background.neutral.subtlest.default` | `icon.neutral.bold` | 3 | 6,97 | 9,03 |
+| `background.neutral.subtlest.hovered` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
+| `background.neutral.subtlest.pressed` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
+| `background.neutral.subtle.default` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `background.neutral.subtle.hovered` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `background.neutral.subtle.pressed` | `text.default.boldest.default` | 4,5 | 7,88 | 5,25 |
+| `background.neutral.subtle.default` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
+| `background.neutral.subtle.hovered` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
+| `background.neutral.subtle.pressed` | `icon.neutral.bold` | 3 | 4,02 | 4,74 |
+| `background.neutral.bold.default` | `text.inverted.boldest.default` | 4,5 | 7,42 | 2,60 ✗ |
+| `background.neutral.bold.hovered` | `text.inverted.boldest.default` | 4,5 | 9,14 | 3,69 ✗ |
+| `background.neutral.bold.pressed` | `text.inverted.boldest.default` | 4,5 | 10,62 | 5,27 |
+| `background.neutral.bold.default` | `icon.inverted` | 3 | 6,97 | 1,90 ✗ |
+| `background.neutral.bold.hovered` | `icon.inverted` | 3 | 8,59 | 2,70 ✗ |
+| `background.neutral.bold.pressed` | `icon.inverted` | 3 | 9,98 | 3,85 |
+| `background.neutral.boldest.default` | `text.inverted.boldest.default` | 4,5 | 9,14 | 10,67 |
+| `background.neutral.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 10,62 | 12,34 |
+| `background.neutral.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,52 | 13,65 |
+| `background.neutral.boldest.default` | `icon.inverted` | 3 | 8,59 | 7,81 |
+| `background.neutral.boldest.hovered` | `icon.inverted` | 3 | 9,98 | 9,03 |
+| `background.neutral.boldest.pressed` | `icon.inverted` | 3 | 13,65 | 9,98 |
+| `background.comete.primary.subtlest.default` | `text.comete.primary.bold.default` | 4,5 | 4,49 ✗ | 4,11 ✗ |
+| `background.comete.primary.subtlest.hovered` | `text.comete.primary.bold.default` | 4,5 | 3,98 ✗ | 3,33 ✗ |
+| `background.comete.primary.subtlest.pressed` | `text.comete.primary.bold.default` | 4,5 | 3,28 ✗ | 2,47 ✗ |
+| `background.comete.primary.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `background.comete.primary.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.comete.primary.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.comete.primary.subtlest.default` | `icon.comete.primary` | 3 | 6,06 | 6,62 |
+| `background.comete.primary.subtlest.hovered` | `icon.comete.primary` | 3 | 5,36 | 5,36 |
+| `background.comete.primary.subtlest.pressed` | `icon.comete.primary` | 3 | 4,42 | 3,98 |
+| `background.comete.primary.subtle.default` | `text.comete.primary.boldest.default` | 4,5 | 5,36 | 4,42 ✗ |
+| `background.comete.primary.subtle.hovered` | `text.comete.primary.boldest.default` | 4,5 | 4,42 ✗ | 3,28 ✗ |
+| `background.comete.primary.subtle.pressed` | `text.comete.primary.boldest.default` | 4,5 | 3,33 ✗ | 2,48 ✗ |
+| `background.comete.primary.subtle.default` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.comete.primary.subtle.hovered` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.comete.primary.subtle.pressed` | `text.default.boldest.default` | 4,5 | 6,73 | 3,79 ✗ |
+| `background.comete.primary.subtle.default` | `icon.comete.primary` | 3 | 5,36 | 5,36 |
+| `background.comete.primary.subtle.hovered` | `icon.comete.primary` | 3 | 4,42 | 3,98 |
+| `background.comete.primary.subtle.pressed` | `icon.comete.primary` | 3 | 3,33 | 3,00 |
+| `background.comete.primary.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,34 | 5,34 |
+| `background.comete.primary.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,19 | 4,03 ✗ |
+| `background.comete.primary.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,88 | 2,96 ✗ |
+| `background.comete.primary.bold.default` | `icon.on-dark-surface` | 3 | 5,34 | 5,34 |
+| `background.comete.primary.bold.hovered` | `icon.on-dark-surface` | 3 | 7,19 | 4,03 |
+| `background.comete.primary.bold.pressed` | `icon.on-dark-surface` | 3 | 8,88 | 2,96 ✗ |
+| `background.comete.primary.boldest.default` | `text.inverted.boldest.default` | 4,5 | 7,19 | 10,83 |
+| `background.comete.primary.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 8,88 | 12,23 |
+| `background.comete.primary.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 11,96 | 13,53 |
+| `background.comete.primary.boldest.default` | `icon.inverted` | 3 | 6,76 | 7,92 |
+| `background.comete.primary.boldest.hovered` | `icon.inverted` | 3 | 8,34 | 8,95 |
+| `background.comete.primary.boldest.pressed` | `icon.inverted` | 3 | 11,24 | 9,90 |
+| `background.comete.secondary.subtlest.default` | `text.comete.secondary.bold.default` | 4,5 | 5,80 | 11,82 |
+| `background.comete.secondary.subtlest.hovered` | `text.comete.secondary.bold.default` | 4,5 | 5,62 | 6,67 |
+| `background.comete.secondary.subtlest.pressed` | `text.comete.secondary.bold.default` | 4,5 | 5,42 | 5,04 |
+| `background.comete.secondary.subtlest.default` | `text.default.boldest.default` | 4,5 | 14,26 | 13,02 |
+| `background.comete.secondary.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 13,82 | 7,34 |
+| `background.comete.secondary.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 13,32 | 5,55 |
+| `background.comete.secondary.subtlest.default` | `icon.comete.secondary` | 3 | 1,66 ✗ | 8,21 |
+| `background.comete.secondary.subtlest.hovered` | `icon.comete.secondary` | 3 | 1,61 ✗ | 4,63 |
+| `background.comete.secondary.subtlest.pressed` | `icon.comete.secondary` | 3 | 1,55 ✗ | 3,50 |
+| `background.comete.secondary.subtle.default` | `text.default.boldest.default` | 4,5 | 13,82 | 7,34 |
+| `background.comete.secondary.subtle.hovered` | `text.default.boldest.default` | 4,5 | 13,32 | 5,55 |
+| `background.comete.secondary.subtle.pressed` | `text.default.boldest.default` | 4,5 | 12,39 | 3,75 ✗ |
+| `background.comete.secondary.subtle.default` | `icon.comete.secondary` | 3 | 1,61 ✗ | 4,63 |
+| `background.comete.secondary.subtle.hovered` | `icon.comete.secondary` | 3 | 1,55 ✗ | 3,50 |
+| `background.comete.secondary.subtle.pressed` | `icon.comete.secondary` | 3 | 1,44 ✗ | 2,37 ✗ |
+| `background.comete.secondary.bold.default` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 8,60 | 8,60 |
+| `background.comete.secondary.bold.hovered` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 6,01 | 11,24 |
+| `background.comete.secondary.bold.pressed` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 3,64 ✗ | 12,39 |
+| `background.comete.secondary.bold.default` | `icon.on-light-surface` | 3 | 8,60 | 8,60 |
+| `background.comete.secondary.bold.hovered` | `icon.on-light-surface` | 3 | 6,01 | 11,24 |
+| `background.comete.secondary.bold.pressed` | `icon.on-light-surface` | 3 | 3,64 | 12,39 |
+| `background.brand.subtlest.default` | `text.brand.bold.default` | 4,5 | 4,49 ✗ | 4,11 ✗ |
+| `background.brand.subtlest.hovered` | `text.brand.bold.default` | 4,5 | 3,98 ✗ | 3,33 ✗ |
+| `background.brand.subtlest.pressed` | `text.brand.bold.default` | 4,5 | 3,28 ✗ | 2,47 ✗ |
+| `background.brand.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `background.brand.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.brand.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.brand.subtlest.default` | `icon.brand` | 3 | 6,06 | 6,62 |
+| `background.brand.subtlest.hovered` | `icon.brand` | 3 | 5,36 | 5,36 |
+| `background.brand.subtlest.pressed` | `icon.brand` | 3 | 4,42 | 3,98 |
+| `background.brand.subtle.default` | `text.brand.boldest.default` | 4,5 | 5,36 | 4,42 ✗ |
+| `background.brand.subtle.hovered` | `text.brand.boldest.default` | 4,5 | 4,42 ✗ | 3,28 ✗ |
+| `background.brand.subtle.pressed` | `text.brand.boldest.default` | 4,5 | 3,33 ✗ | 2,48 ✗ |
+| `background.brand.subtle.default` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.brand.subtle.hovered` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.brand.subtle.pressed` | `text.default.boldest.default` | 4,5 | 6,73 | 3,79 ✗ |
+| `background.brand.subtle.default` | `icon.brand` | 3 | 5,36 | 5,36 |
+| `background.brand.subtle.hovered` | `icon.brand` | 3 | 4,42 | 3,98 |
+| `background.brand.subtle.pressed` | `icon.brand` | 3 | 3,33 | 3,00 |
+| `background.brand.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,34 | 4,03 ✗ |
+| `background.brand.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,19 | 2,96 ✗ |
+| `background.brand.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,88 | 2,16 ✗ |
+| `background.brand.bold.default` | `icon.on-dark-surface` | 3 | 5,34 | 4,03 |
+| `background.brand.bold.hovered` | `icon.on-dark-surface` | 3 | 7,19 | 2,96 ✗ |
+| `background.brand.bold.pressed` | `icon.on-dark-surface` | 3 | 8,88 | 2,16 ✗ |
+| `background.brand.boldest.default` | `text.inverted.boldest.default` | 4,5 | 7,19 | 10,83 |
+| `background.brand.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 8,88 | 12,23 |
+| `background.brand.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 11,96 | 13,53 |
+| `background.brand.boldest.default` | `icon.inverted` | 3 | 6,76 | 7,92 |
+| `background.brand.boldest.hovered` | `icon.inverted` | 3 | 8,34 | 8,95 |
+| `background.brand.boldest.pressed` | `icon.inverted` | 3 | 11,24 | 9,90 |
+| `background.selected.subtle.default` | `text.selected.default` | 4,5 | 6,06 | 8,92 |
+| `background.selected.subtle.hovered` | `text.selected.default` | 4,5 | 5,36 | 6,62 |
+| `background.selected.subtle.pressed` | `text.selected.default` | 4,5 | 4,42 ✗ | 5,36 |
+| `background.selected.subtle.default` | `icon.selected` | 3 | 3,39 | 7,35 |
+| `background.selected.subtle.hovered` | `icon.selected` | 3 | 3,00 | 5,45 |
+| `background.selected.subtle.pressed` | `icon.selected` | 3 | 2,48 ✗ | 4,42 |
+| `background.selected.bold.default` | `text.inverted.boldest.default` | 4,5 | 7,19 | 10,83 |
+| `background.selected.bold.hovered` | `text.inverted.boldest.default` | 4,5 | 8,88 | 12,23 |
+| `background.selected.bold.pressed` | `text.inverted.boldest.default` | 4,5 | 11,96 | 13,53 |
+| `background.selected.bold.default` | `icon.inverted` | 3 | 6,76 | 7,92 |
+| `background.selected.bold.hovered` | `icon.inverted` | 3 | 8,34 | 8,95 |
+| `background.selected.bold.pressed` | `icon.inverted` | 3 | 11,24 | 9,90 |
+| `background.success.subtlest.default` | `text.success.bold.default` | 4,5 | 4,90 | 4,93 |
+| `background.success.subtlest.hovered` | `text.success.bold.default` | 4,5 | 4,38 ✗ | 4,01 ✗ |
+| `background.success.subtlest.pressed` | `text.success.bold.default` | 4,5 | 3,72 ✗ | 2,99 ✗ |
+| `background.success.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,85 | 8,59 |
+| `background.success.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 11,49 | 6,99 |
+| `background.success.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 9,75 | 5,20 |
+| `background.success.subtlest.default` | `icon.success` | 3 | 3,17 | 4,93 |
+| `background.success.subtlest.hovered` | `icon.success` | 3 | 2,84 ✗ | 4,01 |
+| `background.success.subtlest.pressed` | `icon.success` | 3 | 2,41 ✗ | 2,99 ✗ |
+| `background.success.subtle.default` | `text.success.boldest.default` | 4,5 | 5,88 | 4,99 |
+| `background.success.subtle.hovered` | `text.success.boldest.default` | 4,5 | 4,99 | 3,72 ✗ |
+| `background.success.subtle.pressed` | `text.success.boldest.default` | 4,5 | 4,01 ✗ | 2,41 ✗ |
+| `background.success.subtle.default` | `icon.success` | 3 | 2,84 ✗ | 4,01 |
+| `background.success.subtle.hovered` | `icon.success` | 3 | 2,41 ✗ | 2,99 ✗ |
+| `background.success.subtle.pressed` | `icon.success` | 3 | 1,93 ✗ | 1,93 ✗ |
+| `background.success.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,54 | 5,54 |
+| `background.success.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,43 | 3,59 ✗ |
+| `background.success.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 9,14 | 2,41 ✗ |
+| `background.success.bold.default` | `icon.on-dark-surface` | 3 | 5,54 | 5,54 |
+| `background.success.bold.hovered` | `icon.on-dark-surface` | 3 | 7,43 | 3,59 |
+| `background.success.bold.pressed` | `icon.on-dark-surface` | 3 | 9,14 | 2,41 ✗ |
+| `background.success.boldest.default` | `text.inverted.boldest.default` | 4,5 | 7,43 | 11,49 |
+| `background.success.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 9,14 | 12,85 |
+| `background.success.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,79 | 13,84 |
+| `background.success.boldest.default` | `icon.inverted` | 3 | 6,99 | 8,40 |
+| `background.success.boldest.hovered` | `icon.inverted` | 3 | 8,59 | 9,40 |
+| `background.success.boldest.pressed` | `icon.inverted` | 3 | 13,90 | 10,12 |
+| `background.warning.subtlest.default` | `text.warning.bold.default` | 4,5 | 3,70 ✗ | 4,57 |
+| `background.warning.subtlest.hovered` | `text.warning.bold.default` | 4,5 | 3,31 ✗ | 3,45 ✗ |
+| `background.warning.subtlest.pressed` | `text.warning.bold.default` | 4,5 | 2,88 ✗ | 2,33 ✗ |
+| `background.warning.subtlest.default` | `text.default.boldest.default` | 4,5 | 13,40 | 7,38 |
+| `background.warning.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 12,01 | 5,58 |
+| `background.warning.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
+| `background.warning.subtlest.default` | `icon.warning` | 3 | 5,48 | 5,65 |
+| `background.warning.subtlest.hovered` | `icon.warning` | 3 | 4,91 | 4,27 |
+| `background.warning.subtlest.pressed` | `icon.warning` | 3 | 4,27 | 2,88 ✗ |
+| `background.warning.subtle.default` | `text.warning.boldest.default` | 4,5 | 4,91 | 4,27 ✗ |
+| `background.warning.subtle.hovered` | `text.warning.boldest.default` | 4,5 | 4,27 ✗ | 2,88 ✗ |
+| `background.warning.subtle.pressed` | `text.warning.boldest.default` | 4,5 | 3,45 ✗ | 1,78 ✗ |
+| `background.warning.subtle.default` | `icon.warning` | 3 | 4,91 | 4,27 |
+| `background.warning.subtle.hovered` | `icon.warning` | 3 | 4,27 | 2,88 ✗ |
+| `background.warning.subtle.pressed` | `icon.warning` | 3 | 3,45 | 1,78 ✗ |
+| `background.warning.bold.default` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 8,44 | 8,44 |
+| `background.warning.bold.hovered` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 7,04 | 10,45 |
+| `background.warning.bold.pressed` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 5,88 | 12,01 |
+| `background.warning.bold.default` | `icon.on-light-surface` | 3 | 8,44 | 8,44 |
+| `background.warning.bold.hovered` | `icon.on-light-surface` | 3 | 7,04 | 10,45 |
+| `background.warning.bold.pressed` | `icon.on-light-surface` | 3 | 5,88 | 12,01 |
+| `background.warning.boldest.default` | `text.inverted.boldest.default` | 4,5 | 5,93 | 12,01 |
+| `background.warning.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 7,85 | 13,40 |
+| `background.warning.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,54 | 14,02 |
+| `background.warning.boldest.default` | `icon.inverted` | 3 | 5,58 | 8,79 |
+| `background.warning.boldest.hovered` | `icon.inverted` | 3 | 7,38 | 9,81 |
+| `background.warning.boldest.pressed` | `icon.inverted` | 3 | 13,66 | 10,26 |
+| `background.critical.subtlest.default` | `text.critical.bold.default` | 4,5 | 5,15 | 3,57 ✗ |
+| `background.critical.subtlest.hovered` | `text.critical.bold.default` | 4,5 | 4,32 ✗ | 2,94 ✗ |
+| `background.critical.subtlest.pressed` | `text.critical.bold.default` | 4,5 | 3,29 ✗ | 2,27 ✗ |
+| `background.critical.subtlest.default` | `text.default.boldest.default` | 4,5 | 11,83 | 9,35 |
+| `background.critical.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 9,92 | 7,68 |
+| `background.critical.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 7,57 | 5,94 |
+| `background.critical.subtlest.default` | `icon.critical` | 3 | 3,85 | 5,18 |
+| `background.critical.subtlest.hovered` | `icon.critical` | 3 | 3,23 | 4,26 |
+| `background.critical.subtlest.pressed` | `icon.critical` | 3 | 2,46 ✗ | 3,29 |
+| `background.critical.subtle.default` | `text.critical.boldest.default` | 4,5 | 5,59 | 4,26 ✗ |
+| `background.critical.subtle.hovered` | `text.critical.boldest.default` | 4,5 | 4,26 ✗ | 3,29 ✗ |
+| `background.critical.subtle.pressed` | `text.critical.boldest.default` | 4,5 | 2,94 ✗ | 2,46 ✗ |
+| `background.critical.subtle.default` | `icon.critical` | 3 | 3,23 | 4,26 |
+| `background.critical.subtle.hovered` | `icon.critical` | 3 | 2,46 ✗ | 3,29 |
+| `background.critical.subtle.pressed` | `icon.critical` | 3 | 1,70 ✗ | 2,46 ✗ |
+| `background.critical.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 4,73 | 4,73 |
+| `background.critical.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,32 | 3,71 ✗ |
+| `background.critical.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,18 | 2,78 ✗ |
+| `background.critical.bold.default` | `icon.on-dark-surface` | 3 | 4,73 | 4,73 |
+| `background.critical.bold.hovered` | `icon.on-dark-surface` | 3 | 6,32 | 3,71 |
+| `background.critical.bold.pressed` | `icon.on-dark-surface` | 3 | 8,18 | 2,78 ✗ |
+| `background.critical.boldest.default` | `text.inverted.boldest.default` | 4,5 | 8,18 | 9,92 |
+| `background.critical.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 9,94 | 11,83 |
+| `background.critical.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 16,79 | 13,27 |
+| `background.critical.boldest.default` | `icon.inverted` | 3 | 7,68 | 7,26 |
+| `background.critical.boldest.hovered` | `icon.inverted` | 3 | 9,35 | 8,65 |
+| `background.critical.boldest.pressed` | `icon.inverted` | 3 | 15,78 | 9,71 |
+| `background.information.subtlest.default` | `text.information.bold.default` | 4,5 | 5,48 | 4,36 ✗ |
+| `background.information.subtlest.hovered` | `text.information.bold.default` | 4,5 | 4,66 | 3,45 ✗ |
+| `background.information.subtlest.pressed` | `text.information.bold.default` | 4,5 | 3,60 ✗ | 2,77 ✗ |
+| `background.information.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `background.information.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `background.information.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,21 | 5,98 |
+| `background.information.subtlest.default` | `icon.information` | 3 | 3,95 | 5,66 |
+| `background.information.subtlest.hovered` | `icon.information` | 3 | 3,35 | 4,49 |
+| `background.information.subtlest.pressed` | `icon.information` | 3 | 2,59 ✗ | 3,60 |
+| `background.information.subtle.default` | `text.information.boldest.default` | 4,5 | 5,81 | 4,49 ✗ |
+| `background.information.subtle.hovered` | `text.information.boldest.default` | 4,5 | 4,49 ✗ | 3,60 ✗ |
+| `background.information.subtle.pressed` | `text.information.boldest.default` | 4,5 | 3,45 ✗ | 2,59 ✗ |
+| `background.information.subtle.default` | `icon.information` | 3 | 3,35 | 4,49 |
+| `background.information.subtle.hovered` | `icon.information` | 3 | 2,59 ✗ | 3,60 |
+| `background.information.subtle.pressed` | `icon.information` | 3 | 1,99 ✗ | 2,59 ✗ |
+| `background.information.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 4,58 | 4,58 |
+| `background.information.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,36 | 2,95 ✗ |
+| `background.information.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,94 | 2,30 ✗ |
+| `background.information.bold.default` | `icon.on-dark-surface` | 3 | 4,58 | 4,58 |
+| `background.information.bold.hovered` | `icon.on-dark-surface` | 3 | 6,36 | 2,95 ✗ |
+| `background.information.bold.pressed` | `icon.on-dark-surface` | 3 | 7,94 | 2,30 ✗ |
+| `background.information.boldest.default` | `text.inverted.boldest.default` | 4,5 | 7,94 | 10,63 |
+| `background.information.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 10,01 | 12,52 |
+| `background.information.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 13,38 | 13,51 |
+| `background.information.boldest.default` | `icon.inverted` | 3 | 7,46 | 7,78 |
+| `background.information.boldest.hovered` | `icon.inverted` | 3 | 9,41 | 9,16 |
+| `background.information.boldest.pressed` | `icon.inverted` | 3 | 12,57 | 9,88 |
+| `background.accent.purple.subtlest.default` | `text.accent.purple.bold.default` | 4,5 | 5,43 | 3,63 ✗ |
+| `background.accent.purple.subtlest.hovered` | `text.accent.purple.bold.default` | 4,5 | 4,54 | 3,03 ✗ |
+| `background.accent.purple.subtlest.pressed` | `text.accent.purple.bold.default` | 4,5 | 3,47 ✗ | 2,47 ✗ |
+| `background.accent.purple.subtlest.default` | `text.default.boldest.default` | 4,5 | 11,95 | 9,12 |
+| `background.accent.purple.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 9,98 | 7,62 |
+| `background.accent.purple.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 7,63 | 6,21 |
+| `background.accent.purple.subtlest.default` | `icon.accent.purple` | 3 | 3,27 | 5,10 |
+| `background.accent.purple.subtlest.hovered` | `icon.accent.purple` | 3 | 2,73 ✗ | 4,26 |
+| `background.accent.purple.subtlest.pressed` | `icon.accent.purple` | 3 | 2,09 ✗ | 3,47 |
+| `background.accent.purple.subtle.default` | `text.accent.purple.boldest.default` | 4,5 | 5,57 | 4,26 ✗ |
+| `background.accent.purple.subtle.hovered` | `text.accent.purple.boldest.default` | 4,5 | 4,26 ✗ | 3,47 ✗ |
+| `background.accent.purple.subtle.pressed` | `text.accent.purple.boldest.default` | 4,5 | 3,03 ✗ | 2,73 ✗ |
+| `background.accent.purple.subtle.default` | `icon.accent.purple` | 3 | 2,73 ✗ | 4,26 |
+| `background.accent.purple.subtle.hovered` | `icon.accent.purple` | 3 | 2,09 ✗ | 3,47 |
+| `background.accent.purple.subtle.pressed` | `icon.accent.purple` | 3 | 1,49 ✗ | 2,73 ✗ |
+| `background.accent.purple.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,19 | 5,19 |
+| `background.accent.purple.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,60 | 3,97 ✗ |
+| `background.accent.purple.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 9,71 | 2,67 ✗ |
+| `background.accent.purple.bold.default` | `icon.on-dark-surface` | 3 | 5,19 | 5,19 |
+| `background.accent.purple.bold.hovered` | `icon.on-dark-surface` | 3 | 6,60 | 3,97 |
+| `background.accent.purple.bold.pressed` | `icon.on-dark-surface` | 3 | 9,71 | 2,67 ✗ |
+| `background.accent.purple.boldest.default` | `text.inverted.boldest.default` | 4,5 | 8,10 | 9,98 |
+| `background.accent.purple.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 9,71 | 11,95 |
+| `background.accent.purple.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,73 | 12,94 |
+| `background.accent.purple.boldest.default` | `icon.inverted` | 3 | 7,62 | 7,30 |
+| `background.accent.purple.boldest.hovered` | `icon.inverted` | 3 | 9,12 | 8,74 |
+| `background.accent.purple.boldest.pressed` | `icon.inverted` | 3 | 13,85 | 9,47 |
+| `background.accent.teal.subtlest.default` | `text.accent.teal.bold.default` | 4,5 | 5,84 | 4,27 ✗ |
+| `background.accent.teal.subtlest.hovered` | `text.accent.teal.bold.default` | 4,5 | 4,96 | 3,55 ✗ |
+| `background.accent.teal.subtlest.pressed` | `text.accent.teal.bold.default` | 4,5 | 3,88 ✗ | 2,82 ✗ |
+| `background.accent.teal.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,29 | 9,83 |
+| `background.accent.teal.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,44 | 8,17 |
+| `background.accent.teal.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,16 | 6,49 |
+| `background.accent.teal.subtlest.default` | `icon.accent.teal` | 3 | 3,02 | 5,87 |
+| `background.accent.teal.subtlest.hovered` | `icon.accent.teal` | 3 | 2,56 ✗ | 4,88 |
+| `background.accent.teal.subtlest.pressed` | `icon.accent.teal` | 3 | 2,00 ✗ | 3,88 |
+| `background.accent.teal.subtle.default` | `text.accent.teal.boldest.default` | 4,5 | 6,25 | 4,88 |
+| `background.accent.teal.subtle.hovered` | `text.accent.teal.boldest.default` | 4,5 | 4,88 | 3,88 ✗ |
+| `background.accent.teal.subtle.pressed` | `text.accent.teal.boldest.default` | 4,5 | 3,55 ✗ | 2,89 ✗ |
+| `background.accent.teal.subtle.default` | `icon.accent.teal` | 3 | 2,56 ✗ | 4,88 |
+| `background.accent.teal.subtle.hovered` | `icon.accent.teal` | 3 | 2,00 ✗ | 3,88 |
+| `background.accent.teal.subtle.pressed` | `icon.accent.teal` | 3 | 1,46 ✗ | 2,89 ✗ |
+| `background.accent.teal.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,14 | 3,57 ✗ |
+| `background.accent.teal.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,91 | 2,45 ✗ |
+| `background.accent.teal.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,69 | 1,78 ✗ |
+| `background.accent.teal.bold.default` | `icon.on-dark-surface` | 3 | 5,14 | 3,57 |
+| `background.accent.teal.bold.hovered` | `icon.on-dark-surface` | 3 | 6,91 | 2,45 ✗ |
+| `background.accent.teal.bold.pressed` | `icon.on-dark-surface` | 3 | 8,69 | 1,78 ✗ |
+| `background.accent.teal.boldest.default` | `text.inverted.boldest.default` | 4,5 | 8,69 | 10,44 |
+| `background.accent.teal.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 10,45 | 12,29 |
+| `background.accent.teal.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,65 | 13,64 |
+| `background.accent.teal.boldest.default` | `icon.inverted` | 3 | 8,17 | 7,63 |
+| `background.accent.teal.boldest.hovered` | `icon.inverted` | 3 | 9,83 | 8,99 |
+| `background.accent.teal.boldest.pressed` | `icon.inverted` | 3 | 13,77 | 9,98 |
+| `background.accent.turquoise.subtlest.default` | `text.accent.turquoise.bold.default` | 4,5 | 3,49 ✗ | 6,06 |
+| `background.accent.turquoise.subtlest.hovered` | `text.accent.turquoise.bold.default` | 4,5 | 3,24 ✗ | 4,54 |
+| `background.accent.turquoise.subtlest.pressed` | `text.accent.turquoise.bold.default` | 4,5 | 3,10 ✗ | 3,05 ✗ |
+| `background.accent.turquoise.subtlest.default` | `text.default.boldest.default` | 4,5 | 13,10 | 7,23 |
+| `background.accent.turquoise.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 12,19 | 5,41 |
+| `background.accent.turquoise.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
+| `background.accent.turquoise.subtlest.default` | `icon.accent.turquoise` | 3 | 2,25 ✗ | 6,18 |
+| `background.accent.turquoise.subtlest.hovered` | `icon.accent.turquoise` | 3 | 2,10 ✗ | 4,62 |
+| `background.accent.turquoise.subtlest.pressed` | `icon.accent.turquoise` | 3 | 2,00 ✗ | 3,10 |
+| `background.accent.turquoise.subtle.default` | `text.accent.turquoise.boldest.default` | 4,5 | 4,84 | 4,62 |
+| `background.accent.turquoise.subtle.hovered` | `text.accent.turquoise.boldest.default` | 4,5 | 4,62 | 3,10 ✗ |
+| `background.accent.turquoise.subtle.pressed` | `text.accent.turquoise.boldest.default` | 4,5 | 4,54 | 2,00 ✗ |
+| `background.accent.turquoise.subtle.default` | `icon.accent.turquoise` | 3 | 2,10 ✗ | 4,62 |
+| `background.accent.turquoise.subtle.hovered` | `icon.accent.turquoise` | 3 | 2,00 ✗ | 3,10 |
+| `background.accent.turquoise.subtle.pressed` | `icon.accent.turquoise` | 3 | 1,97 ✗ | 2,00 ✗ |
+| `background.accent.turquoise.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 2,50 ✗ | 2,50 ✗ |
+| `background.accent.turquoise.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 3,86 ✗ | 1,64 ✗ |
+| `background.accent.turquoise.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,76 | 1,27 ✗ |
+| `background.accent.turquoise.bold.default` | `icon.on-dark-surface` | 3 | 2,50 ✗ | 2,50 ✗ |
+| `background.accent.turquoise.bold.hovered` | `icon.on-dark-surface` | 3 | 3,86 | 1,64 ✗ |
+| `background.accent.turquoise.bold.pressed` | `icon.on-dark-surface` | 3 | 5,76 | 1,27 ✗ |
+| `background.accent.turquoise.boldest.default` | `text.inverted.boldest.default` | 4,5 | 5,76 | 12,19 |
+| `background.accent.turquoise.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 7,70 | 13,10 |
+| `background.accent.turquoise.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 13,06 | 14,05 |
+| `background.accent.turquoise.boldest.default` | `icon.inverted` | 3 | 5,41 | 8,92 |
+| `background.accent.turquoise.boldest.hovered` | `icon.inverted` | 3 | 7,23 | 9,59 |
+| `background.accent.turquoise.boldest.pressed` | `icon.inverted` | 3 | 12,28 | 10,28 |
+| `background.accent.magenta.subtlest.default` | `text.accent.magenta.bold.default` | 4,5 | 5,49 | 3,83 ✗ |
+| `background.accent.magenta.subtlest.hovered` | `text.accent.magenta.bold.default` | 4,5 | 4,71 | 3,19 ✗ |
+| `background.accent.magenta.subtlest.pressed` | `text.accent.magenta.bold.default` | 4,5 | 3,65 ✗ | 2,50 ✗ |
+| `background.accent.magenta.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,53 | 9,18 |
+| `background.accent.magenta.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,74 | 7,65 |
+| `background.accent.magenta.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,33 | 5,98 |
+| `background.accent.magenta.subtlest.default` | `icon.accent.magenta` | 3 | 2,86 ✗ | 5,60 |
+| `background.accent.magenta.subtlest.hovered` | `icon.accent.magenta` | 3 | 2,46 ✗ | 4,67 |
+| `background.accent.magenta.subtlest.pressed` | `icon.accent.magenta` | 3 | 1,91 ✗ | 3,65 |
+| `background.accent.magenta.subtle.default` | `text.accent.magenta.boldest.default` | 4,5 | 6,02 | 4,67 |
+| `background.accent.magenta.subtle.hovered` | `text.accent.magenta.boldest.default` | 4,5 | 4,67 | 3,65 ✗ |
+| `background.accent.magenta.subtle.pressed` | `text.accent.magenta.boldest.default` | 4,5 | 3,19 ✗ | 2,73 ✗ |
+| `background.accent.magenta.subtle.default` | `icon.accent.magenta` | 3 | 2,46 ✗ | 4,67 |
+| `background.accent.magenta.subtle.hovered` | `icon.accent.magenta` | 3 | 1,91 ✗ | 3,65 |
+| `background.accent.magenta.subtle.pressed` | `icon.accent.magenta` | 3 | 1,30 ✗ | 2,73 ✗ |
+| `background.accent.magenta.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 4,76 | 4,76 |
+| `background.accent.magenta.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,37 | 3,32 ✗ |
+| `background.accent.magenta.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,14 | 2,55 ✗ |
+| `background.accent.magenta.bold.default` | `icon.on-dark-surface` | 3 | 4,76 | 4,76 |
+| `background.accent.magenta.bold.hovered` | `icon.on-dark-surface` | 3 | 6,37 | 3,32 |
+| `background.accent.magenta.bold.pressed` | `icon.on-dark-surface` | 3 | 8,14 | 2,55 ✗ |
+| `background.accent.magenta.boldest.default` | `text.inverted.boldest.default` | 4,5 | 8,14 | 10,74 |
+| `background.accent.magenta.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 9,76 | 12,53 |
+| `background.accent.magenta.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 15,22 | 13,36 |
+| `background.accent.magenta.boldest.default` | `icon.inverted` | 3 | 7,65 | 7,86 |
+| `background.accent.magenta.boldest.hovered` | `icon.inverted` | 3 | 9,18 | 9,16 |
+| `background.accent.magenta.boldest.pressed` | `icon.inverted` | 3 | 14,30 | 9,78 |
+| `background.accent.blue-grey.subtlest.default` | `text.accent.blue-grey.bold.default` | 4,5 | 7,49 | 3,80 ✗ |
+| `background.accent.blue-grey.subtlest.hovered` | `text.accent.blue-grey.bold.default` | 4,5 | 6,18 | 3,27 ✗ |
+| `background.accent.blue-grey.subtlest.pressed` | `text.accent.blue-grey.bold.default` | 4,5 | 4,40 ✗ | 2,79 ✗ |
+| `background.accent.blue-grey.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,39 | 11,25 |
+| `background.accent.blue-grey.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,22 | 9,68 |
+| `background.accent.blue-grey.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 7,28 | 8,25 |
+| `background.accent.blue-grey.subtlest.default` | `icon.accent.blue-grey` | 3 | 4,02 | 6,00 |
+| `background.accent.blue-grey.subtlest.hovered` | `icon.accent.blue-grey` | 3 | 3,31 | 5,16 |
+| `background.accent.blue-grey.subtlest.pressed` | `icon.accent.blue-grey` | 3 | 2,36 ✗ | 4,40 |
+| `background.accent.blue-grey.subtle.default` | `text.accent.blue-grey.boldest.default` | 4,5 | 7,25 | 5,16 |
+| `background.accent.blue-grey.subtle.hovered` | `text.accent.blue-grey.boldest.default` | 4,5 | 5,16 | 4,40 ✗ |
+| `background.accent.blue-grey.subtle.pressed` | `text.accent.blue-grey.boldest.default` | 4,5 | 3,27 ✗ | 3,34 ✗ |
+| `background.accent.blue-grey.subtle.default` | `icon.accent.blue-grey` | 3 | 3,31 | 5,16 |
+| `background.accent.blue-grey.subtle.hovered` | `icon.accent.blue-grey` | 3 | 2,36 ✗ | 4,40 |
+| `background.accent.blue-grey.subtle.pressed` | `icon.accent.blue-grey` | 3 | 1,50 ✗ | 3,34 |
+| `background.accent.blue-grey.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,66 | 6,66 |
+| `background.accent.blue-grey.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,78 | 4,71 |
+| `background.accent.blue-grey.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 10,30 | 3,15 ✗ |
+| `background.accent.blue-grey.bold.default` | `icon.on-dark-surface` | 3 | 6,66 | 6,66 |
+| `background.accent.blue-grey.bold.hovered` | `icon.on-dark-surface` | 3 | 8,78 | 4,71 |
+| `background.accent.blue-grey.bold.pressed` | `icon.on-dark-surface` | 3 | 10,30 | 3,15 |
+| `background.accent.blue-grey.boldest.default` | `text.inverted.boldest.default` | 4,5 | 10,30 | 10,22 |
+| `background.accent.blue-grey.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 11,96 | 12,39 |
+| `background.accent.blue-grey.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 15,35 | 13,53 |
+| `background.accent.blue-grey.boldest.default` | `icon.inverted` | 3 | 9,68 | 7,48 |
+| `background.accent.blue-grey.boldest.hovered` | `icon.inverted` | 3 | 11,25 | 9,06 |
+| `background.accent.blue-grey.boldest.pressed` | `icon.inverted` | 3 | 14,43 | 9,90 |
+| `background.field.default` | `text.default.boldest.default` | 4,5 | 14,52 | 13,65 |
+| `background.field.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,27 |
+| `background.cycle.night.subtle.default` | `text.default.boldest.default` | 4,5 | 13,51 | 12,57 |
+| `background.cycle.night.subtle.hovered` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `background.cycle.night.subtle.pressed` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `background.cycle.night.subtle.default` | `icon.cycle.night` | 3 | 4,26 | 5,82 |
+| `background.cycle.night.subtle.hovered` | `icon.cycle.night` | 3 | 3,95 | 4,36 |
+| `background.cycle.night.subtle.pressed` | `icon.cycle.night` | 3 | 3,35 | 3,45 |
+| `background.cycle.night.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,36 | 2,30 ✗ |
+| `background.cycle.night.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,94 | 1,77 ✗ |
+| `background.cycle.night.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 10,01 | 1,37 ✗ |
+| `background.cycle.night.bold.default` | `icon.on-dark-surface` | 3 | 6,36 | 2,30 ✗ |
+| `background.cycle.night.bold.hovered` | `icon.on-dark-surface` | 3 | 7,94 | 1,77 ✗ |
+| `background.cycle.night.bold.pressed` | `icon.on-dark-surface` | 3 | 10,01 | 1,37 ✗ |
+| `background.cycle.day.subtle.default` | `text.default.boldest.default` | 4,5 | 14,02 | 7,38 |
+| `background.cycle.day.subtle.hovered` | `text.default.boldest.default` | 4,5 | 13,40 | 5,58 |
+| `background.cycle.day.subtle.pressed` | `text.default.boldest.default` | 4,5 | 12,01 | 3,77 ✗ |
+| `background.cycle.day.subtle.default` | `icon.cycle.day` | 3 | 2,38 ✗ | 4,57 |
+| `background.cycle.day.subtle.hovered` | `icon.cycle.day` | 3 | 2,28 ✗ | 3,45 |
+| `background.cycle.day.subtle.pressed` | `icon.cycle.day` | 3 | 2,04 ✗ | 2,33 ✗ |
+| `background.cycle.day.bold.default` | `text.default.boldest.default` | 4,5 | 8,44 | 1,62 ✗ |
+| `background.cycle.day.bold.hovered` | `text.default.boldest.default` | 4,5 | 7,04 | 1,31 ✗ |
+| `background.cycle.day.bold.pressed` | `text.default.boldest.default` | 4,5 | 5,88 | 1,14 ✗ |
+| `background.cycle.day.bold.default` | `icon.on-light-surface` | 3 | 8,44 | 8,44 |
+| `background.cycle.day.bold.hovered` | `icon.on-light-surface` | 3 | 7,04 | 10,45 |
+| `background.cycle.day.bold.pressed` | `icon.on-light-surface` | 3 | 5,88 | 12,01 |
+| `surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 15,82 |
+| `surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 9,13 |
+| `surface.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 4,27 ✗ |
+| `surface.default` | `text.success.bold.default` | 4,5 | 5,54 | 9,08 |
+| `surface.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 9,79 |
+| `surface.default` | `text.critical.bold.default` | 4,5 | 6,32 | 6,05 |
+| `surface.default` | `text.information.bold.default` | 4,5 | 6,36 | 7,32 |
+| `surface.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 7,80 |
+| `surface.default` | `text.selected.default` | 4,5 | 7,19 | 12,55 |
+| `surface.default` | `icon.neutral.bold` | 3 | 7,42 | 14,30 |
+| `surface.default` | `icon.neutral.subtle` | 3 | 5,58 | 6,11 |
+| `surface.default` | `icon.success` | 3 | 3,59 | 9,08 |
+| `surface.default` | `icon.warning` | 3 | 5,93 | 12,11 |
+| `surface.default` | `icon.critical` | 3 | 4,73 | 8,77 |
+| `surface.default` | `icon.information` | 3 | 4,58 | 9,52 |
+| `surface.default` | `border.focused.default` | 3 | 2,96 ✗ | 7,80 |
+| `surface.inverted` | `text.inverted.boldest.default` | 4,5 | 14,52 | 14,52 |
+| `surface.inverted` | `icon.inverted` | 3 | 13,65 | 10,62 |
+| `surface.inverted` | `border.focused.inverted` | 3 | 12,23 | 8,88 |
+| `surface.comete` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 11,96 | 11,96 |
+| `surface.comete` | `icon.on-dark-surface` | 3 | 11,96 | 11,96 |
+| `surface.sunken.default` | `text.default.boldest.default` | 4,5 | 13,20 | 16,66 |
+| `surface.sunken.hovered` | `text.default.boldest.default` | 4,5 | 12,84 | 15,82 |
+| `surface.sunken.pressed` | `text.default.boldest.default` | 4,5 | 10,79 | 15,13 |
+| `surface.sunken.default` | `text.default.subtle.default` | 4,5 | 6,75 | 9,62 |
+| `surface.sunken.hovered` | `text.default.subtle.default` | 4,5 | 6,56 | 9,13 |
+| `surface.sunken.pressed` | `text.default.subtle.default` | 4,5 | 5,52 | 8,73 |
+| `surface.sunken.default` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 4,50 |
+| `surface.sunken.hovered` | `text.default.subtlest.default` | 4,5 | 3,48 ✗ | 4,27 ✗ |
+| `surface.sunken.pressed` | `text.default.subtlest.default` | 4,5 | 2,93 ✗ | 4,09 ✗ |
+| `surface.sunken.default` | `text.success.bold.default` | 4,5 | 5,03 | 9,57 |
+| `surface.sunken.hovered` | `text.success.bold.default` | 4,5 | 4,89 | 9,08 |
+| `surface.sunken.pressed` | `text.success.bold.default` | 4,5 | 4,11 ✗ | 8,69 |
+| `surface.sunken.default` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 10,31 |
+| `surface.sunken.hovered` | `text.warning.bold.default` | 4,5 | 3,54 ✗ | 9,79 |
+| `surface.sunken.pressed` | `text.warning.bold.default` | 4,5 | 2,98 ✗ | 9,36 |
+| `surface.sunken.default` | `text.critical.bold.default` | 4,5 | 5,74 | 6,37 |
+| `surface.sunken.hovered` | `text.critical.bold.default` | 4,5 | 5,59 | 6,05 |
+| `surface.sunken.pressed` | `text.critical.bold.default` | 4,5 | 4,70 | 5,79 |
+| `surface.sunken.default` | `text.information.bold.default` | 4,5 | 5,79 | 7,71 |
+| `surface.sunken.hovered` | `text.information.bold.default` | 4,5 | 5,63 | 7,32 |
+| `surface.sunken.pressed` | `text.information.bold.default` | 4,5 | 4,73 | 7,00 |
+| `surface.sunken.default` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 8,21 |
+| `surface.sunken.hovered` | `text.comete.primary.bold.default` | 4,5 | 4,72 | 7,80 |
+| `surface.sunken.pressed` | `text.comete.primary.bold.default` | 4,5 | 3,97 ✗ | 7,46 |
+| `surface.sunken.default` | `text.selected.default` | 4,5 | 6,54 | 13,22 |
+| `surface.sunken.hovered` | `text.selected.default` | 4,5 | 6,36 | 12,55 |
+| `surface.sunken.pressed` | `text.selected.default` | 4,5 | 5,35 | 12,01 |
+| `surface.sunken.default` | `icon.neutral.bold` | 3 | 6,75 | 15,07 |
+| `surface.sunken.hovered` | `icon.neutral.bold` | 3 | 6,56 | 14,30 |
+| `surface.sunken.pressed` | `icon.neutral.bold` | 3 | 5,52 | 13,68 |
+| `surface.sunken.default` | `icon.neutral.subtle` | 3 | 5,08 | 6,43 |
+| `surface.sunken.hovered` | `icon.neutral.subtle` | 3 | 4,94 | 6,11 |
+| `surface.sunken.pressed` | `icon.neutral.subtle` | 3 | 4,15 | 5,84 |
+| `surface.sunken.default` | `icon.success` | 3 | 3,26 | 9,57 |
+| `surface.sunken.hovered` | `icon.success` | 3 | 3,17 | 9,08 |
+| `surface.sunken.pressed` | `icon.success` | 3 | 2,67 ✗ | 8,69 |
+| `surface.sunken.default` | `icon.warning` | 3 | 5,39 | 12,76 |
+| `surface.sunken.hovered` | `icon.warning` | 3 | 5,25 | 12,11 |
+| `surface.sunken.pressed` | `icon.warning` | 3 | 4,41 | 11,59 |
+| `surface.sunken.default` | `icon.critical` | 3 | 4,30 | 9,24 |
+| `surface.sunken.hovered` | `icon.critical` | 3 | 4,18 | 8,77 |
+| `surface.sunken.pressed` | `icon.critical` | 3 | 3,52 | 8,39 |
+| `surface.sunken.default` | `icon.information` | 3 | 4,17 | 10,03 |
+| `surface.sunken.hovered` | `icon.information` | 3 | 4,05 | 9,52 |
+| `surface.sunken.pressed` | `icon.information` | 3 | 3,41 | 9,11 |
+| `surface.sunken.default` | `border.focused.default` | 3 | 2,69 ✗ | 8,21 |
+| `surface.sunken.hovered` | `border.focused.default` | 3 | 2,62 ✗ | 7,80 |
+| `surface.sunken.pressed` | `border.focused.default` | 3 | 2,20 ✗ | 7,46 |
+| `surface.raise.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `surface.raise.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 9,92 |
+| `surface.raise.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 5,42 |
+| `surface.raise.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `surface.raise.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,72 |
+| `surface.raise.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 3,13 ✗ |
+| `surface.raise.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,30 ✗ |
+| `surface.raise.hovered` | `text.default.subtlest.default` | 4,5 | 3,71 ✗ | 2,68 ✗ |
+| `surface.raise.pressed` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 1,46 ✗ |
+| `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
+| `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 5,69 |
+| `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 3,11 ✗ |
+| `surface.raise.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
+| `surface.raise.hovered` | `text.warning.bold.default` | 4,5 | 3,77 ✗ | 6,14 |
+| `surface.raise.pressed` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 3,35 ✗ |
+| `surface.raise.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
+| `surface.raise.hovered` | `text.critical.bold.default` | 4,5 | 5,95 | 3,79 ✗ |
+| `surface.raise.pressed` | `text.critical.bold.default` | 4,5 | 5,74 | 2,07 ✗ |
+| `surface.raise.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
+| `surface.raise.hovered` | `text.information.bold.default` | 4,5 | 5,99 | 4,59 |
+| `surface.raise.pressed` | `text.information.bold.default` | 4,5 | 5,79 | 2,51 ✗ |
+| `surface.raise.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
+| `surface.raise.hovered` | `text.comete.primary.bold.default` | 4,5 | 5,02 | 4,89 |
+| `surface.raise.pressed` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 2,67 ✗ |
+| `surface.raise.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
+| `surface.raise.hovered` | `text.selected.default` | 4,5 | 6,77 | 7,87 |
+| `surface.raise.pressed` | `text.selected.default` | 4,5 | 6,54 | 4,30 ✗ |
+| `surface.raise.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
+| `surface.raise.hovered` | `icon.neutral.bold` | 3 | 6,99 | 8,97 |
+| `surface.raise.pressed` | `icon.neutral.bold` | 3 | 6,75 | 4,90 |
+| `surface.raise.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
+| `surface.raise.hovered` | `icon.neutral.subtle` | 3 | 5,26 | 3,83 |
+| `surface.raise.pressed` | `icon.neutral.subtle` | 3 | 5,08 | 2,09 ✗ |
+| `surface.raise.default` | `icon.success` | 3 | 3,59 | 7,02 |
+| `surface.raise.hovered` | `icon.success` | 3 | 3,38 | 5,69 |
+| `surface.raise.pressed` | `icon.success` | 3 | 3,26 | 3,11 |
+| `surface.raise.default` | `icon.warning` | 3 | 5,93 | 9,36 |
+| `surface.raise.hovered` | `icon.warning` | 3 | 5,59 | 7,59 |
+| `surface.raise.pressed` | `icon.warning` | 3 | 5,39 | 4,15 |
+| `surface.raise.default` | `icon.critical` | 3 | 4,73 | 6,78 |
+| `surface.raise.hovered` | `icon.critical` | 3 | 4,45 | 5,50 |
+| `surface.raise.pressed` | `icon.critical` | 3 | 4,30 | 3,00 |
+| `surface.raise.default` | `icon.information` | 3 | 4,58 | 7,36 |
+| `surface.raise.hovered` | `icon.information` | 3 | 4,31 | 5,97 |
+| `surface.raise.pressed` | `icon.information` | 3 | 4,17 | 3,26 |
+| `surface.raise.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
+| `surface.raise.hovered` | `border.focused.default` | 3 | 2,78 ✗ | 4,89 |
+| `surface.raise.pressed` | `border.focused.default` | 3 | 2,69 ✗ | 2,67 ✗ |
+| `surface.overlay.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `surface.overlay.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `surface.overlay.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,30 ✗ |
+| `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
+| `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
+| `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
+| `surface.overlay.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
+| `surface.overlay.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
+| `surface.overlay.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
+| `surface.overlay.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
+| `surface.overlay.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
+| `surface.overlay.default` | `icon.success` | 3 | 3,59 | 7,02 |
+| `surface.overlay.default` | `icon.warning` | 3 | 5,93 | 9,36 |
+| `surface.overlay.default` | `icon.critical` | 3 | 4,73 | 6,78 |
+| `surface.overlay.default` | `icon.information` | 3 | 4,58 | 7,36 |
+| `surface.overlay.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
+| `avatar.color.neutral.background.default` | `avatar.color.neutral.text` | 4,5 | 12,34 | 8,59 |
+| `avatar.color.neutral.background.hovered` | `avatar.color.neutral.text` | 4,5 | 10,67 | 6,97 |
+| `avatar.color.neutral.background.pressed` | `avatar.color.neutral.text` | 4,5 | 7,88 | 5,25 |
+| `avatar.color.neutral.background.default` | `avatar.color.neutral.icon` | 3 | 6,31 | 7,77 |
+| `avatar.color.neutral.background.hovered` | `avatar.color.neutral.icon` | 3 | 5,45 | 6,31 |
+| `avatar.color.neutral.background.pressed` | `avatar.color.neutral.icon` | 3 | 4,02 | 4,74 |
+| `avatar.color.comete.background.default` | `avatar.color.comete.text` | 4,5 | 6,06 | 5,45 |
+| `avatar.color.comete.background.hovered` | `avatar.color.comete.text` | 4,5 | 5,36 | 4,42 ✗ |
+| `avatar.color.comete.background.pressed` | `avatar.color.comete.text` | 4,5 | 4,42 ✗ | 3,28 ✗ |
+| `avatar.color.comete.background.default` | `avatar.color.comete.icon` | 3 | 6,06 | 6,62 |
+| `avatar.color.comete.background.hovered` | `avatar.color.comete.icon` | 3 | 5,36 | 5,36 |
+| `avatar.color.comete.background.pressed` | `avatar.color.comete.icon` | 3 | 4,42 | 3,98 |
+| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.text` | 4,5 | 6,67 | 5,10 |
+| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.text` | 4,5 | 5,57 | 4,26 ✗ |
+| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.text` | 4,5 | 4,26 ✗ | 3,47 ✗ |
+| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.icon` | 3 | 3,27 | 5,10 |
+| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.icon` | 3 | 2,73 ✗ | 4,26 |
+| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.icon` | 3 | 2,09 ✗ | 3,47 |
+| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.text` | 4,5 | 7,35 | 5,87 |
+| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.text` | 4,5 | 6,25 | 4,88 |
+| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.text` | 4,5 | 4,88 | 3,88 ✗ |
+| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.icon` | 3 | 3,02 | 5,87 |
+| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.icon` | 3 | 2,56 ✗ | 4,88 |
+| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.icon` | 3 | 2,00 ✗ | 3,88 |
+| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.text` | 4,5 | 5,20 | 6,18 |
+| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.text` | 4,5 | 4,84 | 4,62 |
+| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.text` | 4,5 | 4,62 | 3,10 ✗ |
+| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.icon` | 3 | 2,25 ✗ | 6,18 |
+| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.icon` | 3 | 2,10 ✗ | 4,62 |
+| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.icon` | 3 | 2,00 ✗ | 3,10 |
+| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.text` | 4,5 | 7,02 | 5,60 |
+| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.text` | 4,5 | 6,02 | 4,67 |
+| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.text` | 4,5 | 4,67 | 3,65 ✗ |
+| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.icon` | 3 | 2,86 ✗ | 5,60 |
+| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.icon` | 3 | 2,46 ✗ | 4,67 |
+| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.icon` | 3 | 1,91 ✗ | 3,65 |
+| `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.text` | 4,5 | 8,79 | 6,00 |
+| `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.text` | 4,5 | 7,25 | 5,16 |
+| `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.text` | 4,5 | 5,16 | 4,40 ✗ |
+| `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.icon` | 3 | 4,02 | 6,00 |
+| `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.icon` | 3 | 3,31 | 5,16 |
+| `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.icon` | 3 | 2,36 ✗ | 4,40 |
+| `avatar.color.selected.background` | `avatar.color.selected.text` | 4,5 | 6,06 | 8,92 |
+| `avatar.color.selected.background` | `avatar.color.selected.icon` | 3 | 3,39 | 7,35 |
+| `banner.color.warning.background` | `banner.color.warning.text` | 4,5 | 8,44 | 8,44 |
+| `banner.color.warning.background` | `banner.color.warning.icon` | 3 | 8,44 | 8,44 |
+| `banner.color.critical.background` | `banner.color.critical.text` | 4,5 | 4,73 | 4,73 |
+| `banner.color.critical.background` | `banner.color.critical.icon` | 3 | 4,73 | 4,73 |
+| `banner.color.announcement.background` | `banner.color.announcement.text` | 4,5 | 5,19 | 5,19 |
+| `banner.color.announcement.background` | `banner.color.announcement.icon` | 3 | 5,19 | 5,19 |
+| `banner.color.success.background` | `banner.color.success.text` | 4,5 | 5,54 | 5,54 |
+| `banner.color.success.background` | `banner.color.success.icon` | 3 | 5,54 | 5,54 |
+| `banner.color.information.background` | `banner.color.information.text` | 4,5 | 4,58 | 4,58 |
+| `banner.color.information.background` | `banner.color.information.icon` | 3 | 4,58 | 4,58 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.label.default` | 4,5 | 7,42 | 9,13 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.label.selected` | 4,5 | 7,19 | 12,55 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 3,94 | 4,27 |
+| `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.label.selected` | 4,5 | 6,06 | 8,92 |
+| `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.icon.selected` | 3 | 3,39 | 7,35 |
+| `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,01 | 1,99 ✗ |
+| `button.color.contained.neutral.background.default` | `button.color.contained.neutral.text.default` | 4,5 | 12,34 | 8,59 |
+| `button.color.contained.neutral.background.hovered` | `button.color.contained.neutral.text.default` | 4,5 | 10,67 | 6,97 |
+| `button.color.contained.neutral.background.pressed` | `button.color.contained.neutral.text.default` | 4,5 | 7,88 | 5,25 |
+| `button.color.contained.subtle.background.default` | `button.color.contained.subtle.text.default` | 4,5 | 6,31 | 4,96 |
+| `button.color.contained.subtle.background.hovered` | `button.color.contained.subtle.text.default` | 4,5 | 5,45 | 4,02 ✗ |
+| `button.color.contained.subtle.background.pressed` | `button.color.contained.subtle.text.default` | 4,5 | 4,02 ✗ | 3,03 ✗ |
+| `button.color.contained.subtlest.background.default` | `button.color.contained.subtlest.text.default` | 4,5 | 3,35 ✗ | 2,32 ✗ |
+| `button.color.contained.subtlest.background.hovered` | `button.color.contained.subtlest.text.default` | 4,5 | 2,89 ✗ | 1,88 ✗ |
+| `button.color.contained.subtlest.background.pressed` | `button.color.contained.subtlest.text.default` | 4,5 | 2,14 ✗ | 1,42 ✗ |
+| `button.color.contained.comete.background.default` | `button.color.contained.comete.text.default` | 4,5 | 5,34 | 5,34 |
+| `button.color.contained.comete.background.hovered` | `button.color.contained.comete.text.default` | 4,5 | 7,19 | 4,03 ✗ |
+| `button.color.contained.comete.background.pressed` | `button.color.contained.comete.text.default` | 4,5 | 8,88 | 2,96 ✗ |
+| `button.color.contained.success.background.default` | `button.color.contained.success.text.default` | 4,5 | 5,54 | 5,54 |
+| `button.color.contained.success.background.hovered` | `button.color.contained.success.text.default` | 4,5 | 7,43 | 3,59 ✗ |
+| `button.color.contained.success.background.pressed` | `button.color.contained.success.text.default` | 4,5 | 9,14 | 2,41 ✗ |
+| `button.color.contained.critical.background.default` | `button.color.contained.critical.text.default` | 4,5 | 4,73 | 4,73 |
+| `button.color.contained.critical.background.hovered` | `button.color.contained.critical.text.default` | 4,5 | 6,32 | 3,71 ✗ |
+| `button.color.contained.critical.background.pressed` | `button.color.contained.critical.text.default` | 4,5 | 8,18 | 2,78 ✗ |
+| `button.color.contained.warning.background.default` | `button.color.contained.warning.text.default` | 4,5 | 8,44 | 8,44 |
+| `button.color.contained.warning.background.hovered` | `button.color.contained.warning.text.default` | 4,5 | 7,04 | 10,45 |
+| `button.color.contained.warning.background.pressed` | `button.color.contained.warning.text.default` | 4,5 | 5,88 | 12,01 |
+| `button.color.contained.information.background.default` | `button.color.contained.information.text.default` | 4,5 | 4,58 | 4,58 |
+| `button.color.contained.information.background.hovered` | `button.color.contained.information.text.default` | 4,5 | 6,36 | 2,95 ✗ |
+| `button.color.contained.information.background.pressed` | `button.color.contained.information.text.default` | 4,5 | 7,94 | 2,30 ✗ |
+| `button.color.contained.brand.background.default` | `button.color.contained.brand.text.default` | 4,5 | 5,34 | 4,03 ✗ |
+| `button.color.contained.brand.background.hovered` | `button.color.contained.brand.text.default` | 4,5 | 7,19 | 2,96 ✗ |
+| `button.color.contained.brand.background.pressed` | `button.color.contained.brand.text.default` | 4,5 | 8,88 | 2,16 ✗ |
+| `button.color.contained.accent-purple.background.default` | `button.color.contained.accent-purple.text.default` | 4,5 | 5,19 | 5,19 |
+| `button.color.contained.accent-purple.background.hovered` | `button.color.contained.accent-purple.text.default` | 4,5 | 6,60 | 3,97 ✗ |
+| `button.color.contained.accent-purple.background.pressed` | `button.color.contained.accent-purple.text.default` | 4,5 | 9,71 | 2,67 ✗ |
+| `button.color.contained.accent-teal.background.default` | `button.color.contained.accent-teal.text.default` | 4,5 | 5,14 | 3,57 ✗ |
+| `button.color.contained.accent-teal.background.hovered` | `button.color.contained.accent-teal.text.default` | 4,5 | 6,91 | 2,45 ✗ |
+| `button.color.contained.accent-teal.background.pressed` | `button.color.contained.accent-teal.text.default` | 4,5 | 8,69 | 1,78 ✗ |
+| `button.color.contained.accent-turquoise.background.default` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 2,50 ✗ | 2,50 ✗ |
+| `button.color.contained.accent-turquoise.background.hovered` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 3,86 ✗ | 1,64 ✗ |
+| `button.color.contained.accent-turquoise.background.pressed` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 5,76 | 1,27 ✗ |
+| `button.color.contained.accent-magenta.background.default` | `button.color.contained.accent-magenta.text.default` | 4,5 | 4,76 | 4,76 |
+| `button.color.contained.accent-magenta.background.hovered` | `button.color.contained.accent-magenta.text.default` | 4,5 | 6,37 | 3,32 ✗ |
+| `button.color.contained.accent-magenta.background.pressed` | `button.color.contained.accent-magenta.text.default` | 4,5 | 8,14 | 2,55 ✗ |
+| `button.color.contained.accent-blue-grey.background.default` | `button.color.contained.accent-blue-grey.text.default` | 4,5 | 6,66 | 6,66 |
+| `button.color.contained.accent-blue-grey.background.hovered` | `button.color.contained.accent-blue-grey.text.default` | 4,5 | 8,78 | 4,71 |
+| `button.color.contained.accent-blue-grey.background.pressed` | `button.color.contained.accent-blue-grey.text.default` | 4,5 | 10,30 | 3,15 ✗ |
+| `button.color.selected.background.default` | `button.color.selected.text.default` | 4,5 | 6,06 | 8,92 |
+| `button.color.selected.background.hovered` | `button.color.selected.text.default` | 4,5 | 5,36 | 6,62 |
+| `button.color.selected.background.pressed` | `button.color.selected.text.default` | 4,5 | 4,42 ✗ | 5,36 |
+| `card.raised.color.surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `card.raised.color.surface.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 9,92 |
+| `card.raised.color.surface.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 5,42 |
+| `card.raised.color.surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `card.raised.color.surface.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,72 |
+| `card.raised.color.surface.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 3,13 ✗ |
+| `card.raised.color.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
+| `card.raised.color.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 8,97 |
+| `card.raised.color.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 4,90 |
+| `card.subtle.neutral.color.background.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
+| `card.subtle.neutral.color.background.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `card.subtle.neutral.color.background.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `card.subtle.neutral.color.background.default` | `text.default.subtle.default` | 4,5 | 6,97 | 5,76 |
+| `card.subtle.neutral.color.background.hovered` | `text.default.subtle.default` | 4,5 | 6,31 | 4,96 |
+| `card.subtle.neutral.color.background.pressed` | `text.default.subtle.default` | 4,5 | 5,45 | 4,02 ✗ |
+| `card.subtle.neutral.color.background.default` | `icon.neutral.bold` | 3 | 6,97 | 9,03 |
+| `card.subtle.neutral.color.background.hovered` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
+| `card.subtle.neutral.color.background.pressed` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
+| `card.subtle.comete.color.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `card.subtle.comete.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `card.subtle.comete.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `card.subtle.comete.color.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
+| `card.subtle.comete.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
+| `card.subtle.comete.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
+| `card.subtle.comete.color.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
+| `card.subtle.comete.color.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
+| `card.subtle.comete.color.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
+| `card.subtle.brand.color.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `card.subtle.brand.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `card.subtle.brand.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `card.subtle.brand.color.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
+| `card.subtle.brand.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
+| `card.subtle.brand.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
+| `card.subtle.brand.color.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
+| `card.subtle.brand.color.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
+| `card.subtle.brand.color.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
+| `card.subtle.success.color.background.default` | `text.default.boldest.default` | 4,5 | 12,85 | 8,59 |
+| `card.subtle.success.color.background.hovered` | `text.default.boldest.default` | 4,5 | 11,49 | 6,99 |
+| `card.subtle.success.color.background.pressed` | `text.default.boldest.default` | 4,5 | 9,75 | 5,20 |
+| `card.subtle.success.color.background.default` | `text.default.subtle.default` | 4,5 | 6,56 | 4,95 |
+| `card.subtle.success.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,87 | 4,03 ✗ |
+| `card.subtle.success.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,98 | 3,00 ✗ |
+| `card.subtle.success.color.background.default` | `icon.neutral.bold` | 3 | 6,56 | 7,76 |
+| `card.subtle.success.color.background.hovered` | `icon.neutral.bold` | 3 | 5,87 | 6,32 |
+| `card.subtle.success.color.background.pressed` | `icon.neutral.bold` | 3 | 4,98 | 4,70 |
+| `card.subtle.warning.color.background.default` | `text.default.boldest.default` | 4,5 | 13,40 | 7,38 |
+| `card.subtle.warning.color.background.hovered` | `text.default.boldest.default` | 4,5 | 12,01 | 5,58 |
+| `card.subtle.warning.color.background.pressed` | `text.default.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
+| `card.subtle.warning.color.background.default` | `text.default.subtle.default` | 4,5 | 6,85 | 4,26 ✗ |
+| `card.subtle.warning.color.background.hovered` | `text.default.subtle.default` | 4,5 | 6,14 | 3,22 ✗ |
+| `card.subtle.warning.color.background.pressed` | `text.default.subtle.default` | 4,5 | 5,34 | 2,17 ✗ |
+| `card.subtle.warning.color.background.default` | `icon.neutral.bold` | 3 | 6,85 | 6,67 |
+| `card.subtle.warning.color.background.hovered` | `icon.neutral.bold` | 3 | 6,14 | 5,04 |
+| `card.subtle.warning.color.background.pressed` | `icon.neutral.bold` | 3 | 5,34 | 3,41 |
+| `card.subtle.critical.color.background.default` | `text.default.boldest.default` | 4,5 | 11,83 | 9,35 |
+| `card.subtle.critical.color.background.hovered` | `text.default.boldest.default` | 4,5 | 9,92 | 7,68 |
+| `card.subtle.critical.color.background.pressed` | `text.default.boldest.default` | 4,5 | 7,57 | 5,94 |
+| `card.subtle.critical.color.background.default` | `text.default.subtle.default` | 4,5 | 6,05 | 5,39 |
+| `card.subtle.critical.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,07 | 4,43 ✗ |
+| `card.subtle.critical.color.background.pressed` | `text.default.subtle.default` | 4,5 | 3,87 ✗ | 3,43 ✗ |
+| `card.subtle.critical.color.background.default` | `icon.neutral.bold` | 3 | 6,05 | 8,45 |
+| `card.subtle.critical.color.background.hovered` | `icon.neutral.bold` | 3 | 5,07 | 6,95 |
+| `card.subtle.critical.color.background.pressed` | `icon.neutral.bold` | 3 | 3,87 | 5,37 |
+| `card.subtle.information.color.background.default` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `card.subtle.information.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `card.subtle.information.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,21 | 5,98 |
+| `card.subtle.information.color.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,43 |
+| `card.subtle.information.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,43 | 4,30 ✗ |
+| `card.subtle.information.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,20 ✗ | 3,45 ✗ |
+| `card.subtle.information.color.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,51 |
+| `card.subtle.information.color.background.hovered` | `icon.neutral.bold` | 3 | 5,43 | 6,74 |
+| `card.subtle.information.color.background.pressed` | `icon.neutral.bold` | 3 | 4,20 | 5,41 |
+| `card.subtle.accent.purple.color.background.default` | `text.default.boldest.default` | 4,5 | 11,95 | 9,12 |
+| `card.subtle.accent.purple.color.background.hovered` | `text.default.boldest.default` | 4,5 | 9,98 | 7,62 |
+| `card.subtle.accent.purple.color.background.pressed` | `text.default.boldest.default` | 4,5 | 7,63 | 6,21 |
+| `card.subtle.accent.purple.color.background.default` | `text.default.subtle.default` | 4,5 | 6,10 | 5,26 |
+| `card.subtle.accent.purple.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,10 | 4,39 ✗ |
+| `card.subtle.accent.purple.color.background.pressed` | `text.default.subtle.default` | 4,5 | 3,90 ✗ | 3,58 ✗ |
+| `card.subtle.accent.purple.color.background.default` | `icon.neutral.bold` | 3 | 6,10 | 8,25 |
+| `card.subtle.accent.purple.color.background.hovered` | `icon.neutral.bold` | 3 | 5,10 | 6,89 |
+| `card.subtle.accent.purple.color.background.pressed` | `icon.neutral.bold` | 3 | 3,90 | 5,61 |
+| `card.subtle.accent.teal.color.background.default` | `text.default.boldest.default` | 4,5 | 12,29 | 9,83 |
+| `card.subtle.accent.teal.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,44 | 8,17 |
+| `card.subtle.accent.teal.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,16 | 6,49 |
+| `card.subtle.accent.teal.color.background.default` | `text.default.subtle.default` | 4,5 | 6,28 | 5,67 |
+| `card.subtle.accent.teal.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,33 | 4,71 |
+| `card.subtle.accent.teal.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,17 ✗ | 3,75 ✗ |
+| `card.subtle.accent.teal.color.background.default` | `icon.neutral.bold` | 3 | 6,28 | 8,88 |
+| `card.subtle.accent.teal.color.background.hovered` | `icon.neutral.bold` | 3 | 5,33 | 7,39 |
+| `card.subtle.accent.teal.color.background.pressed` | `icon.neutral.bold` | 3 | 4,17 | 5,87 |
+| `card.subtle.accent.turquoise.color.background.default` | `text.default.boldest.default` | 4,5 | 13,10 | 7,23 |
+| `card.subtle.accent.turquoise.color.background.hovered` | `text.default.boldest.default` | 4,5 | 12,19 | 5,41 |
+| `card.subtle.accent.turquoise.color.background.pressed` | `text.default.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
+| `card.subtle.accent.turquoise.color.background.default` | `text.default.subtle.default` | 4,5 | 6,70 | 4,17 ✗ |
+| `card.subtle.accent.turquoise.color.background.hovered` | `text.default.subtle.default` | 4,5 | 6,23 | 3,12 ✗ |
+| `card.subtle.accent.turquoise.color.background.pressed` | `text.default.subtle.default` | 4,5 | 5,95 | 2,10 ✗ |
+| `card.subtle.accent.turquoise.color.background.default` | `icon.neutral.bold` | 3 | 6,70 | 6,54 |
+| `card.subtle.accent.turquoise.color.background.hovered` | `icon.neutral.bold` | 3 | 6,23 | 4,90 |
+| `card.subtle.accent.turquoise.color.background.pressed` | `icon.neutral.bold` | 3 | 5,95 | 3,28 |
+| `card.subtle.accent.magenta.color.background.default` | `text.default.boldest.default` | 4,5 | 12,53 | 9,18 |
+| `card.subtle.accent.magenta.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,74 | 7,65 |
+| `card.subtle.accent.magenta.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,33 | 5,98 |
+| `card.subtle.accent.magenta.color.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,30 |
+| `card.subtle.accent.magenta.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,49 | 4,41 ✗ |
+| `card.subtle.accent.magenta.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,26 ✗ | 3,45 ✗ |
+| `card.subtle.accent.magenta.color.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,30 |
+| `card.subtle.accent.magenta.color.background.hovered` | `icon.neutral.bold` | 3 | 5,49 | 6,92 |
+| `card.subtle.accent.magenta.color.background.pressed` | `icon.neutral.bold` | 3 | 4,26 | 5,41 |
+| `card.subtle.accent.blue-grey.color.background.default` | `text.default.boldest.default` | 4,5 | 12,39 | 11,25 |
+| `card.subtle.accent.blue-grey.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,22 | 9,68 |
+| `card.subtle.accent.blue-grey.color.background.pressed` | `text.default.boldest.default` | 4,5 | 7,28 | 8,25 |
+| `card.subtle.accent.blue-grey.color.background.default` | `text.default.subtle.default` | 4,5 | 6,33 | 6,49 |
+| `card.subtle.accent.blue-grey.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,22 | 5,58 |
+| `card.subtle.accent.blue-grey.color.background.pressed` | `text.default.subtle.default` | 4,5 | 3,72 ✗ | 4,76 |
+| `card.subtle.accent.blue-grey.color.background.default` | `icon.neutral.bold` | 3 | 6,33 | 10,17 |
+| `card.subtle.accent.blue-grey.color.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
+| `card.subtle.accent.blue-grey.color.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
+| `card.bold.neutral.color.background.default` | `card.bold.neutral.color.text` | 4,5 | 7,42 | 5,58 |
+| `card.bold.neutral.color.background.hovered` | `card.bold.neutral.color.text` | 4,5 | 9,14 | 3,94 ✗ |
+| `card.bold.neutral.color.background.pressed` | `card.bold.neutral.color.text` | 4,5 | 10,62 | 2,76 ✗ |
+| `card.bold.neutral.color.background.default` | `card.bold.neutral.color.icon` | 3 | 7,42 | 5,58 |
+| `card.bold.neutral.color.background.hovered` | `card.bold.neutral.color.icon` | 3 | 9,14 | 3,94 |
+| `card.bold.neutral.color.background.pressed` | `card.bold.neutral.color.icon` | 3 | 10,62 | 2,76 ✗ |
+| `card.bold.comete.color.background.default` | `card.bold.comete.color.text` | 4,5 | 5,34 | 5,34 |
+| `card.bold.comete.color.background.hovered` | `card.bold.comete.color.text` | 4,5 | 7,19 | 4,03 ✗ |
+| `card.bold.comete.color.background.pressed` | `card.bold.comete.color.text` | 4,5 | 8,88 | 2,96 ✗ |
+| `card.bold.comete.color.background.default` | `card.bold.comete.color.icon` | 3 | 5,34 | 5,34 |
+| `card.bold.comete.color.background.hovered` | `card.bold.comete.color.icon` | 3 | 7,19 | 4,03 |
+| `card.bold.comete.color.background.pressed` | `card.bold.comete.color.icon` | 3 | 8,88 | 2,96 ✗ |
+| `card.bold.brand.color.background.default` | `card.bold.brand.color.text` | 4,5 | 5,34 | 4,03 ✗ |
+| `card.bold.brand.color.background.hovered` | `card.bold.brand.color.text` | 4,5 | 7,19 | 2,96 ✗ |
+| `card.bold.brand.color.background.pressed` | `card.bold.brand.color.text` | 4,5 | 8,88 | 2,16 ✗ |
+| `card.bold.brand.color.background.default` | `card.bold.brand.color.icon` | 3 | 5,34 | 4,03 |
+| `card.bold.brand.color.background.hovered` | `card.bold.brand.color.icon` | 3 | 7,19 | 2,96 ✗ |
+| `card.bold.brand.color.background.pressed` | `card.bold.brand.color.icon` | 3 | 8,88 | 2,16 ✗ |
+| `card.bold.success.color.background.default` | `card.bold.success.color.text` | 4,5 | 5,54 | 5,54 |
+| `card.bold.success.color.background.hovered` | `card.bold.success.color.text` | 4,5 | 7,43 | 3,59 ✗ |
+| `card.bold.success.color.background.pressed` | `card.bold.success.color.text` | 4,5 | 9,14 | 2,41 ✗ |
+| `card.bold.success.color.background.default` | `card.bold.success.color.icon` | 3 | 5,54 | 5,54 |
+| `card.bold.success.color.background.hovered` | `card.bold.success.color.icon` | 3 | 7,43 | 3,59 |
+| `card.bold.success.color.background.pressed` | `card.bold.success.color.icon` | 3 | 9,14 | 2,41 ✗ |
+| `card.bold.warning.color.background.default` | `card.bold.warning.color.text` | 4,5 | 8,44 | 8,44 |
+| `card.bold.warning.color.background.hovered` | `card.bold.warning.color.text` | 4,5 | 7,04 | 10,45 |
+| `card.bold.warning.color.background.pressed` | `card.bold.warning.color.text` | 4,5 | 5,88 | 12,01 |
+| `card.bold.warning.color.background.default` | `card.bold.warning.color.icon` | 3 | 8,44 | 8,44 |
+| `card.bold.warning.color.background.hovered` | `card.bold.warning.color.icon` | 3 | 7,04 | 10,45 |
+| `card.bold.warning.color.background.pressed` | `card.bold.warning.color.icon` | 3 | 5,88 | 12,01 |
+| `card.bold.critical.color.background.default` | `card.bold.critical.color.text` | 4,5 | 4,73 | 4,73 |
+| `card.bold.critical.color.background.hovered` | `card.bold.critical.color.text` | 4,5 | 6,32 | 3,71 ✗ |
+| `card.bold.critical.color.background.pressed` | `card.bold.critical.color.text` | 4,5 | 8,18 | 2,78 ✗ |
+| `card.bold.critical.color.background.default` | `card.bold.critical.color.icon` | 3 | 4,73 | 4,73 |
+| `card.bold.critical.color.background.hovered` | `card.bold.critical.color.icon` | 3 | 6,32 | 3,71 |
+| `card.bold.critical.color.background.pressed` | `card.bold.critical.color.icon` | 3 | 8,18 | 2,78 ✗ |
+| `card.bold.information.color.background.default` | `card.bold.information.color.text` | 4,5 | 4,58 | 4,58 |
+| `card.bold.information.color.background.hovered` | `card.bold.information.color.text` | 4,5 | 6,36 | 2,95 ✗ |
+| `card.bold.information.color.background.pressed` | `card.bold.information.color.text` | 4,5 | 7,94 | 2,30 ✗ |
+| `card.bold.information.color.background.default` | `card.bold.information.color.icon` | 3 | 4,58 | 4,58 |
+| `card.bold.information.color.background.hovered` | `card.bold.information.color.icon` | 3 | 6,36 | 2,95 ✗ |
+| `card.bold.information.color.background.pressed` | `card.bold.information.color.icon` | 3 | 7,94 | 2,30 ✗ |
+| `card.bold.accent.purple.color.background.default` | `card.bold.accent.purple.color.text` | 4,5 | 5,19 | 5,19 |
+| `card.bold.accent.purple.color.background.hovered` | `card.bold.accent.purple.color.text` | 4,5 | 6,60 | 3,97 ✗ |
+| `card.bold.accent.purple.color.background.pressed` | `card.bold.accent.purple.color.text` | 4,5 | 9,71 | 2,67 ✗ |
+| `card.bold.accent.purple.color.background.default` | `card.bold.accent.purple.color.icon` | 3 | 5,19 | 5,19 |
+| `card.bold.accent.purple.color.background.hovered` | `card.bold.accent.purple.color.icon` | 3 | 6,60 | 3,97 |
+| `card.bold.accent.purple.color.background.pressed` | `card.bold.accent.purple.color.icon` | 3 | 9,71 | 2,67 ✗ |
+| `card.bold.accent.teal.color.background.default` | `card.bold.accent.teal.color.text` | 4,5 | 5,14 | 3,57 ✗ |
+| `card.bold.accent.teal.color.background.hovered` | `card.bold.accent.teal.color.text` | 4,5 | 6,91 | 2,45 ✗ |
+| `card.bold.accent.teal.color.background.pressed` | `card.bold.accent.teal.color.text` | 4,5 | 8,69 | 1,78 ✗ |
+| `card.bold.accent.teal.color.background.default` | `card.bold.accent.teal.color.icon` | 3 | 5,14 | 3,57 |
+| `card.bold.accent.teal.color.background.hovered` | `card.bold.accent.teal.color.icon` | 3 | 6,91 | 2,45 ✗ |
+| `card.bold.accent.teal.color.background.pressed` | `card.bold.accent.teal.color.icon` | 3 | 8,69 | 1,78 ✗ |
+| `card.bold.accent.turquoise.color.background.default` | `card.bold.accent.turquoise.color.text` | 4,5 | 2,50 ✗ | 2,50 ✗ |
+| `card.bold.accent.turquoise.color.background.hovered` | `card.bold.accent.turquoise.color.text` | 4,5 | 3,86 ✗ | 1,64 ✗ |
+| `card.bold.accent.turquoise.color.background.pressed` | `card.bold.accent.turquoise.color.text` | 4,5 | 5,76 | 1,27 ✗ |
+| `card.bold.accent.turquoise.color.background.default` | `card.bold.accent.turquoise.color.icon` | 3 | 2,50 ✗ | 2,50 ✗ |
+| `card.bold.accent.turquoise.color.background.hovered` | `card.bold.accent.turquoise.color.icon` | 3 | 3,86 | 1,64 ✗ |
+| `card.bold.accent.turquoise.color.background.pressed` | `card.bold.accent.turquoise.color.icon` | 3 | 5,76 | 1,27 ✗ |
+| `card.bold.accent.magenta.color.background.default` | `card.bold.accent.magenta.color.text` | 4,5 | 4,76 | 4,76 |
+| `card.bold.accent.magenta.color.background.hovered` | `card.bold.accent.magenta.color.text` | 4,5 | 6,37 | 3,32 ✗ |
+| `card.bold.accent.magenta.color.background.pressed` | `card.bold.accent.magenta.color.text` | 4,5 | 8,14 | 2,55 ✗ |
+| `card.bold.accent.magenta.color.background.default` | `card.bold.accent.magenta.color.icon` | 3 | 4,76 | 4,76 |
+| `card.bold.accent.magenta.color.background.hovered` | `card.bold.accent.magenta.color.icon` | 3 | 6,37 | 3,32 |
+| `card.bold.accent.magenta.color.background.pressed` | `card.bold.accent.magenta.color.icon` | 3 | 8,14 | 2,55 ✗ |
+| `card.bold.accent.blue-grey.color.background.default` | `card.bold.accent.blue-grey.color.text` | 4,5 | 6,66 | 6,66 |
+| `card.bold.accent.blue-grey.color.background.hovered` | `card.bold.accent.blue-grey.color.text` | 4,5 | 8,78 | 4,71 |
+| `card.bold.accent.blue-grey.color.background.pressed` | `card.bold.accent.blue-grey.color.text` | 4,5 | 10,30 | 3,15 ✗ |
+| `card.bold.accent.blue-grey.color.background.default` | `card.bold.accent.blue-grey.color.icon` | 3 | 6,66 | 6,66 |
+| `card.bold.accent.blue-grey.color.background.hovered` | `card.bold.accent.blue-grey.color.icon` | 3 | 8,78 | 4,71 |
+| `card.bold.accent.blue-grey.color.background.pressed` | `card.bold.accent.blue-grey.color.icon` | 3 | 10,30 | 3,15 |
+| `page-bar.color.compact.background` | `page-bar.color.title` | 4,5 | 14,52 | 15,82 |
+| `quick-actions-menu.item.color.background.default` | `quick-actions-menu.item.color.text` | 4,5 | 13,65 | 9,98 |
+| `quick-actions-menu.item.color.background.hovered` | `quick-actions-menu.item.color.text` | 4,5 | 12,34 | 8,59 |
+| `quick-actions-menu.item.color.background.pressed` | `quick-actions-menu.item.color.text` | 4,5 | 10,67 | 6,97 |
+| `side-nav.color.surface.background` | `side-nav.color.header.title` | 4,5 | 14,52 | 15,82 |
+| `side-nav.color.surface.background` | `side-nav.color.header.subtitle` | 4,5 | 7,42 | 9,13 |
+| `side-nav.color.surface.background` | `side-nav.color.item.text` | 4,5 | 7,42 | 9,13 |
+| `side-nav.color.surface.background` | `side-nav.color.section-title` | 4,5 | 7,42 | 9,13 |
+| `side-nav.color.surface.background` | `side-nav.color.empty.title` | 4,5 | 14,52 | 15,82 |
+| `side-nav.color.surface.background` | `side-nav.color.empty.description` | 4,5 | 7,42 | 9,13 |
+| `side-nav.color.item-selected.background.default` | `side-nav.color.item-selected.text` | 4,5 | 6,06 | 8,92 |
+| `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
+| `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 
 ## Dépréciés (144)
 

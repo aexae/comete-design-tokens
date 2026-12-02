@@ -271,6 +271,7 @@ interface FlatToken {
   alias: string | null;
   description: string;
   deprecated: string | null;
+  pairs?: Record<string, string[]>;
 }
 const flatByTheme: Record<string, Map<string, FlatToken>> = {};
 const tokenValue = (value: unknown): string => (typeof value === "string" ? value : JSON.stringify(value));
@@ -282,6 +283,10 @@ StyleDictionary.registerFormat({
       const original = token.original.$value;
       const ref = typeof original === "string" ? /^\{([^}]+)\}$/.exec(original)?.[1] : undefined;
       const dotted = token.path.filter((segment) => segment !== "$root").join(".");
+      const extensions = (token.original.$extensions ?? token.$extensions) as
+        | Record<string, { pairs?: Record<string, string[]> } | undefined>
+        | undefined;
+      const pairs = extensions?.["fr.aexae.comete"]?.pairs;
       out.set(dotted, {
         path: dotted,
         css: `--${token.name}`,
@@ -292,6 +297,7 @@ StyleDictionary.registerFormat({
         alias: ref ? ref.replace(/\.\$root$/, "") : null,
         description: typeof token.$description === "string" ? token.$description : "",
         deprecated: token.$deprecated ? (typeof token.$deprecated === "string" ? token.$deprecated : "Déprécié.") : null,
+        ...(pairs ? { pairs } : {}),
       });
     }
     flatByTheme[String(options.theme)] = out;
@@ -319,6 +325,115 @@ const flatTokens: FlatToken[] = [...flatLight.values()].map((token) => ({
   ...token,
   dark: flatDark.get(token.path)?.light ?? token.light,
 }));
+// Descriptions de groupes (familles) : Style Dictionary ne les émet pas, on les lit dans les sources.
+interface FlatGroup {
+  path: string;
+  tier: string;
+  description: string;
+}
+const flatGroups: FlatGroup[] = [];
+const collectGroups = (node: Record<string, unknown>, prefix: string[], tier: string): void => {
+  for (const [key, value] of Object.entries(node)) {
+    if (key.startsWith("$") || value === null || typeof value !== "object" || "$value" in value) continue;
+    const child = value as Record<string, unknown>;
+    const groupPath = [...prefix, key];
+    if (typeof child.$description === "string") {
+      flatGroups.push({ path: groupPath.join("."), tier, description: child.$description });
+    }
+    collectGroups(child, groupPath, tier);
+  }
+};
+for (const [tier, pattern] of [
+  ["theme", /^light\.json$/],
+  ["base", /\.json$/],
+  ["component", /\.json$/],
+] as const) {
+  const dir = path.join("tokens", tier === "theme" ? "theme" : tier);
+  for (const entry of fs.readdirSync(dir, { recursive: true })) {
+    const file = String(entry);
+    if (!pattern.test(path.basename(file))) continue;
+    collectGroups(JSON.parse(fs.readFileSync(path.join(dir, file), "utf-8")) as Record<string, unknown>, [], tier);
+  }
+}
+const groupDescription = new Map(flatGroups.map((group) => [group.path, group.description]));
+
+// ─── Contrastes des paires déclarées ($extensions["fr.aexae.comete"].pairs) ───
+// Chaque fond déclare les textes, icônes et bordures posés dessus. Le ratio WCAG est
+// calculé en clair et en sombre pour le fond par défaut et ses états hovered et pressed.
+// Seuils : 4,5:1 pour un texte, 3:1 pour une icône ou une bordure (WCAG 1.4.3 et 1.4.11).
+interface ContrastResult {
+  background: string;
+  with: string;
+  role: string;
+  min: number;
+  light: number;
+  dark: number;
+}
+type Rgba = [number, number, number, number];
+const parseColor = (value: string): Rgba | null => {
+  const hex = /^#([0-9a-f]{6})([0-9a-f]{2})?$/i.exec(value);
+  if (hex) {
+    const n = hex[1] ?? "000000";
+    return [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16)).concat(hex[2] ? parseInt(hex[2], 16) / 255 : 1) as Rgba;
+  }
+  const rgba = /^rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)$/.exec(value);
+  if (rgba) return [Number(rgba[1]), Number(rgba[2]), Number(rgba[3]), rgba[4] === undefined ? 1 : Number(rgba[4])];
+  return null;
+};
+const over = (top: Rgba, under: Rgba): Rgba => {
+  const a = top[3];
+  return [0, 1, 2].map((i) => (top[i] ?? 0) * a + (under[i] ?? 0) * (1 - a)).concat(1) as Rgba;
+};
+const luminance = (c: Rgba): number => {
+  const lin = c.slice(0, 3).map((v) => {
+    const x = v / 255;
+    return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * (lin[0] ?? 0) + 0.7152 * (lin[1] ?? 0) + 0.0722 * (lin[2] ?? 0);
+};
+const ratio = (fg: string, bg: string, backdrop: string): number => {
+  const base = parseColor(backdrop) ?? [255, 255, 255, 1];
+  const back = parseColor(bg);
+  const front = parseColor(fg);
+  if (!back || !front) return Number.NaN;
+  const b = over(back, base);
+  const f = over(front, b);
+  const [hi, lo] = [luminance(f), luminance(b)].sort((x, y) => y - x) as [number, number];
+  return Math.round(((hi + 0.05) / (lo + 0.05)) * 100) / 100;
+};
+const flatIndex = new Map(flatTokens.map((token) => [token.path, token]));
+const backdropLight = flatIndex.get("surface.default")?.light ?? "#ffffff";
+const backdropDark = flatIndex.get("surface.default")?.dark ?? "#000000";
+const contrast: ContrastResult[] = [];
+for (const token of flatTokens) {
+  if (!token.pairs) continue;
+  const backgrounds = [token.path];
+  if (token.path.endsWith(".default")) {
+    for (const state of ["hovered", "pressed"]) {
+      const sibling = `${token.path.slice(0, -".default".length)}.${state}`;
+      if (flatIndex.get(sibling) && !flatIndex.get(sibling)?.deprecated) backgrounds.push(sibling);
+    }
+  }
+  for (const [role, targets] of Object.entries(token.pairs)) {
+    for (const target of targets) {
+      const fg = flatIndex.get(target);
+      if (!fg) throw new Error(`Paire de contraste vers un token inconnu : ${token.path} → ${target}`);
+      for (const background of backgrounds) {
+        const bg = flatIndex.get(background);
+        if (!bg) continue;
+        contrast.push({
+          background,
+          with: target,
+          role,
+          min: role === "text" ? 4.5 : 3,
+          light: ratio(fg.light, bg.light, backdropLight),
+          dark: ratio(fg.dark, bg.dark, backdropDark),
+        });
+      }
+    }
+  }
+}
+
 fs.writeFileSync(
   "./build/tokens.flat.json",
   `${JSON.stringify(
@@ -326,7 +441,9 @@ fs.writeFileSync(
       schema: "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
       version: pkg.version,
       count: flatTokens.length,
+      groups: flatGroups,
       tokens: flatTokens,
+      contrast,
     },
     null,
     1,
@@ -348,7 +465,15 @@ for (const tier of ["theme", "component", "base"]) {
   md.push(`## ${TIER_TITLES[tier] ?? tier} (${inTier.length})`, "");
   const families = [...new Set(inTier.map((token) => token.path.split(".")[0] ?? ""))];
   for (const family of families) {
-    md.push(`### ${family}`, "", "| Token | CSS | Clair | Sombre | Description |", "|---|---|---|---|---|");
+    md.push(`### ${family}`, "");
+    const familyDescription = groupDescription.get(family);
+    if (familyDescription) md.push(familyDescription, "");
+    const subGroups = flatGroups.filter((group) => group.path.startsWith(`${family}.`) && group.tier === tier);
+    if (subGroups.length) {
+      for (const group of subGroups) md.push(`- \`${group.path}\` : ${cell(group.description)}`);
+      md.push("");
+    }
+    md.push("| Token | CSS | Clair | Sombre | Description |", "|---|---|---|---|---|");
     for (const token of inTier.filter((t) => t.path.split(".")[0] === family)) {
       const dark = token.dark === token.light ? "=" : `\`${cell(token.dark)}\``;
       md.push(
@@ -358,6 +483,23 @@ for (const tier of ["theme", "component", "base"]) {
     md.push("");
   }
 }
+const fmtRatio = (value: number, min: number): string =>
+  Number.isNaN(value) ? "?" : `${value.toFixed(2).replace(".", ",")}${value < min ? " ✗" : ""}`;
+const failing = contrast.filter((c) => c.light < c.min || c.dark < c.min);
+md.push(
+  `## Contrastes (${contrast.length} paires, ${failing.length} sous le seuil)`,
+  "",
+  "Paires déclarées dans `$extensions[\"fr.aexae.comete\"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.",
+  "",
+  "| Fond | Posé dessus | Seuil | Clair | Sombre |",
+  "|---|---|---|---|---|",
+);
+for (const c of contrast) {
+  md.push(
+    `| \`${c.background}\` | \`${c.with}\` | ${String(c.min).replace(".", ",")} | ${fmtRatio(c.light, c.min)} | ${fmtRatio(c.dark, c.min)} |`,
+  );
+}
+md.push("");
 const deprecatedTokens = flatTokens.filter((token) => token.deprecated);
 md.push(`## Dépréciés (${deprecatedTokens.length})`, "", "| Token | CSS | Raison et remplaçant |", "|---|---|---|");
 for (const token of deprecatedTokens) md.push(`| \`${token.path}\` | \`${token.css}\` | ${cell(token.deprecated ?? "")} |`);

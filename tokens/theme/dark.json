@@ -1,11 +1,25 @@
 {
   "background": {
+    "$description": "Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Niveaux subtlest, subtle, bold et boldest, états hovered et pressed. Pour un conteneur sans sens (page, panneau, carte), utiliser surface.",
     "neutral": {
+      "$description": "Fonds neutres, sans couleur de rôle. Exemples : Tag et Badge neutres, Button contained neutral, Card neutre.",
       "subtlest": {
         "default": {
           "$type": "color",
           "$value": "{cool-grey.900}",
-          "$description": "Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default."
+          "$description": "Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.neutral.bold"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -22,7 +36,19 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.800}",
-          "$description": "Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.default.boldest.default."
+          "$description": "Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.default.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.neutral.bold"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -39,7 +65,19 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.600}",
-          "$description": "Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.inverted.boldest.default, icône en icon.inverted."
+          "$description": "Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.inverted.boldest.default, icône en icon.inverted.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -56,7 +94,19 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.200}",
-          "$description": "Fond neutre le plus contrasté pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.neutral.bold.default."
+          "$description": "Fond neutre le plus contrasté pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.neutral.bold.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -71,6 +121,7 @@
       }
     },
     "inverted": {
+      "$description": "Fonds translucides des contrôles posés sur surface.inverted. Pas pour un contrôle posé sur la page.",
       "subtlest": {
         "default": {
           "$type": "color",
@@ -107,12 +158,26 @@
       }
     },
     "comete": {
+      "$description": "Fonds Comète, jamais surchargés par la charte du client. primary pour les actions et repères interactifs, secondary pour l’identité Comète. Pour la charte du client, utiliser background.brand.",
       "primary": {
         "subtlest": {
           "default": {
             "$type": "color",
             "$value": "{comete.blue.900}",
-            "$description": "Fond Comète le plus léger, pour marquer discrètement un élément lié à Comète. Exemples : Tag, IconTile et Avatar comete, Card subtle comete. Pour la charte du client, utiliser background.brand.subtlest.default."
+            "$description": "Fond Comète le plus léger, pour marquer discrètement un élément lié à Comète. Exemples : Tag, IconTile et Avatar comete, Card subtle comete. Pour la charte du client, utiliser background.brand.subtlest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.comete.primary.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.comete.primary"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -129,7 +194,20 @@
           "default": {
             "$type": "color",
             "$value": "{comete.blue.800}",
-            "$description": "Fond Comète léger, un cran au-dessus de background.comete.primary.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default."
+            "$description": "Fond Comète léger, un cran au-dessus de background.comete.primary.subtlest.default. Pour la charte du client, utiliser background.brand.subtle.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.comete.primary.boldest.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.comete.primary"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -146,7 +224,19 @@
           "default": {
             "$type": "color",
             "$value": "{comete.blue.700}",
-            "$description": "Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond plein des actions principales et des repères actifs Comète. Exemples : Button contained comete, action de la BottomNav, étape du Stepper. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -163,7 +253,19 @@
           "default": {
             "$type": "color",
             "$value": "{comete.blue.200}",
-            "$description": "Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete."
+            "$description": "Fond Comète le plus contrasté, qui suit le thème. Exemple : Card bold comete. Texte en text.inverted.boldest.default. Pour un fond Comète identique dans les deux thèmes, utiliser surface.comete.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.inverted.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.inverted"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -182,7 +284,20 @@
           "default": {
             "$type": "color",
             "$value": "{comete.yellow.950}",
-            "$description": "Fond d’accent Comète le plus léger, pour un aplat décoratif discret aux couleurs secondaires de la marque. Décoratif : ne porte pas seul une information."
+            "$description": "Fond d’accent Comète le plus léger, pour un aplat décoratif discret aux couleurs secondaires de la marque. Décoratif : ne porte pas seul une information.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.comete.secondary.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.comete.secondary"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -199,7 +314,19 @@
           "default": {
             "$type": "color",
             "$value": "{comete.yellow.900}",
-            "$description": "Fond d’accent Comète léger, pour un aplat décoratif un peu plus présent que background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information."
+            "$description": "Fond d’accent Comète léger, pour un aplat décoratif un peu plus présent que background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.comete.secondary"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -216,7 +343,19 @@
           "default": {
             "$type": "color",
             "$value": "{comete.yellow.500}",
-            "$description": "Fond d’accent Comète plein, pour un élément de décoration qui doit ressortir. Exemples : pastille, bandeau d’identité. Texte en text.on-light-surface.neutral.boldest.default."
+            "$description": "Fond d’accent Comète plein, pour un élément de décoration qui doit ressortir. Exemples : pastille, bandeau d’identité. Texte en text.on-light-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-light-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-light-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -312,11 +451,25 @@
       }
     },
     "brand": {
+      "$description": "Fonds de la charte du client, miroir des fonds Comète, surchargés à l’exécution par BrandProvider.",
       "subtlest": {
         "default": {
           "$type": "color",
           "$value": "{comete.blue.900}",
-          "$description": "Miroir de background.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples : Card, Bleed et IconTile brand."
+          "$description": "Miroir de background.comete.primary.subtlest.default pour la charte du client, surchargé par BrandProvider. Exemples : Card, Bleed et IconTile brand.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.brand.bold.default",
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.brand"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -333,7 +486,20 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.800}",
-          "$description": "Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider."
+          "$description": "Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.brand.boldest.default",
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.brand"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -350,7 +516,19 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.600}",
-          "$description": "Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default."
+          "$description": "Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.on-dark-surface.neutral.boldest.default"
+                ],
+                "icon": [
+                  "icon.on-dark-surface"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -367,7 +545,19 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.200}",
-          "$description": "Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default."
+          "$description": "Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -382,11 +572,24 @@
       }
     },
     "selected": {
+      "$description": "Fonds de l’élément sélectionné : item de liste, de menu, de navigation, option active.",
       "subtle": {
         "default": {
           "$type": "color",
           "$value": "{comete.blue.950}",
-          "$description": "Fond de l’élément sélectionné dans une liste, un menu, une navigation ou un tableau. Exemples : List, Menu, Select, SideNav, BottomNav. Texte en text.selected.default, icône en icon.selected."
+          "$description": "Fond de l’élément sélectionné dans une liste, un menu, une navigation ou un tableau. Exemples : List, Menu, Select, SideNav, BottomNav. Texte en text.selected.default, icône en icon.selected.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.selected.default"
+                ],
+                "icon": [
+                  "icon.selected"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -403,7 +606,19 @@
         "default": {
           "$type": "color",
           "$value": "{comete.blue.200}",
-          "$description": "Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default."
+          "$description": "Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -418,11 +633,25 @@
       }
     },
     "success": {
+      "$description": "Fonds de statut succès, pour une réussite ou un statut validé. Le texte reste lisible sans la couleur : ne jamais porter l’information par la couleur seule.",
       "subtlest": {
         "default": {
           "$type": "color",
           "$value": "{green.900}",
-          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default."
+          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.success.bold.default",
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.success"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -439,7 +668,19 @@
         "default": {
           "$type": "color",
           "$value": "{green.800}",
-          "$description": "Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default."
+          "$description": "Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.success.boldest.default"
+                ],
+                "icon": [
+                  "icon.success"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -456,7 +697,19 @@
         "default": {
           "$type": "color",
           "$value": "{green.700}",
-          "$description": "Fond succès plein, pour une réussite ou un statut validé qui doit ressortir. Exemples : Button contained success, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+          "$description": "Fond succès plein, pour une réussite ou un statut validé qui doit ressortir. Exemples : Button contained success, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.on-dark-surface.neutral.boldest.default"
+                ],
+                "icon": [
+                  "icon.on-dark-surface"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -473,7 +726,19 @@
         "default": {
           "$type": "color",
           "$value": "{green.200}",
-          "$description": "Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default."
+          "$description": "Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -488,11 +753,25 @@
       }
     },
     "warning": {
+      "$description": "Fonds de statut avertissement, pour un point d’attention non bloquant.",
       "subtlest": {
         "default": {
           "$type": "color",
           "$value": "{orange.900}",
-          "$description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default."
+          "$description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.warning.bold.default",
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.warning"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -509,7 +788,19 @@
         "default": {
           "$type": "color",
           "$value": "{orange.800}",
-          "$description": "Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default."
+          "$description": "Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.warning.boldest.default"
+                ],
+                "icon": [
+                  "icon.warning"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -526,7 +817,19 @@
         "default": {
           "$type": "color",
           "$value": "{orange.400}",
-          "$description": "Fond avertissement plein, pour un point d’attention non bloquant qui doit ressortir. Exemples : Button contained warning, Banner, Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default."
+          "$description": "Fond avertissement plein, pour un point d’attention non bloquant qui doit ressortir. Exemples : Button contained warning, Banner, Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.on-light-surface.neutral.boldest.default"
+                ],
+                "icon": [
+                  "icon.on-light-surface"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -543,7 +846,19 @@
         "default": {
           "$type": "color",
           "$value": "{orange.200}",
-          "$description": "Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default."
+          "$description": "Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -558,11 +873,25 @@
       }
     },
     "critical": {
+      "$description": "Fonds de statut critique, pour une erreur, un danger ou une action destructrice.",
       "subtlest": {
         "default": {
           "$type": "color",
           "$value": "{red.900}",
-          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default."
+          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.critical.bold.default",
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.critical"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -579,7 +908,19 @@
         "default": {
           "$type": "color",
           "$value": "{red.800}",
-          "$description": "Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default."
+          "$description": "Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.critical.boldest.default"
+                ],
+                "icon": [
+                  "icon.critical"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -596,7 +937,19 @@
         "default": {
           "$type": "color",
           "$value": "{red.600}",
-          "$description": "Fond critique plein, pour une erreur, un danger ou une action destructrice qui doit ressortir. Exemples : Button contained critical, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+          "$description": "Fond critique plein, pour une erreur, un danger ou une action destructrice qui doit ressortir. Exemples : Button contained critical, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.on-dark-surface.neutral.boldest.default"
+                ],
+                "icon": [
+                  "icon.on-dark-surface"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -613,7 +966,19 @@
         "default": {
           "$type": "color",
           "$value": "{red.200}",
-          "$description": "Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default."
+          "$description": "Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -628,11 +993,25 @@
       }
     },
     "information": {
+      "$description": "Fonds de statut information, pour une information neutre ou une aide.",
       "subtlest": {
         "default": {
           "$type": "color",
           "$value": "{blue.900}",
-          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default."
+          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.information.bold.default",
+                  "text.default.boldest.default"
+                ],
+                "icon": [
+                  "icon.information"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -649,7 +1028,19 @@
         "default": {
           "$type": "color",
           "$value": "{blue.800}",
-          "$description": "Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default."
+          "$description": "Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.information.boldest.default"
+                ],
+                "icon": [
+                  "icon.information"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -666,7 +1057,19 @@
         "default": {
           "$type": "color",
           "$value": "{blue.600}",
-          "$description": "Fond information plein, pour une information neutre ou une aide qui doit ressortir. Exemples : Button contained information, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+          "$description": "Fond information plein, pour une information neutre ou une aide qui doit ressortir. Exemples : Button contained information, Banner, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.on-dark-surface.neutral.boldest.default"
+                ],
+                "icon": [
+                  "icon.on-dark-surface"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -683,7 +1086,19 @@
         "default": {
           "$type": "color",
           "$value": "{blue.200}",
-          "$description": "Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default."
+          "$description": "Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default.",
+          "$extensions": {
+            "fr.aexae.comete": {
+              "pairs": {
+                "text": [
+                  "text.inverted.boldest.default"
+                ],
+                "icon": [
+                  "icon.inverted"
+                ]
+              }
+            }
+          }
         },
         "hovered": {
           "$type": "color",
@@ -698,12 +1113,26 @@
       }
     },
     "accent": {
+      "$description": "Fonds d’accent catégoriels (purple, teal, turquoise, magenta, blue-grey), sans sens de statut. Exemples : catégories, Avatar, Tag.",
       "purple": {
         "subtlest": {
           "default": {
             "$type": "color",
             "$value": "{purple.900}",
-            "$description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.purple.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.purple"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -720,7 +1149,19 @@
           "default": {
             "$type": "color",
             "$value": "{purple.800}",
-            "$description": "Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default."
+            "$description": "Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.purple.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.purple"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -737,7 +1178,19 @@
           "default": {
             "$type": "color",
             "$value": "{purple.600}",
-            "$description": "Fond de l’accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner announcement, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent purple plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Banner announcement, Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -754,7 +1207,19 @@
           "default": {
             "$type": "color",
             "$value": "{purple.200}",
-            "$description": "Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default."
+            "$description": "Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.inverted.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.inverted"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -773,7 +1238,20 @@
           "default": {
             "$type": "color",
             "$value": "{teal.900}",
-            "$description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.teal.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.teal"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -790,7 +1268,19 @@
           "default": {
             "$type": "color",
             "$value": "{teal.800}",
-            "$description": "Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default."
+            "$description": "Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.teal.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.teal"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -807,7 +1297,19 @@
           "default": {
             "$type": "color",
             "$value": "{teal.500}",
-            "$description": "Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -824,7 +1326,19 @@
           "default": {
             "$type": "color",
             "$value": "{teal.200}",
-            "$description": "Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default."
+            "$description": "Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.inverted.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.inverted"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -843,7 +1357,20 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.900}",
-            "$description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.turquoise.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.turquoise"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -860,7 +1387,19 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.800}",
-            "$description": "Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default."
+            "$description": "Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.turquoise.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.turquoise"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -877,7 +1416,19 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.600}",
-            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -894,7 +1445,19 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.200}",
-            "$description": "Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default."
+            "$description": "Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.inverted.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.inverted"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -913,7 +1476,20 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.900}",
-            "$description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.magenta.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.magenta"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -930,7 +1506,19 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.800}",
-            "$description": "Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default."
+            "$description": "Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.magenta.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.magenta"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -947,7 +1535,19 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.600}",
-            "$description": "Fond de l’accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent magenta plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -964,7 +1564,19 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.200}",
-            "$description": "Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default."
+            "$description": "Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.inverted.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.inverted"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -983,7 +1595,20 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.900}",
-            "$description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default."
+            "$description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.blue-grey.bold.default",
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.blue-grey"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1000,7 +1625,19 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.800}",
-            "$description": "Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default."
+            "$description": "Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.accent.blue-grey.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.accent.blue-grey"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1017,7 +1654,19 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.600}",
-            "$description": "Fond de l’accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond de l’accent blue-grey plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1034,7 +1683,19 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.200}",
-            "$description": "Fond de l’accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default."
+            "$description": "Fond de l’accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.inverted.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.inverted"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1058,19 +1719,45 @@
       }
     },
     "field": {
+      "$description": "Remplissage des champs et contrôles de saisie.",
       "default": {
         "$type": "color",
         "$value": "{cool-grey.950}",
-        "$description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default."
+        "$description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default.",
+        "$extensions": {
+          "fr.aexae.comete": {
+            "pairs": {
+              "text": [
+                "text.default.boldest.default"
+              ],
+              "icon": [
+                "icon.neutral.subtle"
+              ]
+            }
+          }
+        }
       }
     },
     "cycle": {
+      "$description": "Fonds du cycle jour et nuit, pour les plannings et les créneaux horaires.",
       "night": {
         "subtle": {
           "default": {
             "$type": "color",
             "$value": "{blue.950}",
-            "$description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default."
+            "$description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.cycle.night"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1087,7 +1774,19 @@
           "default": {
             "$type": "color",
             "$value": "{blue.400}",
-            "$description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default."
+            "$description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.on-dark-surface.neutral.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-dark-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1106,7 +1805,19 @@
           "default": {
             "$type": "color",
             "$value": "{orange.900}",
-            "$description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default."
+            "$description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.cycle.day"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1123,7 +1834,19 @@
           "default": {
             "$type": "color",
             "$value": "{orange.400}",
-            "$description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default."
+            "$description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default.",
+            "$extensions": {
+              "fr.aexae.comete": {
+                "pairs": {
+                  "text": [
+                    "text.default.boldest.default"
+                  ],
+                  "icon": [
+                    "icon.on-light-surface"
+                  ]
+                }
+              }
+            }
           },
           "hovered": {
             "$type": "color",
@@ -1139,6 +1862,7 @@
       }
     },
     "focused": {
+      "$description": "Indicateur de focus quand il ne peut pas être une bordure.",
       "default": {
         "$type": "color",
         "$value": "{comete.blue.400}",
@@ -1147,26 +1871,111 @@
     }
   },
   "surface": {
+    "$description": "Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche modale, voile. Pour un fond qui signifie quelque chose, utiliser background.",
     "default": {
       "$type": "color",
       "$value": "{dark-grey.solid.100}",
-      "$description": "Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*."
+      "$description": "Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*.",
+      "$extensions": {
+        "fr.aexae.comete": {
+          "pairs": {
+            "text": [
+              "text.default.boldest.default",
+              "text.default.subtle.default",
+              "text.default.subtlest.default",
+              "text.success.bold.default",
+              "text.warning.bold.default",
+              "text.critical.bold.default",
+              "text.information.bold.default",
+              "text.comete.primary.bold.default",
+              "text.selected.default"
+            ],
+            "icon": [
+              "icon.neutral.bold",
+              "icon.neutral.subtle",
+              "icon.success",
+              "icon.warning",
+              "icon.critical",
+              "icon.information"
+            ],
+            "border": [
+              "border.focused.default"
+            ]
+          }
+        }
+      }
     },
     "inverted": {
       "$type": "color",
       "$value": "{white.100}",
-      "$description": "Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete."
+      "$description": "Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete.",
+      "$extensions": {
+        "fr.aexae.comete": {
+          "pairs": {
+            "text": [
+              "text.inverted.boldest.default"
+            ],
+            "icon": [
+              "icon.inverted"
+            ],
+            "border": [
+              "border.focused.inverted"
+            ]
+          }
+        }
+      }
     },
     "comete": {
       "$type": "color",
       "$value": "{comete.blue.950}",
-      "$description": "Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default."
+      "$description": "Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default.",
+      "$extensions": {
+        "fr.aexae.comete": {
+          "pairs": {
+            "text": [
+              "text.on-dark-surface.neutral.boldest.default"
+            ],
+            "icon": [
+              "icon.on-dark-surface"
+            ]
+          }
+        }
+      }
     },
     "sunken": {
+      "$description": "Surface en creux sous la surface de base, avec ses états.",
       "default": {
         "$type": "color",
         "$value": "{dark-grey.solid.50}",
-        "$description": "Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default."
+        "$description": "Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default.",
+        "$extensions": {
+          "fr.aexae.comete": {
+            "pairs": {
+              "text": [
+                "text.default.boldest.default",
+                "text.default.subtle.default",
+                "text.default.subtlest.default",
+                "text.success.bold.default",
+                "text.warning.bold.default",
+                "text.critical.bold.default",
+                "text.information.bold.default",
+                "text.comete.primary.bold.default",
+                "text.selected.default"
+              ],
+              "icon": [
+                "icon.neutral.bold",
+                "icon.neutral.subtle",
+                "icon.success",
+                "icon.warning",
+                "icon.critical",
+                "icon.information"
+              ],
+              "border": [
+                "border.focused.default"
+              ]
+            }
+          }
+        }
       },
       "hovered": {
         "$type": "color",
@@ -1180,10 +1989,39 @@
       }
     },
     "raise": {
+      "$description": "Surface surélevée au-dessus de la page, avec ses états. À combiner avec une élévation.",
       "default": {
         "$type": "color",
         "$value": "{dark-grey.solid.300}",
-        "$description": "Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default)."
+        "$description": "Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default).",
+        "$extensions": {
+          "fr.aexae.comete": {
+            "pairs": {
+              "text": [
+                "text.default.boldest.default",
+                "text.default.subtle.default",
+                "text.default.subtlest.default",
+                "text.success.bold.default",
+                "text.warning.bold.default",
+                "text.critical.bold.default",
+                "text.information.bold.default",
+                "text.comete.primary.bold.default",
+                "text.selected.default"
+              ],
+              "icon": [
+                "icon.neutral.bold",
+                "icon.neutral.subtle",
+                "icon.success",
+                "icon.warning",
+                "icon.critical",
+                "icon.information"
+              ],
+              "border": [
+                "border.focused.default"
+              ]
+            }
+          }
+        }
       },
       "hovered": {
         "$type": "color",
@@ -1197,10 +2035,39 @@
       }
     },
     "overlay": {
+      "$description": "Surface de la couche modale, au plus haut niveau.",
       "default": {
         "$type": "color",
         "$value": "{dark-grey.solid.300}",
-        "$description": "Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default."
+        "$description": "Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default.",
+        "$extensions": {
+          "fr.aexae.comete": {
+            "pairs": {
+              "text": [
+                "text.default.boldest.default",
+                "text.default.subtle.default",
+                "text.default.subtlest.default",
+                "text.success.bold.default",
+                "text.warning.bold.default",
+                "text.critical.bold.default",
+                "text.information.bold.default",
+                "text.comete.primary.bold.default",
+                "text.selected.default"
+              ],
+              "icon": [
+                "icon.neutral.bold",
+                "icon.neutral.subtle",
+                "icon.success",
+                "icon.warning",
+                "icon.critical",
+                "icon.information"
+              ],
+              "border": [
+                "border.focused.default"
+              ]
+            }
+          }
+        }
       },
       "success": {
         "$type": "color",
@@ -1260,6 +2127,7 @@
       }
     },
     "mask": {
+      "$description": "Voiles locaux posés sur un élément. Pour la couche modale plein écran, utiliser blanket.",
       "default": {
         "$type": "color",
         "$value": "{grey.alpha.500A}",
@@ -1278,7 +2146,9 @@
     }
   },
   "text": {
+    "$description": "Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, boldest) et des états. Les familles on-dark-surface et on-light-surface restent fixes quel que soit le thème.",
     "default": {
+      "$description": "Textes neutres de l’interface, du tertiaire (subtlest) au principal (boldest).",
       "default": {
         "$type": "color",
         "$value": "{text.default.boldest.default}",
@@ -1407,6 +2277,7 @@
       }
     },
     "inverted": {
+      "$description": "Textes sur surface.inverted et sur les fonds qui s’inversent avec le thème.",
       "default": {
         "$type": "color",
         "$value": "{text.inverted.boldest.default}",
@@ -1495,6 +2366,7 @@
       }
     },
     "comete": {
+      "$description": "Textes Comète. primary pour les liens et actions textuelles, secondary pour l’identité Comète.",
       "primary": {
         "subtlest": {
           "default": {
@@ -1690,6 +2562,7 @@
       }
     },
     "brand": {
+      "$description": "Textes de la charte du client, miroir des textes Comète, surchargés par BrandProvider.",
       "default": {
         "$type": "color",
         "$value": "{text.brand.bold.default}",
@@ -1784,6 +2657,7 @@
       }
     },
     "selected": {
+      "$description": "Texte de l’élément sélectionné.",
       "$root": {
         "$type": "color",
         "$value": "{text.selected.default}",
@@ -1797,6 +2671,7 @@
       }
     },
     "success": {
+      "$description": "Textes de statut succès.",
       "default": {
         "$type": "color",
         "$value": "{text.success.bold.default}",
@@ -1885,6 +2760,7 @@
       }
     },
     "warning": {
+      "$description": "Textes de statut avertissement.",
       "default": {
         "$type": "color",
         "$value": "{text.warning.bold.default}",
@@ -1973,6 +2849,7 @@
       }
     },
     "critical": {
+      "$description": "Textes de statut critique : erreur, danger, action destructrice.",
       "default": {
         "$type": "color",
         "$value": "{text.critical.bold.default}",
@@ -2061,6 +2938,7 @@
       }
     },
     "information": {
+      "$description": "Textes de statut information.",
       "default": {
         "$type": "color",
         "$value": "{text.information.bold.default}",
@@ -2149,6 +3027,7 @@
       }
     },
     "accent": {
+      "$description": "Textes d’accent catégoriels, sans sens de statut.",
       "purple": {
         "default": {
           "$type": "color",
@@ -2623,6 +3502,7 @@
       "$description": "DEPRECATED : utiliser text.inverted.subtle.default."
     },
     "on-light-surface": {
+      "$description": "Textes fixes sur une surface claire fixe, identiques dans les deux thèmes. Exemple : fond warning bold.",
       "$root": {
         "$type": "color",
         "$value": "{text.on-light-surface.neutral.boldest.default}",
@@ -3555,6 +4435,7 @@
       }
     },
     "on-dark-surface": {
+      "$description": "Textes fixes sur une surface sombre fixe, identiques dans les deux thèmes. Exemples : surface.comete, fonds bold colorés, Button contained.",
       "$root": {
         "$type": "color",
         "$value": "{text.on-dark-surface.neutral.boldest.default}",
@@ -4523,6 +5404,7 @@
       }
     },
     "cycle": {
+      "$description": "Textes du cycle jour et nuit.",
       "day": {
         "bold": {
           "default": {
@@ -4564,7 +5446,9 @@
     }
   },
   "border": {
+    "$description": "Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et statuts. Une bordure décorative ne porte jamais seule une information.",
     "neutral": {
+      "$description": "Bordures neutres, du séparateur discret (subtlest) au contour le plus marqué (boldest).",
       "$root": {
         "$type": "color",
         "$value": "{border.neutral.boldest}",
@@ -4616,6 +5500,7 @@
       "$description": "Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface."
     },
     "comete": {
+      "$description": "Bordures Comète.",
       "primary": {
         "subtle": {
           "$type": "color",
@@ -4665,6 +5550,7 @@
       }
     },
     "brand": {
+      "$description": "Bordures de la charte du client, miroir des bordures Comète.",
       "subtle": {
         "$type": "color",
         "$value": "{comete.blue.800}",
@@ -4682,6 +5568,7 @@
       }
     },
     "selected": {
+      "$description": "Bordure ou trait de l’élément sélectionné.",
       "$root": {
         "$type": "color",
         "$value": "{border.selected.default}",
@@ -4700,6 +5587,7 @@
       }
     },
     "success": {
+      "$description": "Bordures de statut succès.",
       "subtle": {
         "$type": "color",
         "$value": "{green.800}",
@@ -4712,6 +5600,7 @@
       }
     },
     "warning": {
+      "$description": "Bordures de statut avertissement.",
       "subtle": {
         "$type": "color",
         "$value": "{orange.800}",
@@ -4724,6 +5613,7 @@
       }
     },
     "critical": {
+      "$description": "Bordures de statut critique. Exemple : champ en erreur.",
       "subtle": {
         "$type": "color",
         "$value": "{red.800}",
@@ -4736,6 +5626,7 @@
       }
     },
     "information": {
+      "$description": "Bordures de statut information.",
       "subtle": {
         "$type": "color",
         "$value": "{blue.800}",
@@ -4748,6 +5639,7 @@
       }
     },
     "accent": {
+      "$description": "Bordures d’accent catégoriels.",
       "purple": {
         "subtle": {
           "$type": "color",
@@ -4844,6 +5736,7 @@
       }
     },
     "focused": {
+      "$description": "Anneau de focus clavier. Pas pour une sélection ou un survol seul.",
       "$root": {
         "$type": "color",
         "$value": "{border.focused.default}",
@@ -4862,6 +5755,7 @@
       }
     },
     "on-dark-surface": {
+      "$description": "Bordures fixes sur une surface sombre fixe, identiques dans les deux thèmes.",
       "$root": {
         "$type": "color",
         "$value": "{white.100}",
@@ -4934,6 +5828,7 @@
       }
     },
     "on-light-surface": {
+      "$description": "Bordures fixes sur une surface claire fixe, identiques dans les deux thèmes.",
       "$root": {
         "$type": "color",
         "$value": "{cool-grey.950}",
@@ -5017,6 +5912,7 @@
       "$description": "Bordure de la couleur de la surface, pour réserver l’épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit."
     },
     "cycle": {
+      "$description": "Bordures du cycle jour et nuit.",
       "day": {
         "subtle": {
           "$type": "color",
@@ -5044,7 +5940,9 @@
     }
   },
   "icon": {
+    "$description": "Couleurs d’icône, pendants des familles de texte. Une icône de statut s’accompagne d’un libellé.",
     "neutral": {
+      "$description": "Icônes neutres, de la décorative (subtlest) à la plus contrastée (boldest).",
       "subtlest": {
         "$type": "color",
         "$value": "{cool-grey.500}",
@@ -5096,6 +5994,7 @@
       "$description": "Icône sur un fond qui s’inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface."
     },
     "comete": {
+      "$description": "Icônes Comète.",
       "primary": {
         "$type": "color",
         "$value": "{comete.blue.200}",
@@ -5126,6 +6025,7 @@
       }
     },
     "brand": {
+      "$description": "Icônes de la charte du client, miroir des icônes Comète.",
       "$root": {
         "$type": "color",
         "$value": "{comete.blue.200}",
@@ -5170,6 +6070,7 @@
       "$description": "Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé."
     },
     "accent": {
+      "$description": "Icônes d’accent catégoriels, sans sens de statut.",
       "purple": {
         "$type": "color",
         "$value": "{purple.300}",
@@ -5215,6 +6116,7 @@
       "$description": "DEPRECATED : utiliser icon.cycle.day."
     },
     "on-light-surface": {
+      "$description": "Icônes fixes sur une surface claire fixe, identiques dans les deux thèmes.",
       "$root": {
         "$type": "color",
         "$value": "{cool-grey.950}",
@@ -5287,6 +6189,7 @@
       }
     },
     "on-dark-surface": {
+      "$description": "Icônes fixes sur une surface sombre fixe, identiques dans les deux thèmes.",
       "$root": {
         "$type": "color",
         "$value": "{white.100}",
@@ -5359,6 +6262,7 @@
       }
     },
     "cycle": {
+      "$description": "Icônes du cycle jour et nuit.",
       "day": {
         "$type": "color",
         "$value": "{orange.400}",
@@ -5372,7 +6276,9 @@
     }
   },
   "logo": {
+    "$description": "Couleurs des logos, par apparence du composant Logo.",
     "comete": {
+      "$description": "Couleurs du logo Comète selon l’apparence : default, neutral, subtle, inverted, gradient.",
       "neutral": {
         "$type": "color",
         "$value": "{comete.blue.50}",
@@ -5410,6 +6316,7 @@
       }
     },
     "placeholder": {
+      "$description": "Couleur du logo client neutre des bases de démo.",
       "default": {
         "$type": "color",
         "$value": "{cool-grey.200}",

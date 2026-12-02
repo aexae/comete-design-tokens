@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.63.0",
+ "version": "0.64.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {

@@ -56,6 +56,18 @@ Après une correction, lancer `pnpm descriptions:baseline` pour retirer l'écart
 Limite : une description saisie directement dans Figma n'est vérifiée par rien. Toujours écrire
 le texte dans le JSON d'abord, puis le recopier tel quel dans la variable Figma.
 
+## Contrastes
+
+Tout nouveau fond sémantique (`background.*.default`, `surface.*`) déclare ce qui se pose dessus
+dans `$extensions["fr.aexae.comete"].pairs` (`text`, `icon`, `border`). Le build calcule les ratios,
+`tests/contrast.test.ts` refuse une paire sous son seuil (4,5 texte, 3 icône ou bordure). Ne jamais
+ajouter une entrée à `tests/contrast.baseline.json` pour faire passer le test sans arbitrage d'Axel.
+
+## Descriptions de groupes
+
+Une famille (groupe DTCG) peut porter une `$description` : la doctrine commune. Même règle que les
+tokens. Elle est publiée dans `TOKENS.md` et `tokens.flat.json`.
+
 ## Lire les tokens sans parser le CSS
 
 `build/tokens.flat.json` (valeurs claire et sombre, alias, description, dépréciation) et

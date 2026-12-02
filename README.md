@@ -239,6 +239,22 @@ Le build produit aussi deux fichiers pour les consommateurs qui ne lisent pas le
 - `build/tokens.flat.json` (export `@aexae/comete-design-tokens/flat`) : un enregistrement par token, `path` (notation à points), `css` (nom de la variable), `tier` (`base`, `theme`, `component`), `type`, `light` et `dark` (valeurs résolues), `alias` (token aliasé directement), `description`, `deprecated` (raison et remplaçant, ou `null`).
 - `build/TOKENS.md` (export `@aexae/comete-design-tokens/TOKENS.md`) : les mêmes tokens en tables Markdown par niveau et par famille, dépréciés à part. Lisible par un humain ou une IA sans outillage.
 
+### Contrastes : paires déclarées et calculées
+
+Chaque fond déclare ce qui se pose dessus dans `$extensions["fr.aexae.comete"].pairs` (sur le token par défaut) :
+
+```json
+"$extensions": { "fr.aexae.comete": { "pairs": { "text": ["text.on-dark-surface.neutral.boldest.default"], "icon": ["icon.on-dark-surface"] } } }
+```
+
+Le build calcule le ratio WCAG en clair et en sombre pour le fond par défaut et ses états `hovered` et `pressed` (fond translucide composé sur `surface.default`). Seuils : 4,5:1 pour un texte, 3:1 pour une icône ou une bordure. Résultats dans `build/tokens.flat.json` (champ `contrast`) et dans la section « Contrastes » de `build/TOKENS.md`.
+
+`tests/contrast.test.ts` échoue si une paire passe sous son seuil, ou si un fond sémantique ne déclare aucune paire. Les écarts connus et assumés sont figés dans `tests/contrast.baseline.json` : la liste ne peut que diminuer (`pnpm contrast:baseline` après une correction). Un nouvel écart assumé s'arbitre et se consigne dans `DECISIONS.md` avant d'entrer dans la liste.
+
+### Descriptions de groupes
+
+Une famille de tokens porte sa propre `$description` (groupe DTCG) : `background`, `background.success`, `text.on-dark-surface`, chaque palette, chaque composant. Elle donne la doctrine de la famille, les tokens détaillent. Style Dictionary ne les émet pas : le build les publie en tête de chaque famille dans `TOKENS.md` et dans le champ `groups` de `tokens.flat.json`. Même règle de rédaction que les tokens, vérifiée par le même test. Figma n'affiche pas de description de groupe.
+
 ### Sortie Omnis (Comète SQL)
 
 Comète SQL (Omnis Studio 6.1.3) ne consomme ni le CSS ni le package npm : elle lit un fichier JSON **plat et résolu** par thème, committé dans `build/omnis/` et servi par URL épinglée sur un tag (`https://raw.githubusercontent.com/aexae/comete-design-tokens/vX.Y.Z/build/omnis/comete-tokens.light.omnis.json`).

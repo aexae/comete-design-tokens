@@ -4,6 +4,16 @@
 
 
 
+## Contrastes sous le seuil à l’état par défaut (0.64.0, 60 paires, détail dans TOKENS.md)
+
+- **Description à corriger** : `background.cycle.day.bold` prescrit `text.default.boldest.default`, qui devient clair en sombre (1,62:1). Il faudrait `text.on-light-surface.neutral.boldest.default`.
+- **Fonds pleins** : `neutral.bold` sombre avec texte inversé (2,6), `accent.turquoise.bold` avec texte blanc (2,5 partout, Button et Card compris), `accent.teal.bold` et `brand.bold` sombres (3,57 et 4,03), `cycle.night.bold` sombre (2,3).
+- **Textes de famille sur fonds subtlest et subtle** : `comete.primary` et `brand` (4,49 clair, 4,11 sombre), `warning` subtlest clair (3,7), `critical`, `accent.purple`, `accent.magenta`, `accent.blue-grey` subtlest sombres (3,6 à 3,8), autres entre 4,1 et 4,5.
+- **Icônes de famille sur fonds subtle** : success, purple, teal, turquoise, magenta, `cycle.day`, `comete.secondary` en clair (1,6 à 2,9).
+- **Surfaces** : `text.default.subtlest` sous 4,5 sur toutes les surfaces, `text.warning.bold` en clair (4,0), `border.focused.default` en clair (2,7 à 2,96, sous 3).
+- **Composants** : `button.color.contained.subtlest` (3,35 et 2,32), action de la BottomNav sombre (1,99), icônes d’Avatar turquoise et magenta en clair.
+- **États hovered et pressed** : 255 paires de plus, surtout les fonds qui foncent ou s’éclaircissent sous un texte fixe. À arbitrer famille par famille.
+
 ## comete.primary, comete.secondary, cycle, 0.63.0 (2026-12-02)
 
 - **62 alias dépréciés de plus** (`*.comete.*` sans `primary`, `border.day.*`, `border.night.*`, `icon.day`, `icon.night`). À supprimer quand le design system et Comète SQL auront migré.

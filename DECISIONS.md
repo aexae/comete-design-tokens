@@ -2,6 +2,24 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Échelle de breakpoints watch → tv (0.56.0, CASSANT)
+
+> Décidé le 2026-11-30 (PR #11), publié en 0.56.0 : 0.52.0 à 0.55.0 ont été prises entre-temps.
+
+- **Décision** (Axel) : six breakpoints aux noms explicites, préfixés `breakpoint` :
+  `--breakpoint-watch` 0, `--breakpoint-mobile` 280, `--breakpoint-tablet` 600,
+  `--breakpoint-laptop` 1200, `--breakpoint-desktop` 1536, `--breakpoint-tv` 1920. Remplace
+  `--breakpoint-sm/md/lg` de la 0.49.0. Rattrapage : la PR #10 a été mergée avant ce commit.
+- **Valeurs** : reprises du tableau Breakpoints de Figma (issu de comete_webapp) en ne gardant
+  que les noms explicites. `mobile` à 280 pour couvrir l'écran externe des pliants ; `desktop`
+  à 1536, début du petit desktop ; `watch` et `tv` ajoutés (montres ; démos et présentations,
+  vidéoprojecteurs et TV en 1920 — les moniteurs 1920 correspondent aussi). L'ancien palier
+  900 disparaît : le DS bascule sur `tablet`.
+- **Miroir** : `BREAKPOINTS` du DS (mêmes clés, mêmes valeurs) et la collection Figma
+  `base/breakpoints` (code syntax `var(--breakpoint-*)`). Sortie Omnis : `breakpointWatch`…
+- **Limite** : un `@media` / `@container` ne lit pas `var()` ; les CSS du DS recopient les
+  valeurs sous la garde de `breakpoints.test.ts`.
+
 ## 2026-12-02 — Surfaces surélevées, Banner et Avatar calés sur Figma (0.55.0)
 
 - **Surfaces** (Axel, ajustées dans Figma) : `surface.raise.default` passe à `grey.solid.50` en clair et `dark-grey.solid.300` en sombre (était `white.100` / `dark-grey.solid.100`). Nouveaux `surface.raise.hovered` (`grey.solid.100` / `dark-grey.solid.400`) et `surface.raise.pressed` (`grey.solid.200` / `dark-grey.solid.500`). `surface.overlay.default` sombre passe à `dark-grey.solid.300`. En sombre, raise et overlay se détachent enfin de `surface.default`.

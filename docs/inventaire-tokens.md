@@ -9,21 +9,21 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Lot | Tokens | Décrits (ok) | À écrire ou réécrire | Non consommés par le DS |
 |---|---:|---:|---:|---:|
-| A | 459 | 48 (10 %) | 377 | 407 |
+| A | 458 | 47 (10 %) | 377 | 411 |
 | B | 120 | 12 (10 %) | 96 | 85 |
 | C | 244 | 29 (12 %) | 170 | 182 |
-| D | 196 | 26 (13 %) | 170 | 75 |
-| E | 200 | 0 (0 %) | 200 | 197 |
-| F | 492 | 173 (35 %) | 319 | 8 |
-| **Total** | **1711** | **288 (17 %)** | **1332** | **954** |
+| D | 199 | 29 (15 %) | 170 | 77 |
+| E | 189 | 0 (0 %) | 189 | 186 |
+| F | 495 | 176 (36 %) | 319 | 12 |
+| **Total** | **1705** | **293 (17 %)** | **1321** | **953** |
 
 ## Lot A — sémantique neutre : text, background, border, icon (default, neutral, surface, selected…)
 
-459 tokens.
+458 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
-| `--background-neutral-subtlest-default` | color | #f7f8f8 | #374043 | `cool-grey.50` | 14 / 24 | absente |  |
+| `--background-neutral-subtlest-default` | color | #f7f8f8 | #374043 | `cool-grey.50` | 13 / 24 | absente |  |
 | `--background-neutral-subtlest-hovered` | color | #eaedee | #3f4a4d | `cool-grey.100` | 6 / 2 | absente |  |
 | `--background-neutral-subtlest-pressed` | color | #d8dedf | #49585b | `cool-grey.200` | 5 / 0 | absente |  |
 | `--background-neutral-subtle-default` | color | #eaedee | #3f4a4d | `cool-grey.100` | 10 / 10 | absente |  |
@@ -47,16 +47,18 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-selected-bold-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 5 / 0 | absente |  |
 | `--background-selected-bold-hovered` | color | #224986 | #dceefd | `comete.blue.900` | 2 / 0 | absente |  |
 | `--background-selected-bold-pressed` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 2 / 0 | absente |  |
-| `--background-disabled-default` | color | #09090b1a | #ffffff1a | `black.10` | 9 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
+| `--background-disabled-default` | color | #09090b1a | #ffffff1a | `black.10` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
 | `--background-field-default` | color | #ffffff | #252a2c | `white.100` | 6 / 12 | ok | Remplissage des champs et contrôles posés sur une surface : champ de saisie, case à cocher non cochée, pouce … |
 | `--background-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 3 / 0 | absente |  |
-| `--surface-default` | color | #ffffff | #242528 | `white.100` | 9 / 14 | absente |  |
+| `--surface-default` | color | #ffffff | #1d1d1f | `white.100` | 9 / 14 | absente |  |
 | `--surface-inverted` | color | #252a2c | #ffffff | `cool-grey.950` | 0 / 6 | ok | Surface inversée par rapport au thème (encre en clair, blanc en sombre) pour un bloc qui s'oppose à la page :… |
-| `--surface-sunken-default` | color | #f7f8f8 | #1f1f21 | `cool-grey.50` | 2 / 15 | absente |  |
-| `--surface-sunken-hovered` | color | #eaedee | #242528 | `cool-grey.100` | 1 / 0 | absente |  |
-| `--surface-sunken-pressed` | color | #d8dedf | #2b2c2f | `cool-grey.200` | 0 / 0 | absente |  |
-| `--surface-raise-default` | color | #ffffff | #242528 | `white.100` | 8 / 2 | absente |  |
-| `--surface-overlay-default` | color | #ffffff | #242528 | `white.100` | 7 / 0 | absente |  |
+| `--surface-sunken-default` | color | #f7f8f8 | #18181a | `cool-grey.50` | 2 / 15 | absente |  |
+| `--surface-sunken-hovered` | color | #eaedee | #1d1d1f | `cool-grey.100` | 1 / 0 | absente |  |
+| `--surface-sunken-pressed` | color | #d8dedf | #202124 | `cool-grey.200` | 0 / 0 | absente |  |
+| `--surface-raise-default` | color | #f6f6f6 | #303134 | `grey.solid.50` | 8 / 2 | absente |  |
+| `--surface-raise-hovered` | color | #f8f8f8 | #3d3f43 | `grey.solid.100` | 0 / 0 | ok | État survolé d'une surface surélevée cliquable (carte, tuile). |
+| `--surface-raise-pressed` | color | #f0f1f2 | #63666b | `grey.solid.200` | 0 / 0 | ok | État pressé d'une surface surélevée cliquable (carte, tuile). |
+| `--surface-overlay-default` | color | #ffffff | #303134 | `white.100` | 7 / 0 | absente |  |
 | `--surface-overlay-success` | color | #ebfef4 | #0e2d24 | `green.50` | 0 / 0 | absente |  |
 | `--surface-overlay-warning` | color | #fffbed | #441f06 | `orange.50` | 0 / 0 | absente |  |
 | `--surface-overlay-critical` | color | #fef2f2 | #2e1717 | `red.50` | 0 / 0 | absente |  |
@@ -69,28 +71,28 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--surface-mask-default` | color | #050c1f7d | = | `grey.alpha.500A` | 0 / 1 | ok | Voile local posé sur un élément, pas sur l'écran : chargement d'une table ou d'une liste, média en cours d'en… |
 | `--surface-mask-hovered` | color | #080f214f | = | `grey.alpha.400A` | 0 / 0 | ok | Voile local au survol d'un média cliquable (MediaPicker, galerie, pièce jointe) : plus léger que default pour… |
 | `--surface-mask-pressed` | color | #0b120e24 | = | `grey.alpha.300A` | 0 / 0 | ok | Voile local à la pression d'un média cliquable : encore plus léger que hovered, l'image se révèle sous le doi… |
-| `--text-default-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 58 / 53 | dépréciée | DEPRECATED : utiliser text.default.boldest.default. |
-| `--text-default-subtlest-default` | color | #6f8488 | = | `cool-grey.500` | 0 / 0 | absente |  |
+| `--text-default-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.boldest.default. |
+| `--text-default-subtlest-default` | color | #6f8488 | = | `cool-grey.500` | 23 / 72 | absente |  |
 | `--text-default-subtlest-hovered` | color | #596b70 | #8d9fa3 | `cool-grey.600` | 0 / 0 | absente |  |
 | `--text-default-subtlest-pressed` | color | #49585b | #b5c1c4 | `cool-grey.700` | 0 / 0 | absente |  |
-| `--text-default-subtle-default` | color | #49585b | #b5c1c4 | `cool-grey.700` | 0 / 0 | absente |  |
+| `--text-default-subtle-default` | color | #49585b | #b5c1c4 | `cool-grey.700` | 29 / 44 | absente |  |
 | `--text-default-subtle-hovered` | color | #3f4a4d | #d8dedf | `cool-grey.800` | 0 / 0 | absente |  |
 | `--text-default-subtle-pressed` | color | #374043 | #eaedee | `cool-grey.900` | 0 / 0 | absente |  |
 | `--text-default-bold-default` | color | #374043 | #eaedee | `cool-grey.900` | 0 / 0 | absente |  |
 | `--text-default-bold-hovered` | color | #3f4a4d | #d8dedf | `cool-grey.800` | 0 / 0 | absente |  |
 | `--text-default-bold-pressed` | color | #49585b | #b5c1c4 | `cool-grey.700` | 0 / 0 | absente |  |
-| `--text-default-boldest-default` | color | #252a2c | #f7f8f8 | `cool-grey.950` | 0 / 0 | absente |  |
+| `--text-default-boldest-default` | color | #252a2c | #f7f8f8 | `cool-grey.950` | 59 / 55 | absente |  |
 | `--text-default-boldest-hovered` | color | #374043 | #eaedee | `cool-grey.900` | 0 / 0 | absente |  |
 | `--text-default-boldest-pressed` | color | #3f4a4d | #d8dedf | `cool-grey.800` | 0 / 0 | absente |  |
 | `--text-default-hovered` | color | #374043 | #eaedee | `text.default.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.boldest.hovered. |
 | `--text-default-pressed` | color | #3f4a4d | #d8dedf | `text.default.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.boldest.pressed. |
-| `--text-subtlest-default` | color | #6f8488 | = | `text.default.subtlest.default` | 19 / 71 | dépréciée | DEPRECATED : utiliser text.default.subtlest.default. |
+| `--text-subtlest-default` | color | #6f8488 | = | `text.default.subtlest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.subtlest.default. |
 | `--text-subtlest-hovered` | color | #596b70 | #8d9fa3 | `text.default.subtlest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.subtlest.hovered. |
 | `--text-subtlest-pressed` | color | #49585b | #b5c1c4 | `text.default.subtlest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.subtlest.pressed. |
-| `--text-subtle-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 29 / 44 | dépréciée | DEPRECATED : utiliser text.default.subtle.default. |
+| `--text-subtle-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.subtle.default. |
 | `--text-subtle-hovered` | color | #3f4a4d | #d8dedf | `text.default.subtle.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.subtle.hovered. |
 | `--text-subtle-pressed` | color | #374043 | #eaedee | `text.default.subtle.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.default.subtle.pressed. |
-| `--text-inverted-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 43 / 5 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.default. |
+| `--text-inverted-default` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.default. |
 | `--text-inverted-subtlest-default` | color | #6f8488 | = | `cool-grey.500` | 0 / 0 | absente |  |
 | `--text-inverted-subtlest-hovered` | color | #8d9fa3 | #596b70 | `cool-grey.400` | 0 / 0 | absente |  |
 | `--text-inverted-subtlest-pressed` | color | #b5c1c4 | #49585b | `cool-grey.300` | 0 / 0 | absente |  |
@@ -100,19 +102,19 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-inverted-bold-default` | color | #eaedee | #374043 | `cool-grey.100` | 0 / 0 | absente |  |
 | `--text-inverted-bold-hovered` | color | #d8dedf | #3f4a4d | `cool-grey.200` | 0 / 0 | absente |  |
 | `--text-inverted-bold-pressed` | color | #b5c1c4 | #49585b | `cool-grey.300` | 0 / 0 | absente |  |
-| `--text-inverted-boldest-default` | color | #ffffff | #252a2c | `white.100` | 0 / 0 | ok | Texte sur surface.inverted et sur les fonds qui s'inversent avec le thème (blanc en clair, encre en sombre). |
+| `--text-inverted-boldest-default` | color | #ffffff | #252a2c | `white.100` | 43 / 5 | ok | Texte sur surface.inverted et sur les fonds qui s'inversent avec le thème (blanc en clair, encre en sombre). |
 | `--text-inverted-boldest-hovered` | color | #ffffffcc | #3f4a4d | `white.80` | 0 / 0 | ok | État survolé de text.inverted.boldest.default (lien inversé). |
 | `--text-inverted-boldest-pressed` | color | #ffffffb3 | #49585b | `white.70` | 0 / 0 | ok | État pressé de text.inverted.boldest.default (lien inversé). |
 | `--text-inverted-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.hovered. |
 | `--text-inverted-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.pressed. |
-| `--text-selected` | color | #2467d1 | #c1e3fc | `text.selected.default` | 4 / 15 | dépréciée | DEPRECATED : utiliser text.selected.default. |
-| `--text-selected-default` | color | #2467d1 | #c1e3fc | `comete.blue.700` | 0 / 0 | absente |  |
-| `--text-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 48 / 1 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
+| `--text-selected` | color | #2467d1 | #c1e3fc | `text.selected.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.selected.default. |
+| `--text-selected-default` | color | #2467d1 | #c1e3fc | `comete.blue.700` | 4 / 15 | absente |  |
+| `--text-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
 | `--text-link-default` | color | #0076d8 | #71cdff | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrice… |
 | `--text-link-hovered` | color | #0060b0 | #b4e3ff | `blue.700` | 0 / 0 | dépréciée | DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrice… |
 | `--text-link-pressed` | color | #005391 | #ddf1ff | `blue.800` | 0 / 0 | dépréciée | DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrice… |
 | `--text-subtle-inverted` | color | #b5c1c4 | #49585b | `text.inverted.subtle.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.subtle.default. |
-| `--text-on-light-surface` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 8 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.neutral.boldest.default. |
+| `--text-on-light-surface` | color | #252a2c | = | `text.on-light-surface.neutral.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-light-surface.neutral.boldest.default. |
 | `--text-on-light-surface-neutral-subtlest-default` | color | #6f8488 | = | `cool-grey.500` | 0 / 0 | absente |  |
 | `--text-on-light-surface-neutral-subtlest-hovered` | color | #596b70 | = | `cool-grey.600` | 0 / 0 | absente |  |
 | `--text-on-light-surface-neutral-subtlest-pressed` | color | #49585b | = | `cool-grey.700` | 0 / 0 | absente |  |
@@ -122,7 +124,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-light-surface-neutral-bold-default` | color | #374043 | = | `cool-grey.900` | 0 / 0 | absente |  |
 | `--text-on-light-surface-neutral-bold-hovered` | color | #3f4a4d | = | `cool-grey.800` | 0 / 0 | absente |  |
 | `--text-on-light-surface-neutral-bold-pressed` | color | #49585b | = | `cool-grey.700` | 0 / 0 | absente |  |
-| `--text-on-light-surface-neutral-boldest-default` | color | #252a2c | = | `cool-grey.950` | 0 / 0 | ok | Texte foncé fixe sur les surfaces claires fixes, identiques en clair et en sombre (fond warning bold, orange)… |
+| `--text-on-light-surface-neutral-boldest-default` | color | #252a2c | = | `cool-grey.950` | 8 / 0 | ok | Texte foncé fixe sur les surfaces claires fixes, identiques en clair et en sombre (fond warning bold, orange)… |
 | `--text-on-light-surface-neutral-boldest-hovered` | color | #374043 | = | `cool-grey.900` | 0 / 0 | absente |  |
 | `--text-on-light-surface-neutral-boldest-pressed` | color | #3f4a4d | = | `cool-grey.800` | 0 / 0 | absente |  |
 | `--text-on-light-surface-comete-subtlest-default` | color | #429aef | = | `comete.blue.500` | 0 / 0 | absente |  |
@@ -257,7 +259,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-light-surface-accent-blue-grey-boldest-default` | color | #32415a | = | `blue-grey.800` | 0 / 0 | absente |  |
 | `--text-on-light-surface-accent-blue-grey-boldest-hovered` | color | #2c374b | = | `blue-grey.900` | 0 / 0 | absente |  |
 | `--text-on-light-surface-accent-blue-grey-boldest-pressed` | color | #1e2533 | = | `blue-grey.950` | 0 / 0 | absente |  |
-| `--text-on-dark-surface` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 7 / 4 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.neutral.boldest.default. |
+| `--text-on-dark-surface` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.on-dark-surface.neutral.boldest.default. |
 | `--text-on-dark-surface-neutral-subtlest-default` | color | #6f8488 | = | `cool-grey.500` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-neutral-subtlest-hovered` | color | #8d9fa3 | = | `cool-grey.400` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-neutral-subtlest-pressed` | color | #b5c1c4 | = | `cool-grey.300` | 0 / 0 | absente |  |
@@ -267,7 +269,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-dark-surface-neutral-bold-default` | color | #eaedee | = | `cool-grey.100` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-neutral-bold-hovered` | color | #d8dedf | = | `cool-grey.200` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-neutral-bold-pressed` | color | #b5c1c4 | = | `cool-grey.300` | 0 / 0 | absente |  |
-| `--text-on-dark-surface-neutral-boldest-default` | color | #ffffff | = | `white.100` | 0 / 0 | ok | Texte blanc fixe sur une surface sombre fixe (surface.comete, critical.bold), dans les deux thèmes. Fonds bol… |
+| `--text-on-dark-surface-neutral-boldest-default` | color | #ffffff | = | `white.100` | 7 / 4 | ok | Texte blanc fixe sur une surface sombre fixe (surface.comete, critical.bold), dans les deux thèmes. Fonds bol… |
 | `--text-on-dark-surface-neutral-boldest-hovered` | color | #ffffffcc | = | `white.80` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-neutral-boldest-pressed` | color | #ffffffb3 | = | `white.70` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-comete-subtlest-default` | color | #2c7ee4 | = | `comete.blue.600` | 0 / 0 | absente |  |
@@ -402,21 +404,21 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-on-dark-surface-accent-blue-grey-boldest-default` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-accent-blue-grey-boldest-hovered` | color | #d1d9e6 | = | `blue-grey.200` | 0 / 0 | absente |  |
 | `--text-on-dark-surface-accent-blue-grey-boldest-pressed` | color | #eaedf4 | = | `blue-grey.100` | 0 / 0 | absente |  |
-| `--border-neutral` | color | #374043 | #f8f8f8 | `border.neutral.boldest` | 4 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.boldest. |
-| `--border-neutral-subtlest` | color | #eaedee | #3f4a4d | `cool-grey.100` | 0 / 0 | absente |  |
-| `--border-neutral-subtle` | color | #d8dedf | #49585b | `cool-grey.200` | 0 / 0 | absente |  |
-| `--border-neutral-bold` | color | #b5c1c4 | #6f8488 | `cool-grey.300` | 0 / 0 | absente |  |
-| `--border-neutral-boldest` | color | #374043 | #f8f8f8 | `cool-grey.900` | 0 / 0 | absente |  |
-| `--border-default` | color | #d8dedf | #49585b | `border.neutral.subtle` | 19 / 46 | dépréciée | DEPRECATED : utiliser border.neutral.subtle. |
-| `--border-subtle` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 7 / 19 | dépréciée | DEPRECATED : utiliser border.neutral.subtlest. |
-| `--border-bold` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 5 / 3 | dépréciée | DEPRECATED : utiliser border.neutral.bold. |
+| `--border-neutral` | color | #374043 | #f8f8f8 | `border.neutral.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.boldest. |
+| `--border-neutral-subtlest` | color | #eaedee | #3f4a4d | `cool-grey.100` | 7 / 19 | absente |  |
+| `--border-neutral-subtle` | color | #d8dedf | #49585b | `cool-grey.200` | 19 / 46 | absente |  |
+| `--border-neutral-bold` | color | #b5c1c4 | #6f8488 | `cool-grey.300` | 5 / 3 | absente |  |
+| `--border-neutral-boldest` | color | #374043 | #f8f8f8 | `cool-grey.900` | 4 / 0 | absente |  |
+| `--border-default` | color | #d8dedf | #49585b | `border.neutral.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtle. |
+| `--border-subtle` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtlest. |
+| `--border-bold` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.bold. |
 | `--border-inverted` | color | #ffffff | #252a2c | `white.100` | 1 / 0 | absente |  |
-| `--border-selected` | color | #429aef | #66b8f4 | `border.selected.default` | 9 / 2 | dépréciée | DEPRECATED : utiliser border.selected.default. |
-| `--border-selected-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 0 / 0 | absente |  |
+| `--border-selected` | color | #429aef | #66b8f4 | `border.selected.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.selected.default. |
+| `--border-selected-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 9 / 2 | absente |  |
 | `--border-selected-inverted` | color | #c1e3fc | #2354aa | `comete.blue.200` | 0 / 0 | absente |  |
-| `--border-disabled` | color | #09090b33 | #ffffff33 | `black.20` | 4 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
-| `--border-focused` | color | #429aef | #66b8f4 | `border.focused.default` | 18 / 10 | dépréciée | DEPRECATED : utiliser border.focused.default. |
-| `--border-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 0 / 0 | absente |  |
+| `--border-disabled` | color | #09090b33 | #ffffff33 | `black.20` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
+| `--border-focused` | color | #429aef | #66b8f4 | `border.focused.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.focused.default. |
+| `--border-focused-default` | color | #429aef | #66b8f4 | `comete.blue.500` | 18 / 10 | absente |  |
 | `--border-focused-inverted` | color | #dceefd | #224986 | `comete.blue.100` | 0 / 0 | absente |  |
 | `--border-on-dark-surface` | color | #ffffff | = | `white.100` | 0 / 3 | ok | Bordure blanche fixe sur une surface sombre fixe (surface.comete, fond bold), dans les deux thèmes. |
 | `--border-on-dark-surface-comete` | color | #dceefd | = | `comete.blue.100` | 0 / 0 | ok | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
@@ -444,17 +446,17 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-on-light-surface-accent-blue-grey` | color | #58759f | = | `blue-grey.500` | 0 / 0 | ok | Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. |
 | `--border-focus-inverted` | color | #dceefd | #224986 | `border.focused.inverted` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.focused.inverted. |
 | `--border-invisible` | color | #ffffff | #252a2c | `white.100` | 0 / 0 | absente |  |
-| `--icon-neutral-subtlest` | color | #6f8488 | = | `cool-grey.500` | 0 / 0 | absente |  |
-| `--icon-neutral-subtle` | color | #596b70 | #8d9fa3 | `cool-grey.600` | 0 / 0 | absente |  |
-| `--icon-neutral-bold` | color | #49585b | #eaedee | `cool-grey.700` | 0 / 0 | absente |  |
-| `--icon-neutral-boldest` | color | #252a2c | #f7f8f8 | `cool-grey.950` | 0 / 0 | absente |  |
-| `--icon-default` | color | #49585b | #eaedee | `icon.neutral.bold` | 2 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.bold. |
-| `--icon-subtlest` | color | #6f8488 | = | `icon.neutral.subtlest` | 11 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.subtlest. |
-| `--icon-subtle` | color | #596b70 | #8d9fa3 | `icon.neutral.subtle` | 13 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.subtle. |
-| `--icon-bold` | color | #252a2c | #f7f8f8 | `icon.neutral.boldest` | 1 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.boldest. |
+| `--icon-neutral-subtlest` | color | #6f8488 | = | `cool-grey.500` | 11 / 0 | absente |  |
+| `--icon-neutral-subtle` | color | #596b70 | #8d9fa3 | `cool-grey.600` | 13 / 0 | absente |  |
+| `--icon-neutral-bold` | color | #49585b | #eaedee | `cool-grey.700` | 2 / 0 | absente |  |
+| `--icon-neutral-boldest` | color | #252a2c | #f7f8f8 | `cool-grey.950` | 1 / 0 | absente |  |
+| `--icon-default` | color | #49585b | #eaedee | `icon.neutral.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.bold. |
+| `--icon-subtlest` | color | #6f8488 | = | `icon.neutral.subtlest` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.subtlest. |
+| `--icon-subtle` | color | #596b70 | #8d9fa3 | `icon.neutral.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.subtle. |
+| `--icon-bold` | color | #252a2c | #f7f8f8 | `icon.neutral.boldest` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.neutral.boldest. |
 | `--icon-inverted` | color | #f7f8f8 | #374043 | `cool-grey.50` | 4 / 0 | absente |  |
 | `--icon-selected` | color | #2c7ee4 | #97d2f9 | `comete.blue.600` | 2 / 0 | absente |  |
-| `--icon-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 9 / 2 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
+| `--icon-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
 | `--icon-on-light-surface` | color | #252a2c | = | `cool-grey.950` | 3 / 0 | ok | Icône foncée fixe sur les surfaces claires fixes (fond warning bold, orange), identique en clair et en sombre… |
 | `--icon-on-light-surface-comete` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
 | `--icon-on-light-surface-brand` | color | #2354aa | = | `comete.blue.800` | 0 / 0 | absente |  |
@@ -479,9 +481,6 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-on-dark-surface-accent-turquoise` | color | #3afff9 | = | `turquoise.300` | 0 / 0 | absente |  |
 | `--icon-on-dark-surface-accent-magenta` | color | #efb2da | = | `magenta.300` | 0 / 0 | absente |  |
 | `--icon-on-dark-surface-accent-blue-grey` | color | #a8b9d1 | = | `blue-grey.300` | 0 / 0 | absente |  |
-| `--blanket-default` | color | #050c1f7d | = | `surface.mask.default` | 4 / 0 | ok | Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActions, Spotlight) : un seul à la fois, … |
-| `--blanket-hovered` | color | #080f214f | = | `surface.mask.hovered` | 0 / 0 | ok | État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
-| `--blanket-pressed` | color | #0b120e24 | = | `surface.mask.pressed` | 0 / 0 | ok | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
 
 ## Lot B — sémantique de statut : success, warning, critical, information
 
@@ -537,14 +536,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-information-boldest-default` | color | #005391 | #b4e3ff | `blue.800` | 0 / 0 | ok | Fond information le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, inf… |
 | `--background-information-boldest-hovered` | color | #034477 | #ddf1ff | `blue.900` | 0 / 0 | ok | État survolé de background.information.boldest.default (cartes bold interactives). |
 | `--background-information-boldest-pressed` | color | #023059 | #eff8ff | `blue.950` | 0 / 0 | ok | État pressé de background.information.boldest.default (cartes bold interactives). |
-| `--text-success-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 5 / 5 | dépréciée | DEPRECATED : utiliser text.success.bold.default. |
+| `--text-success-default` | color | #00784d | #2fd88e | `text.success.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.default. |
 | `--text-success-subtlest-default` | color | #0abf76 | #009b60 | `green.500` | 0 / 0 | absente |  |
 | `--text-success-subtlest-hovered` | color | #009b60 | #0abf76 | `green.600` | 0 / 0 | absente |  |
 | `--text-success-subtlest-pressed` | color | #00784d | #2fd88e | `green.700` | 0 / 0 | absente |  |
 | `--text-success-subtle-default` | color | #009b60 | #0abf76 | `green.600` | 0 / 0 | absente |  |
 | `--text-success-subtle-hovered` | color | #00784d | #2fd88e | `green.700` | 0 / 0 | absente |  |
 | `--text-success-subtle-pressed` | color | #036240 | #6aebae | `green.800` | 0 / 0 | absente |  |
-| `--text-success-bold-default` | color | #00784d | #2fd88e | `green.700` | 0 / 0 | absente |  |
+| `--text-success-bold-default` | color | #00784d | #2fd88e | `green.700` | 5 / 5 | absente |  |
 | `--text-success-bold-hovered` | color | #036240 | #6aebae | `green.800` | 0 / 0 | absente |  |
 | `--text-success-bold-pressed` | color | #245041 | #a4f6ca | `green.900` | 0 / 0 | absente |  |
 | `--text-success-boldest-default` | color | #036240 | #6aebae | `green.800` | 0 / 0 | absente |  |
@@ -552,14 +551,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-success-boldest-pressed` | color | #0e2d24 | #d0fbe2 | `green.950` | 0 / 0 | absente |  |
 | `--text-success-hovered` | color | #036240 | #6aebae | `text.success.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.hovered. |
 | `--text-success-pressed` | color | #245041 | #a4f6ca | `text.success.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.success.bold.pressed. |
-| `--text-warning-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 3 / 3 | dépréciée | DEPRECATED : utiliser text.warning.bold.default. |
+| `--text-warning-default` | color | #c56509 | #feb939 | `text.warning.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.warning.bold.default. |
 | `--text-warning-subtlest-default` | color | #fca013 | #f68909 | `orange.500` | 0 / 0 | absente |  |
 | `--text-warning-subtlest-hovered` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | absente |  |
 | `--text-warning-subtlest-pressed` | color | #c56509 | #feb939 | `orange.700` | 0 / 0 | absente |  |
 | `--text-warning-subtle-default` | color | #f68909 | #fca013 | `orange.600` | 0 / 0 | absente |  |
 | `--text-warning-subtle-hovered` | color | #c56509 | #feb939 | `orange.700` | 0 / 0 | absente |  |
 | `--text-warning-subtle-pressed` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | absente |  |
-| `--text-warning-bold-default` | color | #c56509 | #feb939 | `orange.700` | 0 / 0 | absente |  |
+| `--text-warning-bold-default` | color | #c56509 | #feb939 | `orange.700` | 3 / 3 | absente |  |
 | `--text-warning-bold-hovered` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | absente |  |
 | `--text-warning-bold-pressed` | color | #7e4210 | #ffe8a9 | `orange.900` | 0 / 0 | absente |  |
 | `--text-warning-boldest-default` | color | #9c4f10 | #ffd672 | `orange.800` | 0 / 0 | absente |  |
@@ -567,14 +566,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-warning-boldest-pressed` | color | #441f06 | #fff6d4 | `orange.950` | 0 / 0 | absente |  |
 | `--text-warning-hovered` | color | #9c4f10 | #ffd672 | `text.warning.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.warning.bold.hovered. |
 | `--text-warning-pressed` | color | #7e4210 | #ffe8a9 | `text.warning.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.warning.bold.pressed. |
-| `--text-critical-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 16 / 2 | dépréciée | DEPRECATED : utiliser text.critical.bold.default. |
+| `--text-critical-default` | color | #be1717 | #fc6d6d | `text.critical.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.critical.bold.default. |
 | `--text-critical-subtlest-default` | color | #f44040 | #e12121 | `red.500` | 0 / 0 | absente |  |
 | `--text-critical-subtlest-hovered` | color | #e12121 | #f44040 | `red.600` | 0 / 0 | absente |  |
 | `--text-critical-subtlest-pressed` | color | #be1717 | #fc6d6d | `red.700` | 0 / 0 | absente |  |
 | `--text-critical-subtle-default` | color | #e12121 | #f44040 | `red.600` | 0 / 0 | absente |  |
 | `--text-critical-subtle-hovered` | color | #be1717 | #fc6d6d | `red.700` | 0 / 0 | absente |  |
 | `--text-critical-subtle-pressed` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | absente |  |
-| `--text-critical-bold-default` | color | #be1717 | #fc6d6d | `red.700` | 0 / 0 | absente |  |
+| `--text-critical-bold-default` | color | #be1717 | #fc6d6d | `red.700` | 16 / 2 | absente |  |
 | `--text-critical-bold-hovered` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | absente |  |
 | `--text-critical-bold-pressed` | color | #821a1a | #ffc8c8 | `red.900` | 0 / 0 | absente |  |
 | `--text-critical-boldest-default` | color | #9d1717 | #ffa2a2 | `red.800` | 0 / 0 | absente |  |
@@ -582,14 +581,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-critical-boldest-pressed` | color | #2e1717 | #ffe1e1 | `red.950` | 0 / 0 | absente |  |
 | `--text-critical-hovered` | color | #9d1717 | #ffa2a2 | `text.critical.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.critical.bold.hovered. |
 | `--text-critical-pressed` | color | #821a1a | #ffc8c8 | `text.critical.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.critical.bold.pressed. |
-| `--text-information-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 13 / 7 | dépréciée | DEPRECATED : utiliser text.information.bold.default. |
+| `--text-information-default` | color | #0060b0 | #26b5ff | `text.information.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.information.bold.default. |
 | `--text-information-subtlest-default` | color | #009bfe | #0076d8 | `blue.500` | 0 / 0 | absente |  |
 | `--text-information-subtlest-hovered` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | absente |  |
 | `--text-information-subtlest-pressed` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | absente |  |
 | `--text-information-subtle-default` | color | #0076d8 | #009bfe | `blue.600` | 0 / 0 | absente |  |
 | `--text-information-subtle-hovered` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | absente |  |
 | `--text-information-subtle-pressed` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | absente |  |
-| `--text-information-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 0 / 0 | absente |  |
+| `--text-information-bold-default` | color | #0060b0 | #26b5ff | `blue.700` | 13 / 7 | absente |  |
 | `--text-information-bold-hovered` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | absente |  |
 | `--text-information-bold-pressed` | color | #034477 | #b4e3ff | `blue.900` | 0 / 0 | absente |  |
 | `--text-information-boldest-default` | color | #005391 | #71cdff | `blue.800` | 0 / 0 | absente |  |
@@ -713,14 +712,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-cycle-day-bold-hovered` | color | #fca013 | #ffd672 | `orange.500` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
 | `--background-cycle-day-bold-pressed` | color | #f68909 | #ffe8a9 | `orange.600` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
 | `--surface-comete` | color | #1e3661 | = | `comete.blue.950` | 0 / 2 | ok | Surface navy Comète, identique en clair et en sombre : en-tête, barre, bandeau. Sans état. Texte en text.on-d… |
-| `--text-comete-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 3 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.default. |
+| `--text-comete-default` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.default. |
 | `--text-comete-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | absente |  |
 | `--text-comete-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | absente |  |
 | `--text-comete-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | absente |  |
 | `--text-comete-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | absente |  |
 | `--text-comete-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | absente |  |
 | `--text-comete-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | absente |  |
-| `--text-comete-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | absente |  |
+| `--text-comete-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 3 / 0 | absente |  |
 | `--text-comete-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | absente |  |
 | `--text-comete-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | absente |  |
 | `--text-comete-boldest` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.boldest.default. |
@@ -729,14 +728,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-comete-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | absente |  |
 | `--text-comete-hovered` | color | #2354aa | #97d2f9 | `text.comete.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.hovered. |
 | `--text-comete-pressed` | color | #224986 | #c1e3fc | `text.comete.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.comete.bold.pressed. |
-| `--text-brand-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 1 / 7 | dépréciée | DEPRECATED : utiliser text.brand.bold.default. |
+| `--text-brand-default` | color | #2467d1 | #66b8f4 | `text.brand.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.default. |
 | `--text-brand-subtlest-default` | color | #429aef | #2c7ee4 | `comete.blue.500` | 0 / 0 | absente |  |
 | `--text-brand-subtlest-hovered` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | absente |  |
 | `--text-brand-subtlest-pressed` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | absente |  |
 | `--text-brand-subtle-default` | color | #2c7ee4 | #429aef | `comete.blue.600` | 0 / 0 | absente |  |
 | `--text-brand-subtle-hovered` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | absente |  |
 | `--text-brand-subtle-pressed` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | absente |  |
-| `--text-brand-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 0 / 0 | absente |  |
+| `--text-brand-bold-default` | color | #2467d1 | #66b8f4 | `comete.blue.700` | 1 / 7 | absente |  |
 | `--text-brand-bold-hovered` | color | #2354aa | #97d2f9 | `comete.blue.800` | 0 / 0 | absente |  |
 | `--text-brand-bold-pressed` | color | #224986 | #c1e3fc | `comete.blue.900` | 0 / 0 | absente |  |
 | `--text-brand-boldest` | color | #2354aa | #97d2f9 | `text.brand.boldest.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.boldest.default. |
@@ -745,14 +744,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-brand-boldest-pressed` | color | #1e3661 | #dceefd | `comete.blue.950` | 0 / 0 | absente |  |
 | `--text-brand-hovered` | color | #2354aa | #97d2f9 | `text.brand.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.hovered. |
 | `--text-brand-pressed` | color | #224986 | #c1e3fc | `text.brand.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.brand.bold.pressed. |
-| `--text-accent-purple-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 4 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.default. |
+| `--text-accent-purple-default` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.default. |
 | `--text-accent-purple-subtlest-default` | color | #8270db | #6e5dc6 | `purple.500` | 0 / 0 | absente |  |
 | `--text-accent-purple-subtlest-hovered` | color | #6e5dc6 | #8270db | `purple.600` | 0 / 0 | absente |  |
 | `--text-accent-purple-subtlest-pressed` | color | #5e4db2 | #9897e2 | `purple.700` | 0 / 0 | absente |  |
 | `--text-accent-purple-subtle-default` | color | #6e5dc6 | #8270db | `purple.600` | 0 / 0 | absente |  |
 | `--text-accent-purple-subtle-hovered` | color | #5e4db2 | #9897e2 | `purple.700` | 0 / 0 | absente |  |
 | `--text-accent-purple-subtle-pressed` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | absente |  |
-| `--text-accent-purple-bold-default` | color | #5e4db2 | #9897e2 | `purple.700` | 0 / 0 | absente |  |
+| `--text-accent-purple-bold-default` | color | #5e4db2 | #9897e2 | `purple.700` | 4 / 0 | absente |  |
 | `--text-accent-purple-bold-hovered` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | absente |  |
 | `--text-accent-purple-bold-pressed` | color | #453d72 | #d1d4f4 | `purple.900` | 0 / 0 | absente |  |
 | `--text-accent-purple-boldest-default` | color | #51458e | #b5b8ec | `purple.800` | 0 / 0 | absente |  |
@@ -760,14 +759,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-accent-purple-boldest-pressed` | color | #292442 | #e6e8f9 | `purple.950` | 0 / 0 | absente |  |
 | `--text-accent-purple-hovered` | color | #51458e | #b5b8ec | `text.accent.purple.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.hovered. |
 | `--text-accent-purple-pressed` | color | #453d72 | #d1d4f4 | `text.accent.purple.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.purple.bold.pressed. |
-| `--text-accent-teal-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 4 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.default. |
+| `--text-accent-teal-default` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.default. |
 | `--text-accent-teal-subtlest-default` | color | #1f92bb | #1c759e | `teal.500` | 0 / 0 | absente |  |
 | `--text-accent-teal-subtlest-hovered` | color | #1c759e | #1f92bb | `teal.600` | 0 / 0 | absente |  |
 | `--text-accent-teal-subtlest-pressed` | color | #1e6080 | #42b2d7 | `teal.700` | 0 / 0 | absente |  |
 | `--text-accent-teal-subtle-default` | color | #1c759e | #1f92bb | `teal.600` | 0 / 0 | absente |  |
 | `--text-accent-teal-subtle-hovered` | color | #1e6080 | #42b2d7 | `teal.700` | 0 / 0 | absente |  |
 | `--text-accent-teal-subtle-pressed` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | absente |  |
-| `--text-accent-teal-bold-default` | color | #1e6080 | #42b2d7 | `teal.700` | 0 / 0 | absente |  |
+| `--text-accent-teal-bold-default` | color | #1e6080 | #42b2d7 | `teal.700` | 4 / 0 | absente |  |
 | `--text-accent-teal-bold-hovered` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | absente |  |
 | `--text-accent-teal-bold-pressed` | color | #1f435a | #afe3f2 | `teal.900` | 0 / 0 | absente |  |
 | `--text-accent-teal-boldest-default` | color | #215069 | #79cee7 | `teal.800` | 0 / 0 | absente |  |
@@ -775,14 +774,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-accent-teal-boldest-pressed` | color | #0f2b3d | #d5f1f8 | `teal.950` | 0 / 0 | absente |  |
 | `--text-accent-teal-hovered` | color | #215069 | #79cee7 | `text.accent.teal.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.hovered. |
 | `--text-accent-teal-pressed` | color | #1f435a | #afe3f2 | `text.accent.teal.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.teal.bold.pressed. |
-| `--text-accent-turquoise-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 4 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.default. |
+| `--text-accent-turquoise-default` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.default. |
 | `--text-accent-turquoise-subtlest-default` | color | #00e2d5 | #00b7b1 | `turquoise.500` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-subtlest-hovered` | color | #00b7b1 | #00e2d5 | `turquoise.600` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-subtlest-pressed` | color | #00918d | #00ffef | `turquoise.700` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-subtle-default` | color | #00b7b1 | #00e2d5 | `turquoise.600` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-subtle-hovered` | color | #00918d | #00ffef | `turquoise.700` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-subtle-pressed` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | absente |  |
-| `--text-accent-turquoise-bold-default` | color | #00918d | #00ffef | `turquoise.700` | 0 / 0 | absente |  |
+| `--text-accent-turquoise-bold-default` | color | #00918d | #00ffef | `turquoise.700` | 4 / 0 | absente |  |
 | `--text-accent-turquoise-bold-hovered` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-bold-pressed` | color | #045d5d | #81fffb | `turquoise.900` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-boldest-default` | color | #007271 | #3afff9 | `turquoise.800` | 0 / 0 | absente |  |
@@ -790,14 +789,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-accent-turquoise-boldest-pressed` | color | #00373a | #c0fffc | `turquoise.950` | 0 / 0 | absente |  |
 | `--text-accent-turquoise-hovered` | color | #007271 | #3afff9 | `text.accent.turquoise.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.hovered. |
 | `--text-accent-turquoise-pressed` | color | #045d5d | #81fffb | `text.accent.turquoise.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.turquoise.bold.pressed. |
-| `--text-accent-magenta-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 4 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.default. |
+| `--text-accent-magenta-default` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.default. |
 | `--text-accent-magenta-subtlest-default` | color | #da62ac | #c63c8a | `magenta.500` | 0 / 0 | absente |  |
 | `--text-accent-magenta-subtlest-hovered` | color | #c63c8a | #da62ac | `magenta.600` | 0 / 0 | absente |  |
 | `--text-accent-magenta-subtlest-pressed` | color | #aa2c6f | #e581c1 | `magenta.700` | 0 / 0 | absente |  |
 | `--text-accent-magenta-subtle-default` | color | #c63c8a | #da62ac | `magenta.600` | 0 / 0 | absente |  |
 | `--text-accent-magenta-subtle-hovered` | color | #aa2c6f | #e581c1 | `magenta.700` | 0 / 0 | absente |  |
 | `--text-accent-magenta-subtle-pressed` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | absente |  |
-| `--text-accent-magenta-bold-default` | color | #aa2c6f | #e581c1 | `magenta.700` | 0 / 0 | absente |  |
+| `--text-accent-magenta-bold-default` | color | #aa2c6f | #e581c1 | `magenta.700` | 4 / 0 | absente |  |
 | `--text-accent-magenta-bold-hovered` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | absente |  |
 | `--text-accent-magenta-bold-pressed` | color | #762550 | #f6d4eb | `magenta.900` | 0 / 0 | absente |  |
 | `--text-accent-magenta-boldest-default` | color | #8d275d | #efb2da | `magenta.800` | 0 / 0 | absente |  |
@@ -805,14 +804,14 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-accent-magenta-boldest-pressed` | color | #47102d | #f9eaf5 | `magenta.950` | 0 / 0 | absente |  |
 | `--text-accent-magenta-hovered` | color | #8d275d | #efb2da | `text.accent.magenta.bold.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.hovered. |
 | `--text-accent-magenta-pressed` | color | #762550 | #f6d4eb | `text.accent.magenta.bold.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.magenta.bold.pressed. |
-| `--text-accent-blue-grey-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 4 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.default. |
+| `--text-accent-blue-grey-default` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.accent.blue-grey.bold.default. |
 | `--text-accent-blue-grey-subtlest-default` | color | #58759f | #455d84 | `blue-grey.500` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-subtlest-hovered` | color | #455d84 | #58759f | `blue-grey.600` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-subtlest-pressed` | color | #384b6c | #7993b7 | `blue-grey.700` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-subtle-default` | color | #455d84 | #58759f | `blue-grey.600` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-subtle-hovered` | color | #384b6c | #7993b7 | `blue-grey.700` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-subtle-pressed` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | absente |  |
-| `--text-accent-blue-grey-bold-default` | color | #384b6c | #7993b7 | `blue-grey.700` | 0 / 0 | absente |  |
+| `--text-accent-blue-grey-bold-default` | color | #384b6c | #7993b7 | `blue-grey.700` | 4 / 0 | absente |  |
 | `--text-accent-blue-grey-bold-hovered` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-bold-pressed` | color | #2c374b | #d1d9e6 | `blue-grey.900` | 0 / 0 | absente |  |
 | `--text-accent-blue-grey-boldest-default` | color | #32415a | #a8b9d1 | `blue-grey.800` | 0 / 0 | absente |  |
@@ -843,8 +842,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--icon-comete` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Icône bleu Comète sur fond clair : iconographie d'identité et tuiles comete. |
 | `--icon-comete-default` | color | #2354aa | #c1e3fc | `icon.comete.$root` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.comete. |
 | `--icon-comete-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
-| `--icon-brand` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 0 | ok | Miroir de icon.comete pour la charte du client (BrandProvider). |
-| `--icon-brand-default` | color | #2354aa | #c1e3fc | `icon.brand.$root` | 0 / 1 | dépréciée | DEPRECATED : utiliser icon.brand. |
+| `--icon-brand` | color | #2354aa | #c1e3fc | `comete.blue.800` | 0 / 1 | ok | Miroir de icon.comete pour la charte du client (BrandProvider). |
+| `--icon-brand-default` | color | #2354aa | #c1e3fc | `icon.brand.$root` | 0 / 0 | dépréciée | DEPRECATED : utiliser icon.brand. |
 | `--icon-brand-boldest` | color | #1e3661 | #f0f8fe | `comete.blue.950` | 0 / 0 | dépréciée | DEPRECATED : déprécié dans Figma, sans remplaçant direct. |
 | `--icon-accent-purple` | color | #8270db | #b5b8ec | `purple.500` | 0 / 0 | absente |  |
 | `--icon-accent-teal` | color | #1f92bb | #79cee7 | `teal.500` | 0 / 0 | absente |  |
@@ -863,31 +862,34 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 ## Lot D — primitives hors couleur : spacing, sizing, radius, typographie, control, ombres, animation, z-index, breakpoints, opacité
 
-196 tokens.
+199 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
 | `--duration-instant` | duration | 0ms | = |  | 2 / 0 | trop courte | No animation |
-| `--duration-fast` | duration | 100ms | = |  | 38 / 0 | ok | Micro-interactions (hover, focus) |
+| `--duration-fast` | duration | 100ms | = |  | 36 / 0 | ok | Micro-interactions (hover, focus) |
 | `--duration-normal` | duration | 200ms | = |  | 17 / 2 | trop courte | Standard transitions |
 | `--duration-slow` | duration | 300ms | = |  | 1 / 2 | ok | Larger transitions (modals, panels) |
 | `--duration-slower` | duration | 500ms | = |  | 0 / 1 | trop courte | Complex animations |
 | `--easing-default` | other | cubic-bezier(0.2, 0, 0.38, 0.9) | = |  | 48 / 4 | ok | Standard easing for most transitions |
 | `--easing-entrance` | other | cubic-bezier(0, 0, 0.38, 0.9) | = |  | 5 / 1 | ok | Elements entering the screen |
 | `--easing-exit` | other | cubic-bezier(0.2, 0, 1, 0.9) | = |  | 5 / 0 | ok | Elements leaving the screen |
-| `--easing-emphasized` | other | cubic-bezier(0.23, 1, 0.32, 1) | = |  | 5 / 0 | ok | Strong ease-out: fast start, long soft landing (selection indicators, state changes that must feel instant) |
+| `--easing-emphasized` | other | cubic-bezier(0.23, 1, 0.32, 1) | = |  | 3 / 0 | ok | Strong ease-out: fast start, long soft landing (selection indicators, state changes that must feel instant) |
 | `--easing-linear` | other | linear | = |  | 1 / 0 | ok | Constant speed (spinners, progress) |
-| `--breakpoint-sm` | dimension | 600px | = |  | 0 / 0 | ok | Bascule tablette (600 px). Miroir de BREAKPOINTS.sm du DS : seuil tablet de Grid, Table hideBelow sm. |
-| `--breakpoint-md` | dimension | 900px | = |  | 0 / 0 | ok | Palier intermédiaire (900 px). Miroir de BREAKPOINTS.md du DS : Table hideBelow md. |
-| `--breakpoint-lg` | dimension | 1200px | = |  | 0 / 0 | ok | Bascule desktop (1200 px). Miroir de BREAKPOINTS.lg du DS : seuil desktop de Grid, Table hideBelow lg, goutti… |
+| `--breakpoint-watch` | dimension | 0px | = |  | 0 / 0 | ok | Montres connectées (0 px et plus). Miroir de BREAKPOINTS.watch. |
+| `--breakpoint-mobile` | dimension | 280px | = |  | 0 / 0 | ok | Smartphones, écran externe des pliants compris (280 px et plus). Miroir de BREAKPOINTS.mobile. |
+| `--breakpoint-tablet` | dimension | 600px | = |  | 0 / 0 | ok | Tablette, smartphone en paysage (600 px et plus). Miroir de BREAKPOINTS.tablet : Grid tablet, Table hideBelow… |
+| `--breakpoint-laptop` | dimension | 1200px | = |  | 0 / 0 | ok | Ordinateur portable (1200 px et plus). Miroir de BREAKPOINTS.laptop : Grid laptop, Table hideBelow laptop, Si… |
+| `--breakpoint-desktop` | dimension | 1536px | = |  | 0 / 0 | ok | Ordinateur fixe, à partir du petit desktop (1536 px et plus). Miroir de BREAKPOINTS.desktop. |
+| `--breakpoint-tv` | dimension | 1920px | = |  | 0 / 0 | ok | TV et vidéoprojecteurs, démos et présentations (1920 px et plus). Les moniteurs de bureau 1920 correspondent … |
 | `--dark-grey-alpha-500-a` | color | #9bb4ca80 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-alpha-400-a` | color | #bfdbf847 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-alpha-300-a` | color | #a6c5e229 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-alpha-200-a` | color | #a1bdd914 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-alpha-100-a` | color | #bcd6f00a | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-50` | color | #1f1f21 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-100` | color | #242528 | = |  | 0 / 0 | absente |  |
-| `--dark-grey-solid-200` | color | #2b2c2f | = |  | 0 / 0 | absente |  |
+| `--dark-grey-solid-50` | color | #18181a | = |  | 0 / 0 | absente |  |
+| `--dark-grey-solid-100` | color | #1d1d1f | = |  | 0 / 0 | absente |  |
+| `--dark-grey-solid-200` | color | #202124 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-solid-300` | color | #303134 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-solid-400` | color | #3d3f43 | = |  | 0 / 0 | absente |  |
 | `--dark-grey-solid-500` | color | #63666b | = |  | 0 / 0 | absente |  |
@@ -912,8 +914,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--opacity-25` | number | 0.25 | = |  | 0 / 1 | absente |  |
 | `--opacity-50` | number | 0.5 | = |  | 0 / 3 | absente |  |
 | `--opacity-75` | number | 0.75 | = |  | 0 / 1 | absente |  |
-| `--opacity-100` | number | 1 | = |  | 0 / 0 | absente |  |
-| `--opacity-disabled` | number | 0.38 | = |  | 3 / 1 | absente |  |
+| `--opacity-100` | number | 1 | = |  | 1 / 0 | absente |  |
+| `--opacity-disabled` | number | 0.38 | = |  | 22 / 2 | absente |  |
 | `--opacity-overlay` | number | 0.5 | = |  | 0 / 0 | absente |  |
 | `--radius0` | dimension | 0px | = | `Size0` | 0 / 0 | tautologique | Radius0 (0 px) |
 | `--radius0125` | dimension | 1px | = | `Size0125` | 1 / 0 | tautologique | Radius0125 (1 px) |
@@ -982,7 +984,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--space050` | dimension | 4px | = | `Size050` | 50 / 14 | tautologique | Spacing 050 (4 px) |
 | `--space075` | dimension | 6px | = | `Size075` | 34 / 11 | tautologique | Spacing 075 (6 px) |
 | `--space100` | dimension | 8px | = | `Size100` | 60 / 45 | tautologique | Spacing 100 (8 px) |
-| `--space150` | dimension | 12px | = | `Size150` | 22 / 40 | tautologique | Spacing 150 (12 px) |
+| `--space150` | dimension | 12px | = | `Size150` | 22 / 38 | tautologique | Spacing 150 (12 px) |
 | `--space200` | dimension | 16px | = | `Size200` | 40 / 76 | tautologique | Spacing 200 (16 px) |
 | `--space125` | dimension | 10px | = | `Size125` | 3 / 7 | tautologique | Spacing 125 (10 px) |
 | `--space250` | dimension | 20px | = | `Size250` | 2 / 3 | tautologique | Spacing 250 (20 px) |
@@ -1003,7 +1005,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--font-style-italic` | text | Italic | = |  | 0 / 0 | absente |  |
 | `--font-style-normal` | text | normal | = |  | 0 / 0 | absente |  |
 | `--font-weight-regular` | number | 400 | = |  | 29 / 4 | ok | pour les paragraphes génériques afin de contraster avec les titres, et pour le texte de longueur moyenne dans… |
-| `--font-weight-medium` | number | 500 | = |  | 35 / 1 | ok | Pour l'alignement avec l'iconographie. Utilisez cette épaisseur dans la plupart des composants et chaque fois… |
+| `--font-weight-medium` | number | 500 | = |  | 36 / 1 | ok | Pour l'alignement avec l'iconographie. Utilisez cette épaisseur dans la plupart des composants et chaque fois… |
 | `--font-weight-semibold` | number | 600 | = |  | 23 / 12 | ok | Pour les titres ou pour souligner certains chiffres (widgets de métriques) |
 | `--font-weight-bold` | number | 700 | = |  | 9 / 2 | ok | Pour des cas particuliers où un texte doit être différencié ou davantage mis en valeur. Utilisez cette pondér… |
 | `--line-height-ui-xxl` | dimension | 40px | = |  | 3 / 1 | absente |  |
@@ -1066,7 +1068,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 ## Lot E — primitives couleur : palettes et comete
 
-200 tokens.
+189 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
@@ -1160,17 +1162,6 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--cool-grey-800` | color | #3f4a4d | = |  | 0 / 0 | absente |  |
 | `--cool-grey-900` | color | #374043 | = |  | 0 / 0 | absente |  |
 | `--cool-grey-950` | color | #252a2c | = |  | 0 / 0 | absente |  |
-| `--yellow-50` | color | #fdfee8 | = |  | 0 / 0 | absente |  |
-| `--yellow-100` | color | #fef2c3 | = |  | 0 / 0 | absente |  |
-| `--yellow-200` | color | #fee78a | = |  | 0 / 0 | absente |  |
-| `--yellow-300` | color | #fdd847 | = |  | 0 / 0 | absente |  |
-| `--yellow-400` | color | #facc15 | = |  | 0 / 0 | absente |  |
-| `--yellow-500` | color | #eabd08 | = |  | 0 / 0 | absente |  |
-| `--yellow-600` | color | #caa204 | = |  | 0 / 0 | absente |  |
-| `--yellow-700` | color | #a18207 | = |  | 0 / 0 | absente |  |
-| `--yellow-800` | color | #856d0e | = |  | 0 / 0 | absente |  |
-| `--yellow-900` | color | #715e12 | = |  | 0 / 0 | absente |  |
-| `--yellow-950` | color | #292410 | = |  | 0 / 0 | absente |  |
 | `--blue-50` | color | #eff8ff | = |  | 0 / 0 | absente |  |
 | `--blue-100` | color | #ddf1ff | = |  | 0 / 0 | absente |  |
 | `--blue-200` | color | #b4e3ff | = |  | 0 / 0 | absente |  |
@@ -1273,7 +1264,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 ## Lot F — tokens de composants
 
-492 tokens.
+495 tokens.
 
 | Token | Type | Clair | Sombre | Alias | Usages src / stories | Diagnostic | Description actuelle |
 |---|---|---|---|---|---:|---|---|
@@ -1292,32 +1283,32 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--avatar-color-comete-background-default` | color | #dceefd | #224986 | `background.comete.subtlest.default` | 1 / 0 | absente |  |
 | `--avatar-color-comete-background-hovered` | color | #c1e3fc | #2354aa | `background.comete.subtlest.hovered` | 1 / 0 | absente |  |
 | `--avatar-color-comete-background-pressed` | color | #97d2f9 | #2467d1 | `background.comete.subtlest.pressed` | 1 / 0 | absente |  |
-| `--avatar-color-comete-text` | color | #2467d1 | #66b8f4 | `text.comete.bold.default` | 1 / 0 | ok | Initiales de l'avatar comete |
+| `--avatar-color-comete-text` | color | #2354aa | #97d2f9 | `text.comete.boldest.default` | 1 / 0 | ok | Initiales de l'avatar comete |
 | `--avatar-color-comete-icon` | color | #2354aa | #c1e3fc | `icon.comete.$root` | 1 / 0 | trop courte | Icône de l'avatar comete |
 | `--avatar-color-accent-purple-background-default` | color | #e6e8f9 | #453d72 | `background.accent.purple.subtlest.default` | 1 / 0 | absente |  |
 | `--avatar-color-accent-purple-background-hovered` | color | #d1d4f4 | #51458e | `background.accent.purple.subtlest.hovered` | 1 / 0 | absente |  |
 | `--avatar-color-accent-purple-background-pressed` | color | #b5b8ec | #5e4db2 | `background.accent.purple.subtlest.pressed` | 1 / 0 | absente |  |
-| `--avatar-color-accent-purple-text` | color | #5e4db2 | #9897e2 | `text.accent.purple.bold.default` | 1 / 0 | ok | Initiales de l'avatar accent-purple |
+| `--avatar-color-accent-purple-text` | color | #51458e | #b5b8ec | `text.accent.purple.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-purple |
 | `--avatar-color-accent-purple-icon` | color | #8270db | #b5b8ec | `icon.accent.purple` | 1 / 0 | ok | Icône de l'avatar accent-purple |
 | `--avatar-color-accent-teal-background-default` | color | #d5f1f8 | #1f435a | `background.accent.teal.subtlest.default` | 1 / 0 | absente |  |
 | `--avatar-color-accent-teal-background-hovered` | color | #afe3f2 | #215069 | `background.accent.teal.subtlest.hovered` | 1 / 0 | absente |  |
 | `--avatar-color-accent-teal-background-pressed` | color | #79cee7 | #1e6080 | `background.accent.teal.subtlest.pressed` | 1 / 0 | absente |  |
-| `--avatar-color-accent-teal-text` | color | #1e6080 | #42b2d7 | `text.accent.teal.bold.default` | 1 / 0 | ok | Initiales de l'avatar accent-teal |
+| `--avatar-color-accent-teal-text` | color | #215069 | #79cee7 | `text.accent.teal.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-teal |
 | `--avatar-color-accent-teal-icon` | color | #1f92bb | #79cee7 | `icon.accent.teal` | 1 / 0 | ok | Icône de l'avatar accent-teal |
 | `--avatar-color-accent-turquoise-background-default` | color | #c0fffc | #045d5d | `background.accent.turquoise.subtlest.default` | 1 / 0 | absente |  |
 | `--avatar-color-accent-turquoise-background-hovered` | color | #81fffb | #007271 | `background.accent.turquoise.subtlest.hovered` | 1 / 0 | absente |  |
 | `--avatar-color-accent-turquoise-background-pressed` | color | #3afff9 | #00918d | `background.accent.turquoise.subtlest.pressed` | 1 / 0 | absente |  |
-| `--avatar-color-accent-turquoise-text` | color | #00918d | #00ffef | `text.accent.turquoise.bold.default` | 1 / 0 | ok | Initiales de l'avatar accent-turquoise |
+| `--avatar-color-accent-turquoise-text` | color | #007271 | #3afff9 | `text.accent.turquoise.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-turquoise |
 | `--avatar-color-accent-turquoise-icon` | color | #00b7b1 | #3afff9 | `icon.accent.turquoise` | 1 / 0 | ok | Icône de l'avatar accent-turquoise |
 | `--avatar-color-accent-magenta-background-default` | color | #f9eaf5 | #762550 | `background.accent.magenta.subtlest.default` | 1 / 0 | absente |  |
 | `--avatar-color-accent-magenta-background-hovered` | color | #f6d4eb | #8d275d | `background.accent.magenta.subtlest.hovered` | 1 / 0 | absente |  |
 | `--avatar-color-accent-magenta-background-pressed` | color | #efb2da | #aa2c6f | `background.accent.magenta.subtlest.pressed` | 1 / 0 | absente |  |
-| `--avatar-color-accent-magenta-text` | color | #aa2c6f | #e581c1 | `text.accent.magenta.bold.default` | 1 / 0 | ok | Initiales de l'avatar accent-magenta |
+| `--avatar-color-accent-magenta-text` | color | #8d275d | #efb2da | `text.accent.magenta.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-magenta |
 | `--avatar-color-accent-magenta-icon` | color | #da62ac | #efb2da | `icon.accent.magenta` | 1 / 0 | ok | Icône de l'avatar accent-magenta |
 | `--avatar-color-accent-blue-grey-background-default` | color | #eaedf4 | #2c374b | `background.accent.blue-grey.subtlest.default` | 1 / 0 | absente |  |
 | `--avatar-color-accent-blue-grey-background-hovered` | color | #d1d9e6 | #32415a | `background.accent.blue-grey.subtlest.hovered` | 1 / 0 | absente |  |
 | `--avatar-color-accent-blue-grey-background-pressed` | color | #a8b9d1 | #384b6c | `background.accent.blue-grey.subtlest.pressed` | 1 / 0 | absente |  |
-| `--avatar-color-accent-blue-grey-text` | color | #384b6c | #7993b7 | `text.accent.blue-grey.bold.default` | 1 / 0 | ok | Initiales de l'avatar accent-blue-grey |
+| `--avatar-color-accent-blue-grey-text` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-blue-grey |
 | `--avatar-color-accent-blue-grey-icon` | color | #58759f | #a8b9d1 | `icon.accent.blue-grey` | 1 / 0 | ok | Icône de l'avatar accent-blue-grey |
 | `--avatar-color-selected-background` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Fond de l'avatar sélectionné, prime sur la couleur et les états |
 | `--avatar-color-selected-text` | color | #2467d1 | #c1e3fc | `text.selected.default` | 2 / 0 | ok | Initiales de l'avatar sélectionné |
@@ -1359,33 +1350,36 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--banner-color-critical-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau critical (texte inversé) |
 | `--banner-color-critical-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau critical |
 | `--banner-color-announcement-background` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | ok | Fond du bandeau announcement (violet accent : nouveauté, mise à jour majeure) |
-| `--banner-color-announcement-text` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Message du bandeau announcement (texte inversé) |
-| `--banner-color-announcement-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône contextuelle du bandeau announcement |
+| `--banner-color-announcement-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau announcement (texte inversé) |
+| `--banner-color-announcement-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau announcement |
 | `--banner-color-success-background` | color | #00784d | #009b60 | `background.success.bold.default` | 1 / 0 | ok | Fond du bandeau success (vert) |
-| `--banner-color-success-text` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Message du bandeau success (texte inversé) |
-| `--banner-color-success-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône contextuelle du bandeau success |
+| `--banner-color-success-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau success (texte inversé) |
+| `--banner-color-success-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau success |
 | `--banner-color-information-background` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | ok | Fond du bandeau information (bleu) |
-| `--banner-color-information-text` | color | #ffffff | #252a2c | `text.inverted.boldest.default` | 1 / 0 | ok | Message du bandeau information (texte inversé) |
-| `--banner-color-information-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône contextuelle du bandeau information |
+| `--banner-color-information-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau information (texte inversé) |
+| `--banner-color-information-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau information |
 | `--banner-spacing-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Espace entre l'icône et le message (12 px) |
 | `--banner-spacing-padding` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Marge intérieure du bandeau sur les quatre côtés (12 px) |
 | `--banner-size-icon` | dimension | 24px | = | `Size300` | 2 / 0 | ok | Largeur et hauteur de l'icône du bandeau (24 px) |
-| `--bottom-nav-color-background` | color | #ffffff | #242528 | `surface.default` | 2 / 0 | trop courte | Fond de la barre |
+| `--blanket-default` | color | #050c1f7d | = | `surface.mask.default` | 4 / 0 | ok | Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fo… |
+| `--blanket-hovered` | color | #080f214f | = | `surface.mask.hovered` | 0 / 0 | ok | État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
+| `--blanket-pressed` | color | #0b120e24 | = | `surface.mask.pressed` | 0 / 0 | ok | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
+| `--bottom-nav-color-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | trop courte | Fond de la barre |
 | `--bottom-nav-color-item-label-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Libellé d'un item au repos |
 | `--bottom-nav-color-item-label-selected` | color | #2467d1 | #c1e3fc | `text.selected.default` | 1 / 0 | ok | Libellé d'un item sélectionné ou ouvert |
 | `--bottom-nav-color-item-icon-default` | color | #6f8488 | = | `icon.neutral.subtlest` | 1 / 0 | trop courte | Icône d'un item au repos |
 | `--bottom-nav-color-item-icon-selected` | color | #2c7ee4 | #97d2f9 | `icon.selected` | 1 / 0 | ok | Icône d'un item sélectionné, et croix de fermeture d'un item ouvert |
-| `--bottom-nav-color-item-background-selected` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé … |
+| `--bottom-nav-color-item-background-selected` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 0 / 0 | ok | Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé … |
 | `--bottom-nav-color-action-background` | color | #2c7ee4 | = | `background.comete.bold.default` | 1 / 0 | ok | Fond du bouton d'action central (FAB). Bleu action Comète fixe, jamais la charte client |
 | `--bottom-nav-color-action-icon` | color | #f7f8f8 | #374043 | `icon.inverted` | 1 / 0 | ok | Icône du bouton d'action central |
-| `--bottom-nav-color-action-cradle` | color | #ffffff | #242528 | `bottom-nav.color.background` | 1 / 0 | ok | Anneau (cradle) autour de la moitié haute du bouton d'action |
+| `--bottom-nav-color-action-cradle` | color | #ffffff | #1d1d1f | `bottom-nav.color.background` | 1 / 0 | ok | Anneau (cradle) autour de la moitié haute du bouton d'action |
 | `--bottom-nav-size-item-icon` | dimension | 24px | = | `Size300` | 2 / 0 | trop courte | Icône d'un item (24 px) |
 | `--bottom-nav-size-action-container` | dimension | 56px | = | `Size700` | 4 / 0 | ok | Diamètre du bouton d'action central (56 px) |
 | `--bottom-nav-size-action-icon` | dimension | 28px | = | `Size350` | 2 / 0 | ok | Icône du bouton d'action central (28 px) |
 | `--bottom-nav-size-action-offset` | dimension | 14px | = | `Size175` | 2 / 0 | ok | Dépassement du bouton d'action au-dessus du bord haut de la barre (14 px) |
 | `--bottom-nav-size-action-cradle-ring` | dimension | 6px | = | `Size075` | 3 / 0 | ok | Épaisseur de l'anneau autour du bouton d'action (6 px). Le cradle mesure container + 2 × cradle-ring |
 | `--bottom-nav-spacing-padding-top` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Marge intérieure haute de la barre (4 px) |
-| `--bottom-nav-spacing-padding-x` | dimension | 4px | = | `Space050` | 1 / 0 | ok | Marges intérieures gauche et droite de la barre (4 px) |
+| `--bottom-nav-spacing-padding-x` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Marges intérieures gauche et droite de la barre (12 px) |
 | `--bottom-nav-spacing-padding-bottom` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Marge intérieure basse de la barre, réserve la zone du home indicator iOS (24 px) |
 | `--bottom-nav-spacing-item-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge verticale de la cellule d'un item (8 px) |
 | `--bottom-nav-spacing-item-content-padding-y` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Marge verticale de la pastille (icône et libellé) d'un item (8 px) |
@@ -1393,7 +1387,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--bottom-nav-spacing-item-badge-offset-top` | dimension | 6px | = | `Space075` | 1 / 0 | ok | Remontée du badge au-dessus de l'icône (6 px, appliqué en négatif) |
 | `--bottom-nav-spacing-item-badge-offset-start` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Décalage du badge depuis le bord gauche de l'icône (12 px) |
 | `--bottom-nav-radius-item` | dimension | 12px | = | `Radius150` | 1 / 0 | ok | Coins de la cellule d'un item (12 px, visibles au focus) |
-| `--bottom-nav-radius-item-selected` | dimension | 1024px | = | `RadiusRound` | 1 / 0 | ok | Pastille d'un item sélectionné ou ouvert |
+| `--bottom-nav-radius-item-selected` | dimension | 1024px | = | `RadiusRound` | 0 / 0 | ok | Pastille d'un item sélectionné ou ouvert |
 | `--bottom-nav-radius-action` | dimension | 1024px | = | `RadiusRound` | 2 / 0 | ok | Bouton d'action central et son anneau |
 | `--bottom-nav-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité d'un item désactivé |
 | `--button-color-contained-neutral-text-default` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | absente |  |
@@ -1675,13 +1669,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-radius-default` | dimension | 6px | = | `Control.Radius.Default` | 3 / 0 | absente |  |
 | `--button-radius-touch` | dimension | 8px | = | `Control.Radius.Touch` | 2 / 0 | absente |  |
 | `--button-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité du bouton désactivé (couleur conservée, estompée) |
-| `--page-spacing-gutter-mobile` | dimension | 12px | = | `Space150` | 1 / 1 | ok | Gouttière horizontale de la page sous 1200 px (mobile et tablette), partagée par Bar, Toolbar et Body (12 px) |
-| `--page-spacing-gutter-laptop` | dimension | 24px | = | `Space300` | 1 / 1 | ok | Gouttière horizontale de la page à partir de 1200 px, partagée par Bar, Toolbar et Body (24 px) |
+| `--page-spacing-gutter-mobile` | dimension | 12px | = | `Space150` | 1 / 1 | ok | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et… |
+| `--page-spacing-gutter-laptop` | dimension | 24px | = | `Space300` | 1 / 1 | ok | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body (24 px) |
 | `--page-spacing-body-padding-top` | dimension | 8px | = | `Space100` | 1 / 1 | ok | Retrait haut du Body, sous la toolbar (8 px). Pas de retrait bas |
 | `--page-spacing-state-padding-y` | dimension | 48px | = | `Space600` | 1 / 0 | ok | Marge verticale de l'état vide ou erreur centré dans le Body (48 px) |
 | `--page-spacing-skeleton-gap` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Espace entre les blocs du squelette de chargement du Body (24 px) |
 | `--page-bar-color-title` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Titre de la barre de page |
-| `--page-bar-color-compact-background` | color | #ffffff | #242528 | `surface.default` | 2 / 0 | ok | Fond de la barre compacte, épinglée en haut au défilement |
+| `--page-bar-color-compact-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | ok | Fond de la barre compacte, épinglée en haut au défilement |
 | `--page-bar-color-compact-border` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 2 / 0 | ok | Filet bas de la barre compacte |
 | `--page-bar-size-compact-min-height` | dimension | 56px | = | `Size700` | 1 / 0 | ok | Hauteur minimale de la barre compacte (56 px), hors zone de sécurité iOS |
 | `--page-bar-spacing-gap` | dimension | 8px | = | `Space100` | 1 / 0 | ok | Espace entre les zones leading, titre et trailing (8 px) |
@@ -1699,7 +1693,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--quick-actions-menu-list-spacing-padding` | dimension | 16px | = | `Space200` | 2 / 0 | ok | Marge intérieure de la liste, en haut et sur les côtés (16 px) |
 | `--quick-actions-menu-list-spacing-padding-bottom` | dimension | 128px | = | `Space1600` | 1 / 0 | ok | Place réservée en bas de la liste au bouton d'action et à la barre (128 px), hors zone de sécurité |
 | `--quick-actions-menu-list-spacing-gap` | dimension | 12px | = | `Space150` | 1 / 0 | ok | Écart entre deux items (12 px) |
-| `--quick-actions-menu-item-color-background-default` | color | #ffffff | #242528 | `surface.default` | 1 / 0 | ok | Fond d'un item. Toujours neutre : le ton de l'action ne va que sur la pastille d'icône (IconTile) |
+| `--quick-actions-menu-item-color-background-default` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 1 / 0 | ok | Fond d'un item. Toujours neutre : le ton de l'action ne va que sur la pastille d'icône (IconTile) |
 | `--quick-actions-menu-item-color-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | trop courte | Fond d'un item survolé |
 | `--quick-actions-menu-item-color-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | trop courte | Fond d'un item pressé |
 | `--quick-actions-menu-item-color-text` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | trop courte | Libellé d'un item |
@@ -1710,7 +1704,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--quick-actions-menu-item-spacing-padding-end` | dimension | 24px | = | `Space300` | 1 / 0 | ok | Marge intérieure côté libellé (24 px) |
 | `--quick-actions-menu-item-radius` | dimension | 1024px | = | `RadiusRound` | 1 / 0 | trop courte | Coins d'un item (pilule) |
 | `--quick-actions-menu-item-elevation` | shadow | ["{shadow.key.3}","{shadow.ambiant.3}"] | = | `elevation.medium` | 1 / 0 | ok | Ombre d'un item, qui flotte au-dessus du voile |
-| `--side-nav-color-surface-background` | color | #ffffff | #242528 | `surface.default` | 2 / 0 | ok | Fond du panneau de navigation (aussi le fond au survol d'un item désactivé) |
+| `--side-nav-color-surface-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | ok | Fond du panneau de navigation (aussi le fond au survol d'un item désactivé) |
 | `--side-nav-color-surface-border` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 1 / 0 | ok | Bordure droite du panneau, séparation avec le contenu |
 | `--side-nav-color-header-title` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Nom de l'application dans l'en-tête |
 | `--side-nav-color-header-subtitle` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Sous-titre de l'en-tête (module, client) |

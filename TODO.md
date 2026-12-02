@@ -9,7 +9,7 @@ Comparaison des 2 470 variables Figma (hors `DEPRECATED-components`) avec `build
 - ~~**`dark-grey.solid` 50, 100 et 200**~~ : FAIT en 0.54.0.
 - ~~**`bottom-nav.spacing.padding-x`**~~ : FAIT en 0.54.0.
 - **4 tokens disabled dépréciés** : le DS passe à l'opacité (0.54.0, demande d'Axel). Les tokens restent tant que Comète SQL lit `textDisabled` et `backgroundDisabledDefault`. Dans Figma, Checkbox, TextField, Tabs (et sans doute d'autres) lient encore leur disabled aux variables `DEPRECATED-*` : à repasser en opacité pour que Figma et le code rendent pareil.
-- **Breakpoints** : Figma `watch` → `tv`, code 0.53.0 encore `sm` / `md` / `lg`. Couvert par la PR #11 (à publier en 0.56.0, 0.54.0 et 0.55.0 étant prises).
+- **Breakpoints** : Figma `watch` → `tv`, code 0.53.0 encore `sm` / `md` / `lg`. ~~Couvert par la PR #11~~ : FAIT en 0.56.0.
 - **Absent de Figma** : `easing.emphasized`. À créer dans Figma ou à déprécier. ~~Palette `yellow`~~ supprimée en 0.54.0.
 - **Figma, code syntax manquante** : `base/typography/font-family/noto-sans-mono` n'a pas de syntaxe WEB (`var(--font-family-noto-sans-mono)`), alors que `font-family/code` l'aliase.
 - **Attendus, rien à faire** : 71 alias dépréciés de migration n'existent que dans le code. `quick-actions-menu.item.elevation` n'existe que dans le code (l'élévation fait exception, le code fait foi). ~~`blanket.*` dans le thème~~ : passé en token de composant en 0.54.0.
@@ -26,7 +26,7 @@ Comparaison des 2 470 variables Figma (hors `DEPRECATED-components`) avec `build
 
 ## Suites du calage textes, icônes et bordures sur Figma (0.52.0, 2026-12-01)
 
-- **PR #11 (breakpoints)** : elle s'annonce en 0.52.0, numéro déjà pris. 0.53.0, 0.54.0 et 0.55.0 sont publiées aussi : à renuméroter en 0.56.0 au merge.
+- ~~**PR #11 (breakpoints)**~~ : fusionnée et publiée en 0.56.0.
 
 - **Texte blanc des boutons contained sur bold, sous AA au repos** (0.53.0) : comete 4,0:1 dans les deux thèmes (comete.bold à 600), brand 4,0:1 en sombre, success et teal 3,6:1 en sombre, turquoise 2,5:1 partout. Libellé de 14 px, donc 4,5:1 requis. Pistes : comete.bold clair à 700 (comme brand), success et teal sombres à 700/600, turquoise en texte foncé (`on-light-surface`, 5,8:1 en sombre). Arbitrage Axel.
 - **Textes subtlest et subtle sous AA** : au niveau bold, warning (4,0) et turquoise (3,9) en clair, critical (4,3) et blue-grey (3,8) en on-dark-surface. subtlest et subtle sont sous 4,5 dans la plupart des familles, attendu pour des niveaux secondaires mais à documenter.
@@ -240,7 +240,7 @@ les développeurs. Aucune écriture effectuée.
 
 - Sans tokens de couleur alors qu'ils en auraient besoin : Accordion, Banner,
   BottomNav, Drawer, Divider, Field / InputContainer, Hero, IconTile, List,
-  Popover, ProgressBar, ProgressIndicator, QuickActions, SearchField, SideNav,
+  Popover, ProgressBar, ProgressIndicator, ~~QuickActions~~ (famille `quick-actions-menu` depuis 0.48.0), SearchField, SideNav,
   Skeleton, Spotlight, Stepper, Switch, Table, TimePicker, DatePicker,
   (AvatarGroup fait le 2026-11-19 : `border-width` et `spacing.overlap`.)
 - Légitimement sans tokens de couleur (primitives de layout) : Bleed, Cluster,

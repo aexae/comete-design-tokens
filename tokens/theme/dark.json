@@ -281,15 +281,15 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{green.600}"
+          "$value": "{green.700}"
         },
         "hovered": {
           "$type": "color",
-          "$value": "{green.500}"
+          "$value": "{green.600}"
         },
         "pressed": {
           "$type": "color",
-          "$value": "{green.400}"
+          "$value": "{green.500}"
         }
       },
       "boldest": {

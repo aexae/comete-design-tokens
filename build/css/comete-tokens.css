@@ -669,8 +669,8 @@
   --text-brand-boldest-pressed: #1e3661;
   --text-brand-hovered: #2354aa; /** DEPRECATED : utiliser text.brand.bold.hovered. */
   --text-brand-pressed: #224986; /** DEPRECATED : utiliser text.brand.bold.pressed. */
-  --text-selected: #2467d1; /** DEPRECATED : utiliser text.selected.default. */
-  --text-selected-default: #2467d1;
+  --text-selected: #2354aa; /** DEPRECATED : utiliser text.selected.default. */
+  --text-selected-default: #2354aa;
   --text-success-default: #00784d; /** DEPRECATED : utiliser text.success.bold.default. */
   --text-success-subtlest-default: #0abf76;
   --text-success-subtlest-hovered: #009b60;
@@ -1292,9 +1292,9 @@
   --background-success-subtle-default: #036240;
   --background-success-subtle-hovered: #00784d;
   --background-success-subtle-pressed: #009b60;
-  --background-success-bold-default: #009b60;
-  --background-success-bold-hovered: #0abf76;
-  --background-success-bold-pressed: #2fd88e;
+  --background-success-bold-default: #00784d;
+  --background-success-bold-hovered: #009b60;
+  --background-success-bold-pressed: #0abf76;
   --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.bold. Texte en text.inverted.boldest. */
   --background-success-boldest-hovered: #d0fbe2; /** État survolé de background.success.boldest.default (cartes bold interactives). */
   --background-success-boldest-pressed: #ebfef4; /** État pressé de background.success.boldest.default (cartes bold interactives). */
@@ -2120,9 +2120,9 @@
     --background-success-subtle-default: #036240;
     --background-success-subtle-hovered: #00784d;
     --background-success-subtle-pressed: #009b60;
-    --background-success-bold-default: #009b60;
-    --background-success-bold-hovered: #0abf76;
-    --background-success-bold-pressed: #2fd88e;
+    --background-success-bold-default: #00784d;
+    --background-success-bold-hovered: #009b60;
+    --background-success-bold-pressed: #0abf76;
     --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.bold. Texte en text.inverted.boldest. */
     --background-success-boldest-hovered: #d0fbe2; /** État survolé de background.success.boldest.default (cartes bold interactives). */
     --background-success-boldest-pressed: #ebfef4; /** État pressé de background.success.boldest.default (cartes bold interactives). */
@@ -3019,7 +3019,7 @@
   --blanket-hovered: var(--surface-mask-hovered); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --blanket-pressed: var(--surface-mask-pressed); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --bottom-nav-color-background: var(--surface-default); /** Fond de la barre */
-  --bottom-nav-color-item-label-default: var(--text-default-subtlest-default); /** Libellé d'un item au repos */
+  --bottom-nav-color-item-label-default: var(--text-default-subtle-default); /** Libellé d'un item au repos */
   --bottom-nav-color-item-label-selected: var(--text-selected-default); /** Libellé d'un item sélectionné ou ouvert */
   --bottom-nav-color-item-icon-default: var(--icon-neutral-subtlest); /** Icône d'un item au repos */
   --bottom-nav-color-item-icon-selected: var(--icon-selected); /** Icône d'un item sélectionné, et croix de fermeture d'un item ouvert */
@@ -3341,7 +3341,7 @@
   --side-nav-color-surface-background: var(--surface-default); /** Fond du panneau de navigation (aussi le fond au survol d'un item désactivé) */
   --side-nav-color-surface-border: var(--border-neutral-subtlest); /** Bordure droite du panneau, séparation avec le contenu */
   --side-nav-color-header-title: var(--text-default-boldest-default); /** Nom de l'application dans l'en-tête */
-  --side-nav-color-header-subtitle: var(--text-default-subtlest-default); /** Sous-titre de l'en-tête (module, client) */
+  --side-nav-color-header-subtitle: var(--text-default-subtle-default); /** Sous-titre de l'en-tête (module, client) */
   --side-nav-color-item-background-hovered: var(--background-neutral-subtlest-hovered); /** Fond d'un item au survol */
   --side-nav-color-item-background-pressed: var(--background-neutral-subtlest-pressed); /** Fond d'un item à l'appui */
   --side-nav-color-item-text: var(--text-default-subtle-default); /** Libellé d'un item non sélectionné */
@@ -3353,7 +3353,7 @@
   --side-nav-color-divider: var(--border-neutral-subtlest); /** Séparateur entre groupes d'items */
   --side-nav-color-empty-icon-background: var(--background-neutral-subtlest-default); /** Pastille de l'icône de l'état vide */
   --side-nav-color-empty-title: var(--text-default-boldest-default); /** Titre de l'état vide */
-  --side-nav-color-empty-description: var(--text-default-subtlest-default); /** Description de l'état vide */
+  --side-nav-color-empty-description: var(--text-default-subtle-default); /** Description de l'état vide */
   --side-nav-spacing-gutter: var(--space100); /** Gouttière horizontale du panneau (8 px), reprise à droite par la zone défilante */
   --side-nav-spacing-inset: var(--space150); /** Retrait horizontal commun de l'en-tête, des items, titres de section, séparateurs et pied (12 px) */
   --side-nav-spacing-header-gap: var(--space150); /** Espace entre le logo, le nom et le bouton de bascule (12 px) */

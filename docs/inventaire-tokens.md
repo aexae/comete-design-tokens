@@ -107,8 +107,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--text-inverted-boldest-pressed` | color | #ffffffb3 | #49585b | `white.70` | 0 / 0 | ok | État pressé de text.inverted.boldest.default (lien inversé). |
 | `--text-inverted-hovered` | color | #ffffffcc | #3f4a4d | `text.inverted.boldest.hovered` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.hovered. |
 | `--text-inverted-pressed` | color | #ffffffb3 | #49585b | `text.inverted.boldest.pressed` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.inverted.boldest.pressed. |
-| `--text-selected` | color | #2467d1 | #c1e3fc | `text.selected.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.selected.default. |
-| `--text-selected-default` | color | #2467d1 | #c1e3fc | `comete.blue.700` | 4 / 15 | absente |  |
+| `--text-selected` | color | #2354aa | #c1e3fc | `text.selected.default` | 0 / 0 | dépréciée | DEPRECATED : utiliser text.selected.default. |
+| `--text-selected-default` | color | #2354aa | #c1e3fc | `comete.blue.800` | 4 / 15 | absente |  |
 | `--text-disabled` | color | #09090b66 | #ffffff66 | `black.40` | 0 / 0 | dépréciée | DEPRECATED : utiliser <composant>/opacity/disabled (opacité). Supprimé après migration des derniers composant… |
 | `--text-link-default` | color | #0076d8 | #71cdff | `blue.600` | 0 / 0 | dépréciée | DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrice… |
 | `--text-link-hovered` | color | #0060b0 | #b4e3ff | `blue.700` | 0 / 0 | dépréciée | DEPRECATED : utiliser button.color.link.* via le Button link. Supprimé après migration des apps consommatrice… |
@@ -494,9 +494,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--background-success-subtle-default` | color | #a4f6ca | #036240 | `green.200` | 0 / 0 | absente |  |
 | `--background-success-subtle-hovered` | color | #6aebae | #00784d | `green.300` | 0 / 0 | absente |  |
 | `--background-success-subtle-pressed` | color | #2fd88e | #009b60 | `green.400` | 0 / 0 | absente |  |
-| `--background-success-bold-default` | color | #00784d | #009b60 | `green.700` | 8 / 2 | absente |  |
-| `--background-success-bold-hovered` | color | #036240 | #0abf76 | `green.800` | 2 / 0 | absente |  |
-| `--background-success-bold-pressed` | color | #245041 | #2fd88e | `green.900` | 2 / 0 | absente |  |
+| `--background-success-bold-default` | color | #00784d | = | `green.700` | 8 / 2 | absente |  |
+| `--background-success-bold-hovered` | color | #036240 | #009b60 | `green.800` | 2 / 0 | absente |  |
+| `--background-success-bold-pressed` | color | #245041 | #0abf76 | `green.900` | 2 / 0 | absente |  |
 | `--background-success-boldest-default` | color | #036240 | #a4f6ca | `green.800` | 0 / 0 | ok | Fond succès le plus contrasté (950 en clair, 200 en sombre) : carte bold, bandeau. Pour un contrôle, success.… |
 | `--background-success-boldest-hovered` | color | #245041 | #d0fbe2 | `green.900` | 0 / 0 | ok | État survolé de background.success.boldest.default (cartes bold interactives). |
 | `--background-success-boldest-pressed` | color | #0e2d24 | #ebfef4 | `green.950` | 0 / 0 | ok | État pressé de background.success.boldest.default (cartes bold interactives). |
@@ -1311,7 +1311,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--avatar-color-accent-blue-grey-text` | color | #32415a | #a8b9d1 | `text.accent.blue-grey.boldest.default` | 1 / 0 | ok | Initiales de l'avatar accent-blue-grey |
 | `--avatar-color-accent-blue-grey-icon` | color | #58759f | #a8b9d1 | `icon.accent.blue-grey` | 1 / 0 | ok | Icône de l'avatar accent-blue-grey |
 | `--avatar-color-selected-background` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Fond de l'avatar sélectionné, prime sur la couleur et les états |
-| `--avatar-color-selected-text` | color | #2467d1 | #c1e3fc | `text.selected.default` | 2 / 0 | ok | Initiales de l'avatar sélectionné |
+| `--avatar-color-selected-text` | color | #2354aa | #c1e3fc | `text.selected.default` | 2 / 0 | ok | Initiales de l'avatar sélectionné |
 | `--avatar-color-selected-icon` | color | #2c7ee4 | #97d2f9 | `icon.selected` | 1 / 0 | ok | Icône de l'avatar sélectionné |
 | `--avatar-size-xsmall-container` | dimension | 16px | = | `Size200` | 2 / 0 | trop courte | Avatar xsmall (16 px) |
 | `--avatar-size-xsmall-icon` | dimension | 10px | = | `Size125` | 1 / 0 | ok | Icône de l'avatar xsmall (10 px) |
@@ -1352,7 +1352,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--banner-color-announcement-background` | color | #6e5dc6 | = | `background.accent.purple.bold.default` | 1 / 0 | ok | Fond du bandeau announcement (violet accent : nouveauté, mise à jour majeure) |
 | `--banner-color-announcement-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau announcement (texte inversé) |
 | `--banner-color-announcement-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau announcement |
-| `--banner-color-success-background` | color | #00784d | #009b60 | `background.success.bold.default` | 1 / 0 | ok | Fond du bandeau success (vert) |
+| `--banner-color-success-background` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | ok | Fond du bandeau success (vert) |
 | `--banner-color-success-text` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Message du bandeau success (texte inversé) |
 | `--banner-color-success-icon` | color | #ffffff | = | `icon.on-dark-surface.$root` | 1 / 0 | ok | Icône contextuelle du bandeau success |
 | `--banner-color-information-background` | color | #0076d8 | = | `background.information.bold.default` | 1 / 0 | ok | Fond du bandeau information (bleu) |
@@ -1365,8 +1365,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--blanket-hovered` | color | #080f214f | = | `surface.mask.hovered` | 0 / 0 | ok | État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
 | `--blanket-pressed` | color | #0b120e24 | = | `surface.mask.pressed` | 0 / 0 | ok | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
 | `--bottom-nav-color-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | trop courte | Fond de la barre |
-| `--bottom-nav-color-item-label-default` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Libellé d'un item au repos |
-| `--bottom-nav-color-item-label-selected` | color | #2467d1 | #c1e3fc | `text.selected.default` | 1 / 0 | ok | Libellé d'un item sélectionné ou ouvert |
+| `--bottom-nav-color-item-label-default` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Libellé d'un item au repos |
+| `--bottom-nav-color-item-label-selected` | color | #2354aa | #c1e3fc | `text.selected.default` | 1 / 0 | ok | Libellé d'un item sélectionné ou ouvert |
 | `--bottom-nav-color-item-icon-default` | color | #6f8488 | = | `icon.neutral.subtlest` | 1 / 0 | trop courte | Icône d'un item au repos |
 | `--bottom-nav-color-item-icon-selected` | color | #2c7ee4 | #97d2f9 | `icon.selected` | 1 / 0 | ok | Icône d'un item sélectionné, et croix de fermeture d'un item ouvert |
 | `--bottom-nav-color-item-background-selected` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 0 / 0 | ok | Pastille derrière l'icône et le libellé d'un item sélectionné ou ouvert. Sert aussi de découpe au badge posé … |
@@ -1411,9 +1411,9 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-contained-comete-background-hovered` | color | #2467d1 | #429aef | `background.comete.bold.hovered` | 1 / 0 | absente |  |
 | `--button-color-contained-comete-background-pressed` | color | #2354aa | #66b8f4 | `background.comete.bold.pressed` | 1 / 0 | absente |  |
 | `--button-color-contained-success-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | absente |  |
-| `--button-color-contained-success-background-default` | color | #00784d | #009b60 | `background.success.bold.default` | 1 / 0 | absente |  |
-| `--button-color-contained-success-background-hovered` | color | #036240 | #0abf76 | `background.success.bold.hovered` | 1 / 0 | absente |  |
-| `--button-color-contained-success-background-pressed` | color | #245041 | #2fd88e | `background.success.bold.pressed` | 1 / 0 | absente |  |
+| `--button-color-contained-success-background-default` | color | #00784d | = | `background.success.bold.default` | 1 / 0 | absente |  |
+| `--button-color-contained-success-background-hovered` | color | #036240 | #009b60 | `background.success.bold.hovered` | 1 / 0 | absente |  |
+| `--button-color-contained-success-background-pressed` | color | #245041 | #0abf76 | `background.success.bold.pressed` | 1 / 0 | absente |  |
 | `--button-color-contained-critical-text-default` | color | #ffffff | = | `text.on-dark-surface.neutral.boldest.default` | 1 / 0 | ok | Texte blanc fixe : background.critical.bold reste red 600 en sombre |
 | `--button-color-contained-critical-background-default` | color | #e12121 | = | `background.critical.bold.default` | 1 / 0 | absente |  |
 | `--button-color-contained-critical-background-hovered` | color | #be1717 | #f44040 | `background.critical.bold.hovered` | 1 / 0 | absente |  |
@@ -1648,7 +1648,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-color-selected-background-default` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 1 / 0 | absente |  |
 | `--button-color-selected-background-hovered` | color | #c1e3fc | #224986 | `background.selected.subtle.hovered` | 1 / 0 | absente |  |
 | `--button-color-selected-background-pressed` | color | #97d2f9 | #2354aa | `background.selected.subtle.pressed` | 1 / 0 | absente |  |
-| `--button-color-selected-text-default` | color | #2467d1 | #c1e3fc | `text.selected.default` | 3 / 0 | absente |  |
+| `--button-color-selected-text-default` | color | #2354aa | #c1e3fc | `text.selected.default` | 3 / 0 | absente |  |
 | `--button-color-focus-border` | color | #429aef | #66b8f4 | `border.focused.default` | 1 / 0 | absente |  |
 | `--button-color-focus-border-inverted` | color | #dceefd | #224986 | `border.focused.inverted` | 1 / 0 | ok | Anneau de focus du Button inverted, lisible sur surface.inverted. |
 | `--button-size-compact-height` | dimension | 24px | = | `Control.Height.Compact` | 2 / 0 | absente |  |
@@ -1707,19 +1707,19 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--side-nav-color-surface-background` | color | #ffffff | #1d1d1f | `surface.default` | 2 / 0 | ok | Fond du panneau de navigation (aussi le fond au survol d'un item désactivé) |
 | `--side-nav-color-surface-border` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 1 / 0 | ok | Bordure droite du panneau, séparation avec le contenu |
 | `--side-nav-color-header-title` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | ok | Nom de l'application dans l'en-tête |
-| `--side-nav-color-header-subtitle` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Sous-titre de l'en-tête (module, client) |
+| `--side-nav-color-header-subtitle` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Sous-titre de l'en-tête (module, client) |
 | `--side-nav-color-item-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | trop courte | Fond d'un item au survol |
 | `--side-nav-color-item-background-pressed` | color | #d8dedf | #49585b | `background.neutral.subtlest.pressed` | 1 / 0 | trop courte | Fond d'un item à l'appui |
 | `--side-nav-color-item-text` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Libellé d'un item non sélectionné |
 | `--side-nav-color-item-selected-background-default` | color | #dceefd | #1e3661 | `background.selected.subtle.default` | 2 / 0 | ok | Fond de l'item de la page courante |
 | `--side-nav-color-item-selected-background-hovered` | color | #c1e3fc | #224986 | `background.selected.subtle.hovered` | 2 / 0 | ok | Fond de l'item de la page courante au survol |
 | `--side-nav-color-item-selected-background-pressed` | color | #97d2f9 | #2354aa | `background.selected.subtle.pressed` | 2 / 0 | ok | Fond de l'item de la page courante à l'appui |
-| `--side-nav-color-item-selected-text` | color | #2467d1 | #c1e3fc | `text.selected.default` | 1 / 0 | ok | Libellé de l'item de la page courante |
+| `--side-nav-color-item-selected-text` | color | #2354aa | #c1e3fc | `text.selected.default` | 1 / 0 | ok | Libellé de l'item de la page courante |
 | `--side-nav-color-section-title` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Titre de section (capitales) |
 | `--side-nav-color-divider` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 1 / 0 | ok | Séparateur entre groupes d'items |
 | `--side-nav-color-empty-icon-background` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 1 / 0 | ok | Pastille de l'icône de l'état vide |
 | `--side-nav-color-empty-title` | color | #252a2c | #f7f8f8 | `text.default.boldest.default` | 1 / 0 | trop courte | Titre de l'état vide |
-| `--side-nav-color-empty-description` | color | #6f8488 | = | `text.default.subtlest.default` | 1 / 0 | ok | Description de l'état vide |
+| `--side-nav-color-empty-description` | color | #49585b | #b5c1c4 | `text.default.subtle.default` | 1 / 0 | ok | Description de l'état vide |
 | `--side-nav-size-rail-width` | dimension | 80px | = | `Size1000` | 1 / 0 | ok | Largeur du panneau en mode rail (80 px) |
 | `--side-nav-size-item-icon` | dimension | 24px | = | `Size300` | 7 / 0 | ok | Icône d'item (24 px), fixe aussi la hauteur de ligne : hauteur d'item = icône + 2 × spacing.item.padding-y (3… |
 | `--side-nav-size-rail-item-min-height` | dimension | 32px | = | `Size400` | 1 / 0 | ok | Hauteur minimale d'un item en rail (32 px) |

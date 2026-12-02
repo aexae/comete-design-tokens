@@ -1386,7 +1386,7 @@
       },
       "default": {
         "$type": "color",
-        "$value": "{comete.blue.700}"
+        "$value": "{comete.blue.800}"
       }
     },
     "success": {

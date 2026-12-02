@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-02 — Contrastes : libellés de nav, sélection, success sombre (0.57.0)
+
+- **Décision** (Axel, après l'audit Figma ↔ 0.54.0) :
+  - libellés de navigation (`bottom-nav.color.item.label.default`, `side-nav.color.header.subtitle`, `side-nav.color.empty.description`) en `text.default.subtle.default` au lieu de `subtlest` (3,94:1 en clair, sous AA) ;
+  - `text.selected.default` en clair passe de comete-blue.700 à 800 (4,49:1 sur comete-blue.100, il manquait un cran) ;
+  - `background.success.bold` en sombre passe à 700/600/500 (Figma, Banner success à 5,0:1 en texte blanc) ;
+  - contrastes des boutons survolés et pressés en sombre : assumés, pas de correction.
+- **Contexte** : audit de contraste du 2026-12-02 (TODO, section « Audit Figma ↔ 0.54.0 et contrastes »). Figma modifié en même temps.
+
 ## 2026-12-02 — Échelle de breakpoints watch → tv (0.56.0, CASSANT)
 
 > Décidé le 2026-11-30 (PR #11), publié en 0.56.0 : 0.52.0 à 0.55.0 ont été prises entre-temps.

@@ -9,13 +9,13 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 
 | Lot | Tokens | Décrits (ok) | À écrire ou réécrire | Non consommés par le DS |
 |---|---:|---:|---:|---:|
-| A | 494 | 423 (86 %) | 0 | 449 |
+| A | 494 | 423 (86 %) | 0 | 447 |
 | B | 120 | 108 (90 %) | 0 | 85 |
 | C | 300 | 239 (80 %) | 0 | 246 |
 | D | 199 | 198 (99 %) | 1 | 76 |
 | E | 189 | 189 (100 %) | 0 | 186 |
-| F | 623 | 600 (96 %) | 23 | 13 |
-| **Total** | **1925** | **1757 (91 %)** | **24** | **1055** |
+| F | 623 | 600 (96 %) | 23 | 12 |
+| **Total** | **1925** | **1757 (91 %)** | **24** | **1052** |
 
 ## Lot A — sémantique neutre : text, background, border, icon (default, neutral, surface, selected…)
 
@@ -439,8 +439,8 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--border-neutral-subtle` | color | #d8dedf | #49585b | `cool-grey.200` | 18 / 46 | ok | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs,… |
 | `--border-neutral-bold` | color | #b5c1c4 | #6f8488 | `cool-grey.300` | 4 / 3 | ok | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas s… |
 | `--border-neutral-boldest` | color | #374043 | #f4f4f4 | `cool-grey.900` | 4 / 0 | ok | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
-| `--border-surface-raise` | color | #d8dedf | #ffffff00 | `border.neutral.subtle` | 0 / 0 | ok | Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. … |
-| `--border-surface-overlay` | color | #d8dedf | #ffffff00 | `border.neutral.subtle` | 0 / 0 | ok | Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à déta… |
+| `--border-surface-raise` | color | #eaedee | #ffffff00 | `border.neutral.subtlest` | 6 / 0 | ok | Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. … |
+| `--border-surface-overlay` | color | #eaedee | #ffffff00 | `border.neutral.subtlest` | 3 / 0 | ok | Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à déta… |
 | `--border-default` | color | #d8dedf | #49585b | `border.neutral.subtle` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtle. |
 | `--border-subtle` | color | #eaedee | #3f4a4d | `border.neutral.subtlest` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.subtlest. |
 | `--border-bold` | color | #b5c1c4 | #6f8488 | `border.neutral.bold` | 0 / 0 | dépréciée | DEPRECATED : utiliser border.neutral.bold. |
@@ -1762,7 +1762,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--button-radius-touch` | dimension | 8px | = | `Control.Radius.Touch` | 2 / 0 | ok | Rayon des coins du bouton en densité touch. |
 | `--button-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité du bouton désactivé (couleur conservée, estompée) |
 | `--card-radius` | dimension | 8px | = | `Radius100` | 2 / 0 | ok | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
-| `--card-border-width-default` | dimension | 1px | = | `Size0125` | 1 / 0 | ok | Épaisseur de la bordure de la carte outlined. |
+| `--card-border-width-default` | dimension | 1px | = | `Size0125` | 2 / 0 | ok | Épaisseur de la bordure de la carte outlined. |
 | `--card-border-width-selected` | dimension | 2px | = | `Size025` | 1 / 0 | ok | Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. |
 | `--card-color-border-selected` | color | #429aef | #66b8f4 | `border.selected.default` | 1 / 0 | ok | Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. |
 | `--card-opacity-disabled` | number | 0.38 | = | `opacity.disabled` | 1 / 0 | ok | Opacité d’une carte désactivée, posée sur la carte entière. |
@@ -1786,7 +1786,7 @@ Diagnostic : **absente**, **tautologique** (répète la valeur), **trop courte**
 | `--card-raised-color-surface-default` | color | #ffffff | #303134 | `surface.raise.default` | 1 / 0 | ok | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
 | `--card-raised-color-surface-hovered` | color | #f8f8f8 | #3d3f43 | `surface.raise.hovered` | 1 / 0 | ok | État survolé de card.raised.color.surface.default. |
 | `--card-raised-color-surface-pressed` | color | #f4f4f4 | #63666b | `surface.raise.pressed` | 1 / 0 | ok | État pressé de card.raised.color.surface.default. |
-| `--card-raised-color-border` | color | #d8dedf | #ffffff00 | `border.surface.raise` | 0 / 0 | ok | Contour de la carte raised. |
+| `--card-raised-color-border` | color | #eaedee | #ffffff00 | `border.surface.raise` | 1 / 0 | ok | Contour de la carte raised. |
 | `--card-raised-elevation` | shadow | ["{shadow.key.1}","{shadow.ambiant.1}"] | = | `elevation.xsmall` | 1 / 0 | ok | Ombre de la carte raised, constante dans tous ses états. |
 | `--card-subtle-neutral-color-background-default` | color | #f7f8f8 | #374043 | `background.neutral.subtlest.default` | 1 / 0 | ok | Fond de la carte subtle neutral au repos. |
 | `--card-subtle-neutral-color-background-hovered` | color | #eaedee | #3f4a4d | `background.neutral.subtlest.hovered` | 1 / 0 | ok | État survolé de card.subtle.neutral.color.background.default. |

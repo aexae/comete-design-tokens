@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.65.0",
+ "version": "0.65.1",
  "count": 1925,
  "groups": [
   {
@@ -13866,9 +13866,9 @@
    "css": "--border-surface-raise",
    "tier": "theme",
    "type": "color",
-   "light": "#d8dedf",
+   "light": "#eaedee",
    "dark": "rgba(255, 255, 255, 0)",
-   "alias": "border.neutral.subtle",
+   "alias": "border.neutral.subtlest",
    "description": "Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface.",
    "deprecated": null
   },
@@ -13877,9 +13877,9 @@
    "css": "--border-surface-overlay",
    "tier": "theme",
    "type": "color",
-   "light": "#d8dedf",
+   "light": "#eaedee",
    "dark": "rgba(255, 255, 255, 0)",
-   "alias": "border.neutral.subtle",
+   "alias": "border.neutral.subtlest",
    "description": "Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche.",
    "deprecated": null
   },
@@ -20346,7 +20346,7 @@
    "css": "--card-raised-color-border",
    "tier": "component",
    "type": "color",
-   "light": "#d8dedf",
+   "light": "#eaedee",
    "dark": "rgba(255, 255, 255, 0)",
    "alias": "border.surface.raise",
    "description": "Contour de la carte raised.",

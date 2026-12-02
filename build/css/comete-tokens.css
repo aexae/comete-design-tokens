@@ -1178,8 +1178,8 @@
   --border-neutral-subtle: #d8dedf; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #b5c1c4; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #374043; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
-  --border-surface-raise: #d8dedf; /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
-  --border-surface-overlay: #d8dedf; /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
+  --border-surface-raise: #eaedee; /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
+  --border-surface-overlay: #eaedee; /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
   --border-default: #d8dedf; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #eaedee; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #b5c1c4; /** DEPRECATED : utiliser border.neutral.bold. */

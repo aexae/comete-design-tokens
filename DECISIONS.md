@@ -5,7 +5,7 @@
 ## 2026-12-02 — `border.surface.raise` et `border.surface.overlay` (0.65.0)
 
 - **Décision** (Axel) : « en raise et overlay theme light, ajoute un border subtle ». Depuis 0.58.0, `surface.raise` et `surface.overlay` sont blanches sur une page blanche en clair : seule l’ombre les détache.
-- **Tokens** : `border.surface.raise` et `border.surface.overlay` valent `border.neutral.subtle` en clair et `white.0` (transparent) en sombre, où la différence de surface suffit. Un composant ne peut pas écrire une couleur par thème, d’où un token sémantique. `card.raised.color.border` pointe vers `border.surface.raise`.
+- **Tokens** : `border.surface.raise` et `border.surface.overlay` valent `border.neutral.subtlest` en clair (corrigé par Axel en 0.65.1, `subtle` en 0.65.0) et `white.0` (transparent) en sombre, où la différence de surface suffit. Un composant ne peut pas écrire une couleur par thème, d’où un token sémantique. `card.raised.color.border` pointe vers `border.surface.raise`.
 - **Consommateurs** : Card raised, Popover, panneaux de DatePicker, MonthPicker, WeekPicker, YearPicker et TimePicker (raise), ModalDialog, Drawer et Spotlight (overlay).
 
 ## 2026-12-02 — Contrastes calculés et descriptions de groupes (0.64.0)

@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.65.0",
+ "version": "0.65.1",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1121,8 +1121,8 @@
   "borderNeutralSubtle": 14671576,
   "borderNeutralBold": 12894645,
   "borderNeutralBoldest": 4407351,
-  "borderSurfaceRaise": 14671576,
-  "borderSurfaceOverlay": 14671576,
+  "borderSurfaceRaise": 15658474,
+  "borderSurfaceOverlay": 15658474,
   "borderDefault": 14671576,
   "borderSubtle": 15658474,
   "borderBold": 12894645,
@@ -1686,7 +1686,7 @@
   "cardRaisedColorSurfaceDefault": 16777215,
   "cardRaisedColorSurfaceHovered": 16316664,
   "cardRaisedColorSurfacePressed": 16053492,
-  "cardRaisedColorBorder": 14671576,
+  "cardRaisedColorBorder": 15658474,
   "cardSubtleNeutralColorBackgroundDefault": 16316663,
   "cardSubtleNeutralColorBackgroundHovered": 15658474,
   "cardSubtleNeutralColorBackgroundPressed": 14671576,

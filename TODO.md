@@ -4,6 +4,12 @@
 
 
 
+## Surfaces : écarts Figma ↔ code relevés le 2026-12-03
+
+- **Valeurs sombres** : dans Figma, `surface/default` vaut `dark-grey/solid/400`, `surface/raise/default` et `surface/overlay` `dark-grey/solid/200`, `surface/sunken` `dark-grey/solid/300`, `surface/raise/hovered` `dark-grey/solid/100` et `pressed` `dark-grey/solid/50`. Le code a `100`, `300`, `300`, `50`, `400` et `500`. Ou bien la rampe `dark-grey` a été renumérotée dans Figma, ou bien les alias divergent. À trancher (Axel) avant d’aligner.
+- **`surface.sunken.hovered` et `pressed`** : absents de Figma (`surface/sunken` sans état), présents dans le code et consommés par InputContainer.
+- **Spotlight** : aucune page Figma trouvée, contour overlay non vérifié côté Figma.
+
 ## Contrastes sous le seuil à l’état par défaut (0.64.0, 60 paires, détail dans TOKENS.md)
 
 - **Description à corriger** : `background.cycle.day.bold` prescrit `text.default.boldest.default`, qui devient clair en sombre (1,62:1). Il faudrait `text.on-light-surface.neutral.boldest.default`.

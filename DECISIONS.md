@@ -2,6 +2,10 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-03 — Échelles propres à un composant sur les primitives
+
+- **Décision** (Axel) : un token de composant pointe vers le sémantique du même rôle quand il existe. Une échelle propre au composant, indexée sur sa taille, reste sur les primitives : `avatar-group.border-width.*` (anneau de 1 à 4 px selon la taille d’avatar) et `side-nav.border-width.divider`. Pas une dette : les pointer sur `border-width.default` les ferait bouger avec le contour par défaut, et 3 ou 4 px n’ont pas de rôle sémantique.
+
 ## 2026-12-03 — Tokens de composant : catégorie d’abord, ordre des clés, `border-width` sémantique (0.67.0)
 
 - **Ordre des segments** (Axel) : `composant . [enfant…] . catégorie . [variante…] . propriété . état`, sur le modèle du Button. Remplace l’ordre « variante d’abord » du 26/11. Raisons : dans Figma, `card/color` regroupe enfin toutes les couleurs du composant (« color ne contient pas toutes les couleurs »), et la plupart des familles suivaient déjà cet ordre, d’où un renommage limité à la Card au lieu de 476 tokens. Contrepartie acceptée : Primer et SLDS placent la variante d’abord, et les tokens d’une variante ne sont plus groupés. Le plan `docs/renommage-tokens-composant.md` est obsolète.

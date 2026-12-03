@@ -10,7 +10,6 @@ Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour ch
 
 - **Nommage à reprendre** : `blanket`, `bottom-nav`, `button` (`color.focus.border-inverted` : l’état va en feuille, `focus-inverted`), `page-bar`, `side-nav`, `spinner`. Les autres passent le test faute d’enfant déclaré à vérifier.
 - **Ordre seul** : `autosave-indicator`, `avatar`, `banner`, `page`, `page-toolbar`, `quick-actions-menu`.
-- **Épaisseurs restées sur des tailles** : `avatar-group.border-width.*` (échelle par taille d’avatar, pas un rôle) et `side-nav.border-width.divider` (filet épais, aucun rôle sémantique). À trancher : token de composant assumé ou nouveau sémantique.
 - **Sources hors composants** : `tokens/theme/*.json` et `tokens/base/**` ne sont pas encore soumis à la règle d’ordre.
 
 ## Surfaces : écarts Figma ↔ code relevés le 2026-12-03

@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.67.0",
+ "version": "0.68.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1805,11 +1805,14 @@
   "pageToolbarSpacingGroupGap": 8,
   "pageToolbarSizeSearchMinWidth": 160,
   "pageToolbarSizeSearchMaxWidth": 240,
+  "pageSizeContentMaxWidthMedium": 960,
+  "pageSizeContentMaxWidthNarrow": 720,
+  "pageSizeContentMaxWidthWide": 1200,
+  "pageSpacingBodyPaddingTop": 8,
   "pageSpacingGutterMobile": 12,
   "pageSpacingGutterLaptop": 24,
-  "pageSpacingBodyPaddingTop": 8,
-  "pageSpacingStatePaddingY": 48,
   "pageSpacingSkeletonGap": 24,
+  "pageSpacingStatePaddingY": 48,
   "quickActionsMenuColorBlanket": 2037009,
   "quickActionsMenuListSpacingPadding": 16,
   "quickActionsMenuListSpacingPaddingBottom": 128,
@@ -11037,6 +11040,26 @@
    "tier": "component"
   },
   {
+   "name": "pageSizeContentMaxWidthMedium",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "pageSizeContentMaxWidthNarrow",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "pageSizeContentMaxWidthWide",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "pageSpacingBodyPaddingTop",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
    "name": "pageSpacingGutterMobile",
    "type": "dimension",
    "tier": "component"
@@ -11047,17 +11070,12 @@
    "tier": "component"
   },
   {
-   "name": "pageSpacingBodyPaddingTop",
+   "name": "pageSpacingSkeletonGap",
    "type": "dimension",
    "tier": "component"
   },
   {
    "name": "pageSpacingStatePaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "pageSpacingSkeletonGap",
    "type": "dimension",
    "tier": "component"
   },

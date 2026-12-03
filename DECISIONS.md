@@ -2,6 +2,10 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-03 — Largeur maximale du contenu de Page (0.68.0)
+
+- **Décision** (Axel) : `page.size.content-max-width.{narrow,medium,wide}` pour la prop `contentWidth` de `Page` (DS). Valeurs calées sur les breakpoints : `wide` aliase `breakpoint.laptop`, `medium` et `narrow` sont des valeurs propres à la Page. Le DS élargit `--page-gutter` au lieu de poser un `max-width`, pour garder Bar, Toolbar et Body alignés et laisser `Bleed isFull` aller jusqu’au bord.
+
 ## 2026-12-03 — Échelles propres à un composant sur les primitives
 
 - **Décision** (Axel) : un token de composant pointe vers le sémantique du même rôle quand il existe. Une échelle propre au composant, indexée sur sa taille, reste sur les primitives : `avatar-group.border-width.*` (anneau de 1 à 4 px selon la taille d’avatar) et `side-nav.border-width.divider`. Pas une dette : les pointer sur `border-width.default` les ferait bouger avec le contour par défaut, et 3 ou 4 px n’ont pas de rôle sémantique.

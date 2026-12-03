@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.67.0",
- "count": 1928,
+ "version": "0.68.0",
+ "count": 1931,
  "groups": [
   {
    "path": "background",
@@ -606,7 +606,7 @@
   {
    "path": "page",
    "tier": "component",
-   "description": "Tokens de la Page : gouttières, retraits du corps, états vides et chargement.",
+   "description": "Tokens de la Page : gouttières, largeur maximale du contenu, retraits du corps, états vides et chargement.",
    "since": "0.31.0"
   },
   {
@@ -23842,6 +23842,54 @@
    "since": "0.33.0"
   },
   {
+   "path": "page.size.content-max-width.medium",
+   "css": "--page-size-content-max-width-medium",
+   "tier": "component",
+   "type": "dimension",
+   "light": "960px",
+   "dark": "960px",
+   "alias": null,
+   "description": "Largeur maximale du contenu de la Page en contentWidth medium. Exemples : page de détail, assistant en plusieurs étapes.",
+   "deprecated": null,
+   "since": "0.68.0"
+  },
+  {
+   "path": "page.size.content-max-width.narrow",
+   "css": "--page-size-content-max-width-narrow",
+   "tier": "component",
+   "type": "dimension",
+   "light": "720px",
+   "dark": "720px",
+   "alias": null,
+   "description": "Largeur maximale du contenu de la Page en contentWidth narrow. Exemples : formulaire, réglages, fiche de lecture.",
+   "deprecated": null,
+   "since": "0.68.0"
+  },
+  {
+   "path": "page.size.content-max-width.wide",
+   "css": "--page-size-content-max-width-wide",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1200px",
+   "dark": "1200px",
+   "alias": "breakpoint.laptop",
+   "description": "Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial.",
+   "deprecated": null,
+   "since": "0.68.0"
+  },
+  {
+   "path": "page.spacing.body.padding-top",
+   "css": "--page-spacing-body-padding-top",
+   "tier": "component",
+   "type": "dimension",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
+   "description": "Retrait haut du Body, sous la toolbar. Pas de retrait bas",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
    "path": "page.spacing.gutter.mobile",
    "css": "--page-spacing-gutter-mobile",
    "tier": "component",
@@ -23866,14 +23914,14 @@
    "since": "0.31.0"
   },
   {
-   "path": "page.spacing.body.padding-top",
-   "css": "--page-spacing-body-padding-top",
+   "path": "page.spacing.skeleton.gap",
+   "css": "--page-spacing-skeleton-gap",
    "tier": "component",
    "type": "dimension",
-   "light": "8px",
-   "dark": "8px",
-   "alias": "Space100",
-   "description": "Retrait haut du Body, sous la toolbar. Pas de retrait bas",
+   "light": "24px",
+   "dark": "24px",
+   "alias": "Space300",
+   "description": "Espace entre les blocs du squelette de chargement du Body",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -23886,18 +23934,6 @@
    "dark": "48px",
    "alias": "Space600",
    "description": "Marge verticale de l’état vide ou erreur centré dans le Body",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "page.spacing.skeleton.gap",
-   "css": "--page-spacing-skeleton-gap",
-   "tier": "component",
-   "type": "dimension",
-   "light": "24px",
-   "dark": "24px",
-   "alias": "Space300",
-   "description": "Espace entre les blocs du squelette de chargement du Body",
    "deprecated": null,
    "since": "0.31.0"
   },

@@ -1,4 +1,4 @@
-# Tokens Comète 0.67.0
+# Tokens Comète 0.68.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -877,7 +877,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (623)
+## Composants (626)
 
 ### autosave-indicator
 
@@ -1495,15 +1495,18 @@ Tokens de la PageToolbar : recherche, filtres et actions sous la barre de titre.
 
 ### page
 
-Tokens de la Page : gouttières, retraits du corps, états vides et chargement.
+Tokens de la Page : gouttières, largeur maximale du contenu, retraits du corps, états vides et chargement.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
+| `page.size.content-max-width.medium` | `--page-size-content-max-width-medium` | `960px` | = | Largeur maximale du contenu de la Page en contentWidth medium. Exemples : page de détail, assistant en plusieurs étapes. |
+| `page.size.content-max-width.narrow` | `--page-size-content-max-width-narrow` | `720px` | = | Largeur maximale du contenu de la Page en contentWidth narrow. Exemples : formulaire, réglages, fiche de lecture. |
+| `page.size.content-max-width.wide` | `--page-size-content-max-width-wide` | `1200px` | = | Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. |
+| `page.spacing.body.padding-top` | `--page-spacing-body-padding-top` | `8px` | = | Retrait haut du Body, sous la toolbar. Pas de retrait bas |
 | `page.spacing.gutter.mobile` | `--page-spacing-gutter-mobile` | `12px` | = | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body |
 | `page.spacing.gutter.laptop` | `--page-spacing-gutter-laptop` | `24px` | = | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body |
-| `page.spacing.body.padding-top` | `--page-spacing-body-padding-top` | `8px` | = | Retrait haut du Body, sous la toolbar. Pas de retrait bas |
-| `page.spacing.state.padding-y` | `--page-spacing-state-padding-y` | `48px` | = | Marge verticale de l’état vide ou erreur centré dans le Body |
 | `page.spacing.skeleton.gap` | `--page-spacing-skeleton-gap` | `24px` | = | Espace entre les blocs du squelette de chargement du Body |
+| `page.spacing.state.padding-y` | `--page-spacing-state-padding-y` | `48px` | = | Marge verticale de l’état vide ou erreur centré dans le Body |
 
 ### quick-actions-menu
 

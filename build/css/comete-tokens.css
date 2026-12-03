@@ -3181,6 +3181,8 @@
   --avatar-group-spacing-overlap-xxxlarge: -32px; /** Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. */
   --page-toolbar-size-search-min-width: 160px; /** Largeur minimale du champ de recherche (placeholder lisible). */
   --page-toolbar-size-search-max-width: 240px; /** Largeur maximale du champ de recherche. */
+  --page-size-content-max-width-medium: 960px; /** Largeur maximale du contenu de la Page en contentWidth medium. Exemples : page de détail, assistant en plusieurs étapes. */
+  --page-size-content-max-width-narrow: 720px; /** Largeur maximale du contenu de la Page en contentWidth narrow. Exemples : formulaire, réglages, fiche de lecture. */
   --side-nav-size-header-min-height: 72px; /** Hauteur minimale de l’en-tête. */
   --side-nav-size-width: 240px; /** Largeur du panneau déployé. */
   --avatar-group-border-width-xsmall: var(--size0125); /** Anneau de séparation des avatars xsmall empilés (couleur du conteneur, prop borderColor) */
@@ -3218,6 +3220,7 @@
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-opacity-disabled: var(--opacity-disabled); /** Opacité d’une carte désactivée, posée sur la carte entière. */
   --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte, hors zone de sécurité iOS */
+  --page-size-content-max-width-wide: var(--breakpoint-laptop); /** Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. */
   --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d’un item, qui contient la pastille d’icône et son padding vertical. */
   --side-nav-size-rail-width: var(--size1000); /** Largeur du panneau en mode rail */
   --side-nav-size-item-icon: var(--size300); /** Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y. */
@@ -3725,11 +3728,11 @@
   --page-toolbar-spacing-gap: var(--space100); /** Espace entre recherche, filtres, start et end */
   --page-toolbar-spacing-padding-y: var(--space100); /** Retrait vertical de la toolbar */
   --page-toolbar-spacing-group-gap: var(--space100); /** Espace entre les éléments des zones filters, start et end */
+  --page-spacing-body-padding-top: var(--space100); /** Retrait haut du Body, sous la toolbar. Pas de retrait bas */
   --page-spacing-gutter-mobile: var(--space150); /** Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body */
   --page-spacing-gutter-laptop: var(--space300); /** Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body */
-  --page-spacing-body-padding-top: var(--space100); /** Retrait haut du Body, sous la toolbar. Pas de retrait bas */
-  --page-spacing-state-padding-y: var(--space600); /** Marge verticale de l’état vide ou erreur centré dans le Body */
   --page-spacing-skeleton-gap: var(--space300); /** Espace entre les blocs du squelette de chargement du Body */
+  --page-spacing-state-padding-y: var(--space600); /** Marge verticale de l’état vide ou erreur centré dans le Body */
   --quick-actions-menu-list-spacing-padding: var(--space200); /** Marge intérieure de la liste, en haut et sur les côtés */
   --quick-actions-menu-list-spacing-padding-bottom: var(--space1600); /** Place réservée en bas de la liste au bouton d’action et à la barre, hors zone de sécurité */
   --quick-actions-menu-list-spacing-gap: var(--space150); /** Écart entre deux items */

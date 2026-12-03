@@ -108,6 +108,8 @@ Six familles (plus `surface`), déclinées par **intention**, puis par **niveau*
 | `--icon-*` (41) | `neutral` (`subtlest` à `boldest`), `inverted`, `selected`, `comete` (`primary`, `secondary`), `cycle` (`day`, `night`), `brand`, `success`, `warning`, `critical`, `information`, `accent`, `on-dark-surface` et `on-light-surface` (neutre et par couleur). Pas de niveau `default` |
 | `--logo-*` (8) | `comete` : `default`, `neutral`, `inverted`, `subtle`, `subtle-inverted`, `gradient-light`, `gradient-dark`. `placeholder.default` : logo client neutre des bases de démo |
 
+Hors thème, dans `tokens/base` : `--border-width-*` (3, `default`, `selected`, `focused`) et `--opacity-disabled`, `--opacity-overlay`. Les tokens de composant pointent dessus plutôt que sur une taille ou un pas d’opacité.
+
 #### `comete-*` vs `brand-*`
 
 - **`comete-*`** — couleurs fixes de la marque Comète, jamais surchargées par un client. `comete-primary-*` porte le bleu (actions, repères), `comete-secondary-*` le jaune de la comète, réservé aux filets, aux éléments de décoration et aux mots mis en avant. Les anciens noms sans `primary` restent en alias dépréciés.
@@ -140,36 +142,53 @@ Règle : pour tout nouveau token ou composant disabled, réutiliser ces primitiv
 
 ### Tokens de composant : nommage (règle)
 
-Règle décidée par Axel le 2026-11-26. Tout token de `tokens/component/**` la respecte. Le test `tests/component-naming.test.ts` la vérifie sur les familles déjà conformes (`card`). Les autres le rejoindront avec le renommage global.
+Règle décidée par Axel le 2026-11-26, ordre catégorie d’abord le 2026-12-03 (modèle du Button). Tout token de `tokens/component/**` la respecte. Le test `tests/component-naming.test.ts` la vérifie sur les familles déjà conformes (`card`). Les autres la rejoignent au fil de leur mise en conformité (TODO.md).
 
 ```
-composant . [enfant…] . [variante…] . catégorie . propriété . état
+composant . [enfant…] . catégorie . [variante…] . propriété . état
 ```
 
 - **Composant** : nom kebab-case du composant (`button`, `side-nav`, `quick-actions-menu`).
-- **Enfant** : sous-élément du composant, du plus englobant au plus fin (`side-nav.rail.item`, `quick-actions-menu.item`). Les tokens de la racine du composant (la barre, le panneau, le voile) n'ont pas d'enfant : `bottom-nav.color.surface`, `quick-actions-menu.color.blanket`.
-- **Variante** : apparence, couleur, taille, densité, breakpoint (`button.contained.critical`, `avatar.xsmall`, `page.laptop`). Comme l'enfant, elle passe **avant** la catégorie.
-- **Élément nommé** : un morceau visuel qui a sa propre forme (pastille, anneau, pastille d'icône) devient un enfant nommé, à la Material 3 : `bottom-nav.item.indicator`, `bottom-nav.action.cradle`, `side-nav.empty.icon`. On ne le traduit pas en état artificiel (`radius.item-selected`).
-- **Catégorie** : `color`, `size`, `spacing`, `radius`, `border-width`, `opacity`, `elevation`, `duration`, `easing`. Une seule par token.
-- **Propriété** : pour `color`, la **famille sémantique** de l'alias, premier segment de sa référence : `background`, `text`, `icon`, `border`, `surface`, `blanket`, `logo` (jamais `label`, `title`, `fill`, ni la propriété CSS). Un séparateur peint en `background` CSS mais aliasé sur `border.subtle` s'appelle `color.border`, une barre aliasée sur `surface.default` s'appelle `color.surface`.
-- **État** : toujours en **feuille**, après la propriété, avec le vocabulaire des sémantiques : `default`, `hovered`, `pressed`, `selected`, `disabled`, `focus`, `dragged`. Les états combinés sont composés : `selected-hovered`, `selected-pressed`, `focus-inverted`.
+- **Enfant** : sous-élément du composant, du plus englobant au plus fin (`card.drag-handle`, `quick-actions-menu.item`). Il passe **avant** la catégorie : chaque enfant a ses propres dossiers `color`, `size`… Les tokens de la racine du composant (la barre, le panneau, le voile) n’ont pas d’enfant. Les enfants d’une famille conforme sont déclarés dans `CHILDREN` du test.
+- **Élément nommé** : un morceau visuel qui a sa propre forme (pastille, anneau, pastille d’icône) est un enfant nommé, à la Material 3 : `bottom-nav.item.indicator`, `bottom-nav.action.cradle`. On ne le traduit pas en état artificiel (`radius.item-selected`).
+- **Catégorie** : `border-width`, `color`, `duration`, `easing`, `elevation`, `opacity`, `radius`, `size`, `spacing`. Une seule par token, juste après le composant ou l’enfant. Toutes les couleurs d’un composant sont donc sous `composant.color`, toutes ses tailles sous `composant.size`, et de même dans Figma (`card/color/…`).
+- **Variante** : apparence, couleur, taille, densité, breakpoint, **après** la catégorie : `button.color.contained.critical…`, `card.color.subtle.success…`, `card.elevation.raised`, `button.size.compact.height`. Plusieurs variantes s’écrivent de la plus large à la plus fine (apparence puis couleur).
+- **Propriété** : pour `color`, la **famille sémantique** de l’alias, premier segment de sa référence : `background`, `text`, `icon`, `border`, `surface`, `blanket`, `logo` (jamais `label`, `title`, `fill`, ni la propriété CSS). Un séparateur peint en `background` CSS mais aliasé sur `border.subtle` s’appelle `color…border`. Pour les autres catégories, la propriété nomme la mesure (`height`, `icon`, `gap`, `padding-x`, `transition`), ou disparaît quand la catégorie suffit (`card.radius`).
+- **État** : toujours en **feuille**, après la propriété, avec le vocabulaire des sémantiques : `default`, `hovered`, `pressed`, `selected`, `disabled`, `focus`, `dragged`. Les états combinés sont composés : `selected-hovered`, `focus-inverted`. Un état commun à toutes les variantes se place directement après la catégorie : `card.color.border.selected`, `card.elevation.dragged`.
+- **Valeur** : un token de composant pointe vers un sémantique, jamais vers une primitive quand un sémantique existe. Une épaisseur de bordure pointe vers `border-width.default`, `selected` ou `focused`, pas vers `Size0125` ou `Size025`.
 
-Un token de composant se lit comme l'alias qu'il pointe : `button.contained.critical.color.background.hovered` → `{background.critical.bold.hovered}`.
+Un token de composant se lit comme l’alias qu’il pointe : `card.color.bold.critical.background.hovered` → `{background.critical.bold.hovered}`.
 
-**Cohérence des alias** : les états d'un même rôle pointent vers la même famille sémantique (jamais une `surface` au repos et des `background` au survol). Une incohérence relevée dans le code existant se signale et s'arbitre avant de créer le token, elle ne se recopie pas.
+**Cohérence des alias** : les états d’un même rôle pointent vers la même famille sémantique (jamais une `surface` au repos et des `background` au survol). Une incohérence relevée dans le code existant se signale et s’arbitre avant de créer le token, elle ne se recopie pas.
 
 Exemples :
 
 | Token | Lecture |
 |---|---|
-| `bottom-nav.item.color.text.selected` | composant, enfant, catégorie, propriété, état |
-| `bottom-nav.item.indicator.color.background` | élément nommé (pastille) sous l'enfant |
-| `side-nav.item.color.background.selected-hovered` | état combiné en feuille |
-| `side-nav.rail.item.size.min-height` | variante (rail) puis enfant |
-| `button.contained.critical.color.background.hovered` | variantes (apparence, couleur) puis catégorie |
-| `avatar.xsmall.size.container` | variante de taille |
-| `card.raised.color.surface.hovered` | variante puis catégorie, propriété (famille de l’alias), état |
-| `card.elevation.dragged` | état `dragged` en feuille |
+| `card.border-width.selected` | catégorie, état |
+| `card.color.border.selected` | catégorie, propriété, état commun à toutes les variantes |
+| `card.color.outlined.success.border` | catégorie, variantes (apparence, couleur), propriété |
+| `card.color.raised.surface.hovered` | catégorie, variante, propriété (famille de l’alias), état |
+| `card.drag-handle.color.icon` | enfant, catégorie, propriété |
+| `card.elevation.outlined.hovered` | catégorie, variante, état |
+| `button.size.compact.height` | catégorie, variante (densité), propriété |
+| `bottom-nav.item.indicator.color.background` | élément nommé sous l’enfant |
+
+### Ordre des tokens (règle)
+
+Règle décidée par Axel le 2026-12-03. Dans les sources JSON comme dans Figma, des tokens frères sont triés **par ordre alphabétique**, sauf quand ils appartiennent tous à une même **suite logique**, qui prévaut :
+
+| Suite | Ordre |
+|---|---|
+| États | `default`, `hovered`, `pressed`, `selected`, `selected-hovered`, `selected-pressed`, `focus`, `focused`, `focus-inverted`, `disabled`, `dragged` |
+| Densités | `compact`, `default`, `touch` |
+| Tailles | `xxsmall` à `xxxlarge` |
+| Breakpoints | `watch`, `mobile`, `tablet`, `laptop`, `desktop`, `tv` |
+| Niveaux | `subtlest`, `subtle`, `bold`, `boldest` |
+| Rôles de couleur | `neutral`, `inverted`, `comete`, `brand`, `success`, `warning`, `critical`, `information`, `accent` |
+| Accents | `purple`, `teal`, `turquoise`, `magenta`, `blue-grey` |
+
+Un groupe qui mêle une suite et d’autres clés est alphabétique : `card.color` contient `bold`, `border`, `outlined`, `raised`, `subtle`. `pnpm tokens:sort <fichier.json>` trie un fichier (`scripts/token-order.ts`), le test vérifie les familles conformes. Dans Figma, l’ordre du panneau des variables est celui de création : une famille réordonnée y est recréée dans l’ordre, liaisons reportées.
 
 ### Descriptions des tokens (règle)
 

@@ -1,6 +1,6 @@
 {
   "name": "@aexae/comete-design-tokens",
-  "version": "0.66.1",
+  "version": "0.67.0",
   "author": "Comète",
   "type": "module",
   "license": "AGPL-3.0-only",
@@ -31,7 +31,8 @@
     "descriptions:baseline": "tsx scripts/descriptions-baseline.ts",
     "descriptions:apply": "tsx scripts/set-descriptions.ts",
     "contrast:baseline": "tsx scripts/contrast-baseline.ts",
-    "emails:colors": "tsx scripts/email-colors.ts"
+    "emails:colors": "tsx scripts/email-colors.ts",
+    "tokens:sort": "tsx scripts/token-order.ts"
   },
   "devDependencies": {
     "@types/node": "^25.0.3",

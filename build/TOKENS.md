@@ -1,4 +1,4 @@
-# Tokens Comète 0.66.1
+# Tokens Comète 0.67.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -1335,132 +1335,132 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `card.radius` | `--card-radius` | `8px` | = | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
 | `card.border-width.default` | `--card-border-width-default` | `1px` | = | Épaisseur de la bordure de la carte outlined. |
 | `card.border-width.selected` | `--card-border-width-selected` | `2px` | = | Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. |
+| `card.color.bold.neutral.background.default` | `--card-color-bold-neutral-background-default` | `#49585b` | `#596b70` | Fond de la carte bold neutral au repos. Texte en card.color.bold.neutral.text. |
+| `card.color.bold.neutral.background.hovered` | `--card-color-bold-neutral-background-hovered` | `#3f4a4d` | `#6f8488` | État survolé de card.color.bold.neutral.background.default. |
+| `card.color.bold.neutral.background.pressed` | `--card-color-bold-neutral-background-pressed` | `#374043` | `#8d9fa3` | État pressé de card.color.bold.neutral.background.default. |
+| `card.color.bold.neutral.icon` | `--card-color-bold-neutral-icon` | `#ffffff` | = | Icônes posées sur la carte bold neutral, dans les deux thèmes. |
+| `card.color.bold.neutral.text` | `--card-color-bold-neutral-text` | `#ffffff` | = | Texte posé sur la carte bold neutral, dans les deux thèmes. |
+| `card.color.bold.comete.background.default` | `--card-color-bold-comete-background-default` | `#2467d1` | = | Fond de la carte bold comete au repos. Texte en card.color.bold.comete.text. |
+| `card.color.bold.comete.background.hovered` | `--card-color-bold-comete-background-hovered` | `#2354aa` | `#2c7ee4` | État survolé de card.color.bold.comete.background.default. |
+| `card.color.bold.comete.background.pressed` | `--card-color-bold-comete-background-pressed` | `#224986` | `#429aef` | État pressé de card.color.bold.comete.background.default. |
+| `card.color.bold.comete.icon` | `--card-color-bold-comete-icon` | `#ffffff` | = | Icônes posées sur la carte bold comete, dans les deux thèmes. |
+| `card.color.bold.comete.text` | `--card-color-bold-comete-text` | `#ffffff` | = | Texte posé sur la carte bold comete, dans les deux thèmes. |
+| `card.color.bold.brand.background.default` | `--card-color-bold-brand-background-default` | `#2467d1` | `#2c7ee4` | Fond de la carte bold brand au repos. Texte en card.color.bold.brand.text. |
+| `card.color.bold.brand.background.hovered` | `--card-color-bold-brand-background-hovered` | `#2354aa` | `#429aef` | État survolé de card.color.bold.brand.background.default. |
+| `card.color.bold.brand.background.pressed` | `--card-color-bold-brand-background-pressed` | `#224986` | `#66b8f4` | État pressé de card.color.bold.brand.background.default. |
+| `card.color.bold.brand.icon` | `--card-color-bold-brand-icon` | `#ffffff` | = | Icônes posées sur la carte bold brand, dans les deux thèmes. |
+| `card.color.bold.brand.text` | `--card-color-bold-brand-text` | `#ffffff` | = | Texte posé sur la carte bold brand, dans les deux thèmes. |
+| `card.color.bold.success.background.default` | `--card-color-bold-success-background-default` | `#00784d` | = | Fond de la carte bold success au repos. Texte en card.color.bold.success.text. |
+| `card.color.bold.success.background.hovered` | `--card-color-bold-success-background-hovered` | `#036240` | `#009b60` | État survolé de card.color.bold.success.background.default. |
+| `card.color.bold.success.background.pressed` | `--card-color-bold-success-background-pressed` | `#245041` | `#0abf76` | État pressé de card.color.bold.success.background.default. |
+| `card.color.bold.success.icon` | `--card-color-bold-success-icon` | `#ffffff` | = | Icônes posées sur la carte bold success, dans les deux thèmes. |
+| `card.color.bold.success.text` | `--card-color-bold-success-text` | `#ffffff` | = | Texte posé sur la carte bold success, dans les deux thèmes. |
+| `card.color.bold.warning.background.default` | `--card-color-bold-warning-background-default` | `#feb939` | = | Fond de la carte bold warning au repos. Texte en card.color.bold.warning.text. |
+| `card.color.bold.warning.background.hovered` | `--card-color-bold-warning-background-hovered` | `#fca013` | `#ffd672` | État survolé de card.color.bold.warning.background.default. |
+| `card.color.bold.warning.background.pressed` | `--card-color-bold-warning-background-pressed` | `#f68909` | `#ffe8a9` | État pressé de card.color.bold.warning.background.default. |
+| `card.color.bold.warning.icon` | `--card-color-bold-warning-icon` | `#252a2c` | = | Icônes posées sur la carte bold warning, dans les deux thèmes. |
+| `card.color.bold.warning.text` | `--card-color-bold-warning-text` | `#252a2c` | = | Texte posé sur la carte bold warning, dans les deux thèmes. |
+| `card.color.bold.critical.background.default` | `--card-color-bold-critical-background-default` | `#e12121` | = | Fond de la carte bold critical au repos. Texte en card.color.bold.critical.text. |
+| `card.color.bold.critical.background.hovered` | `--card-color-bold-critical-background-hovered` | `#be1717` | `#f44040` | État survolé de card.color.bold.critical.background.default. |
+| `card.color.bold.critical.background.pressed` | `--card-color-bold-critical-background-pressed` | `#9d1717` | `#fc6d6d` | État pressé de card.color.bold.critical.background.default. |
+| `card.color.bold.critical.icon` | `--card-color-bold-critical-icon` | `#ffffff` | = | Icônes posées sur la carte bold critical, dans les deux thèmes. |
+| `card.color.bold.critical.text` | `--card-color-bold-critical-text` | `#ffffff` | = | Texte posé sur la carte bold critical, dans les deux thèmes. |
+| `card.color.bold.information.background.default` | `--card-color-bold-information-background-default` | `#0076d8` | = | Fond de la carte bold information au repos. Texte en card.color.bold.information.text. |
+| `card.color.bold.information.background.hovered` | `--card-color-bold-information-background-hovered` | `#0060b0` | `#009bfe` | État survolé de card.color.bold.information.background.default. |
+| `card.color.bold.information.background.pressed` | `--card-color-bold-information-background-pressed` | `#005391` | `#26b5ff` | État pressé de card.color.bold.information.background.default. |
+| `card.color.bold.information.icon` | `--card-color-bold-information-icon` | `#ffffff` | = | Icônes posées sur la carte bold information, dans les deux thèmes. |
+| `card.color.bold.information.text` | `--card-color-bold-information-text` | `#ffffff` | = | Texte posé sur la carte bold information, dans les deux thèmes. |
+| `card.color.bold.accent.purple.background.default` | `--card-color-bold-accent-purple-background-default` | `#6e5dc6` | = | Fond de la carte bold accent purple au repos. Texte en card.color.bold.accent.purple.text. |
+| `card.color.bold.accent.purple.background.hovered` | `--card-color-bold-accent-purple-background-hovered` | `#5e4db2` | `#8270db` | État survolé de card.color.bold.accent.purple.background.default. |
+| `card.color.bold.accent.purple.background.pressed` | `--card-color-bold-accent-purple-background-pressed` | `#453d72` | `#9897e2` | État pressé de card.color.bold.accent.purple.background.default. |
+| `card.color.bold.accent.purple.icon` | `--card-color-bold-accent-purple-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent purple, dans les deux thèmes. |
+| `card.color.bold.accent.purple.text` | `--card-color-bold-accent-purple-text` | `#ffffff` | = | Texte posé sur la carte bold accent purple, dans les deux thèmes. |
+| `card.color.bold.accent.teal.background.default` | `--card-color-bold-accent-teal-background-default` | `#1c759e` | `#1f92bb` | Fond de la carte bold accent teal au repos. Texte en card.color.bold.accent.teal.text. |
+| `card.color.bold.accent.teal.background.hovered` | `--card-color-bold-accent-teal-background-hovered` | `#1e6080` | `#42b2d7` | État survolé de card.color.bold.accent.teal.background.default. |
+| `card.color.bold.accent.teal.background.pressed` | `--card-color-bold-accent-teal-background-pressed` | `#215069` | `#79cee7` | État pressé de card.color.bold.accent.teal.background.default. |
+| `card.color.bold.accent.teal.icon` | `--card-color-bold-accent-teal-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent teal, dans les deux thèmes. |
+| `card.color.bold.accent.teal.text` | `--card-color-bold-accent-teal-text` | `#ffffff` | = | Texte posé sur la carte bold accent teal, dans les deux thèmes. |
+| `card.color.bold.accent.turquoise.background.default` | `--card-color-bold-accent-turquoise-background-default` | `#00b7b1` | = | Fond de la carte bold accent turquoise au repos. Texte en card.color.bold.accent.turquoise.text. |
+| `card.color.bold.accent.turquoise.background.hovered` | `--card-color-bold-accent-turquoise-background-hovered` | `#00918d` | `#00e2d5` | État survolé de card.color.bold.accent.turquoise.background.default. |
+| `card.color.bold.accent.turquoise.background.pressed` | `--card-color-bold-accent-turquoise-background-pressed` | `#007271` | `#00ffef` | État pressé de card.color.bold.accent.turquoise.background.default. |
+| `card.color.bold.accent.turquoise.icon` | `--card-color-bold-accent-turquoise-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
+| `card.color.bold.accent.turquoise.text` | `--card-color-bold-accent-turquoise-text` | `#ffffff` | = | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
+| `card.color.bold.accent.magenta.background.default` | `--card-color-bold-accent-magenta-background-default` | `#c63c8a` | = | Fond de la carte bold accent magenta au repos. Texte en card.color.bold.accent.magenta.text. |
+| `card.color.bold.accent.magenta.background.hovered` | `--card-color-bold-accent-magenta-background-hovered` | `#aa2c6f` | `#da62ac` | État survolé de card.color.bold.accent.magenta.background.default. |
+| `card.color.bold.accent.magenta.background.pressed` | `--card-color-bold-accent-magenta-background-pressed` | `#8d275d` | `#e581c1` | État pressé de card.color.bold.accent.magenta.background.default. |
+| `card.color.bold.accent.magenta.icon` | `--card-color-bold-accent-magenta-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent magenta, dans les deux thèmes. |
+| `card.color.bold.accent.magenta.text` | `--card-color-bold-accent-magenta-text` | `#ffffff` | = | Texte posé sur la carte bold accent magenta, dans les deux thèmes. |
+| `card.color.bold.accent.blue-grey.background.default` | `--card-color-bold-accent-blue-grey-background-default` | `#455d84` | = | Fond de la carte bold accent blue-grey au repos. Texte en card.color.bold.accent.blue-grey.text. |
+| `card.color.bold.accent.blue-grey.background.hovered` | `--card-color-bold-accent-blue-grey-background-hovered` | `#384b6c` | `#58759f` | État survolé de card.color.bold.accent.blue-grey.background.default. |
+| `card.color.bold.accent.blue-grey.background.pressed` | `--card-color-bold-accent-blue-grey-background-pressed` | `#32415a` | `#7993b7` | État pressé de card.color.bold.accent.blue-grey.background.default. |
+| `card.color.bold.accent.blue-grey.icon` | `--card-color-bold-accent-blue-grey-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent blue-grey, dans les deux thèmes. |
+| `card.color.bold.accent.blue-grey.text` | `--card-color-bold-accent-blue-grey-text` | `#ffffff` | = | Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. |
 | `card.color.border.selected` | `--card-color-border-selected` | `#429aef` | `#66b8f4` | Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. |
-| `card.opacity.disabled` | `--card-opacity-disabled` | `0.38` | = | Opacité d’une carte désactivée, posée sur la carte entière. |
-| `card.elevation.dragged` | `--card-elevation-dragged` | `0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f` | = | Ombre d’une carte en cours de glissement, toutes apparences. |
-| `card.duration.transition` | `--card-duration-transition` | `100ms` | = | Durée des transitions de couleur et d’ombre d’une carte actionnable. |
-| `card.easing.transition` | `--card-easing-transition` | `cubic-bezier(0.2, 0, 0.38, 0.9)` | = | Courbe des transitions de couleur et d’ombre d’une carte actionnable. |
-| `card.outlined.neutral.color.border` | `--card-outlined-neutral-color-border` | `#d8dedf` | `#49585b` | Bordure de la carte outlined neutral. |
-| `card.outlined.comete.color.border` | `--card-outlined-comete-color-border` | `#224986` | `#dceefd` | Bordure de la carte outlined comete. |
-| `card.outlined.brand.color.border` | `--card-outlined-brand-color-border` | `#224986` | `#dceefd` | Bordure de la carte outlined brand. |
-| `card.outlined.success.color.border` | `--card-outlined-success-color-border` | `#009b60` | `#0abf76` | Bordure de la carte outlined success. |
-| `card.outlined.warning.color.border` | `--card-outlined-warning-color-border` | `#f68909` | `#fca013` | Bordure de la carte outlined warning. |
-| `card.outlined.critical.color.border` | `--card-outlined-critical-color-border` | `#e12121` | `#f44040` | Bordure de la carte outlined critical. |
-| `card.outlined.information.color.border` | `--card-outlined-information-color-border` | `#0076d8` | `#009bfe` | Bordure de la carte outlined information. |
-| `card.outlined.accent.purple.color.border` | `--card-outlined-accent-purple-color-border` | `#8270db` | = | Bordure de la carte outlined accent purple. |
-| `card.outlined.accent.teal.color.border` | `--card-outlined-accent-teal-color-border` | `#1f92bb` | = | Bordure de la carte outlined accent teal. |
-| `card.outlined.accent.turquoise.color.border` | `--card-outlined-accent-turquoise-color-border` | `#00e2d5` | = | Bordure de la carte outlined accent turquoise. |
-| `card.outlined.accent.magenta.color.border` | `--card-outlined-accent-magenta-color-border` | `#da62ac` | = | Bordure de la carte outlined accent magenta. |
-| `card.outlined.accent.blue-grey.color.border` | `--card-outlined-accent-blue-grey-color-border` | `#58759f` | = | Bordure de la carte outlined accent blue-grey. |
-| `card.outlined.elevation.hovered` | `--card-outlined-elevation-hovered` | `0px 1px 2px 0px #1e366114, 0px 2px 6px 2px #1e366114` | = | Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence. |
-| `card.outlined.elevation.pressed` | `--card-outlined-elevation-pressed` | `0px 0px 0px 0px #00000000, 0px 0px 0px 0px #00000000` | = | Ombre à l’appui d’une carte outlined actionnable. |
-| `card.raised.color.surface.default` | `--card-raised-color-surface-default` | `#ffffff` | `#303134` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
-| `card.raised.color.surface.hovered` | `--card-raised-color-surface-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de card.raised.color.surface.default. |
-| `card.raised.color.surface.pressed` | `--card-raised-color-surface-pressed` | `#f4f4f4` | `#63666b` | État pressé de card.raised.color.surface.default. |
-| `card.raised.color.border` | `--card-raised-color-border` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour de la carte raised. |
-| `card.raised.elevation` | `--card-raised-elevation` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte raised, constante dans tous ses états. |
-| `card.subtle.neutral.color.background.default` | `--card-subtle-neutral-color-background-default` | `#f7f8f8` | `#374043` | Fond de la carte subtle neutral au repos. |
-| `card.subtle.neutral.color.background.hovered` | `--card-subtle-neutral-color-background-hovered` | `#eaedee` | `#3f4a4d` | État survolé de card.subtle.neutral.color.background.default. |
-| `card.subtle.neutral.color.background.pressed` | `--card-subtle-neutral-color-background-pressed` | `#d8dedf` | `#49585b` | État pressé de card.subtle.neutral.color.background.default. |
-| `card.subtle.comete.color.background.default` | `--card-subtle-comete-color-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle comete au repos. |
-| `card.subtle.comete.color.background.hovered` | `--card-subtle-comete-color-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.subtle.comete.color.background.default. |
-| `card.subtle.comete.color.background.pressed` | `--card-subtle-comete-color-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.subtle.comete.color.background.default. |
-| `card.subtle.brand.color.background.default` | `--card-subtle-brand-color-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle brand au repos. |
-| `card.subtle.brand.color.background.hovered` | `--card-subtle-brand-color-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.subtle.brand.color.background.default. |
-| `card.subtle.brand.color.background.pressed` | `--card-subtle-brand-color-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.subtle.brand.color.background.default. |
-| `card.subtle.success.color.background.default` | `--card-subtle-success-color-background-default` | `#d0fbe2` | `#245041` | Fond de la carte subtle success au repos. |
-| `card.subtle.success.color.background.hovered` | `--card-subtle-success-color-background-hovered` | `#a4f6ca` | `#036240` | État survolé de card.subtle.success.color.background.default. |
-| `card.subtle.success.color.background.pressed` | `--card-subtle-success-color-background-pressed` | `#6aebae` | `#00784d` | État pressé de card.subtle.success.color.background.default. |
-| `card.subtle.warning.color.background.default` | `--card-subtle-warning-color-background-default` | `#fff6d4` | `#7e4210` | Fond de la carte subtle warning au repos. |
-| `card.subtle.warning.color.background.hovered` | `--card-subtle-warning-color-background-hovered` | `#ffe8a9` | `#9c4f10` | État survolé de card.subtle.warning.color.background.default. |
-| `card.subtle.warning.color.background.pressed` | `--card-subtle-warning-color-background-pressed` | `#ffd672` | `#c56509` | État pressé de card.subtle.warning.color.background.default. |
-| `card.subtle.critical.color.background.default` | `--card-subtle-critical-color-background-default` | `#ffe1e1` | `#821a1a` | Fond de la carte subtle critical au repos. |
-| `card.subtle.critical.color.background.hovered` | `--card-subtle-critical-color-background-hovered` | `#ffc8c8` | `#9d1717` | État survolé de card.subtle.critical.color.background.default. |
-| `card.subtle.critical.color.background.pressed` | `--card-subtle-critical-color-background-pressed` | `#ffa2a2` | `#be1717` | État pressé de card.subtle.critical.color.background.default. |
-| `card.subtle.information.color.background.default` | `--card-subtle-information-color-background-default` | `#ddf1ff` | `#034477` | Fond de la carte subtle information au repos. |
-| `card.subtle.information.color.background.hovered` | `--card-subtle-information-color-background-hovered` | `#b4e3ff` | `#005391` | État survolé de card.subtle.information.color.background.default. |
-| `card.subtle.information.color.background.pressed` | `--card-subtle-information-color-background-pressed` | `#71cdff` | `#0060b0` | État pressé de card.subtle.information.color.background.default. |
-| `card.subtle.accent.purple.color.background.default` | `--card-subtle-accent-purple-color-background-default` | `#e6e8f9` | `#453d72` | Fond de la carte subtle accent purple au repos. |
-| `card.subtle.accent.purple.color.background.hovered` | `--card-subtle-accent-purple-color-background-hovered` | `#d1d4f4` | `#51458e` | État survolé de card.subtle.accent.purple.color.background.default. |
-| `card.subtle.accent.purple.color.background.pressed` | `--card-subtle-accent-purple-color-background-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de card.subtle.accent.purple.color.background.default. |
-| `card.subtle.accent.teal.color.background.default` | `--card-subtle-accent-teal-color-background-default` | `#d5f1f8` | `#1f435a` | Fond de la carte subtle accent teal au repos. |
-| `card.subtle.accent.teal.color.background.hovered` | `--card-subtle-accent-teal-color-background-hovered` | `#afe3f2` | `#215069` | État survolé de card.subtle.accent.teal.color.background.default. |
-| `card.subtle.accent.teal.color.background.pressed` | `--card-subtle-accent-teal-color-background-pressed` | `#79cee7` | `#1e6080` | État pressé de card.subtle.accent.teal.color.background.default. |
-| `card.subtle.accent.turquoise.color.background.default` | `--card-subtle-accent-turquoise-color-background-default` | `#c0fffc` | `#045d5d` | Fond de la carte subtle accent turquoise au repos. |
-| `card.subtle.accent.turquoise.color.background.hovered` | `--card-subtle-accent-turquoise-color-background-hovered` | `#81fffb` | `#007271` | État survolé de card.subtle.accent.turquoise.color.background.default. |
-| `card.subtle.accent.turquoise.color.background.pressed` | `--card-subtle-accent-turquoise-color-background-pressed` | `#3afff9` | `#00918d` | État pressé de card.subtle.accent.turquoise.color.background.default. |
-| `card.subtle.accent.magenta.color.background.default` | `--card-subtle-accent-magenta-color-background-default` | `#f9eaf5` | `#762550` | Fond de la carte subtle accent magenta au repos. |
-| `card.subtle.accent.magenta.color.background.hovered` | `--card-subtle-accent-magenta-color-background-hovered` | `#f6d4eb` | `#8d275d` | État survolé de card.subtle.accent.magenta.color.background.default. |
-| `card.subtle.accent.magenta.color.background.pressed` | `--card-subtle-accent-magenta-color-background-pressed` | `#efb2da` | `#aa2c6f` | État pressé de card.subtle.accent.magenta.color.background.default. |
-| `card.subtle.accent.blue-grey.color.background.default` | `--card-subtle-accent-blue-grey-color-background-default` | `#eaedf4` | `#2c374b` | Fond de la carte subtle accent blue-grey au repos. |
-| `card.subtle.accent.blue-grey.color.background.hovered` | `--card-subtle-accent-blue-grey-color-background-hovered` | `#d1d9e6` | `#32415a` | État survolé de card.subtle.accent.blue-grey.color.background.default. |
-| `card.subtle.accent.blue-grey.color.background.pressed` | `--card-subtle-accent-blue-grey-color-background-pressed` | `#a8b9d1` | `#384b6c` | État pressé de card.subtle.accent.blue-grey.color.background.default. |
-| `card.bold.neutral.color.background.default` | `--card-bold-neutral-color-background-default` | `#49585b` | `#596b70` | Fond de la carte bold neutral au repos. Texte en card.bold.neutral.color.text. |
-| `card.bold.neutral.color.background.hovered` | `--card-bold-neutral-color-background-hovered` | `#3f4a4d` | `#6f8488` | État survolé de card.bold.neutral.color.background.default. |
-| `card.bold.neutral.color.background.pressed` | `--card-bold-neutral-color-background-pressed` | `#374043` | `#8d9fa3` | État pressé de card.bold.neutral.color.background.default. |
-| `card.bold.neutral.color.text` | `--card-bold-neutral-color-text` | `#ffffff` | = | Texte posé sur la carte bold neutral, dans les deux thèmes. |
-| `card.bold.neutral.color.icon` | `--card-bold-neutral-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold neutral, dans les deux thèmes. |
-| `card.bold.comete.color.background.default` | `--card-bold-comete-color-background-default` | `#2467d1` | = | Fond de la carte bold comete au repos. Texte en card.bold.comete.color.text. |
-| `card.bold.comete.color.background.hovered` | `--card-bold-comete-color-background-hovered` | `#2354aa` | `#2c7ee4` | État survolé de card.bold.comete.color.background.default. |
-| `card.bold.comete.color.background.pressed` | `--card-bold-comete-color-background-pressed` | `#224986` | `#429aef` | État pressé de card.bold.comete.color.background.default. |
-| `card.bold.comete.color.text` | `--card-bold-comete-color-text` | `#ffffff` | = | Texte posé sur la carte bold comete, dans les deux thèmes. |
-| `card.bold.comete.color.icon` | `--card-bold-comete-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold comete, dans les deux thèmes. |
-| `card.bold.brand.color.background.default` | `--card-bold-brand-color-background-default` | `#2467d1` | `#2c7ee4` | Fond de la carte bold brand au repos. Texte en card.bold.brand.color.text. |
-| `card.bold.brand.color.background.hovered` | `--card-bold-brand-color-background-hovered` | `#2354aa` | `#429aef` | État survolé de card.bold.brand.color.background.default. |
-| `card.bold.brand.color.background.pressed` | `--card-bold-brand-color-background-pressed` | `#224986` | `#66b8f4` | État pressé de card.bold.brand.color.background.default. |
-| `card.bold.brand.color.text` | `--card-bold-brand-color-text` | `#ffffff` | = | Texte posé sur la carte bold brand, dans les deux thèmes. |
-| `card.bold.brand.color.icon` | `--card-bold-brand-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold brand, dans les deux thèmes. |
-| `card.bold.success.color.background.default` | `--card-bold-success-color-background-default` | `#00784d` | = | Fond de la carte bold success au repos. Texte en card.bold.success.color.text. |
-| `card.bold.success.color.background.hovered` | `--card-bold-success-color-background-hovered` | `#036240` | `#009b60` | État survolé de card.bold.success.color.background.default. |
-| `card.bold.success.color.background.pressed` | `--card-bold-success-color-background-pressed` | `#245041` | `#0abf76` | État pressé de card.bold.success.color.background.default. |
-| `card.bold.success.color.text` | `--card-bold-success-color-text` | `#ffffff` | = | Texte posé sur la carte bold success, dans les deux thèmes. |
-| `card.bold.success.color.icon` | `--card-bold-success-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold success, dans les deux thèmes. |
-| `card.bold.warning.color.background.default` | `--card-bold-warning-color-background-default` | `#feb939` | = | Fond de la carte bold warning au repos. Texte en card.bold.warning.color.text. |
-| `card.bold.warning.color.background.hovered` | `--card-bold-warning-color-background-hovered` | `#fca013` | `#ffd672` | État survolé de card.bold.warning.color.background.default. |
-| `card.bold.warning.color.background.pressed` | `--card-bold-warning-color-background-pressed` | `#f68909` | `#ffe8a9` | État pressé de card.bold.warning.color.background.default. |
-| `card.bold.warning.color.text` | `--card-bold-warning-color-text` | `#252a2c` | = | Texte posé sur la carte bold warning, dans les deux thèmes. |
-| `card.bold.warning.color.icon` | `--card-bold-warning-color-icon` | `#252a2c` | = | Icônes posées sur la carte bold warning, dans les deux thèmes. |
-| `card.bold.critical.color.background.default` | `--card-bold-critical-color-background-default` | `#e12121` | = | Fond de la carte bold critical au repos. Texte en card.bold.critical.color.text. |
-| `card.bold.critical.color.background.hovered` | `--card-bold-critical-color-background-hovered` | `#be1717` | `#f44040` | État survolé de card.bold.critical.color.background.default. |
-| `card.bold.critical.color.background.pressed` | `--card-bold-critical-color-background-pressed` | `#9d1717` | `#fc6d6d` | État pressé de card.bold.critical.color.background.default. |
-| `card.bold.critical.color.text` | `--card-bold-critical-color-text` | `#ffffff` | = | Texte posé sur la carte bold critical, dans les deux thèmes. |
-| `card.bold.critical.color.icon` | `--card-bold-critical-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold critical, dans les deux thèmes. |
-| `card.bold.information.color.background.default` | `--card-bold-information-color-background-default` | `#0076d8` | = | Fond de la carte bold information au repos. Texte en card.bold.information.color.text. |
-| `card.bold.information.color.background.hovered` | `--card-bold-information-color-background-hovered` | `#0060b0` | `#009bfe` | État survolé de card.bold.information.color.background.default. |
-| `card.bold.information.color.background.pressed` | `--card-bold-information-color-background-pressed` | `#005391` | `#26b5ff` | État pressé de card.bold.information.color.background.default. |
-| `card.bold.information.color.text` | `--card-bold-information-color-text` | `#ffffff` | = | Texte posé sur la carte bold information, dans les deux thèmes. |
-| `card.bold.information.color.icon` | `--card-bold-information-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold information, dans les deux thèmes. |
-| `card.bold.accent.purple.color.background.default` | `--card-bold-accent-purple-color-background-default` | `#6e5dc6` | = | Fond de la carte bold accent purple au repos. Texte en card.bold.accent.purple.color.text. |
-| `card.bold.accent.purple.color.background.hovered` | `--card-bold-accent-purple-color-background-hovered` | `#5e4db2` | `#8270db` | État survolé de card.bold.accent.purple.color.background.default. |
-| `card.bold.accent.purple.color.background.pressed` | `--card-bold-accent-purple-color-background-pressed` | `#453d72` | `#9897e2` | État pressé de card.bold.accent.purple.color.background.default. |
-| `card.bold.accent.purple.color.text` | `--card-bold-accent-purple-color-text` | `#ffffff` | = | Texte posé sur la carte bold accent purple, dans les deux thèmes. |
-| `card.bold.accent.purple.color.icon` | `--card-bold-accent-purple-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent purple, dans les deux thèmes. |
-| `card.bold.accent.teal.color.background.default` | `--card-bold-accent-teal-color-background-default` | `#1c759e` | `#1f92bb` | Fond de la carte bold accent teal au repos. Texte en card.bold.accent.teal.color.text. |
-| `card.bold.accent.teal.color.background.hovered` | `--card-bold-accent-teal-color-background-hovered` | `#1e6080` | `#42b2d7` | État survolé de card.bold.accent.teal.color.background.default. |
-| `card.bold.accent.teal.color.background.pressed` | `--card-bold-accent-teal-color-background-pressed` | `#215069` | `#79cee7` | État pressé de card.bold.accent.teal.color.background.default. |
-| `card.bold.accent.teal.color.text` | `--card-bold-accent-teal-color-text` | `#ffffff` | = | Texte posé sur la carte bold accent teal, dans les deux thèmes. |
-| `card.bold.accent.teal.color.icon` | `--card-bold-accent-teal-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent teal, dans les deux thèmes. |
-| `card.bold.accent.turquoise.color.background.default` | `--card-bold-accent-turquoise-color-background-default` | `#00b7b1` | = | Fond de la carte bold accent turquoise au repos. Texte en card.bold.accent.turquoise.color.text. |
-| `card.bold.accent.turquoise.color.background.hovered` | `--card-bold-accent-turquoise-color-background-hovered` | `#00918d` | `#00e2d5` | État survolé de card.bold.accent.turquoise.color.background.default. |
-| `card.bold.accent.turquoise.color.background.pressed` | `--card-bold-accent-turquoise-color-background-pressed` | `#007271` | `#00ffef` | État pressé de card.bold.accent.turquoise.color.background.default. |
-| `card.bold.accent.turquoise.color.text` | `--card-bold-accent-turquoise-color-text` | `#ffffff` | = | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
-| `card.bold.accent.turquoise.color.icon` | `--card-bold-accent-turquoise-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
-| `card.bold.accent.magenta.color.background.default` | `--card-bold-accent-magenta-color-background-default` | `#c63c8a` | = | Fond de la carte bold accent magenta au repos. Texte en card.bold.accent.magenta.color.text. |
-| `card.bold.accent.magenta.color.background.hovered` | `--card-bold-accent-magenta-color-background-hovered` | `#aa2c6f` | `#da62ac` | État survolé de card.bold.accent.magenta.color.background.default. |
-| `card.bold.accent.magenta.color.background.pressed` | `--card-bold-accent-magenta-color-background-pressed` | `#8d275d` | `#e581c1` | État pressé de card.bold.accent.magenta.color.background.default. |
-| `card.bold.accent.magenta.color.text` | `--card-bold-accent-magenta-color-text` | `#ffffff` | = | Texte posé sur la carte bold accent magenta, dans les deux thèmes. |
-| `card.bold.accent.magenta.color.icon` | `--card-bold-accent-magenta-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent magenta, dans les deux thèmes. |
-| `card.bold.accent.blue-grey.color.background.default` | `--card-bold-accent-blue-grey-color-background-default` | `#455d84` | = | Fond de la carte bold accent blue-grey au repos. Texte en card.bold.accent.blue-grey.color.text. |
-| `card.bold.accent.blue-grey.color.background.hovered` | `--card-bold-accent-blue-grey-color-background-hovered` | `#384b6c` | `#58759f` | État survolé de card.bold.accent.blue-grey.color.background.default. |
-| `card.bold.accent.blue-grey.color.background.pressed` | `--card-bold-accent-blue-grey-color-background-pressed` | `#32415a` | `#7993b7` | État pressé de card.bold.accent.blue-grey.color.background.default. |
-| `card.bold.accent.blue-grey.color.text` | `--card-bold-accent-blue-grey-color-text` | `#ffffff` | = | Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. |
-| `card.bold.accent.blue-grey.color.icon` | `--card-bold-accent-blue-grey-color-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent blue-grey, dans les deux thèmes. |
-| `card.bold.elevation` | `--card-bold-elevation` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte bold, constante dans tous ses états. |
+| `card.color.outlined.neutral.border` | `--card-color-outlined-neutral-border` | `#d8dedf` | `#49585b` | Bordure de la carte outlined neutral. |
+| `card.color.outlined.comete.border` | `--card-color-outlined-comete-border` | `#224986` | `#dceefd` | Bordure de la carte outlined comete. |
+| `card.color.outlined.brand.border` | `--card-color-outlined-brand-border` | `#224986` | `#dceefd` | Bordure de la carte outlined brand. |
+| `card.color.outlined.success.border` | `--card-color-outlined-success-border` | `#009b60` | `#0abf76` | Bordure de la carte outlined success. |
+| `card.color.outlined.warning.border` | `--card-color-outlined-warning-border` | `#f68909` | `#fca013` | Bordure de la carte outlined warning. |
+| `card.color.outlined.critical.border` | `--card-color-outlined-critical-border` | `#e12121` | `#f44040` | Bordure de la carte outlined critical. |
+| `card.color.outlined.information.border` | `--card-color-outlined-information-border` | `#0076d8` | `#009bfe` | Bordure de la carte outlined information. |
+| `card.color.outlined.accent.purple.border` | `--card-color-outlined-accent-purple-border` | `#8270db` | = | Bordure de la carte outlined accent purple. |
+| `card.color.outlined.accent.teal.border` | `--card-color-outlined-accent-teal-border` | `#1f92bb` | = | Bordure de la carte outlined accent teal. |
+| `card.color.outlined.accent.turquoise.border` | `--card-color-outlined-accent-turquoise-border` | `#00e2d5` | = | Bordure de la carte outlined accent turquoise. |
+| `card.color.outlined.accent.magenta.border` | `--card-color-outlined-accent-magenta-border` | `#da62ac` | = | Bordure de la carte outlined accent magenta. |
+| `card.color.outlined.accent.blue-grey.border` | `--card-color-outlined-accent-blue-grey-border` | `#58759f` | = | Bordure de la carte outlined accent blue-grey. |
+| `card.color.raised.border` | `--card-color-raised-border` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour de la carte raised. |
+| `card.color.raised.surface.default` | `--card-color-raised-surface-default` | `#ffffff` | `#303134` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
+| `card.color.raised.surface.hovered` | `--card-color-raised-surface-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de card.color.raised.surface.default. |
+| `card.color.raised.surface.pressed` | `--card-color-raised-surface-pressed` | `#f4f4f4` | `#63666b` | État pressé de card.color.raised.surface.default. |
+| `card.color.subtle.neutral.background.default` | `--card-color-subtle-neutral-background-default` | `#f7f8f8` | `#374043` | Fond de la carte subtle neutral au repos. |
+| `card.color.subtle.neutral.background.hovered` | `--card-color-subtle-neutral-background-hovered` | `#eaedee` | `#3f4a4d` | État survolé de card.color.subtle.neutral.background.default. |
+| `card.color.subtle.neutral.background.pressed` | `--card-color-subtle-neutral-background-pressed` | `#d8dedf` | `#49585b` | État pressé de card.color.subtle.neutral.background.default. |
+| `card.color.subtle.comete.background.default` | `--card-color-subtle-comete-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle comete au repos. |
+| `card.color.subtle.comete.background.hovered` | `--card-color-subtle-comete-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.color.subtle.comete.background.default. |
+| `card.color.subtle.comete.background.pressed` | `--card-color-subtle-comete-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.color.subtle.comete.background.default. |
+| `card.color.subtle.brand.background.default` | `--card-color-subtle-brand-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle brand au repos. |
+| `card.color.subtle.brand.background.hovered` | `--card-color-subtle-brand-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.color.subtle.brand.background.default. |
+| `card.color.subtle.brand.background.pressed` | `--card-color-subtle-brand-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.color.subtle.brand.background.default. |
+| `card.color.subtle.success.background.default` | `--card-color-subtle-success-background-default` | `#d0fbe2` | `#245041` | Fond de la carte subtle success au repos. |
+| `card.color.subtle.success.background.hovered` | `--card-color-subtle-success-background-hovered` | `#a4f6ca` | `#036240` | État survolé de card.color.subtle.success.background.default. |
+| `card.color.subtle.success.background.pressed` | `--card-color-subtle-success-background-pressed` | `#6aebae` | `#00784d` | État pressé de card.color.subtle.success.background.default. |
+| `card.color.subtle.warning.background.default` | `--card-color-subtle-warning-background-default` | `#fff6d4` | `#7e4210` | Fond de la carte subtle warning au repos. |
+| `card.color.subtle.warning.background.hovered` | `--card-color-subtle-warning-background-hovered` | `#ffe8a9` | `#9c4f10` | État survolé de card.color.subtle.warning.background.default. |
+| `card.color.subtle.warning.background.pressed` | `--card-color-subtle-warning-background-pressed` | `#ffd672` | `#c56509` | État pressé de card.color.subtle.warning.background.default. |
+| `card.color.subtle.critical.background.default` | `--card-color-subtle-critical-background-default` | `#ffe1e1` | `#821a1a` | Fond de la carte subtle critical au repos. |
+| `card.color.subtle.critical.background.hovered` | `--card-color-subtle-critical-background-hovered` | `#ffc8c8` | `#9d1717` | État survolé de card.color.subtle.critical.background.default. |
+| `card.color.subtle.critical.background.pressed` | `--card-color-subtle-critical-background-pressed` | `#ffa2a2` | `#be1717` | État pressé de card.color.subtle.critical.background.default. |
+| `card.color.subtle.information.background.default` | `--card-color-subtle-information-background-default` | `#ddf1ff` | `#034477` | Fond de la carte subtle information au repos. |
+| `card.color.subtle.information.background.hovered` | `--card-color-subtle-information-background-hovered` | `#b4e3ff` | `#005391` | État survolé de card.color.subtle.information.background.default. |
+| `card.color.subtle.information.background.pressed` | `--card-color-subtle-information-background-pressed` | `#71cdff` | `#0060b0` | État pressé de card.color.subtle.information.background.default. |
+| `card.color.subtle.accent.purple.background.default` | `--card-color-subtle-accent-purple-background-default` | `#e6e8f9` | `#453d72` | Fond de la carte subtle accent purple au repos. |
+| `card.color.subtle.accent.purple.background.hovered` | `--card-color-subtle-accent-purple-background-hovered` | `#d1d4f4` | `#51458e` | État survolé de card.color.subtle.accent.purple.background.default. |
+| `card.color.subtle.accent.purple.background.pressed` | `--card-color-subtle-accent-purple-background-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de card.color.subtle.accent.purple.background.default. |
+| `card.color.subtle.accent.teal.background.default` | `--card-color-subtle-accent-teal-background-default` | `#d5f1f8` | `#1f435a` | Fond de la carte subtle accent teal au repos. |
+| `card.color.subtle.accent.teal.background.hovered` | `--card-color-subtle-accent-teal-background-hovered` | `#afe3f2` | `#215069` | État survolé de card.color.subtle.accent.teal.background.default. |
+| `card.color.subtle.accent.teal.background.pressed` | `--card-color-subtle-accent-teal-background-pressed` | `#79cee7` | `#1e6080` | État pressé de card.color.subtle.accent.teal.background.default. |
+| `card.color.subtle.accent.turquoise.background.default` | `--card-color-subtle-accent-turquoise-background-default` | `#c0fffc` | `#045d5d` | Fond de la carte subtle accent turquoise au repos. |
+| `card.color.subtle.accent.turquoise.background.hovered` | `--card-color-subtle-accent-turquoise-background-hovered` | `#81fffb` | `#007271` | État survolé de card.color.subtle.accent.turquoise.background.default. |
+| `card.color.subtle.accent.turquoise.background.pressed` | `--card-color-subtle-accent-turquoise-background-pressed` | `#3afff9` | `#00918d` | État pressé de card.color.subtle.accent.turquoise.background.default. |
+| `card.color.subtle.accent.magenta.background.default` | `--card-color-subtle-accent-magenta-background-default` | `#f9eaf5` | `#762550` | Fond de la carte subtle accent magenta au repos. |
+| `card.color.subtle.accent.magenta.background.hovered` | `--card-color-subtle-accent-magenta-background-hovered` | `#f6d4eb` | `#8d275d` | État survolé de card.color.subtle.accent.magenta.background.default. |
+| `card.color.subtle.accent.magenta.background.pressed` | `--card-color-subtle-accent-magenta-background-pressed` | `#efb2da` | `#aa2c6f` | État pressé de card.color.subtle.accent.magenta.background.default. |
+| `card.color.subtle.accent.blue-grey.background.default` | `--card-color-subtle-accent-blue-grey-background-default` | `#eaedf4` | `#2c374b` | Fond de la carte subtle accent blue-grey au repos. |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `--card-color-subtle-accent-blue-grey-background-hovered` | `#d1d9e6` | `#32415a` | État survolé de card.color.subtle.accent.blue-grey.background.default. |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `--card-color-subtle-accent-blue-grey-background-pressed` | `#a8b9d1` | `#384b6c` | État pressé de card.color.subtle.accent.blue-grey.background.default. |
 | `card.drag-handle.color.icon` | `--card-drag-handle-color-icon` | `#6f8488` | = | Icône de la poignée de glissement d’une carte. |
 | `card.drag-handle.size.icon` | `--card-drag-handle-size-icon` | `16px` | = | Taille de l’icône de la poignée de glissement d’une carte. |
+| `card.duration.transition` | `--card-duration-transition` | `100ms` | = | Durée des transitions de couleur et d’ombre d’une carte actionnable. |
+| `card.easing.transition` | `--card-easing-transition` | `cubic-bezier(0.2, 0, 0.38, 0.9)` | = | Courbe des transitions de couleur et d’ombre d’une carte actionnable. |
+| `card.elevation.bold` | `--card-elevation-bold` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte bold, constante dans tous ses états. |
+| `card.elevation.dragged` | `--card-elevation-dragged` | `0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f` | = | Ombre d’une carte en cours de glissement, toutes apparences. |
+| `card.elevation.outlined.hovered` | `--card-elevation-outlined-hovered` | `0px 1px 2px 0px #1e366114, 0px 2px 6px 2px #1e366114` | = | Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence. |
+| `card.elevation.outlined.pressed` | `--card-elevation-outlined-pressed` | `0px 0px 0px 0px #00000000, 0px 0px 0px 0px #00000000` | = | Ombre à l’appui d’une carte outlined actionnable. |
+| `card.elevation.raised` | `--card-elevation-raised` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte raised, constante dans tous ses états. |
+| `card.opacity.disabled` | `--card-opacity-disabled` | `0.38` | = | Opacité d’une carte désactivée, posée sur la carte entière. |
+| `card.radius` | `--card-radius` | `8px` | = | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
 | `card.skeleton.spacing.gap` | `--card-skeleton-spacing-gap` | `8px` | = | Écart entre les squelettes d’une carte en chargement. |
 | `card.skeleton.spacing.padding` | `--card-skeleton-spacing-padding` | `16px` | = | Marge intérieure d’une carte en chargement. |
 
@@ -1600,7 +1600,7 @@ Tokens du Spinner : tailles et couleurs.
 | `spinner.color.comete.light` | `--spinner-color-comete-light` | `#fff146` | = | Dégradé comète, pointe de la queue (repris du logo) |
 | `spinner.color.comete.dark` | `--spinner-color-comete-dark` | `#f8bf01` | = | Dégradé comète, tête (repris du logo) |
 
-## Primitives (388)
+## Primitives (391)
 
 ### duration
 
@@ -1625,6 +1625,16 @@ Courbes d’accélération des animations.
 | `easing.exit` | `--easing-exit` | `cubic-bezier(0.2, 0, 1, 0.9)` | = | Courbe des éléments qui quittent l’écran. |
 | `easing.emphasized` | `--easing-emphasized` | `cubic-bezier(0.23, 1, 0.32, 1)` | = | Décélération marquée : départ rapide, arrivée longue et douce. Pour un indicateur de sélection ou un changement d’état qui doit paraître immédiat. Exemple : indicateur de la SideNav. |
 | `easing.linear` | `--easing-linear` | `linear` | = | Vitesse constante. Exemples : Spinner, ProgressBar. |
+
+### border-width
+
+Épaisseurs de bordure par rôle. Les tokens de composant pointent dessus plutôt que sur une taille.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `border-width.default` | `--border-width-default` | `1px` | = | Épaisseur des contours et des filets. Exemples : Card outlined, panneau latéral, barre de page. Pour une sélection ou un focus, utiliser border-width.selected ou border-width.focused. |
+| `border-width.selected` | `--border-width-selected` | `2px` | = | Épaisseur de la bordure d’un élément sélectionné. Exemples : Card sélectionnée, tuile choisie. À combiner avec border.selected.default. |
+| `border-width.focused` | `--border-width-focused` | `2px` | = | Épaisseur de l’anneau de focus clavier. Exemples : Button, Card, champ. À combiner avec border.focused.default. |
 
 ### breakpoint
 
@@ -3144,195 +3154,195 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `button.color.selected.background.default` | `button.color.selected.text.default` | 4,5 | 6,06 | 8,92 |
 | `button.color.selected.background.hovered` | `button.color.selected.text.default` | 4,5 | 5,36 | 6,62 |
 | `button.color.selected.background.pressed` | `button.color.selected.text.default` | 4,5 | 4,42 ✗ | 5,36 |
-| `card.raised.color.surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `card.raised.color.surface.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 9,92 |
-| `card.raised.color.surface.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 5,42 |
-| `card.raised.color.surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `card.raised.color.surface.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,72 |
-| `card.raised.color.surface.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 3,13 ✗ |
-| `card.raised.color.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
-| `card.raised.color.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 8,97 |
-| `card.raised.color.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 4,90 |
-| `card.subtle.neutral.color.background.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
-| `card.subtle.neutral.color.background.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
-| `card.subtle.neutral.color.background.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
-| `card.subtle.neutral.color.background.default` | `text.default.subtle.default` | 4,5 | 6,97 | 5,76 |
-| `card.subtle.neutral.color.background.hovered` | `text.default.subtle.default` | 4,5 | 6,31 | 4,96 |
-| `card.subtle.neutral.color.background.pressed` | `text.default.subtle.default` | 4,5 | 5,45 | 4,02 ✗ |
-| `card.subtle.neutral.color.background.default` | `icon.neutral.bold` | 3 | 6,97 | 9,03 |
-| `card.subtle.neutral.color.background.hovered` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
-| `card.subtle.neutral.color.background.pressed` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
-| `card.subtle.comete.color.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
-| `card.subtle.comete.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `card.subtle.comete.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
-| `card.subtle.comete.color.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
-| `card.subtle.comete.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
-| `card.subtle.comete.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
-| `card.subtle.comete.color.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
-| `card.subtle.comete.color.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
-| `card.subtle.comete.color.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
-| `card.subtle.brand.color.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
-| `card.subtle.brand.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `card.subtle.brand.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
-| `card.subtle.brand.color.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
-| `card.subtle.brand.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
-| `card.subtle.brand.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
-| `card.subtle.brand.color.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
-| `card.subtle.brand.color.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
-| `card.subtle.brand.color.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
-| `card.subtle.success.color.background.default` | `text.default.boldest.default` | 4,5 | 12,85 | 8,59 |
-| `card.subtle.success.color.background.hovered` | `text.default.boldest.default` | 4,5 | 11,49 | 6,99 |
-| `card.subtle.success.color.background.pressed` | `text.default.boldest.default` | 4,5 | 9,75 | 5,20 |
-| `card.subtle.success.color.background.default` | `text.default.subtle.default` | 4,5 | 6,56 | 4,95 |
-| `card.subtle.success.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,87 | 4,03 ✗ |
-| `card.subtle.success.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,98 | 3,00 ✗ |
-| `card.subtle.success.color.background.default` | `icon.neutral.bold` | 3 | 6,56 | 7,76 |
-| `card.subtle.success.color.background.hovered` | `icon.neutral.bold` | 3 | 5,87 | 6,32 |
-| `card.subtle.success.color.background.pressed` | `icon.neutral.bold` | 3 | 4,98 | 4,70 |
-| `card.subtle.warning.color.background.default` | `text.default.boldest.default` | 4,5 | 13,40 | 7,38 |
-| `card.subtle.warning.color.background.hovered` | `text.default.boldest.default` | 4,5 | 12,01 | 5,58 |
-| `card.subtle.warning.color.background.pressed` | `text.default.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
-| `card.subtle.warning.color.background.default` | `text.default.subtle.default` | 4,5 | 6,85 | 4,26 ✗ |
-| `card.subtle.warning.color.background.hovered` | `text.default.subtle.default` | 4,5 | 6,14 | 3,22 ✗ |
-| `card.subtle.warning.color.background.pressed` | `text.default.subtle.default` | 4,5 | 5,34 | 2,17 ✗ |
-| `card.subtle.warning.color.background.default` | `icon.neutral.bold` | 3 | 6,85 | 6,67 |
-| `card.subtle.warning.color.background.hovered` | `icon.neutral.bold` | 3 | 6,14 | 5,04 |
-| `card.subtle.warning.color.background.pressed` | `icon.neutral.bold` | 3 | 5,34 | 3,41 |
-| `card.subtle.critical.color.background.default` | `text.default.boldest.default` | 4,5 | 11,83 | 9,35 |
-| `card.subtle.critical.color.background.hovered` | `text.default.boldest.default` | 4,5 | 9,92 | 7,68 |
-| `card.subtle.critical.color.background.pressed` | `text.default.boldest.default` | 4,5 | 7,57 | 5,94 |
-| `card.subtle.critical.color.background.default` | `text.default.subtle.default` | 4,5 | 6,05 | 5,39 |
-| `card.subtle.critical.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,07 | 4,43 ✗ |
-| `card.subtle.critical.color.background.pressed` | `text.default.subtle.default` | 4,5 | 3,87 ✗ | 3,43 ✗ |
-| `card.subtle.critical.color.background.default` | `icon.neutral.bold` | 3 | 6,05 | 8,45 |
-| `card.subtle.critical.color.background.hovered` | `icon.neutral.bold` | 3 | 5,07 | 6,95 |
-| `card.subtle.critical.color.background.pressed` | `icon.neutral.bold` | 3 | 3,87 | 5,37 |
-| `card.subtle.information.color.background.default` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
-| `card.subtle.information.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
-| `card.subtle.information.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,21 | 5,98 |
-| `card.subtle.information.color.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,43 |
-| `card.subtle.information.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,43 | 4,30 ✗ |
-| `card.subtle.information.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,20 ✗ | 3,45 ✗ |
-| `card.subtle.information.color.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,51 |
-| `card.subtle.information.color.background.hovered` | `icon.neutral.bold` | 3 | 5,43 | 6,74 |
-| `card.subtle.information.color.background.pressed` | `icon.neutral.bold` | 3 | 4,20 | 5,41 |
-| `card.subtle.accent.purple.color.background.default` | `text.default.boldest.default` | 4,5 | 11,95 | 9,12 |
-| `card.subtle.accent.purple.color.background.hovered` | `text.default.boldest.default` | 4,5 | 9,98 | 7,62 |
-| `card.subtle.accent.purple.color.background.pressed` | `text.default.boldest.default` | 4,5 | 7,63 | 6,21 |
-| `card.subtle.accent.purple.color.background.default` | `text.default.subtle.default` | 4,5 | 6,10 | 5,26 |
-| `card.subtle.accent.purple.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,10 | 4,39 ✗ |
-| `card.subtle.accent.purple.color.background.pressed` | `text.default.subtle.default` | 4,5 | 3,90 ✗ | 3,58 ✗ |
-| `card.subtle.accent.purple.color.background.default` | `icon.neutral.bold` | 3 | 6,10 | 8,25 |
-| `card.subtle.accent.purple.color.background.hovered` | `icon.neutral.bold` | 3 | 5,10 | 6,89 |
-| `card.subtle.accent.purple.color.background.pressed` | `icon.neutral.bold` | 3 | 3,90 | 5,61 |
-| `card.subtle.accent.teal.color.background.default` | `text.default.boldest.default` | 4,5 | 12,29 | 9,83 |
-| `card.subtle.accent.teal.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,44 | 8,17 |
-| `card.subtle.accent.teal.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,16 | 6,49 |
-| `card.subtle.accent.teal.color.background.default` | `text.default.subtle.default` | 4,5 | 6,28 | 5,67 |
-| `card.subtle.accent.teal.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,33 | 4,71 |
-| `card.subtle.accent.teal.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,17 ✗ | 3,75 ✗ |
-| `card.subtle.accent.teal.color.background.default` | `icon.neutral.bold` | 3 | 6,28 | 8,88 |
-| `card.subtle.accent.teal.color.background.hovered` | `icon.neutral.bold` | 3 | 5,33 | 7,39 |
-| `card.subtle.accent.teal.color.background.pressed` | `icon.neutral.bold` | 3 | 4,17 | 5,87 |
-| `card.subtle.accent.turquoise.color.background.default` | `text.default.boldest.default` | 4,5 | 13,10 | 7,23 |
-| `card.subtle.accent.turquoise.color.background.hovered` | `text.default.boldest.default` | 4,5 | 12,19 | 5,41 |
-| `card.subtle.accent.turquoise.color.background.pressed` | `text.default.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
-| `card.subtle.accent.turquoise.color.background.default` | `text.default.subtle.default` | 4,5 | 6,70 | 4,17 ✗ |
-| `card.subtle.accent.turquoise.color.background.hovered` | `text.default.subtle.default` | 4,5 | 6,23 | 3,12 ✗ |
-| `card.subtle.accent.turquoise.color.background.pressed` | `text.default.subtle.default` | 4,5 | 5,95 | 2,10 ✗ |
-| `card.subtle.accent.turquoise.color.background.default` | `icon.neutral.bold` | 3 | 6,70 | 6,54 |
-| `card.subtle.accent.turquoise.color.background.hovered` | `icon.neutral.bold` | 3 | 6,23 | 4,90 |
-| `card.subtle.accent.turquoise.color.background.pressed` | `icon.neutral.bold` | 3 | 5,95 | 3,28 |
-| `card.subtle.accent.magenta.color.background.default` | `text.default.boldest.default` | 4,5 | 12,53 | 9,18 |
-| `card.subtle.accent.magenta.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,74 | 7,65 |
-| `card.subtle.accent.magenta.color.background.pressed` | `text.default.boldest.default` | 4,5 | 8,33 | 5,98 |
-| `card.subtle.accent.magenta.color.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,30 |
-| `card.subtle.accent.magenta.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,49 | 4,41 ✗ |
-| `card.subtle.accent.magenta.color.background.pressed` | `text.default.subtle.default` | 4,5 | 4,26 ✗ | 3,45 ✗ |
-| `card.subtle.accent.magenta.color.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,30 |
-| `card.subtle.accent.magenta.color.background.hovered` | `icon.neutral.bold` | 3 | 5,49 | 6,92 |
-| `card.subtle.accent.magenta.color.background.pressed` | `icon.neutral.bold` | 3 | 4,26 | 5,41 |
-| `card.subtle.accent.blue-grey.color.background.default` | `text.default.boldest.default` | 4,5 | 12,39 | 11,25 |
-| `card.subtle.accent.blue-grey.color.background.hovered` | `text.default.boldest.default` | 4,5 | 10,22 | 9,68 |
-| `card.subtle.accent.blue-grey.color.background.pressed` | `text.default.boldest.default` | 4,5 | 7,28 | 8,25 |
-| `card.subtle.accent.blue-grey.color.background.default` | `text.default.subtle.default` | 4,5 | 6,33 | 6,49 |
-| `card.subtle.accent.blue-grey.color.background.hovered` | `text.default.subtle.default` | 4,5 | 5,22 | 5,58 |
-| `card.subtle.accent.blue-grey.color.background.pressed` | `text.default.subtle.default` | 4,5 | 3,72 ✗ | 4,76 |
-| `card.subtle.accent.blue-grey.color.background.default` | `icon.neutral.bold` | 3 | 6,33 | 10,17 |
-| `card.subtle.accent.blue-grey.color.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
-| `card.subtle.accent.blue-grey.color.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
-| `card.bold.neutral.color.background.default` | `card.bold.neutral.color.text` | 4,5 | 7,42 | 5,58 |
-| `card.bold.neutral.color.background.hovered` | `card.bold.neutral.color.text` | 4,5 | 9,14 | 3,94 ✗ |
-| `card.bold.neutral.color.background.pressed` | `card.bold.neutral.color.text` | 4,5 | 10,62 | 2,76 ✗ |
-| `card.bold.neutral.color.background.default` | `card.bold.neutral.color.icon` | 3 | 7,42 | 5,58 |
-| `card.bold.neutral.color.background.hovered` | `card.bold.neutral.color.icon` | 3 | 9,14 | 3,94 |
-| `card.bold.neutral.color.background.pressed` | `card.bold.neutral.color.icon` | 3 | 10,62 | 2,76 ✗ |
-| `card.bold.comete.color.background.default` | `card.bold.comete.color.text` | 4,5 | 5,34 | 5,34 |
-| `card.bold.comete.color.background.hovered` | `card.bold.comete.color.text` | 4,5 | 7,19 | 4,03 ✗ |
-| `card.bold.comete.color.background.pressed` | `card.bold.comete.color.text` | 4,5 | 8,88 | 2,96 ✗ |
-| `card.bold.comete.color.background.default` | `card.bold.comete.color.icon` | 3 | 5,34 | 5,34 |
-| `card.bold.comete.color.background.hovered` | `card.bold.comete.color.icon` | 3 | 7,19 | 4,03 |
-| `card.bold.comete.color.background.pressed` | `card.bold.comete.color.icon` | 3 | 8,88 | 2,96 ✗ |
-| `card.bold.brand.color.background.default` | `card.bold.brand.color.text` | 4,5 | 5,34 | 4,03 ✗ |
-| `card.bold.brand.color.background.hovered` | `card.bold.brand.color.text` | 4,5 | 7,19 | 2,96 ✗ |
-| `card.bold.brand.color.background.pressed` | `card.bold.brand.color.text` | 4,5 | 8,88 | 2,16 ✗ |
-| `card.bold.brand.color.background.default` | `card.bold.brand.color.icon` | 3 | 5,34 | 4,03 |
-| `card.bold.brand.color.background.hovered` | `card.bold.brand.color.icon` | 3 | 7,19 | 2,96 ✗ |
-| `card.bold.brand.color.background.pressed` | `card.bold.brand.color.icon` | 3 | 8,88 | 2,16 ✗ |
-| `card.bold.success.color.background.default` | `card.bold.success.color.text` | 4,5 | 5,54 | 5,54 |
-| `card.bold.success.color.background.hovered` | `card.bold.success.color.text` | 4,5 | 7,43 | 3,59 ✗ |
-| `card.bold.success.color.background.pressed` | `card.bold.success.color.text` | 4,5 | 9,14 | 2,41 ✗ |
-| `card.bold.success.color.background.default` | `card.bold.success.color.icon` | 3 | 5,54 | 5,54 |
-| `card.bold.success.color.background.hovered` | `card.bold.success.color.icon` | 3 | 7,43 | 3,59 |
-| `card.bold.success.color.background.pressed` | `card.bold.success.color.icon` | 3 | 9,14 | 2,41 ✗ |
-| `card.bold.warning.color.background.default` | `card.bold.warning.color.text` | 4,5 | 8,44 | 8,44 |
-| `card.bold.warning.color.background.hovered` | `card.bold.warning.color.text` | 4,5 | 7,04 | 10,45 |
-| `card.bold.warning.color.background.pressed` | `card.bold.warning.color.text` | 4,5 | 5,88 | 12,01 |
-| `card.bold.warning.color.background.default` | `card.bold.warning.color.icon` | 3 | 8,44 | 8,44 |
-| `card.bold.warning.color.background.hovered` | `card.bold.warning.color.icon` | 3 | 7,04 | 10,45 |
-| `card.bold.warning.color.background.pressed` | `card.bold.warning.color.icon` | 3 | 5,88 | 12,01 |
-| `card.bold.critical.color.background.default` | `card.bold.critical.color.text` | 4,5 | 4,73 | 4,73 |
-| `card.bold.critical.color.background.hovered` | `card.bold.critical.color.text` | 4,5 | 6,32 | 3,71 ✗ |
-| `card.bold.critical.color.background.pressed` | `card.bold.critical.color.text` | 4,5 | 8,18 | 2,78 ✗ |
-| `card.bold.critical.color.background.default` | `card.bold.critical.color.icon` | 3 | 4,73 | 4,73 |
-| `card.bold.critical.color.background.hovered` | `card.bold.critical.color.icon` | 3 | 6,32 | 3,71 |
-| `card.bold.critical.color.background.pressed` | `card.bold.critical.color.icon` | 3 | 8,18 | 2,78 ✗ |
-| `card.bold.information.color.background.default` | `card.bold.information.color.text` | 4,5 | 4,58 | 4,58 |
-| `card.bold.information.color.background.hovered` | `card.bold.information.color.text` | 4,5 | 6,36 | 2,95 ✗ |
-| `card.bold.information.color.background.pressed` | `card.bold.information.color.text` | 4,5 | 7,94 | 2,30 ✗ |
-| `card.bold.information.color.background.default` | `card.bold.information.color.icon` | 3 | 4,58 | 4,58 |
-| `card.bold.information.color.background.hovered` | `card.bold.information.color.icon` | 3 | 6,36 | 2,95 ✗ |
-| `card.bold.information.color.background.pressed` | `card.bold.information.color.icon` | 3 | 7,94 | 2,30 ✗ |
-| `card.bold.accent.purple.color.background.default` | `card.bold.accent.purple.color.text` | 4,5 | 5,19 | 5,19 |
-| `card.bold.accent.purple.color.background.hovered` | `card.bold.accent.purple.color.text` | 4,5 | 6,60 | 3,97 ✗ |
-| `card.bold.accent.purple.color.background.pressed` | `card.bold.accent.purple.color.text` | 4,5 | 9,71 | 2,67 ✗ |
-| `card.bold.accent.purple.color.background.default` | `card.bold.accent.purple.color.icon` | 3 | 5,19 | 5,19 |
-| `card.bold.accent.purple.color.background.hovered` | `card.bold.accent.purple.color.icon` | 3 | 6,60 | 3,97 |
-| `card.bold.accent.purple.color.background.pressed` | `card.bold.accent.purple.color.icon` | 3 | 9,71 | 2,67 ✗ |
-| `card.bold.accent.teal.color.background.default` | `card.bold.accent.teal.color.text` | 4,5 | 5,14 | 3,57 ✗ |
-| `card.bold.accent.teal.color.background.hovered` | `card.bold.accent.teal.color.text` | 4,5 | 6,91 | 2,45 ✗ |
-| `card.bold.accent.teal.color.background.pressed` | `card.bold.accent.teal.color.text` | 4,5 | 8,69 | 1,78 ✗ |
-| `card.bold.accent.teal.color.background.default` | `card.bold.accent.teal.color.icon` | 3 | 5,14 | 3,57 |
-| `card.bold.accent.teal.color.background.hovered` | `card.bold.accent.teal.color.icon` | 3 | 6,91 | 2,45 ✗ |
-| `card.bold.accent.teal.color.background.pressed` | `card.bold.accent.teal.color.icon` | 3 | 8,69 | 1,78 ✗ |
-| `card.bold.accent.turquoise.color.background.default` | `card.bold.accent.turquoise.color.text` | 4,5 | 2,50 ✗ | 2,50 ✗ |
-| `card.bold.accent.turquoise.color.background.hovered` | `card.bold.accent.turquoise.color.text` | 4,5 | 3,86 ✗ | 1,64 ✗ |
-| `card.bold.accent.turquoise.color.background.pressed` | `card.bold.accent.turquoise.color.text` | 4,5 | 5,76 | 1,27 ✗ |
-| `card.bold.accent.turquoise.color.background.default` | `card.bold.accent.turquoise.color.icon` | 3 | 2,50 ✗ | 2,50 ✗ |
-| `card.bold.accent.turquoise.color.background.hovered` | `card.bold.accent.turquoise.color.icon` | 3 | 3,86 | 1,64 ✗ |
-| `card.bold.accent.turquoise.color.background.pressed` | `card.bold.accent.turquoise.color.icon` | 3 | 5,76 | 1,27 ✗ |
-| `card.bold.accent.magenta.color.background.default` | `card.bold.accent.magenta.color.text` | 4,5 | 4,76 | 4,76 |
-| `card.bold.accent.magenta.color.background.hovered` | `card.bold.accent.magenta.color.text` | 4,5 | 6,37 | 3,32 ✗ |
-| `card.bold.accent.magenta.color.background.pressed` | `card.bold.accent.magenta.color.text` | 4,5 | 8,14 | 2,55 ✗ |
-| `card.bold.accent.magenta.color.background.default` | `card.bold.accent.magenta.color.icon` | 3 | 4,76 | 4,76 |
-| `card.bold.accent.magenta.color.background.hovered` | `card.bold.accent.magenta.color.icon` | 3 | 6,37 | 3,32 |
-| `card.bold.accent.magenta.color.background.pressed` | `card.bold.accent.magenta.color.icon` | 3 | 8,14 | 2,55 ✗ |
-| `card.bold.accent.blue-grey.color.background.default` | `card.bold.accent.blue-grey.color.text` | 4,5 | 6,66 | 6,66 |
-| `card.bold.accent.blue-grey.color.background.hovered` | `card.bold.accent.blue-grey.color.text` | 4,5 | 8,78 | 4,71 |
-| `card.bold.accent.blue-grey.color.background.pressed` | `card.bold.accent.blue-grey.color.text` | 4,5 | 10,30 | 3,15 ✗ |
-| `card.bold.accent.blue-grey.color.background.default` | `card.bold.accent.blue-grey.color.icon` | 3 | 6,66 | 6,66 |
-| `card.bold.accent.blue-grey.color.background.hovered` | `card.bold.accent.blue-grey.color.icon` | 3 | 8,78 | 4,71 |
-| `card.bold.accent.blue-grey.color.background.pressed` | `card.bold.accent.blue-grey.color.icon` | 3 | 10,30 | 3,15 |
+| `card.color.bold.neutral.background.default` | `card.color.bold.neutral.text` | 4,5 | 7,42 | 5,58 |
+| `card.color.bold.neutral.background.hovered` | `card.color.bold.neutral.text` | 4,5 | 9,14 | 3,94 ✗ |
+| `card.color.bold.neutral.background.pressed` | `card.color.bold.neutral.text` | 4,5 | 10,62 | 2,76 ✗ |
+| `card.color.bold.neutral.background.default` | `card.color.bold.neutral.icon` | 3 | 7,42 | 5,58 |
+| `card.color.bold.neutral.background.hovered` | `card.color.bold.neutral.icon` | 3 | 9,14 | 3,94 |
+| `card.color.bold.neutral.background.pressed` | `card.color.bold.neutral.icon` | 3 | 10,62 | 2,76 ✗ |
+| `card.color.bold.comete.background.default` | `card.color.bold.comete.text` | 4,5 | 5,34 | 5,34 |
+| `card.color.bold.comete.background.hovered` | `card.color.bold.comete.text` | 4,5 | 7,19 | 4,03 ✗ |
+| `card.color.bold.comete.background.pressed` | `card.color.bold.comete.text` | 4,5 | 8,88 | 2,96 ✗ |
+| `card.color.bold.comete.background.default` | `card.color.bold.comete.icon` | 3 | 5,34 | 5,34 |
+| `card.color.bold.comete.background.hovered` | `card.color.bold.comete.icon` | 3 | 7,19 | 4,03 |
+| `card.color.bold.comete.background.pressed` | `card.color.bold.comete.icon` | 3 | 8,88 | 2,96 ✗ |
+| `card.color.bold.brand.background.default` | `card.color.bold.brand.text` | 4,5 | 5,34 | 4,03 ✗ |
+| `card.color.bold.brand.background.hovered` | `card.color.bold.brand.text` | 4,5 | 7,19 | 2,96 ✗ |
+| `card.color.bold.brand.background.pressed` | `card.color.bold.brand.text` | 4,5 | 8,88 | 2,16 ✗ |
+| `card.color.bold.brand.background.default` | `card.color.bold.brand.icon` | 3 | 5,34 | 4,03 |
+| `card.color.bold.brand.background.hovered` | `card.color.bold.brand.icon` | 3 | 7,19 | 2,96 ✗ |
+| `card.color.bold.brand.background.pressed` | `card.color.bold.brand.icon` | 3 | 8,88 | 2,16 ✗ |
+| `card.color.bold.success.background.default` | `card.color.bold.success.text` | 4,5 | 5,54 | 5,54 |
+| `card.color.bold.success.background.hovered` | `card.color.bold.success.text` | 4,5 | 7,43 | 3,59 ✗ |
+| `card.color.bold.success.background.pressed` | `card.color.bold.success.text` | 4,5 | 9,14 | 2,41 ✗ |
+| `card.color.bold.success.background.default` | `card.color.bold.success.icon` | 3 | 5,54 | 5,54 |
+| `card.color.bold.success.background.hovered` | `card.color.bold.success.icon` | 3 | 7,43 | 3,59 |
+| `card.color.bold.success.background.pressed` | `card.color.bold.success.icon` | 3 | 9,14 | 2,41 ✗ |
+| `card.color.bold.warning.background.default` | `card.color.bold.warning.text` | 4,5 | 8,44 | 8,44 |
+| `card.color.bold.warning.background.hovered` | `card.color.bold.warning.text` | 4,5 | 7,04 | 10,45 |
+| `card.color.bold.warning.background.pressed` | `card.color.bold.warning.text` | 4,5 | 5,88 | 12,01 |
+| `card.color.bold.warning.background.default` | `card.color.bold.warning.icon` | 3 | 8,44 | 8,44 |
+| `card.color.bold.warning.background.hovered` | `card.color.bold.warning.icon` | 3 | 7,04 | 10,45 |
+| `card.color.bold.warning.background.pressed` | `card.color.bold.warning.icon` | 3 | 5,88 | 12,01 |
+| `card.color.bold.critical.background.default` | `card.color.bold.critical.text` | 4,5 | 4,73 | 4,73 |
+| `card.color.bold.critical.background.hovered` | `card.color.bold.critical.text` | 4,5 | 6,32 | 3,71 ✗ |
+| `card.color.bold.critical.background.pressed` | `card.color.bold.critical.text` | 4,5 | 8,18 | 2,78 ✗ |
+| `card.color.bold.critical.background.default` | `card.color.bold.critical.icon` | 3 | 4,73 | 4,73 |
+| `card.color.bold.critical.background.hovered` | `card.color.bold.critical.icon` | 3 | 6,32 | 3,71 |
+| `card.color.bold.critical.background.pressed` | `card.color.bold.critical.icon` | 3 | 8,18 | 2,78 ✗ |
+| `card.color.bold.information.background.default` | `card.color.bold.information.text` | 4,5 | 4,58 | 4,58 |
+| `card.color.bold.information.background.hovered` | `card.color.bold.information.text` | 4,5 | 6,36 | 2,95 ✗ |
+| `card.color.bold.information.background.pressed` | `card.color.bold.information.text` | 4,5 | 7,94 | 2,30 ✗ |
+| `card.color.bold.information.background.default` | `card.color.bold.information.icon` | 3 | 4,58 | 4,58 |
+| `card.color.bold.information.background.hovered` | `card.color.bold.information.icon` | 3 | 6,36 | 2,95 ✗ |
+| `card.color.bold.information.background.pressed` | `card.color.bold.information.icon` | 3 | 7,94 | 2,30 ✗ |
+| `card.color.bold.accent.purple.background.default` | `card.color.bold.accent.purple.text` | 4,5 | 5,19 | 5,19 |
+| `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.text` | 4,5 | 6,60 | 3,97 ✗ |
+| `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.text` | 4,5 | 9,71 | 2,67 ✗ |
+| `card.color.bold.accent.purple.background.default` | `card.color.bold.accent.purple.icon` | 3 | 5,19 | 5,19 |
+| `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.icon` | 3 | 6,60 | 3,97 |
+| `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.icon` | 3 | 9,71 | 2,67 ✗ |
+| `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.text` | 4,5 | 5,14 | 3,57 ✗ |
+| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.text` | 4,5 | 6,91 | 2,45 ✗ |
+| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.text` | 4,5 | 8,69 | 1,78 ✗ |
+| `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.icon` | 3 | 5,14 | 3,57 |
+| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.icon` | 3 | 6,91 | 2,45 ✗ |
+| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.icon` | 3 | 8,69 | 1,78 ✗ |
+| `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.text` | 4,5 | 2,50 ✗ | 2,50 ✗ |
+| `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.text` | 4,5 | 3,86 ✗ | 1,64 ✗ |
+| `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.text` | 4,5 | 5,76 | 1,27 ✗ |
+| `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.icon` | 3 | 2,50 ✗ | 2,50 ✗ |
+| `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.icon` | 3 | 3,86 | 1,64 ✗ |
+| `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.icon` | 3 | 5,76 | 1,27 ✗ |
+| `card.color.bold.accent.magenta.background.default` | `card.color.bold.accent.magenta.text` | 4,5 | 4,76 | 4,76 |
+| `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.text` | 4,5 | 6,37 | 3,32 ✗ |
+| `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.text` | 4,5 | 8,14 | 2,55 ✗ |
+| `card.color.bold.accent.magenta.background.default` | `card.color.bold.accent.magenta.icon` | 3 | 4,76 | 4,76 |
+| `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.icon` | 3 | 6,37 | 3,32 |
+| `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.icon` | 3 | 8,14 | 2,55 ✗ |
+| `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.text` | 4,5 | 6,66 | 6,66 |
+| `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.text` | 4,5 | 8,78 | 4,71 |
+| `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.text` | 4,5 | 10,30 | 3,15 ✗ |
+| `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.icon` | 3 | 6,66 | 6,66 |
+| `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.icon` | 3 | 8,78 | 4,71 |
+| `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.icon` | 3 | 10,30 | 3,15 |
+| `card.color.raised.surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `card.color.raised.surface.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 9,92 |
+| `card.color.raised.surface.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 5,42 |
+| `card.color.raised.surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `card.color.raised.surface.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,72 |
+| `card.color.raised.surface.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 3,13 ✗ |
+| `card.color.raised.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
+| `card.color.raised.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 8,97 |
+| `card.color.raised.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 4,90 |
+| `card.color.subtle.neutral.background.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
+| `card.color.subtle.neutral.background.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `card.color.subtle.neutral.background.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `card.color.subtle.neutral.background.default` | `text.default.subtle.default` | 4,5 | 6,97 | 5,76 |
+| `card.color.subtle.neutral.background.hovered` | `text.default.subtle.default` | 4,5 | 6,31 | 4,96 |
+| `card.color.subtle.neutral.background.pressed` | `text.default.subtle.default` | 4,5 | 5,45 | 4,02 ✗ |
+| `card.color.subtle.neutral.background.default` | `icon.neutral.bold` | 3 | 6,97 | 9,03 |
+| `card.color.subtle.neutral.background.hovered` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
+| `card.color.subtle.neutral.background.pressed` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
+| `card.color.subtle.comete.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `card.color.subtle.comete.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `card.color.subtle.comete.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `card.color.subtle.comete.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
+| `card.color.subtle.comete.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
+| `card.color.subtle.comete.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
+| `card.color.subtle.comete.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
+| `card.color.subtle.comete.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
+| `card.color.subtle.comete.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
+| `card.color.subtle.brand.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `card.color.subtle.brand.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `card.color.subtle.brand.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `card.color.subtle.brand.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
+| `card.color.subtle.brand.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
+| `card.color.subtle.brand.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
+| `card.color.subtle.brand.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
+| `card.color.subtle.brand.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
+| `card.color.subtle.brand.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
+| `card.color.subtle.success.background.default` | `text.default.boldest.default` | 4,5 | 12,85 | 8,59 |
+| `card.color.subtle.success.background.hovered` | `text.default.boldest.default` | 4,5 | 11,49 | 6,99 |
+| `card.color.subtle.success.background.pressed` | `text.default.boldest.default` | 4,5 | 9,75 | 5,20 |
+| `card.color.subtle.success.background.default` | `text.default.subtle.default` | 4,5 | 6,56 | 4,95 |
+| `card.color.subtle.success.background.hovered` | `text.default.subtle.default` | 4,5 | 5,87 | 4,03 ✗ |
+| `card.color.subtle.success.background.pressed` | `text.default.subtle.default` | 4,5 | 4,98 | 3,00 ✗ |
+| `card.color.subtle.success.background.default` | `icon.neutral.bold` | 3 | 6,56 | 7,76 |
+| `card.color.subtle.success.background.hovered` | `icon.neutral.bold` | 3 | 5,87 | 6,32 |
+| `card.color.subtle.success.background.pressed` | `icon.neutral.bold` | 3 | 4,98 | 4,70 |
+| `card.color.subtle.warning.background.default` | `text.default.boldest.default` | 4,5 | 13,40 | 7,38 |
+| `card.color.subtle.warning.background.hovered` | `text.default.boldest.default` | 4,5 | 12,01 | 5,58 |
+| `card.color.subtle.warning.background.pressed` | `text.default.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
+| `card.color.subtle.warning.background.default` | `text.default.subtle.default` | 4,5 | 6,85 | 4,26 ✗ |
+| `card.color.subtle.warning.background.hovered` | `text.default.subtle.default` | 4,5 | 6,14 | 3,22 ✗ |
+| `card.color.subtle.warning.background.pressed` | `text.default.subtle.default` | 4,5 | 5,34 | 2,17 ✗ |
+| `card.color.subtle.warning.background.default` | `icon.neutral.bold` | 3 | 6,85 | 6,67 |
+| `card.color.subtle.warning.background.hovered` | `icon.neutral.bold` | 3 | 6,14 | 5,04 |
+| `card.color.subtle.warning.background.pressed` | `icon.neutral.bold` | 3 | 5,34 | 3,41 |
+| `card.color.subtle.critical.background.default` | `text.default.boldest.default` | 4,5 | 11,83 | 9,35 |
+| `card.color.subtle.critical.background.hovered` | `text.default.boldest.default` | 4,5 | 9,92 | 7,68 |
+| `card.color.subtle.critical.background.pressed` | `text.default.boldest.default` | 4,5 | 7,57 | 5,94 |
+| `card.color.subtle.critical.background.default` | `text.default.subtle.default` | 4,5 | 6,05 | 5,39 |
+| `card.color.subtle.critical.background.hovered` | `text.default.subtle.default` | 4,5 | 5,07 | 4,43 ✗ |
+| `card.color.subtle.critical.background.pressed` | `text.default.subtle.default` | 4,5 | 3,87 ✗ | 3,43 ✗ |
+| `card.color.subtle.critical.background.default` | `icon.neutral.bold` | 3 | 6,05 | 8,45 |
+| `card.color.subtle.critical.background.hovered` | `icon.neutral.bold` | 3 | 5,07 | 6,95 |
+| `card.color.subtle.critical.background.pressed` | `icon.neutral.bold` | 3 | 3,87 | 5,37 |
+| `card.color.subtle.information.background.default` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `card.color.subtle.information.background.hovered` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `card.color.subtle.information.background.pressed` | `text.default.boldest.default` | 4,5 | 8,21 | 5,98 |
+| `card.color.subtle.information.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,43 |
+| `card.color.subtle.information.background.hovered` | `text.default.subtle.default` | 4,5 | 5,43 | 4,30 ✗ |
+| `card.color.subtle.information.background.pressed` | `text.default.subtle.default` | 4,5 | 4,20 ✗ | 3,45 ✗ |
+| `card.color.subtle.information.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,51 |
+| `card.color.subtle.information.background.hovered` | `icon.neutral.bold` | 3 | 5,43 | 6,74 |
+| `card.color.subtle.information.background.pressed` | `icon.neutral.bold` | 3 | 4,20 | 5,41 |
+| `card.color.subtle.accent.purple.background.default` | `text.default.boldest.default` | 4,5 | 11,95 | 9,12 |
+| `card.color.subtle.accent.purple.background.hovered` | `text.default.boldest.default` | 4,5 | 9,98 | 7,62 |
+| `card.color.subtle.accent.purple.background.pressed` | `text.default.boldest.default` | 4,5 | 7,63 | 6,21 |
+| `card.color.subtle.accent.purple.background.default` | `text.default.subtle.default` | 4,5 | 6,10 | 5,26 |
+| `card.color.subtle.accent.purple.background.hovered` | `text.default.subtle.default` | 4,5 | 5,10 | 4,39 ✗ |
+| `card.color.subtle.accent.purple.background.pressed` | `text.default.subtle.default` | 4,5 | 3,90 ✗ | 3,58 ✗ |
+| `card.color.subtle.accent.purple.background.default` | `icon.neutral.bold` | 3 | 6,10 | 8,25 |
+| `card.color.subtle.accent.purple.background.hovered` | `icon.neutral.bold` | 3 | 5,10 | 6,89 |
+| `card.color.subtle.accent.purple.background.pressed` | `icon.neutral.bold` | 3 | 3,90 | 5,61 |
+| `card.color.subtle.accent.teal.background.default` | `text.default.boldest.default` | 4,5 | 12,29 | 9,83 |
+| `card.color.subtle.accent.teal.background.hovered` | `text.default.boldest.default` | 4,5 | 10,44 | 8,17 |
+| `card.color.subtle.accent.teal.background.pressed` | `text.default.boldest.default` | 4,5 | 8,16 | 6,49 |
+| `card.color.subtle.accent.teal.background.default` | `text.default.subtle.default` | 4,5 | 6,28 | 5,67 |
+| `card.color.subtle.accent.teal.background.hovered` | `text.default.subtle.default` | 4,5 | 5,33 | 4,71 |
+| `card.color.subtle.accent.teal.background.pressed` | `text.default.subtle.default` | 4,5 | 4,17 ✗ | 3,75 ✗ |
+| `card.color.subtle.accent.teal.background.default` | `icon.neutral.bold` | 3 | 6,28 | 8,88 |
+| `card.color.subtle.accent.teal.background.hovered` | `icon.neutral.bold` | 3 | 5,33 | 7,39 |
+| `card.color.subtle.accent.teal.background.pressed` | `icon.neutral.bold` | 3 | 4,17 | 5,87 |
+| `card.color.subtle.accent.turquoise.background.default` | `text.default.boldest.default` | 4,5 | 13,10 | 7,23 |
+| `card.color.subtle.accent.turquoise.background.hovered` | `text.default.boldest.default` | 4,5 | 12,19 | 5,41 |
+| `card.color.subtle.accent.turquoise.background.pressed` | `text.default.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
+| `card.color.subtle.accent.turquoise.background.default` | `text.default.subtle.default` | 4,5 | 6,70 | 4,17 ✗ |
+| `card.color.subtle.accent.turquoise.background.hovered` | `text.default.subtle.default` | 4,5 | 6,23 | 3,12 ✗ |
+| `card.color.subtle.accent.turquoise.background.pressed` | `text.default.subtle.default` | 4,5 | 5,95 | 2,10 ✗ |
+| `card.color.subtle.accent.turquoise.background.default` | `icon.neutral.bold` | 3 | 6,70 | 6,54 |
+| `card.color.subtle.accent.turquoise.background.hovered` | `icon.neutral.bold` | 3 | 6,23 | 4,90 |
+| `card.color.subtle.accent.turquoise.background.pressed` | `icon.neutral.bold` | 3 | 5,95 | 3,28 |
+| `card.color.subtle.accent.magenta.background.default` | `text.default.boldest.default` | 4,5 | 12,53 | 9,18 |
+| `card.color.subtle.accent.magenta.background.hovered` | `text.default.boldest.default` | 4,5 | 10,74 | 7,65 |
+| `card.color.subtle.accent.magenta.background.pressed` | `text.default.boldest.default` | 4,5 | 8,33 | 5,98 |
+| `card.color.subtle.accent.magenta.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,30 |
+| `card.color.subtle.accent.magenta.background.hovered` | `text.default.subtle.default` | 4,5 | 5,49 | 4,41 ✗ |
+| `card.color.subtle.accent.magenta.background.pressed` | `text.default.subtle.default` | 4,5 | 4,26 ✗ | 3,45 ✗ |
+| `card.color.subtle.accent.magenta.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,30 |
+| `card.color.subtle.accent.magenta.background.hovered` | `icon.neutral.bold` | 3 | 5,49 | 6,92 |
+| `card.color.subtle.accent.magenta.background.pressed` | `icon.neutral.bold` | 3 | 4,26 | 5,41 |
+| `card.color.subtle.accent.blue-grey.background.default` | `text.default.boldest.default` | 4,5 | 12,39 | 11,25 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `text.default.boldest.default` | 4,5 | 10,22 | 9,68 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `text.default.boldest.default` | 4,5 | 7,28 | 8,25 |
+| `card.color.subtle.accent.blue-grey.background.default` | `text.default.subtle.default` | 4,5 | 6,33 | 6,49 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `text.default.subtle.default` | 4,5 | 5,22 | 5,58 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `text.default.subtle.default` | 4,5 | 3,72 ✗ | 4,76 |
+| `card.color.subtle.accent.blue-grey.background.default` | `icon.neutral.bold` | 3 | 6,33 | 10,17 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
 | `page-bar.color.compact.background` | `page-bar.color.title` | 4,5 | 14,52 | 15,82 |
 | `quick-actions-menu.item.color.background.default` | `quick-actions-menu.item.color.text` | 4,5 | 13,65 | 9,98 |
 | `quick-actions-menu.item.color.background.hovered` | `quick-actions-menu.item.color.text` | 4,5 | 12,34 | 8,59 |

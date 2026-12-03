@@ -1,5 +1,7 @@
 # Renommage des tokens de composant (proposition, 2026-11-26)
 
+> **Obsolète depuis le 2026-12-03.** Cette table appliquait l’ordre « variante d’abord ». Axel a retenu l’ordre « catégorie d’abord » (README, « Tokens de composant : nommage »), déjà suivi par la plupart des familles. La colonne « Nouveau » ne s’applique plus. Les familles restant à mettre en conformité sont listées dans TODO.md. Table conservée pour l’historique.
+
 Table ancien → nouveau, à valider avant exécution. Règle : README, section « Tokens de composant : nommage », vérifiée par `tests/component-naming.test.ts`. Noms CSS : points remplacés par des tirets (`button.contained.critical.color.background.hovered` → `--button-contained-critical-color-background-hovered`).
 
 492 tokens : 476 renommés (dont les 15 de `quick-actions-menu`, déjà faits en 0.48.0), 16 inchangés.

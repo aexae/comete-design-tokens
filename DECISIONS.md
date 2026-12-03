@@ -2,6 +2,13 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-03 — Tokens de composant : catégorie d’abord, ordre des clés, `border-width` sémantique (0.67.0)
+
+- **Ordre des segments** (Axel) : `composant . [enfant…] . catégorie . [variante…] . propriété . état`, sur le modèle du Button. Remplace l’ordre « variante d’abord » du 26/11. Raisons : dans Figma, `card/color` regroupe enfin toutes les couleurs du composant (« color ne contient pas toutes les couleurs »), et la plupart des familles suivaient déjà cet ordre, d’où un renommage limité à la Card au lieu de 476 tokens. Contrepartie acceptée : Primer et SLDS placent la variante d’abord, et les tokens d’une variante ne sont plus groupés. Le plan `docs/renommage-tokens-composant.md` est obsolète.
+- **Ordre des clés** (Axel) : alphabétique, sauf suite logique (états, densités, tailles, niveaux, rôles de couleur, accents). `scripts/token-order.ts`, commande `pnpm tokens:sort`, vérifié par le test sur les familles conformes.
+- **`border-width.default`, `selected`, `focused`** (Axel) : épaisseurs par rôle dans `tokens/base`, hors thème comme `opacity.disabled`. `card.border-width.*`, `page-bar.border-width.compact` et `side-nav.border-width.surface` pointent dessus.
+- **Card** : 116 tokens renommés (`card.outlined.neutral.color.border` → `card.color.outlined.neutral.border`), valeurs inchangées. Le test refuse désormais tout segment avant la catégorie qui n’est pas un enfant déclaré.
+
 ## 2026-12-03 — Popover et sélecteurs sur `surface.overlay` (0.66.1)
 
 - **Décision** (Axel, planche « Surfaces » de la page Variables, nœud 20784:4873) : le Popover et les panneaux des sélecteurs sont des calques flottants, donc `surface.overlay`, comme le disait déjà le README (« `overlay` (menu, popover, dialogue) »). `surface.raise` reste aux contenus posés dans la page : carte, tuile, panneau détaché.

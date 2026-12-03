@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-03 — Popover et sélecteurs sur `surface.overlay` (0.66.1)
+
+- **Décision** (Axel, planche « Surfaces » de la page Variables, nœud 20784:4873) : le Popover et les panneaux des sélecteurs sont des calques flottants, donc `surface.overlay`, comme le disait déjà le README (« `overlay` (menu, popover, dialogue) »). `surface.raise` reste aux contenus posés dans la page : carte, tuile, panneau détaché.
+- **Descriptions** : `surface.raise.default`, `surface.overlay.default`, `border.surface.raise` et `border.surface.overlay` citaient le Popover et les sélecteurs en raise et réduisaient overlay à la couche modale. Elles suivent maintenant la planche. Valeurs inchangées.
+- **Consommateurs** : le Popover et les panneaux des sélecteurs passent sur `surface.overlay.default` et `border.surface.overlay` (DS). Seule la Card raised consomme `border.surface.raise`.
+
 ## 2026-12-02 — Version d’introduction des tokens (0.66.0)
 
 - **Décision** (Axel, maquette Figma du Token Explorer, nœud 21625:3631) : l’explorateur affiche « Introduit dans la version X » sous chaque famille. Le champ `since` est ajouté à chaque token et à chaque groupe de `tokens.flat.json`.

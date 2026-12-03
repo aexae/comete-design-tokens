@@ -1993,7 +1993,7 @@
       "default": {
         "$type": "color",
         "$value": "{white.100}",
-        "$description": "Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default).",
+        "$description": "Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default).",
         "$extensions": {
           "fr.aexae.comete": {
             "pairs": {
@@ -2039,7 +2039,7 @@
       "default": {
         "$type": "color",
         "$value": "{white.100}",
-        "$description": "Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default.",
+        "$description": "Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default.",
         "$extensions": {
           "fr.aexae.comete": {
             "pairs": {
@@ -5481,12 +5481,12 @@
       "raise": {
         "$type": "color",
         "$value": "{border.neutral.subtlest}",
-        "$description": "Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface."
+        "$description": "Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface."
       },
       "overlay": {
         "$type": "color",
         "$value": "{border.neutral.subtlest}",
-        "$description": "Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche."
+        "$description": "Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque."
       }
     },
     "default": {

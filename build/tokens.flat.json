@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.66.0",
+ "version": "0.66.1",
  "count": 1925,
  "groups": [
   {
@@ -8220,7 +8220,7 @@
    "light": "#ffffff",
    "dark": "#303134",
    "alias": "white.100",
-   "description": "Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default).",
+   "description": "Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default).",
    "deprecated": null,
    "pairs": {
     "text": [
@@ -8280,7 +8280,7 @@
    "light": "#ffffff",
    "dark": "#303134",
    "alias": "white.100",
-   "description": "Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default.",
+   "description": "Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default.",
    "deprecated": null,
    "pairs": {
     "text": [
@@ -15132,7 +15132,7 @@
    "light": "#eaedee",
    "dark": "rgba(255, 255, 255, 0)",
    "alias": "border.neutral.subtlest",
-   "description": "Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface.",
+   "description": "Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface.",
    "deprecated": null,
    "since": "0.65.0"
   },
@@ -15144,7 +15144,7 @@
    "light": "#eaedee",
    "dark": "rgba(255, 255, 255, 0)",
    "alias": "border.neutral.subtlest",
-   "description": "Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche.",
+   "description": "Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque.",
    "deprecated": null,
    "since": "0.65.0"
   },

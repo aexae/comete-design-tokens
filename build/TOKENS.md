@@ -1,4 +1,4 @@
-# Tokens Comète 0.66.0
+# Tokens Comète 0.66.1
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -223,10 +223,10 @@ Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche 
 | `surface.sunken.default` | `--surface-sunken-default` | `#f4f4f4` | `#18181a` | Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. |
 | `surface.sunken.hovered` | `--surface-sunken-hovered` | `#f0f1f2` | `#1d1d1f` | État survolé de surface.sunken.default. |
 | `surface.sunken.pressed` | `--surface-sunken-pressed` | `#dddee1` | `#202124` | État pressé de surface.sunken.default. |
-| `surface.raise.default` | `--surface-raise-default` | `#ffffff` | `#303134` | Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default). |
+| `surface.raise.default` | `--surface-raise-default` | `#ffffff` | `#303134` | Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). |
 | `surface.raise.hovered` | `--surface-raise-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de surface.raise.default. |
 | `surface.raise.pressed` | `--surface-raise-pressed` | `#f4f4f4` | `#63666b` | État pressé de surface.raise.default. |
-| `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#303134` | Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. |
+| `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#303134` | Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. |
 | `surface.mask.default` | `--surface-mask-default` | `rgba(5, 12, 31, 0.49)` | = | Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. |
 | `surface.mask.hovered` | `--surface-mask-hovered` | `rgba(8, 15, 33, 0.31)` | = | État survolé de surface.mask.default (média cliquable). |
 | `surface.mask.pressed` | `--surface-mask-pressed` | `rgba(11, 18, 14, 0.14)` | = | État pressé de surface.mask.default (média cliquable). |
@@ -737,8 +737,8 @@ Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et
 | `border.neutral.subtle` | `--border-neutral-subtle` | `#d8dedf` | `#49585b` | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. |
 | `border.neutral.bold` | `--border-neutral-bold` | `#b5c1c4` | `#6f8488` | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. |
 | `border.neutral.boldest` | `--border-neutral-boldest` | `#374043` | `#f4f4f4` | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
-| `border.surface.raise` | `--border-surface-raise` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. |
-| `border.surface.overlay` | `--border-surface-overlay` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. |
+| `border.surface.raise` | `--border-surface-raise` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. |
+| `border.surface.overlay` | `--border-surface-overlay` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. |
 | `border.inverted` | `--border-inverted` | `#ffffff` | `#252a2c` | Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. |
 | `border.comete.primary.subtle` | `--border-comete-primary-subtle` | `#c1e3fc` | `#2354aa` | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.default. Décorative : ne porte pas seule une information. |
 | `border.comete.primary.bold` | `--border-comete-primary-bold` | `#224986` | `#dceefd` | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). |

@@ -606,10 +606,10 @@
   --surface-sunken-default: #f4f4f4; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
   --surface-sunken-hovered: #f0f1f2; /** État survolé de surface.sunken.default. */
   --surface-sunken-pressed: #dddee1; /** État pressé de surface.sunken.default. */
-  --surface-raise-default: #ffffff; /** Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default). */
+  --surface-raise-default: #ffffff; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
   --surface-raise-hovered: #f8f8f8; /** État survolé de surface.raise.default. */
   --surface-raise-pressed: #f4f4f4; /** État pressé de surface.raise.default. */
-  --surface-overlay-default: #ffffff; /** Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. */
+  --surface-overlay-default: #ffffff; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
   --surface-overlay-success: #ebfef4; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-warning: #fffbed; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-critical: #fef2f2; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
@@ -1178,8 +1178,8 @@
   --border-neutral-subtle: #d8dedf; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #b5c1c4; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #374043; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
-  --border-surface-raise: #eaedee; /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
-  --border-surface-overlay: #eaedee; /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
+  --border-surface-raise: #eaedee; /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
+  --border-surface-overlay: #eaedee; /** Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. */
   --border-default: #d8dedf; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #eaedee; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #b5c1c4; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -1528,10 +1528,10 @@
   --surface-sunken-default: #18181a; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
   --surface-sunken-hovered: #1d1d1f; /** État survolé de surface.sunken.default. */
   --surface-sunken-pressed: #202124; /** État pressé de surface.sunken.default. */
-  --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default). */
+  --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
   --surface-raise-hovered: #3d3f43; /** État survolé de surface.raise.default. */
   --surface-raise-pressed: #63666b; /** État pressé de surface.raise.default. */
-  --surface-overlay-default: #303134; /** Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. */
+  --surface-overlay-default: #303134; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
   --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
@@ -2100,8 +2100,8 @@
   --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
-  --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
-  --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
+  --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
+  --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. */
   --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -2448,10 +2448,10 @@
     --surface-sunken-default: #18181a; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
     --surface-sunken-hovered: #1d1d1f; /** État survolé de surface.sunken.default. */
     --surface-sunken-pressed: #202124; /** État pressé de surface.sunken.default. */
-    --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : Popover, panneau des sélecteurs de date et d’heure, carte. À combiner avec une élévation. Pas pour une couche modale (utiliser surface.overlay.default). */
+    --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
     --surface-raise-hovered: #3d3f43; /** État survolé de surface.raise.default. */
     --surface-raise-pressed: #63666b; /** État pressé de surface.raise.default. */
-    --surface-overlay-default: #303134; /** Surface de la couche modale, posée sur blanket.default. Exemples : ModalDialog, Drawer, Spotlight. Niveau le plus haut, au-dessus de surface.raise.default. */
+    --surface-overlay-default: #303134; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
     --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
@@ -3020,8 +3020,8 @@
     --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
     --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
     --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
-    --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, Popover, panneau des sélecteurs de date et d’heure. Invisible quand l’ombre suffit à détacher la surface. */
-    --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’une couche modale. Exemples : ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher la couche. */
+    --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
+    --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. */
     --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
     --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
     --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */

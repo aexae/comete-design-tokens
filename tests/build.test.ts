@@ -77,6 +77,42 @@ describe("build output — intégrité des tokens", () => {
   });
 });
 
+// Un var() se résout sur l'élément où il est déclaré : pour qu'un bloc portant son propre
+// `data-theme` soit thémé en entier, le sémantique clair et les tokens de composant doivent
+// y être redéclarés, pas seulement sur `:root` (DECISIONS.md, 2026-12-04).
+describe("build output — thème posé sur un bloc", () => {
+  it("should declare the light semantic tokens on [data-theme=light] as well as :root", () => {
+    expect(readOutput()).toContain('[data-theme="light"],\n:root {');
+  });
+
+  it("should declare the same semantic tokens in light and in dark", () => {
+    const css = readOutput();
+
+    expect(declaredProps(css, '[data-theme="light"],\n:root {').sort()).toEqual(
+      declaredProps(css, '[data-theme="dark"]').sort()
+    );
+  });
+
+  it("should redeclare the component tokens on every themed block", () => {
+    const css = readOutput();
+    const component = declaredProps(css, "[data-theme],\n:root {");
+
+    expect(component).toContain("--illustration-backdrop-color-surface");
+    expect(component).toContain("--card-drag-handle-size-icon");
+  });
+
+  it("should not leave a component token that reads the theme on :root alone", () => {
+    const css = readOutput();
+    const themed = new Set(declaredProps(css, '[data-theme="dark"]'));
+    const component = new Set(declaredProps(css, "[data-theme],\n:root {"));
+    const stranded = [...css.matchAll(/^\s*(--[a-z0-9-]+)\s*:\s*var\((--[a-z0-9-]+)\)/gim)]
+      .filter(([, name = "", target = ""]) => themed.has(target) && !themed.has(name) && !component.has(name))
+      .map(([, name]) => name);
+
+    expect(stranded).toEqual([]);
+  });
+});
+
 function declaredProps(css: string, selector: string): string[] {
   const selectorIndex = css.indexOf(selector);
   if (selectorIndex === -1) {

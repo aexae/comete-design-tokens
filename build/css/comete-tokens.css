@@ -5,6 +5,7 @@
  * Usage:
  *   <link rel="stylesheet" href="comete-tokens.css">
  *   <html data-theme="light">  ou  <html data-theme="dark">
+ *   Un bloc peut porter son propre data-theme : sémantique et composants y sont redéclarés.
  *
  * AUTO-GENERATED — DO NOT EDIT MANUALLY
  */
@@ -410,6 +411,7 @@
 
 
 /* ── Semantic (light = default) ──────────────────────────────── */
+[data-theme="light"],
 :root {
   --background-neutral-subtlest-default: #f7f8f8; /** Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default. */
   --background-neutral-subtlest-hovered: #eaedee; /** État survolé de background.neutral.subtlest.default. */
@@ -3165,6 +3167,8 @@
 }
 
 /* ── Composants (aliasent le sémantique → héritent du thème) ──── */
+/* Redéclarés sur tout bloc thémé : un var() se résout là où il est déclaré. */
+[data-theme],
 :root {
   --avatar-group-spacing-overlap-xsmall: -4px; /** Chevauchement des avatars xsmall empilés, en marge négative proportionnelle au diamètre. */
   --avatar-group-spacing-overlap-small: -6px; /** Chevauchement des avatars small empilés, en marge négative proportionnelle au diamètre. */

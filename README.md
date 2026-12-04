@@ -56,9 +56,11 @@ Le thème se pilote via l'attribut `data-theme` :
 
 Trois niveaux de résolution :
 
-1. `:root` — tokens sémantiques du thème **clair** (défaut)
+1. `:root` et `[data-theme="light"]` — tokens sémantiques du thème **clair** (défaut)
 2. `[data-theme="dark"]` — overrides du thème **sombre**
 3. `@media (prefers-color-scheme: dark)` appliqué à `:root:not([data-theme="light"])` — bascule automatique quand aucun thème n'est explicitement choisi
+
+L'attribut peut aussi se poser sur un bloc (`<div data-theme="dark">`, aperçus clair et sombre côte à côte) : le sémantique et les tokens de composant sont redéclarés sur tout élément `[data-theme]`, le bloc est donc thémé en entier. Les primitives restent sur `:root`.
 
 ## Contenu
 
@@ -248,7 +250,7 @@ Le build se déroule en quatre passes :
 
 1. **Primitives** — `tokens/base/**` → `_primitives.css` (avec `outputReferences`)
 2. **Sémantiques** — `tokens/base/**` + `tokens/theme/{light,dark}.json`, filtrés sur les préfixes sémantiques → `_semantic.{light,dark}.css`
-3. **Assemblage** — fusion en `comete-tokens.css` (`:root` = clair, `[data-theme="dark"]` = sombre, plus le fallback `prefers-color-scheme`), puis suppression des fichiers intermédiaires
+3. **Assemblage** — fusion en `comete-tokens.css` (`[data-theme="light"], :root` = clair, `[data-theme="dark"]` = sombre, composants sous `[data-theme], :root`, plus le fallback `prefers-color-scheme`), puis suppression des fichiers intermédiaires
 4. **Omnis** — `tokens/base/**` + `tokens/theme/{light,dark}.json` + `tokens/component/**` → `build/omnis/comete-tokens.{light,dark}.omnis.json` (voir ci-dessous)
 
 ### Export plat et TOKENS.md (descriptions hors CSS)

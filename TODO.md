@@ -392,7 +392,10 @@ Figma fait foi (Axel). Neuf valeurs diffèrent. Alignement essayé puis retiré 
 
 ## 2026-12-04 : thème posé sur un bloc (recommandation, en attente d’Axel)
 
-- [ ] Les tokens de composant sont déclarés sur `:root` seulement : leurs `var(--sémantique)` sont résolus à la racine, un bloc `data-theme="dark"` garde donc les couleurs de composant du thème de la racine. Recommandation : émettre le bloc des composants sous `:root, [data-theme]` dans `build.ts`.
-- [ ] Le thème clair n’est déclaré que sur `:root` : un bloc `data-theme="light"` dans une page sombre ne repasse pas en clair. Recommandation : émettre le sémantique clair sous `:root, [data-theme="light"]`.
-- [ ] Aucun test ne garde ces sélecteurs : ajouter un test sur le CSS généré, et une story de thème imbriqué côté design system.
+- [x] Tokens de composant émis sous `[data-theme], :root` (0.73.0) : un bloc thémé recalcule ses couleurs de composant.
+- [x] Sémantique clair émis sous `[data-theme="light"], :root` (0.73.0) : un bloc clair dans une page sombre repasse en clair.
+- [x] Test de garde sur les sélecteurs du CSS généré (`tests/build.test.ts`, 0.73.0). Story de thème imbriqué côté design system : voir son `TODO.md`.
+- [ ] Les consommateurs qui lisent le CSS par motif (`:root {`, première occurrence de `[data-theme="dark"]`) restent compatibles parce que `:root` est gardé en dernier dans les listes de sélecteurs : ne pas changer cet ordre sans les vérifier (design system : explorateur de tokens, `cssTokens.testUtils.ts`).
+- [ ] Une surcharge posée sur `:root` seul par une application (couleur de marque par exemple) est écrasée dans un bloc `[data-theme]`, qui redéclare tout le sémantique : la surcharge doit viser les mêmes sélecteurs.
+- [ ] Contrôle en navigateur fait dans Chromium seulement (trois cas de racine, blocs imbriqués), pas dans Safari ni Firefox.
 - [ ] Pastilles de résultat : `icon.on-dark-surface` (blanc) sur `background.critical.bold.default` n’est pas couvert par un test de contraste propre aux illustrations.

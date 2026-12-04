@@ -585,6 +585,7 @@ const unified = `/**
  * Usage:
  *   <link rel="stylesheet" href="comete-tokens.css">
  *   <html data-theme="light">  ou  <html data-theme="dark">
+ *   Un bloc peut porter son propre data-theme : sémantique et composants y sont redéclarés.
  *
  * AUTO-GENERATED — DO NOT EDIT MANUALLY
  */
@@ -593,6 +594,7 @@ const unified = `/**
 ${primitives}
 
 /* ── Semantic (light = default) ──────────────────────────────── */
+[data-theme="light"],
 :root {
 ${extractVars(lightCSS)}
 }
@@ -608,6 +610,8 @@ ${extractVars(darkCSS, "    ")}
 }
 
 /* ── Composants (aliasent le sémantique → héritent du thème) ──── */
+/* Redéclarés sur tout bloc thémé : un var() se résout là où il est déclaré. */
+[data-theme],
 :root {
 ${extractVars(componentCSS)}
 }

@@ -1,4 +1,4 @@
-# Tokens Comète 0.72.0
+# Tokens Comète 0.73.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.

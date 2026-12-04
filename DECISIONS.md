@@ -686,3 +686,13 @@ Contexte : les pastilles de succès et d’échec de `NfcBadgeScan` lisaient dir
 
 - Nouvel enfant `result` : `illustration.result.color.success.background` et `illustration.result.color.critical.background`, alias de `background.success.bold.default` et `background.critical.bold.default`.
 - Le symbole posé sur la pastille reste sur `icon.on-dark-surface`, sans token de composant (même règle que pour les icônes du bouton, Axel, 04/12).
+
+## 2026-12-04 : thème posé sur un bloc (0.73.0)
+
+Contexte : avec `data-theme` posé sur un bloc et non sur `<html>`, les tokens de composant gardaient le thème de la racine, et un bloc clair dans une page sombre restait sombre. Recommandation validée par Axel (« ok, mets ça en place point par point »).
+
+- Les tokens de composant sont émis sous `[data-theme], :root`. Un `var()` se résout sur l’élément où il est déclaré : il faut donc le redéclarer sur chaque bloc thémé.
+- Le sémantique clair est émis sous `[data-theme="light"], :root`.
+- `:root` reste en dernier dans chaque liste de sélecteurs, pour que les outils qui lisent le CSS par le motif `:root {` continuent de fonctionner.
+- Les primitives restent sur `:root` seul : elles ne dépendent pas du thème.
+- Un test garde les sélecteurs et vérifie qu’aucun token lisant le thème ne reste sur `:root` seul.

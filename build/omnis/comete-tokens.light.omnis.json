@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.68.0",
+ "version": "0.69.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1165,7 +1165,7 @@
   "borderDisabled": 13553358,
   "borderNightSubtle": 16764273,
   "borderNightBold": 14185984,
-  "borderDaySubtle": 13956863,
+  "borderDaySubtle": 7526143,
   "borderDayBold": 625142,
   "borderFocused": 15702594,
   "borderFocusedDefault": 15702594,
@@ -1198,7 +1198,7 @@
   "borderOnLightSurfaceAccentBlueGrey": 10450264,
   "borderFocusInverted": 16641756,
   "borderInvisible": 16777215,
-  "borderCycleDaySubtle": 13956863,
+  "borderCycleDaySubtle": 7526143,
   "borderCycleDayBold": 625142,
   "borderCycleNightSubtle": 16764273,
   "borderCycleNightBold": 14185984,

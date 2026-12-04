@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-04 — Couleurs sombres de brand, critical et cycle calées sur Figma (0.69.0)
+
+- **Décision** (Axel) : sur les écarts relevés entre les variables Figma et les tokens 0.68.0, Figma fait foi. Les alias sont repris tels quels : `background.brand.bold` sombre en `comete.blue` 700, 600, 500, `text.brand.boldest` sombre en 200, 100, 50, `text.critical.boldest` sombre en `red` 200, 100, 50, `border.cycle.day.subtle` en `orange.300` (clair) et `orange.700` (sombre).
+- **Effet** : 7 paires de contraste sombres repassent au-dessus du seuil (Button contained brand, Card bold brand, encarts brand et critical subtle), retirées de `tests/contrast.baseline.json`.
+- **Surfaces différées** : les valeurs sombres de `surface.default`, `surface.sunken.*`, `surface.raise.*` et la valeur claire de `surface.inverted` de Figma font passer 23 paires sous le seuil en sombre (texte critique sur la page à 3,79, texte discret sur `surface.raise.pressed` à 1,30). La règle du dépôt interdit d’élargir la base de contraste sans arbitrage : elles restent en 0.68.0 en attendant la décision d’Axel (TODO).
+
 ## 2026-12-03 — Largeur maximale du contenu de Page (0.68.0)
 
 - **Décision** (Axel) : `page.size.content-max-width.{narrow,medium,wide}` pour la prop `contentWidth` de `Page` (DS). Valeurs calées sur les breakpoints : `wide` aliase `breakpoint.laptop`, `medium` et `narrow` sont des valeurs propres à la Page. Le DS élargit `--page-gutter` au lieu de poser un `max-width`, pour garder Bar, Toolbar et Body alignés et laisser `Bleed isFull` aller jusqu’au bord.

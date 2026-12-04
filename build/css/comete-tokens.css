@@ -1222,7 +1222,7 @@
   --border-disabled: rgba(9, 9, 11, 0.2); /** DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). */
   --border-night-subtle: #71cdff; /** DEPRECATED : utiliser border.cycle.night.subtle. */
   --border-night-bold: #0076d8; /** DEPRECATED : utiliser border.cycle.night.bold. */
-  --border-day-subtle: #fff6d4; /** DEPRECATED : utiliser border.cycle.day.subtle. */
+  --border-day-subtle: #ffd672; /** DEPRECATED : utiliser border.cycle.day.subtle. */
   --border-day-bold: #f68909; /** DEPRECATED : utiliser border.cycle.day.bold. */
   --border-focused: #429aef; /** DEPRECATED : utiliser border.focused.default. */
   --border-focused-default: #429aef; /** Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. */
@@ -1255,7 +1255,7 @@
   --border-on-light-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-focus-inverted: #dceefd; /** DEPRECATED : utiliser border.focused.inverted. */
   --border-invisible: #ffffff; /** Bordure de la couleur de la surface, pour réserver l’épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit. */
-  --border-cycle-day-subtle: #fff6d4; /** Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. */
+  --border-cycle-day-subtle: #ffd672; /** Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. */
   --border-cycle-day-bold: #f68909; /** Bordure appuyée d’une vacation de jour, pour une cellule ou un repère qui doit ressortir du planning. */
   --border-cycle-night-subtle: #71cdff; /** Bordure discrète d’une vacation de nuit dans un planning. Exemple : cellule sur background.cycle.night.subtle.default. Décorative : ne porte pas seule une information. */
   --border-cycle-night-bold: #0076d8; /** Bordure appuyée d’une vacation de nuit, pour une cellule ou un repère qui doit ressortir du planning. */
@@ -1390,9 +1390,9 @@
   --background-brand-subtle-default: #2354aa; /** Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. */
   --background-brand-subtle-hovered: #2467d1; /** État survolé de background.brand.subtle.default. */
   --background-brand-subtle-pressed: #2c7ee4; /** État pressé de background.brand.subtle.default. */
-  --background-brand-bold-default: #2c7ee4; /** Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --background-brand-bold-hovered: #429aef; /** État survolé de background.brand.bold.default. */
-  --background-brand-bold-pressed: #66b8f4; /** État pressé de background.brand.bold.default. */
+  --background-brand-bold-default: #2467d1; /** Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-brand-bold-hovered: #2c7ee4; /** État survolé de background.brand.bold.default. */
+  --background-brand-bold-pressed: #429aef; /** État pressé de background.brand.bold.default. */
   --background-brand-boldest-default: #c1e3fc; /** Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default. */
   --background-brand-boldest-hovered: #dceefd; /** État survolé de background.brand.boldest.default. */
   --background-brand-boldest-pressed: #f0f8fe; /** État pressé de background.brand.boldest.default. */
@@ -1624,10 +1624,10 @@
   --text-brand-bold-default: #66b8f4; /** Miroir de text.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. */
   --text-brand-bold-hovered: #97d2f9; /** État survolé de text.brand.bold.default. */
   --text-brand-bold-pressed: #c1e3fc; /** État pressé de text.brand.bold.default. */
-  --text-brand-boldest: #97d2f9; /** DEPRECATED : utiliser text.brand.boldest.default. */
-  --text-brand-boldest-default: #97d2f9; /** Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. */
-  --text-brand-boldest-hovered: #c1e3fc; /** État survolé de text.brand.boldest.default. */
-  --text-brand-boldest-pressed: #dceefd; /** État pressé de text.brand.boldest.default. */
+  --text-brand-boldest: #c1e3fc; /** DEPRECATED : utiliser text.brand.boldest.default. */
+  --text-brand-boldest-default: #c1e3fc; /** Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. */
+  --text-brand-boldest-hovered: #dceefd; /** État survolé de text.brand.boldest.default. */
+  --text-brand-boldest-pressed: #f0f8fe; /** État pressé de text.brand.boldest.default. */
   --text-brand-hovered: #97d2f9; /** DEPRECATED : utiliser text.brand.bold.hovered. */
   --text-brand-pressed: #c1e3fc; /** DEPRECATED : utiliser text.brand.bold.pressed. */
   --text-selected: #c1e3fc; /** DEPRECATED : utiliser text.selected.default. */
@@ -1672,9 +1672,9 @@
   --text-critical-bold-default: #fc6d6d; /** Texte de statut critique de référence, pour une erreur, un danger ou une action destructrice. Exemples : message d’erreur d’un champ, Tag critical. Sur un fond critical plein, utiliser text.on-dark-surface.neutral.boldest.default. */
   --text-critical-bold-hovered: #ffa2a2; /** État survolé de text.critical.bold.default. */
   --text-critical-bold-pressed: #ffc8c8; /** État pressé de text.critical.bold.default. */
-  --text-critical-boldest-default: #ffa2a2; /** Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical. */
-  --text-critical-boldest-hovered: #ffc8c8; /** État survolé de text.critical.boldest.default. */
-  --text-critical-boldest-pressed: #ffe1e1; /** État pressé de text.critical.boldest.default. */
+  --text-critical-boldest-default: #ffc8c8; /** Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical. */
+  --text-critical-boldest-hovered: #ffe1e1; /** État survolé de text.critical.boldest.default. */
+  --text-critical-boldest-pressed: #fef2f2; /** État pressé de text.critical.boldest.default. */
   --text-critical-hovered: #ffa2a2; /** DEPRECATED : utiliser text.critical.bold.hovered. */
   --text-critical-pressed: #ffc8c8; /** DEPRECATED : utiliser text.critical.bold.pressed. */
   --text-information-default: #26b5ff; /** DEPRECATED : utiliser text.information.bold.default. */
@@ -2144,7 +2144,7 @@
   --border-disabled: rgba(255, 255, 255, 0.2); /** DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). */
   --border-night-subtle: #0060b0; /** DEPRECATED : utiliser border.cycle.night.subtle. */
   --border-night-bold: #009bfe; /** DEPRECATED : utiliser border.cycle.night.bold. */
-  --border-day-subtle: #7e4210; /** DEPRECATED : utiliser border.cycle.day.subtle. */
+  --border-day-subtle: #c56509; /** DEPRECATED : utiliser border.cycle.day.subtle. */
   --border-day-bold: #fca013; /** DEPRECATED : utiliser border.cycle.day.bold. */
   --border-focused: #66b8f4; /** DEPRECATED : utiliser border.focused.default. */
   --border-focused-default: #66b8f4; /** Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. */
@@ -2177,7 +2177,7 @@
   --border-on-light-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. */
   --border-focus-inverted: #224986; /** DEPRECATED : utiliser border.focused.inverted. */
   --border-invisible: #252a2c; /** Bordure de la couleur de la surface, pour réserver l’épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit. */
-  --border-cycle-day-subtle: #7e4210; /** Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. */
+  --border-cycle-day-subtle: #c56509; /** Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. */
   --border-cycle-day-bold: #fca013; /** Bordure appuyée d’une vacation de jour, pour une cellule ou un repère qui doit ressortir du planning. */
   --border-cycle-night-subtle: #0060b0; /** Bordure discrète d’une vacation de nuit dans un planning. Exemple : cellule sur background.cycle.night.subtle.default. Décorative : ne porte pas seule une information. */
   --border-cycle-night-bold: #009bfe; /** Bordure appuyée d’une vacation de nuit, pour une cellule ou un repère qui doit ressortir du planning. */
@@ -2310,9 +2310,9 @@
     --background-brand-subtle-default: #2354aa; /** Miroir de background.comete.primary.subtle.default pour la charte du client, surchargé par BrandProvider. */
     --background-brand-subtle-hovered: #2467d1; /** État survolé de background.brand.subtle.default. */
     --background-brand-subtle-pressed: #2c7ee4; /** État pressé de background.brand.subtle.default. */
-    --background-brand-bold-default: #2c7ee4; /** Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default. */
-    --background-brand-bold-hovered: #429aef; /** État survolé de background.brand.bold.default. */
-    --background-brand-bold-pressed: #66b8f4; /** État pressé de background.brand.bold.default. */
+    --background-brand-bold-default: #2467d1; /** Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default. */
+    --background-brand-bold-hovered: #2c7ee4; /** État survolé de background.brand.bold.default. */
+    --background-brand-bold-pressed: #429aef; /** État pressé de background.brand.bold.default. */
     --background-brand-boldest-default: #c1e3fc; /** Miroir de background.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. Exemple : Card bold brand. Texte en text.inverted.boldest.default. */
     --background-brand-boldest-hovered: #dceefd; /** État survolé de background.brand.boldest.default. */
     --background-brand-boldest-pressed: #f0f8fe; /** État pressé de background.brand.boldest.default. */
@@ -2544,10 +2544,10 @@
     --text-brand-bold-default: #66b8f4; /** Miroir de text.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. */
     --text-brand-bold-hovered: #97d2f9; /** État survolé de text.brand.bold.default. */
     --text-brand-bold-pressed: #c1e3fc; /** État pressé de text.brand.bold.default. */
-    --text-brand-boldest: #97d2f9; /** DEPRECATED : utiliser text.brand.boldest.default. */
-    --text-brand-boldest-default: #97d2f9; /** Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. */
-    --text-brand-boldest-hovered: #c1e3fc; /** État survolé de text.brand.boldest.default. */
-    --text-brand-boldest-pressed: #dceefd; /** État pressé de text.brand.boldest.default. */
+    --text-brand-boldest: #c1e3fc; /** DEPRECATED : utiliser text.brand.boldest.default. */
+    --text-brand-boldest-default: #c1e3fc; /** Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider. */
+    --text-brand-boldest-hovered: #dceefd; /** État survolé de text.brand.boldest.default. */
+    --text-brand-boldest-pressed: #f0f8fe; /** État pressé de text.brand.boldest.default. */
     --text-brand-hovered: #97d2f9; /** DEPRECATED : utiliser text.brand.bold.hovered. */
     --text-brand-pressed: #c1e3fc; /** DEPRECATED : utiliser text.brand.bold.pressed. */
     --text-selected: #c1e3fc; /** DEPRECATED : utiliser text.selected.default. */
@@ -2592,9 +2592,9 @@
     --text-critical-bold-default: #fc6d6d; /** Texte de statut critique de référence, pour une erreur, un danger ou une action destructrice. Exemples : message d’erreur d’un champ, Tag critical. Sur un fond critical plein, utiliser text.on-dark-surface.neutral.boldest.default. */
     --text-critical-bold-hovered: #ffa2a2; /** État survolé de text.critical.bold.default. */
     --text-critical-bold-pressed: #ffc8c8; /** État pressé de text.critical.bold.default. */
-    --text-critical-boldest-default: #ffa2a2; /** Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical. */
-    --text-critical-boldest-hovered: #ffc8c8; /** État survolé de text.critical.boldest.default. */
-    --text-critical-boldest-pressed: #ffe1e1; /** État pressé de text.critical.boldest.default. */
+    --text-critical-boldest-default: #ffc8c8; /** Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical. */
+    --text-critical-boldest-hovered: #ffe1e1; /** État survolé de text.critical.boldest.default. */
+    --text-critical-boldest-pressed: #fef2f2; /** État pressé de text.critical.boldest.default. */
     --text-critical-hovered: #ffa2a2; /** DEPRECATED : utiliser text.critical.bold.hovered. */
     --text-critical-pressed: #ffc8c8; /** DEPRECATED : utiliser text.critical.bold.pressed. */
     --text-information-default: #26b5ff; /** DEPRECATED : utiliser text.information.bold.default. */
@@ -3064,7 +3064,7 @@
     --border-disabled: rgba(255, 255, 255, 0.2); /** DEPRECATED : sans remplaçant direct, le disabled passe par l’opacité du composant (opacity.disabled). */
     --border-night-subtle: #0060b0; /** DEPRECATED : utiliser border.cycle.night.subtle. */
     --border-night-bold: #009bfe; /** DEPRECATED : utiliser border.cycle.night.bold. */
-    --border-day-subtle: #7e4210; /** DEPRECATED : utiliser border.cycle.day.subtle. */
+    --border-day-subtle: #c56509; /** DEPRECATED : utiliser border.cycle.day.subtle. */
     --border-day-bold: #fca013; /** DEPRECATED : utiliser border.cycle.day.bold. */
     --border-focused: #66b8f4; /** DEPRECATED : utiliser border.focused.default. */
     --border-focused-default: #66b8f4; /** Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. */
@@ -3097,7 +3097,7 @@
     --border-on-light-surface-accent-blue-grey: #58759f; /** Bordure accent blue-grey fixe sur une surface claire fixe, dans les deux thèmes. */
     --border-focus-inverted: #224986; /** DEPRECATED : utiliser border.focused.inverted. */
     --border-invisible: #252a2c; /** Bordure de la couleur de la surface, pour réserver l’épaisseur sans la montrer. Pas transparente : sur un autre fond que surface.default, elle se voit. */
-    --border-cycle-day-subtle: #7e4210; /** Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. */
+    --border-cycle-day-subtle: #c56509; /** Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information. */
     --border-cycle-day-bold: #fca013; /** Bordure appuyée d’une vacation de jour, pour une cellule ou un repère qui doit ressortir du planning. */
     --border-cycle-night-subtle: #0060b0; /** Bordure discrète d’une vacation de nuit dans un planning. Exemple : cellule sur background.cycle.night.subtle.default. Décorative : ne porte pas seule une information. */
     --border-cycle-night-bold: #009bfe; /** Bordure appuyée d’une vacation de nuit, pour une cellule ou un repère qui doit ressortir du planning. */

@@ -5929,7 +5929,7 @@
       "day": {
         "subtle": {
           "$type": "color",
-          "$value": "{orange.100}",
+          "$value": "{orange.300}",
           "$description": "Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information."
         },
         "bold": {

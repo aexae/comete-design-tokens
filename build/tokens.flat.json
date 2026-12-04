@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.68.0",
+ "version": "0.69.0",
  "count": 1931,
  "groups": [
   {
@@ -6132,7 +6132,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#2467d1",
-   "dark": "#2c7ee4",
+   "dark": "#2467d1",
    "alias": "comete.blue.700",
    "description": "Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default.",
    "deprecated": null,
@@ -6152,7 +6152,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
-   "dark": "#429aef",
+   "dark": "#2c7ee4",
    "alias": "comete.blue.800",
    "description": "État survolé de background.brand.bold.default.",
    "deprecated": null,
@@ -6164,7 +6164,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#224986",
-   "dark": "#66b8f4",
+   "dark": "#429aef",
    "alias": "comete.blue.900",
    "description": "État pressé de background.brand.bold.default.",
    "deprecated": null,
@@ -9424,7 +9424,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
-   "dark": "#97d2f9",
+   "dark": "#c1e3fc",
    "alias": "text.brand.boldest.default",
    "description": "DEPRECATED : utiliser text.brand.boldest.default.",
    "deprecated": "Remplacé par `text.brand.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
@@ -9436,7 +9436,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#2354aa",
-   "dark": "#97d2f9",
+   "dark": "#c1e3fc",
    "alias": "comete.blue.800",
    "description": "Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider.",
    "deprecated": null,
@@ -9448,7 +9448,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#224986",
-   "dark": "#c1e3fc",
+   "dark": "#dceefd",
    "alias": "comete.blue.900",
    "description": "État survolé de text.brand.boldest.default.",
    "deprecated": null,
@@ -9460,7 +9460,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#1e3661",
-   "dark": "#dceefd",
+   "dark": "#f0f8fe",
    "alias": "comete.blue.950",
    "description": "État pressé de text.brand.boldest.default.",
    "deprecated": null,
@@ -10000,7 +10000,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#9d1717",
-   "dark": "#ffa2a2",
+   "dark": "#ffc8c8",
    "alias": "red.800",
    "description": "Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical.",
    "deprecated": null,
@@ -10012,7 +10012,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#821a1a",
-   "dark": "#ffc8c8",
+   "dark": "#ffe1e1",
    "alias": "red.900",
    "description": "État survolé de text.critical.boldest.default.",
    "deprecated": null,
@@ -10024,7 +10024,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#2e1717",
-   "dark": "#ffe1e1",
+   "dark": "#fef2f2",
    "alias": "red.950",
    "description": "État pressé de text.critical.boldest.default.",
    "deprecated": null,
@@ -15663,8 +15663,8 @@
    "css": "--border-day-subtle",
    "tier": "theme",
    "type": "color",
-   "light": "#fff6d4",
-   "dark": "#7e4210",
+   "light": "#ffd672",
+   "dark": "#c56509",
    "alias": "border.cycle.day.subtle",
    "description": "DEPRECATED : utiliser border.cycle.day.subtle.",
    "deprecated": "Remplacé par `border.cycle.day.subtle` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré.",
@@ -16059,9 +16059,9 @@
    "css": "--border-cycle-day-subtle",
    "tier": "theme",
    "type": "color",
-   "light": "#fff6d4",
-   "dark": "#7e4210",
-   "alias": "orange.100",
+   "light": "#ffd672",
+   "dark": "#c56509",
+   "alias": "orange.300",
    "description": "Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information.",
    "deprecated": null,
    "since": "0.63.0"
@@ -18962,7 +18962,7 @@
    "tier": "component",
    "type": "color",
    "light": "#2467d1",
-   "dark": "#2c7ee4",
+   "dark": "#2467d1",
    "alias": "background.brand.bold.default",
    "description": "Fond au repos du bouton contained brand. Texte en button.color.contained.brand.text.default.",
    "deprecated": null,
@@ -18979,7 +18979,7 @@
    "tier": "component",
    "type": "color",
    "light": "#2354aa",
-   "dark": "#429aef",
+   "dark": "#2c7ee4",
    "alias": "background.brand.bold.hovered",
    "description": "État survolé de button.color.contained.brand.background.default.",
    "deprecated": null,
@@ -18991,7 +18991,7 @@
    "tier": "component",
    "type": "color",
    "light": "#224986",
-   "dark": "#66b8f4",
+   "dark": "#429aef",
    "alias": "background.brand.bold.pressed",
    "description": "État pressé de button.color.contained.brand.background.default.",
    "deprecated": null,
@@ -22073,7 +22073,7 @@
    "tier": "component",
    "type": "color",
    "light": "#2467d1",
-   "dark": "#2c7ee4",
+   "dark": "#2467d1",
    "alias": "background.brand.bold.default",
    "description": "Fond de la carte bold brand au repos. Texte en card.color.bold.brand.text.",
    "deprecated": null,
@@ -22093,7 +22093,7 @@
    "tier": "component",
    "type": "color",
    "light": "#2354aa",
-   "dark": "#429aef",
+   "dark": "#2c7ee4",
    "alias": "background.brand.bold.hovered",
    "description": "État survolé de card.color.bold.brand.background.default.",
    "deprecated": null,
@@ -22105,7 +22105,7 @@
    "tier": "component",
    "type": "color",
    "light": "#224986",
-   "dark": "#66b8f4",
+   "dark": "#429aef",
    "alias": "background.brand.bold.pressed",
    "description": "État pressé de card.color.bold.brand.background.default.",
    "deprecated": null,
@@ -25525,7 +25525,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.36,
-   "dark": 4.42
+   "dark": 5.36
   },
   {
    "background": "background.brand.subtle.hovered",
@@ -25533,7 +25533,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.42,
-   "dark": 3.28
+   "dark": 3.98
   },
   {
    "background": "background.brand.subtle.pressed",
@@ -25541,7 +25541,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.33,
-   "dark": 2.48
+   "dark": 3
   },
   {
    "background": "background.brand.subtle.default",
@@ -25597,7 +25597,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 4.03
+   "dark": 5.34
   },
   {
    "background": "background.brand.bold.hovered",
@@ -25605,7 +25605,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 2.96
+   "dark": 4.03
   },
   {
    "background": "background.brand.bold.pressed",
@@ -25613,7 +25613,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.88,
-   "dark": 2.16
+   "dark": 2.96
   },
   {
    "background": "background.brand.bold.default",
@@ -25621,7 +25621,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.34,
-   "dark": 4.03
+   "dark": 5.34
   },
   {
    "background": "background.brand.bold.hovered",
@@ -25629,7 +25629,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.19,
-   "dark": 2.96
+   "dark": 4.03
   },
   {
    "background": "background.brand.bold.pressed",
@@ -25637,7 +25637,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.88,
-   "dark": 2.16
+   "dark": 2.96
   },
   {
    "background": "background.brand.boldest.default",
@@ -26293,7 +26293,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.59,
-   "dark": 4.26
+   "dark": 5.59
   },
   {
    "background": "background.critical.subtle.hovered",
@@ -26301,7 +26301,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.26,
-   "dark": 3.29
+   "dark": 4.32
   },
   {
    "background": "background.critical.subtle.pressed",
@@ -26309,7 +26309,7 @@
    "role": "text",
    "min": 4.5,
    "light": 2.94,
-   "dark": 2.46
+   "dark": 3.23
   },
   {
    "background": "background.critical.subtle.default",
@@ -29677,7 +29677,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 4.03
+   "dark": 5.34
   },
   {
    "background": "button.color.contained.brand.background.hovered",
@@ -29685,7 +29685,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 2.96
+   "dark": 4.03
   },
   {
    "background": "button.color.contained.brand.background.pressed",
@@ -29693,7 +29693,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.88,
-   "dark": 2.16
+   "dark": 2.96
   },
   {
    "background": "button.color.contained.accent-purple.background.default",
@@ -29941,7 +29941,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 4.03
+   "dark": 5.34
   },
   {
    "background": "card.color.bold.brand.background.hovered",
@@ -29949,7 +29949,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 2.96
+   "dark": 4.03
   },
   {
    "background": "card.color.bold.brand.background.pressed",
@@ -29957,7 +29957,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.88,
-   "dark": 2.16
+   "dark": 2.96
   },
   {
    "background": "card.color.bold.brand.background.default",
@@ -29965,7 +29965,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.34,
-   "dark": 4.03
+   "dark": 5.34
   },
   {
    "background": "card.color.bold.brand.background.hovered",
@@ -29973,7 +29973,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.19,
-   "dark": 2.96
+   "dark": 4.03
   },
   {
    "background": "card.color.bold.brand.background.pressed",
@@ -29981,7 +29981,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.88,
-   "dark": 2.16
+   "dark": 2.96
   },
   {
    "background": "card.color.bold.success.background.default",

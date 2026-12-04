@@ -515,7 +515,7 @@
       "bold": {
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.600}",
+          "$value": "{comete.blue.700}",
           "$description": "Miroir de background.comete.primary.bold.default pour la charte du client, surchargé par BrandProvider. Exemple : Button contained brand. Texte en text.on-dark-surface.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
@@ -532,12 +532,12 @@
         },
         "hovered": {
           "$type": "color",
-          "$value": "{comete.blue.500}",
+          "$value": "{comete.blue.600}",
           "$description": "État survolé de background.brand.bold.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{comete.blue.400}",
+          "$value": "{comete.blue.500}",
           "$description": "État pressé de background.brand.bold.default."
         }
       },
@@ -2629,17 +2629,17 @@
         },
         "default": {
           "$type": "color",
-          "$value": "{comete.blue.300}",
+          "$value": "{comete.blue.200}",
           "$description": "Miroir de text.comete.primary.boldest.default pour la charte du client, surchargé par BrandProvider."
         },
         "hovered": {
           "$type": "color",
-          "$value": "{comete.blue.200}",
+          "$value": "{comete.blue.100}",
           "$description": "État survolé de text.brand.boldest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{comete.blue.100}",
+          "$value": "{comete.blue.50}",
           "$description": "État pressé de text.brand.boldest.default."
         }
       },
@@ -2910,17 +2910,17 @@
       "boldest": {
         "default": {
           "$type": "color",
-          "$value": "{red.300}",
+          "$value": "{red.200}",
           "$description": "Texte critique le plus contrasté, pour un titre ou un texte d’emphase. Exemple : titre d’un encart critical."
         },
         "hovered": {
           "$type": "color",
-          "$value": "{red.200}",
+          "$value": "{red.100}",
           "$description": "État survolé de text.critical.boldest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{red.100}",
+          "$value": "{red.50}",
           "$description": "État pressé de text.critical.boldest.default."
         }
       },
@@ -5929,7 +5929,7 @@
       "day": {
         "subtle": {
           "$type": "color",
-          "$value": "{orange.900}",
+          "$value": "{orange.700}",
           "$description": "Bordure discrète d’une vacation de jour dans un planning. Exemple : cellule sur background.cycle.day.subtle.default. Décorative : ne porte pas seule une information."
         },
         "bold": {

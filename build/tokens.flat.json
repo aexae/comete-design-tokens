@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.70.0",
- "count": 1940,
+ "version": "0.71.0",
+ "count": 1938,
  "groups": [
   {
    "path": "background",
@@ -8127,7 +8127,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#1d1d1f",
+   "dark": "#303134",
    "alias": "white.100",
    "description": "Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*.",
    "deprecated": null,
@@ -8162,9 +8162,9 @@
    "css": "--surface-inverted",
    "tier": "theme",
    "type": "color",
-   "light": "#252a2c",
+   "light": "#3d3f43",
    "dark": "#ffffff",
-   "alias": "cool-grey.950",
+   "alias": "dark-grey.solid.400",
    "description": "Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete.",
    "deprecated": null,
    "pairs": {
@@ -8206,7 +8206,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#f4f4f4",
-   "dark": "#18181a",
+   "dark": "#1d1d1f",
    "alias": "grey.solid.100",
    "description": "Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default.",
    "deprecated": null,
@@ -8237,36 +8237,12 @@
    "since": "0.34.0"
   },
   {
-   "path": "surface.sunken.hovered",
-   "css": "--surface-sunken-hovered",
-   "tier": "theme",
-   "type": "color",
-   "light": "#f0f1f2",
-   "dark": "#1d1d1f",
-   "alias": "grey.solid.200",
-   "description": "État survolé de surface.sunken.default.",
-   "deprecated": null,
-   "since": "0.34.0"
-  },
-  {
-   "path": "surface.sunken.pressed",
-   "css": "--surface-sunken-pressed",
-   "tier": "theme",
-   "type": "color",
-   "light": "#dddee1",
-   "dark": "#202124",
-   "alias": "grey.solid.300",
-   "description": "État pressé de surface.sunken.default.",
-   "deprecated": null,
-   "since": "0.34.0"
-  },
-  {
    "path": "surface.raise.default",
    "css": "--surface-raise-default",
    "tier": "theme",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#303134",
+   "dark": "#292a2e",
    "alias": "white.100",
    "description": "Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default).",
    "deprecated": null,
@@ -8302,7 +8278,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#f8f8f8",
-   "dark": "#3d3f43",
+   "dark": "#3b3d42",
    "alias": "grey.solid.50",
    "description": "État survolé de surface.raise.default.",
    "deprecated": null,
@@ -8314,7 +8290,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#f4f4f4",
-   "dark": "#63666b",
+   "dark": "#505258",
    "alias": "grey.solid.100",
    "description": "État pressé de surface.raise.default.",
    "deprecated": null,
@@ -8326,7 +8302,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#303134",
+   "dark": "#202124",
    "alias": "white.100",
    "description": "Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default.",
    "deprecated": null,
@@ -18162,7 +18138,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#1d1d1f",
+   "dark": "#303134",
    "alias": "surface.default",
    "description": "Fond de la barre",
    "deprecated": null,
@@ -18280,7 +18256,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#1d1d1f",
+   "dark": "#303134",
    "alias": "bottom-nav.color.background",
    "description": "Anneau (cradle) autour de la moitié haute du bouton d’action",
    "deprecated": null,
@@ -22927,7 +22903,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#303134",
+   "dark": "#292a2e",
    "alias": "surface.raise.default",
    "description": "Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre.",
    "deprecated": null,
@@ -22948,7 +22924,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f8f8f8",
-   "dark": "#3d3f43",
+   "dark": "#3b3d42",
    "alias": "surface.raise.hovered",
    "description": "État survolé de card.color.raised.surface.default.",
    "deprecated": null,
@@ -22960,7 +22936,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f4f4f4",
-   "dark": "#63666b",
+   "dark": "#505258",
    "alias": "surface.raise.pressed",
    "description": "État pressé de card.color.raised.surface.default.",
    "deprecated": null,
@@ -23668,7 +23644,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f4f4f4",
-   "dark": "#18181a",
+   "dark": "#1d1d1f",
    "alias": "surface.sunken.default",
    "description": "Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide.",
    "deprecated": null,
@@ -23752,7 +23728,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#1d1d1f",
+   "dark": "#303134",
    "alias": "surface.default",
    "description": "Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan.",
    "deprecated": null,
@@ -23788,7 +23764,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#1d1d1f",
+   "dark": "#303134",
    "alias": "surface.default",
    "description": "Fond de la barre compacte, épinglée en haut au défilement",
    "deprecated": null,
@@ -24242,7 +24218,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffffff",
-   "dark": "#1d1d1f",
+   "dark": "#303134",
    "alias": "surface.default",
    "description": "Fond du panneau de navigation (aussi le fond au survol d’un item désactivé)",
    "deprecated": null,
@@ -28055,7 +28031,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 15.82
+   "dark": 12.22
   },
   {
    "background": "surface.default",
@@ -28063,7 +28039,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 9.13
+   "dark": 7.05
   },
   {
    "background": "surface.default",
@@ -28071,7 +28047,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.94,
-   "dark": 4.27
+   "dark": 3.3
   },
   {
    "background": "surface.default",
@@ -28079,7 +28055,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.54,
-   "dark": 9.08
+   "dark": 7.02
   },
   {
    "background": "surface.default",
@@ -28087,7 +28063,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.01,
-   "dark": 9.79
+   "dark": 7.56
   },
   {
    "background": "surface.default",
@@ -28095,7 +28071,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.32,
-   "dark": 6.05
+   "dark": 4.67
   },
   {
    "background": "surface.default",
@@ -28103,7 +28079,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.36,
-   "dark": 7.32
+   "dark": 5.66
   },
   {
    "background": "surface.default",
@@ -28111,7 +28087,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 7.8
+   "dark": 6.02
   },
   {
    "background": "surface.default",
@@ -28119,7 +28095,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 12.55
+   "dark": 9.7
   },
   {
    "background": "surface.default",
@@ -28127,7 +28103,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.42,
-   "dark": 14.3
+   "dark": 11.05
   },
   {
    "background": "surface.default",
@@ -28135,7 +28111,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.58,
-   "dark": 6.11
+   "dark": 4.72
   },
   {
    "background": "surface.default",
@@ -28143,7 +28119,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.59,
-   "dark": 9.08
+   "dark": 7.02
   },
   {
    "background": "surface.default",
@@ -28151,7 +28127,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.93,
-   "dark": 12.11
+   "dark": 9.36
   },
   {
    "background": "surface.default",
@@ -28159,7 +28135,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.73,
-   "dark": 8.77
+   "dark": 6.78
   },
   {
    "background": "surface.default",
@@ -28167,7 +28143,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.58,
-   "dark": 9.52
+   "dark": 7.36
   },
   {
    "background": "surface.default",
@@ -28175,14 +28151,14 @@
    "role": "border",
    "min": 3,
    "light": 2.96,
-   "dark": 7.8
+   "dark": 6.02
   },
   {
    "background": "surface.inverted",
    "with": "text.inverted.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 14.52,
+   "light": 10.55,
    "dark": 14.52
   },
   {
@@ -28190,7 +28166,7 @@
    "with": "icon.inverted",
    "role": "icon",
    "min": 3,
-   "light": 13.65,
+   "light": 9.92,
    "dark": 10.62
   },
   {
@@ -28198,7 +28174,7 @@
    "with": "border.focused.inverted",
    "role": "border",
    "min": 3,
-   "light": 12.23,
+   "light": 8.89,
    "dark": 8.88
   },
   {
@@ -28223,23 +28199,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.2,
-   "dark": 16.66
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.default.boldest.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 12.84,
    "dark": 15.82
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.default.boldest.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 10.79,
-   "dark": 15.13
   },
   {
    "background": "surface.sunken.default",
@@ -28247,23 +28207,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.75,
-   "dark": 9.62
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.default.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 6.56,
    "dark": 9.13
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.default.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.52,
-   "dark": 8.73
   },
   {
    "background": "surface.sunken.default",
@@ -28271,23 +28215,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.58,
-   "dark": 4.5
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.default.subtlest.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 3.48,
    "dark": 4.27
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.default.subtlest.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 2.93,
-   "dark": 4.09
   },
   {
    "background": "surface.sunken.default",
@@ -28295,23 +28223,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.03,
-   "dark": 9.57
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.success.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 4.89,
    "dark": 9.08
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.success.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 4.11,
-   "dark": 8.69
   },
   {
    "background": "surface.sunken.default",
@@ -28319,23 +28231,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.64,
-   "dark": 10.31
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.warning.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 3.54,
    "dark": 9.79
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.warning.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 2.98,
-   "dark": 9.36
   },
   {
    "background": "surface.sunken.default",
@@ -28343,23 +28239,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.74,
-   "dark": 6.37
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.critical.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.59,
    "dark": 6.05
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.critical.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 4.7,
-   "dark": 5.79
   },
   {
    "background": "surface.sunken.default",
@@ -28367,23 +28247,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.79,
-   "dark": 7.71
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.information.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.63,
    "dark": 7.32
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.information.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 4.73,
-   "dark": 7
   },
   {
    "background": "surface.sunken.default",
@@ -28391,23 +28255,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.85,
-   "dark": 8.21
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.comete.primary.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 4.72,
    "dark": 7.8
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.comete.primary.bold.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 3.97,
-   "dark": 7.46
   },
   {
    "background": "surface.sunken.default",
@@ -28415,23 +28263,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.54,
-   "dark": 13.22
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "text.selected.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 6.36,
    "dark": 12.55
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "text.selected.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.35,
-   "dark": 12.01
   },
   {
    "background": "surface.sunken.default",
@@ -28439,23 +28271,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.75,
-   "dark": 15.07
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "icon.neutral.bold",
-   "role": "icon",
-   "min": 3,
-   "light": 6.56,
    "dark": 14.3
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "icon.neutral.bold",
-   "role": "icon",
-   "min": 3,
-   "light": 5.52,
-   "dark": 13.68
   },
   {
    "background": "surface.sunken.default",
@@ -28463,23 +28279,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.08,
-   "dark": 6.43
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "icon.neutral.subtle",
-   "role": "icon",
-   "min": 3,
-   "light": 4.94,
    "dark": 6.11
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "icon.neutral.subtle",
-   "role": "icon",
-   "min": 3,
-   "light": 4.15,
-   "dark": 5.84
   },
   {
    "background": "surface.sunken.default",
@@ -28487,23 +28287,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.26,
-   "dark": 9.57
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "icon.success",
-   "role": "icon",
-   "min": 3,
-   "light": 3.17,
    "dark": 9.08
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "icon.success",
-   "role": "icon",
-   "min": 3,
-   "light": 2.67,
-   "dark": 8.69
   },
   {
    "background": "surface.sunken.default",
@@ -28511,23 +28295,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.39,
-   "dark": 12.76
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "icon.warning",
-   "role": "icon",
-   "min": 3,
-   "light": 5.25,
    "dark": 12.11
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "icon.warning",
-   "role": "icon",
-   "min": 3,
-   "light": 4.41,
-   "dark": 11.59
   },
   {
    "background": "surface.sunken.default",
@@ -28535,23 +28303,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.3,
-   "dark": 9.24
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "icon.critical",
-   "role": "icon",
-   "min": 3,
-   "light": 4.18,
    "dark": 8.77
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "icon.critical",
-   "role": "icon",
-   "min": 3,
-   "light": 3.52,
-   "dark": 8.39
   },
   {
    "background": "surface.sunken.default",
@@ -28559,23 +28311,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.17,
-   "dark": 10.03
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "icon.information",
-   "role": "icon",
-   "min": 3,
-   "light": 4.05,
    "dark": 9.52
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "icon.information",
-   "role": "icon",
-   "min": 3,
-   "light": 3.41,
-   "dark": 9.11
   },
   {
    "background": "surface.sunken.default",
@@ -28583,23 +28319,7 @@
    "role": "border",
    "min": 3,
    "light": 2.69,
-   "dark": 8.21
-  },
-  {
-   "background": "surface.sunken.hovered",
-   "with": "border.focused.default",
-   "role": "border",
-   "min": 3,
-   "light": 2.62,
    "dark": 7.8
-  },
-  {
-   "background": "surface.sunken.pressed",
-   "with": "border.focused.default",
-   "role": "border",
-   "min": 3,
-   "light": 2.2,
-   "dark": 7.46
   },
   {
    "background": "surface.raise.default",
@@ -28607,7 +28327,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 12.22
+   "dark": 13.47
   },
   {
    "background": "surface.raise.hovered",
@@ -28615,7 +28335,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.67,
-   "dark": 9.92
+   "dark": 10.22
   },
   {
    "background": "surface.raise.pressed",
@@ -28623,7 +28343,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.2,
-   "dark": 5.42
+   "dark": 7.34
   },
   {
    "background": "surface.raise.default",
@@ -28631,7 +28351,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 7.05
+   "dark": 7.78
   },
   {
    "background": "surface.raise.hovered",
@@ -28639,7 +28359,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.99,
-   "dark": 5.72
+   "dark": 5.89
   },
   {
    "background": "surface.raise.pressed",
@@ -28647,7 +28367,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.75,
-   "dark": 3.13
+   "dark": 4.24
   },
   {
    "background": "surface.raise.default",
@@ -28655,7 +28375,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.94,
-   "dark": 3.3
+   "dark": 3.64
   },
   {
    "background": "surface.raise.hovered",
@@ -28663,7 +28383,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.71,
-   "dark": 2.68
+   "dark": 2.76
   },
   {
    "background": "surface.raise.pressed",
@@ -28671,7 +28391,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.58,
-   "dark": 1.46
+   "dark": 1.98
   },
   {
    "background": "surface.raise.default",
@@ -28679,7 +28399,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.54,
-   "dark": 7.02
+   "dark": 7.74
   },
   {
    "background": "surface.raise.hovered",
@@ -28687,7 +28407,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.21,
-   "dark": 5.69
+   "dark": 5.87
   },
   {
    "background": "surface.raise.pressed",
@@ -28695,7 +28415,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.03,
-   "dark": 3.11
+   "dark": 4.21
   },
   {
    "background": "surface.raise.default",
@@ -28703,7 +28423,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.01,
-   "dark": 7.56
+   "dark": 8.34
   },
   {
    "background": "surface.raise.hovered",
@@ -28711,7 +28431,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.77,
-   "dark": 6.14
+   "dark": 6.32
   },
   {
    "background": "surface.raise.pressed",
@@ -28719,7 +28439,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.64,
-   "dark": 3.35
+   "dark": 4.54
   },
   {
    "background": "surface.raise.default",
@@ -28727,7 +28447,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.32,
-   "dark": 4.67
+   "dark": 5.15
   },
   {
    "background": "surface.raise.hovered",
@@ -28735,7 +28455,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.95,
-   "dark": 3.79
+   "dark": 3.91
   },
   {
    "background": "surface.raise.pressed",
@@ -28743,7 +28463,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.74,
-   "dark": 2.07
+   "dark": 2.81
   },
   {
    "background": "surface.raise.default",
@@ -28751,7 +28471,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.36,
-   "dark": 5.66
+   "dark": 6.24
   },
   {
    "background": "surface.raise.hovered",
@@ -28759,7 +28479,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.99,
-   "dark": 4.59
+   "dark": 4.73
   },
   {
    "background": "surface.raise.pressed",
@@ -28767,7 +28487,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.79,
-   "dark": 2.51
+   "dark": 3.4
   },
   {
    "background": "surface.raise.default",
@@ -28775,7 +28495,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 6.02
+   "dark": 6.64
   },
   {
    "background": "surface.raise.hovered",
@@ -28783,7 +28503,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.02,
-   "dark": 4.89
+   "dark": 5.03
   },
   {
    "background": "surface.raise.pressed",
@@ -28791,7 +28511,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.85,
-   "dark": 2.67
+   "dark": 3.62
   },
   {
    "background": "surface.raise.default",
@@ -28799,7 +28519,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 9.7
+   "dark": 10.69
   },
   {
    "background": "surface.raise.hovered",
@@ -28807,7 +28527,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.77,
-   "dark": 7.87
+   "dark": 8.11
   },
   {
    "background": "surface.raise.pressed",
@@ -28815,7 +28535,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.54,
-   "dark": 4.3
+   "dark": 5.82
   },
   {
    "background": "surface.raise.default",
@@ -28823,7 +28543,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.42,
-   "dark": 11.05
+   "dark": 12.18
   },
   {
    "background": "surface.raise.hovered",
@@ -28831,7 +28551,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.99,
-   "dark": 8.97
+   "dark": 9.24
   },
   {
    "background": "surface.raise.pressed",
@@ -28839,7 +28559,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.75,
-   "dark": 4.9
+   "dark": 6.64
   },
   {
    "background": "surface.raise.default",
@@ -28847,7 +28567,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.58,
-   "dark": 4.72
+   "dark": 5.2
   },
   {
    "background": "surface.raise.hovered",
@@ -28855,7 +28575,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.26,
-   "dark": 3.83
+   "dark": 3.94
   },
   {
    "background": "surface.raise.pressed",
@@ -28863,7 +28583,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.08,
-   "dark": 2.09
+   "dark": 2.83
   },
   {
    "background": "surface.raise.default",
@@ -28871,7 +28591,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.59,
-   "dark": 7.02
+   "dark": 7.74
   },
   {
    "background": "surface.raise.hovered",
@@ -28879,7 +28599,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.38,
-   "dark": 5.69
+   "dark": 5.87
   },
   {
    "background": "surface.raise.pressed",
@@ -28887,7 +28607,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.26,
-   "dark": 3.11
+   "dark": 4.21
   },
   {
    "background": "surface.raise.default",
@@ -28895,7 +28615,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.93,
-   "dark": 9.36
+   "dark": 10.32
   },
   {
    "background": "surface.raise.hovered",
@@ -28903,7 +28623,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.59,
-   "dark": 7.59
+   "dark": 7.82
   },
   {
    "background": "surface.raise.pressed",
@@ -28911,7 +28631,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.39,
-   "dark": 4.15
+   "dark": 5.62
   },
   {
    "background": "surface.raise.default",
@@ -28919,7 +28639,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.73,
-   "dark": 6.78
+   "dark": 7.47
   },
   {
    "background": "surface.raise.hovered",
@@ -28927,7 +28647,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.45,
-   "dark": 5.5
+   "dark": 5.66
   },
   {
    "background": "surface.raise.pressed",
@@ -28935,7 +28655,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.3,
-   "dark": 3
+   "dark": 4.07
   },
   {
    "background": "surface.raise.default",
@@ -28943,7 +28663,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.58,
-   "dark": 7.36
+   "dark": 8.11
   },
   {
    "background": "surface.raise.hovered",
@@ -28951,7 +28671,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.31,
-   "dark": 5.97
+   "dark": 6.15
   },
   {
    "background": "surface.raise.pressed",
@@ -28959,7 +28679,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.17,
-   "dark": 3.26
+   "dark": 4.42
   },
   {
    "background": "surface.raise.default",
@@ -28967,7 +28687,7 @@
    "role": "border",
    "min": 3,
    "light": 2.96,
-   "dark": 6.02
+   "dark": 6.64
   },
   {
    "background": "surface.raise.hovered",
@@ -28975,7 +28695,7 @@
    "role": "border",
    "min": 3,
    "light": 2.78,
-   "dark": 4.89
+   "dark": 5.03
   },
   {
    "background": "surface.raise.pressed",
@@ -28983,7 +28703,7 @@
    "role": "border",
    "min": 3,
    "light": 2.69,
-   "dark": 2.67
+   "dark": 3.62
   },
   {
    "background": "surface.overlay.default",
@@ -28991,7 +28711,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 12.22
+   "dark": 15.13
   },
   {
    "background": "surface.overlay.default",
@@ -28999,7 +28719,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 7.05
+   "dark": 8.73
   },
   {
    "background": "surface.overlay.default",
@@ -29007,7 +28727,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.94,
-   "dark": 3.3
+   "dark": 4.09
   },
   {
    "background": "surface.overlay.default",
@@ -29015,7 +28735,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.54,
-   "dark": 7.02
+   "dark": 8.69
   },
   {
    "background": "surface.overlay.default",
@@ -29023,7 +28743,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.01,
-   "dark": 7.56
+   "dark": 9.36
   },
   {
    "background": "surface.overlay.default",
@@ -29031,7 +28751,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.32,
-   "dark": 4.67
+   "dark": 5.79
   },
   {
    "background": "surface.overlay.default",
@@ -29039,7 +28759,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.36,
-   "dark": 5.66
+   "dark": 7
   },
   {
    "background": "surface.overlay.default",
@@ -29047,7 +28767,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 6.02
+   "dark": 7.46
   },
   {
    "background": "surface.overlay.default",
@@ -29055,7 +28775,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 9.7
+   "dark": 12.01
   },
   {
    "background": "surface.overlay.default",
@@ -29063,7 +28783,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.42,
-   "dark": 11.05
+   "dark": 13.68
   },
   {
    "background": "surface.overlay.default",
@@ -29071,7 +28791,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.58,
-   "dark": 4.72
+   "dark": 5.84
   },
   {
    "background": "surface.overlay.default",
@@ -29079,7 +28799,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.59,
-   "dark": 7.02
+   "dark": 8.69
   },
   {
    "background": "surface.overlay.default",
@@ -29087,7 +28807,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.93,
-   "dark": 9.36
+   "dark": 11.59
   },
   {
    "background": "surface.overlay.default",
@@ -29095,7 +28815,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.73,
-   "dark": 6.78
+   "dark": 8.39
   },
   {
    "background": "surface.overlay.default",
@@ -29103,7 +28823,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.58,
-   "dark": 7.36
+   "dark": 9.11
   },
   {
    "background": "surface.overlay.default",
@@ -29111,7 +28831,7 @@
    "role": "border",
    "min": 3,
    "light": 2.96,
-   "dark": 6.02
+   "dark": 7.46
   },
   {
    "background": "avatar.color.neutral.background.default",
@@ -29551,7 +29271,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 9.13
+   "dark": 7.05
   },
   {
    "background": "bottom-nav.color.background",
@@ -29559,7 +29279,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 12.55
+   "dark": 9.7
   },
   {
    "background": "bottom-nav.color.background",
@@ -29567,7 +29287,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.94,
-   "dark": 4.27
+   "dark": 3.3
   },
   {
    "background": "bottom-nav.color.item.background.selected",
@@ -30535,7 +30255,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 12.22
+   "dark": 13.47
   },
   {
    "background": "card.color.raised.surface.hovered",
@@ -30543,7 +30263,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.67,
-   "dark": 9.92
+   "dark": 10.22
   },
   {
    "background": "card.color.raised.surface.pressed",
@@ -30551,7 +30271,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.2,
-   "dark": 5.42
+   "dark": 7.34
   },
   {
    "background": "card.color.raised.surface.default",
@@ -30559,7 +30279,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 7.05
+   "dark": 7.78
   },
   {
    "background": "card.color.raised.surface.hovered",
@@ -30567,7 +30287,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.99,
-   "dark": 5.72
+   "dark": 5.89
   },
   {
    "background": "card.color.raised.surface.pressed",
@@ -30575,7 +30295,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.75,
-   "dark": 3.13
+   "dark": 4.24
   },
   {
    "background": "card.color.raised.surface.default",
@@ -30583,7 +30303,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.42,
-   "dark": 11.05
+   "dark": 12.18
   },
   {
    "background": "card.color.raised.surface.hovered",
@@ -30591,7 +30311,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.99,
-   "dark": 8.97
+   "dark": 9.24
   },
   {
    "background": "card.color.raised.surface.pressed",
@@ -30599,7 +30319,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.75,
-   "dark": 4.9
+   "dark": 6.64
   },
   {
    "background": "card.color.subtle.neutral.background.default",
@@ -31471,7 +31191,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 15.82
+   "dark": 12.22
   },
   {
    "background": "quick-actions-menu.item.color.background.default",
@@ -31503,7 +31223,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 15.82
+   "dark": 12.22
   },
   {
    "background": "side-nav.color.surface.background",
@@ -31511,7 +31231,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 9.13
+   "dark": 7.05
   },
   {
    "background": "side-nav.color.surface.background",
@@ -31519,7 +31239,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 9.13
+   "dark": 7.05
   },
   {
    "background": "side-nav.color.surface.background",
@@ -31527,7 +31247,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 9.13
+   "dark": 7.05
   },
   {
    "background": "side-nav.color.surface.background",
@@ -31535,7 +31255,7 @@
    "role": "text",
    "min": 4.5,
    "light": 14.52,
-   "dark": 15.82
+   "dark": 12.22
   },
   {
    "background": "side-nav.color.surface.background",
@@ -31543,7 +31263,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 9.13
+   "dark": 7.05
   },
   {
    "background": "side-nav.color.item-selected.background.default",

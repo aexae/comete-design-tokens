@@ -14,7 +14,7 @@ Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour ch
 
 ## Surfaces Figma : arbitrage contraste en attente (2026-12-04)
 
-Aligner les surfaces sur Figma (alias relevés le 2026-12-04) casse 23 paires en sombre. Figma : `surface/default` sombre `dark-grey/solid/400`, `surface/sunken` sombre `dark-grey/solid/300`, `surface/raise` sombre `grey/solid/900`, `800`, `700`, `surface/inverted` clair `dark-grey/solid/400`, `surface/overlay` sombre `dark-grey/solid/300`. Les alias ont changé depuis le relevé du 2026-12-03 (section suivante) : Figma bouge encore.
+**FAIT en 0.71.0** (valeurs revues par Axel dans Figma le 04/12, voir DECISIONS). Relevé précédent, pour mémoire : Aligner les surfaces sur Figma (alias relevés le 2026-12-04) casse 23 paires en sombre. Figma : `surface/default` sombre `dark-grey/solid/400`, `surface/sunken` sombre `dark-grey/solid/300`, `surface/raise` sombre `grey/solid/900`, `800`, `700`, `surface/inverted` clair `dark-grey/solid/400`, `surface/overlay` sombre `dark-grey/solid/300`. Les alias ont changé depuis le relevé du 2026-12-03 (section suivante) : Figma bouge encore.
 
 - **Contrastes** : `text.critical.bold.default` sur `surface.default` sombre 3,79, `text.default.subtle.default` sur `surface.raise.pressed` sombre 2,77, `text.default.subtlest.default` sur `surface.raise.pressed` sombre 1,30, icônes de statut sur `surface.raise.pressed` sous 3. Options : garder les surfaces du code, ou foncer les états hovered et pressed de `raise` dans Figma, ou éclaircir les textes sombres de statut.
 - **Hiérarchie** : dans Figma sombre, `surface/overlay` (300) est plus foncé que `surface/default` (400), alors qu’il décrit le niveau le plus haut. `sunken` et `overlay` ont la même valeur.
@@ -23,7 +23,7 @@ Aligner les surfaces sur Figma (alias relevés le 2026-12-04) casse 23 paires en
 ## Surfaces : écarts Figma ↔ code relevés le 2026-12-03
 
 - **Valeurs sombres** : dans Figma, `surface/default` vaut `dark-grey/solid/400`, `surface/raise/default` et `surface/overlay` `dark-grey/solid/200`, `surface/sunken` `dark-grey/solid/300`, `surface/raise/hovered` `dark-grey/solid/100` et `pressed` `dark-grey/solid/50`. Le code a `100`, `300`, `300`, `50`, `400` et `500`. Ou bien la rampe `dark-grey` a été renumérotée dans Figma, ou bien les alias divergent. À trancher (Axel) avant d’aligner.
-- **`surface.sunken.hovered` et `pressed`** : absents de Figma (`surface/sunken` sans état), présents dans le code et consommés par InputContainer.
+- ~~**`surface.sunken.hovered` et `pressed`**~~ : FAIT en 0.71.0, retirés (Axel). Absents de Figma (`surface/sunken` sans état), présents dans le code et consommés par InputContainer.
 - **Spotlight** : aucune page Figma trouvée, contour overlay non vérifié côté Figma.
 
 ## Contrastes sous le seuil à l’état par défaut (0.64.0, 60 paires, détail dans TOKENS.md)
@@ -380,3 +380,12 @@ Figma fait foi (Axel). Neuf valeurs diffèrent. Alignement essayé puis retiré 
 
 - [ ] `blanket.*` pointe sur `surface.mask.*` (dans le code comme dans Figma) : en thème sombre, le voile plein écran sous Drawer, ModalDialog, QuickActionsMenu et Spotlight devient un voile clair translucide. À contrôler visuellement dans Storybook après la montée de version du design system.
 - [ ] Aucun test de contraste ne couvre un contenu posé sur `surface.mask` (spinner, texte de chargement) : à ajouter si un tel contenu existe.
+
+## 2026-12-04 : suites des surfaces sombres (0.71.0)
+
+- [ ] `text.default.subtlest.default` sur `surface.sunken.default` passe sous le seuil en sombre aussi (déjà le cas en clair). Accepté dans la liste de référence.
+- [ ] `surface.raise` sombre pointe sur la rampe `grey` du thème clair (`950`, `900`, `800`), pas sur `dark-grey`. Choix de Figma, à garder en tête si la rampe `grey` bouge.
+- [ ] Hiérarchie sombre : `surface.overlay` (`200`) et `surface.sunken` (`100`) sont plus foncés que `surface.default` (`300`). L’élévation ne se lit plus par la clarté, seulement par l’ombre.
+- [ ] Aucun contrôle visuel des composants en sombre après ce changement (Storybook).
+- [ ] InputContainer du design system lisait `surface.sunken.hovered` au survol : remplacé par `surface.sunken.default`. Un champ survolé mériterait un token `background.field.hovered`, à décider (Axel).
+- [ ] `docs/inventaire-tokens.md` cite encore `surface.sunken.hovered` et `pressed` : inventaire daté, non régénéré.

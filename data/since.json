@@ -1339,8 +1339,6 @@
  "--surface-raise-hovered": "0.55.0",
  "--surface-raise-pressed": "0.55.0",
  "--surface-sunken-default": "0.34.0",
- "--surface-sunken-hovered": "0.34.0",
- "--surface-sunken-pressed": "0.34.0",
  "--teal-100": "0.14.0",
  "--teal-200": "0.14.0",
  "--teal-300": "0.14.0",

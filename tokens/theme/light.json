@@ -1907,7 +1907,7 @@
     },
     "inverted": {
       "$type": "color",
-      "$value": "{cool-grey.950}",
+      "$value": "{dark-grey.solid.400}",
       "$description": "Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete.",
       "$extensions": {
         "fr.aexae.comete": {
@@ -1976,16 +1976,6 @@
             }
           }
         }
-      },
-      "hovered": {
-        "$type": "color",
-        "$value": "{grey.solid.200}",
-        "$description": "État survolé de surface.sunken.default."
-      },
-      "pressed": {
-        "$type": "color",
-        "$value": "{grey.solid.300}",
-        "$description": "État pressé de surface.sunken.default."
       }
     },
     "raise": {

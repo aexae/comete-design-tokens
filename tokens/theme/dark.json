@@ -1874,7 +1874,7 @@
     "$description": "Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche modale, voile. Pour un fond qui signifie quelque chose, utiliser background.",
     "default": {
       "$type": "color",
-      "$value": "{dark-grey.solid.100}",
+      "$value": "{dark-grey.solid.300}",
       "$description": "Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*.",
       "$extensions": {
         "fr.aexae.comete": {
@@ -1946,7 +1946,7 @@
       "$description": "Surface en creux sous la surface de base, avec ses états.",
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.50}",
+        "$value": "{dark-grey.solid.100}",
         "$description": "Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default.",
         "$extensions": {
           "fr.aexae.comete": {
@@ -1976,23 +1976,13 @@
             }
           }
         }
-      },
-      "hovered": {
-        "$type": "color",
-        "$value": "{dark-grey.solid.100}",
-        "$description": "État survolé de surface.sunken.default."
-      },
-      "pressed": {
-        "$type": "color",
-        "$value": "{dark-grey.solid.200}",
-        "$description": "État pressé de surface.sunken.default."
       }
     },
     "raise": {
       "$description": "Surface surélevée au-dessus de la page, avec ses états. À combiner avec une élévation.",
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.300}",
+        "$value": "{grey.solid.950}",
         "$description": "Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default).",
         "$extensions": {
           "fr.aexae.comete": {
@@ -2025,12 +2015,12 @@
       },
       "hovered": {
         "$type": "color",
-        "$value": "{dark-grey.solid.400}",
+        "$value": "{grey.solid.900}",
         "$description": "État survolé de surface.raise.default."
       },
       "pressed": {
         "$type": "color",
-        "$value": "{dark-grey.solid.500}",
+        "$value": "{grey.solid.800}",
         "$description": "État pressé de surface.raise.default."
       }
     },
@@ -2038,7 +2028,7 @@
       "$description": "Surface de la couche modale, au plus haut niveau.",
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.300}",
+        "$value": "{dark-grey.solid.200}",
         "$description": "Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default.",
         "$extensions": {
           "fr.aexae.comete": {

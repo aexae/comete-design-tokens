@@ -670,3 +670,12 @@ Contexte : Axel a mis à jour les variables `surface/mask/*` dans Figma et deman
 - En thème sombre, `surface.mask.default`, `hovered` et `pressed` pointent sur `dark-grey.alpha.500A`, `400A` et `300A` (ils pointaient sur `grey.alpha.*`, soit un voile foncé sur fond foncé, peu visible).
 - Le thème clair ne change pas (`grey.alpha.500A`, `400A`, `300A`).
 - Les primitives alpha sont identiques entre Figma et le code, aucune valeur nouvelle.
+
+## 2026-12-04 : surfaces calées sur Figma (0.71.0)
+
+Contexte : Axel a revu les variables `surface/*` dans Figma et validé leurs valeurs (« ok, à reporter dans le code »). Figma fait foi.
+
+- Sombre : `surface.default` sur `dark-grey.solid.300`, `surface.sunken.default` sur `100`, `surface.overlay.default` sur `200`, `surface.raise` sur `grey.solid.950`, `900` et `800`.
+- Clair : `surface.inverted` sur `dark-grey.solid.400`.
+- `surface.sunken.hovered` et `pressed` sont retirés dans les deux thèmes (Axel, 04/12) : absents de Figma. Changement cassant, le seul usage connu (survol d’InputContainer) passe sur `surface.sunken.default`.
+- Liste de référence des contrastes régénérée avec l’accord d’Axel : une paire de plus (`text.default.subtlest.default` sur `surface.sunken.default` en sombre), trois paires de moins sur `surface.raise.pressed` sombre.

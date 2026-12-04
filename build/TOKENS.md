@@ -1,10 +1,10 @@
-# Tokens Comète 0.70.0
+# Tokens Comète 0.71.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
 > Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).
 
-## Sémantiques (770)
+## Sémantiques (768)
 
 ### background
 
@@ -217,16 +217,14 @@ Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche 
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `surface.default` | `--surface-default` | `#ffffff` | `#1d1d1f` | Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. |
-| `surface.inverted` | `--surface-inverted` | `#252a2c` | `#ffffff` | Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. |
+| `surface.default` | `--surface-default` | `#ffffff` | `#303134` | Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. |
+| `surface.inverted` | `--surface-inverted` | `#3d3f43` | `#ffffff` | Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. |
 | `surface.comete` | `--surface-comete` | `#1e3661` | = | Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. |
-| `surface.sunken.default` | `--surface-sunken-default` | `#f4f4f4` | `#18181a` | Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. |
-| `surface.sunken.hovered` | `--surface-sunken-hovered` | `#f0f1f2` | `#1d1d1f` | État survolé de surface.sunken.default. |
-| `surface.sunken.pressed` | `--surface-sunken-pressed` | `#dddee1` | `#202124` | État pressé de surface.sunken.default. |
-| `surface.raise.default` | `--surface-raise-default` | `#ffffff` | `#303134` | Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). |
-| `surface.raise.hovered` | `--surface-raise-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de surface.raise.default. |
-| `surface.raise.pressed` | `--surface-raise-pressed` | `#f4f4f4` | `#63666b` | État pressé de surface.raise.default. |
-| `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#303134` | Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. |
+| `surface.sunken.default` | `--surface-sunken-default` | `#f4f4f4` | `#1d1d1f` | Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. |
+| `surface.raise.default` | `--surface-raise-default` | `#ffffff` | `#292a2e` | Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). |
+| `surface.raise.hovered` | `--surface-raise-hovered` | `#f8f8f8` | `#3b3d42` | État survolé de surface.raise.default. |
+| `surface.raise.pressed` | `--surface-raise-pressed` | `#f4f4f4` | `#505258` | État pressé de surface.raise.default. |
+| `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#202124` | Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. |
 | `surface.mask.default` | `--surface-mask-default` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. |
 | `surface.mask.hovered` | `--surface-mask-hovered` | `rgba(8, 15, 33, 0.31)` | `rgba(191, 219, 248, 0.28)` | État survolé de surface.mask.default (média cliquable). |
 | `surface.mask.pressed` | `--surface-mask-pressed` | `rgba(11, 18, 14, 0.14)` | `rgba(166, 197, 226, 0.16)` | État pressé de surface.mask.default (média cliquable). |
@@ -1016,7 +1014,7 @@ Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action 
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `bottom-nav.color.background` | `--bottom-nav-color-background` | `#ffffff` | `#1d1d1f` | Fond de la barre |
+| `bottom-nav.color.background` | `--bottom-nav-color-background` | `#ffffff` | `#303134` | Fond de la barre |
 | `bottom-nav.color.item.label.default` | `--bottom-nav-color-item-label-default` | `#49585b` | `#b5c1c4` | Libellé d’un item au repos |
 | `bottom-nav.color.item.label.selected` | `--bottom-nav-color-item-label-selected` | `#2354aa` | `#c1e3fc` | Libellé d’un item sélectionné ou ouvert |
 | `bottom-nav.color.item.icon.default` | `--bottom-nav-color-item-icon-default` | `#6f8488` | = | Icône d’un item au repos |
@@ -1024,7 +1022,7 @@ Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action 
 | `bottom-nav.color.item.background.selected` | `--bottom-nav-color-item-background-selected` | `#dceefd` | `#1e3661` | Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus |
 | `bottom-nav.color.action.background` | `--bottom-nav-color-action-background` | `#2467d1` | = | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
 | `bottom-nav.color.action.icon` | `--bottom-nav-color-action-icon` | `#f7f8f8` | `#374043` | Icône du bouton d’action central |
-| `bottom-nav.color.action.cradle` | `--bottom-nav-color-action-cradle` | `#ffffff` | `#1d1d1f` | Anneau (cradle) autour de la moitié haute du bouton d’action |
+| `bottom-nav.color.action.cradle` | `--bottom-nav-color-action-cradle` | `#ffffff` | `#303134` | Anneau (cradle) autour de la moitié haute du bouton d’action |
 | `bottom-nav.size.item.icon` | `--bottom-nav-size-item-icon` | `24px` | = | Icône d’un item |
 | `bottom-nav.size.action.container` | `--bottom-nav-size-action-container` | `56px` | = | Diamètre du bouton d’action central |
 | `bottom-nav.size.action.icon` | `--bottom-nav-size-action-icon` | `28px` | = | Icône du bouton d’action central |
@@ -1411,9 +1409,9 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.outlined.accent.magenta.border` | `--card-color-outlined-accent-magenta-border` | `#da62ac` | = | Bordure de la carte outlined accent magenta. |
 | `card.color.outlined.accent.blue-grey.border` | `--card-color-outlined-accent-blue-grey-border` | `#58759f` | = | Bordure de la carte outlined accent blue-grey. |
 | `card.color.raised.border` | `--card-color-raised-border` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour de la carte raised. |
-| `card.color.raised.surface.default` | `--card-color-raised-surface-default` | `#ffffff` | `#303134` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
-| `card.color.raised.surface.hovered` | `--card-color-raised-surface-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de card.color.raised.surface.default. |
-| `card.color.raised.surface.pressed` | `--card-color-raised-surface-pressed` | `#f4f4f4` | `#63666b` | État pressé de card.color.raised.surface.default. |
+| `card.color.raised.surface.default` | `--card-color-raised-surface-default` | `#ffffff` | `#292a2e` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
+| `card.color.raised.surface.hovered` | `--card-color-raised-surface-hovered` | `#f8f8f8` | `#3b3d42` | État survolé de card.color.raised.surface.default. |
+| `card.color.raised.surface.pressed` | `--card-color-raised-surface-pressed` | `#f4f4f4` | `#505258` | État pressé de card.color.raised.surface.default. |
 | `card.color.subtle.neutral.background.default` | `--card-color-subtle-neutral-background-default` | `#f7f8f8` | `#374043` | Fond de la carte subtle neutral au repos. |
 | `card.color.subtle.neutral.background.hovered` | `--card-color-subtle-neutral-background-hovered` | `#eaedee` | `#3f4a4d` | État survolé de card.color.subtle.neutral.background.default. |
 | `card.color.subtle.neutral.background.pressed` | `--card-color-subtle-neutral-background-pressed` | `#d8dedf` | `#49585b` | État pressé de card.color.subtle.neutral.background.default. |
@@ -1470,14 +1468,14 @@ Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `illustration.backdrop.color.surface` | `--illustration-backdrop-color-surface` | `#f4f4f4` | `#18181a` | Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. |
+| `illustration.backdrop.color.surface` | `--illustration-backdrop-color-surface` | `#f4f4f4` | `#1d1d1f` | Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. |
 | `illustration.device.color.background` | `--illustration-device-color-background` | `#2467d1` | = | Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. |
 | `illustration.object.color.bold.background` | `--illustration-object-color-bold-background` | `#97d2f9` | = | Détail figuré sur un objet clair dessiné. Exemples : lignes de texte d’un badge. |
 | `illustration.object.color.boldest.background` | `--illustration-object-color-boldest-background` | `#2c7ee4` | = | Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. |
 | `illustration.object.color.icon` | `--illustration-object-color-icon` | `#2354aa` | = | Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. |
 | `illustration.object.color.subtle.background` | `--illustration-object-color-subtle-background` | `#c1e3fc` | = | Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. |
 | `illustration.object.color.subtlest.background` | `--illustration-object-color-subtlest-background` | `#dceefd` | = | Corps d’un objet clair dessiné, de teinte fixe quel que soit le thème. Exemples : carte d’un badge. |
-| `illustration.screen.color.surface` | `--illustration-screen-color-surface` | `#ffffff` | `#1d1d1f` | Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. |
+| `illustration.screen.color.surface` | `--illustration-screen-color-surface` | `#ffffff` | `#303134` | Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. |
 | `illustration.stroke.color.icon` | `--illustration-stroke-color-icon` | `#2354aa` | `#c1e3fc` | Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. |
 
 ### page-bar
@@ -1487,7 +1485,7 @@ Tokens de la PageBar, barre de titre de page, en version large et compacte.
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `page-bar.color.title` | `--page-bar-color-title` | `#252a2c` | `#f7f8f8` | Titre de la barre de page |
-| `page-bar.color.compact.background` | `--page-bar-color-compact-background` | `#ffffff` | `#1d1d1f` | Fond de la barre compacte, épinglée en haut au défilement |
+| `page-bar.color.compact.background` | `--page-bar-color-compact-background` | `#ffffff` | `#303134` | Fond de la barre compacte, épinglée en haut au défilement |
 | `page-bar.color.compact.border` | `--page-bar-color-compact-border` | `#eaedee` | `#3f4a4d` | Filet bas de la barre compacte |
 | `page-bar.size.compact.min-height` | `--page-bar-size-compact-min-height` | `56px` | = | Hauteur minimale de la barre compacte, hors zone de sécurité iOS |
 | `page-bar.spacing.gap` | `--page-bar-spacing-gap` | `8px` | = | Espace entre les zones leading, titre et trailing |
@@ -1552,7 +1550,7 @@ Tokens de la SideNav : panneau, rail, en-tête, items, sections, pied et état v
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `side-nav.color.surface.background` | `--side-nav-color-surface-background` | `#ffffff` | `#1d1d1f` | Fond du panneau de navigation (aussi le fond au survol d’un item désactivé) |
+| `side-nav.color.surface.background` | `--side-nav-color-surface-background` | `#ffffff` | `#303134` | Fond du panneau de navigation (aussi le fond au survol d’un item désactivé) |
 | `side-nav.color.surface.border` | `--side-nav-color-surface-border` | `#eaedee` | `#3f4a4d` | Bordure droite du panneau, séparation avec le contenu |
 | `side-nav.color.header.title` | `--side-nav-color-header-title` | `#252a2c` | `#f7f8f8` | Nom de l’application dans l’en-tête |
 | `side-nav.color.header.subtitle` | `--side-nav-color-header-subtitle` | `#49585b` | `#b5c1c4` | Sous-titre de l’en-tête (module, client) |
@@ -2543,7 +2541,7 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (826 paires, 308 sous le seuil)
+## Contrastes (794 paires, 298 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
@@ -2935,139 +2933,107 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.cycle.day.bold.default` | `icon.on-light-surface` | 3 | 8,44 | 8,44 |
 | `background.cycle.day.bold.hovered` | `icon.on-light-surface` | 3 | 7,04 | 10,45 |
 | `background.cycle.day.bold.pressed` | `icon.on-light-surface` | 3 | 5,88 | 12,01 |
-| `surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 15,82 |
-| `surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 9,13 |
-| `surface.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 4,27 ✗ |
-| `surface.default` | `text.success.bold.default` | 4,5 | 5,54 | 9,08 |
-| `surface.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 9,79 |
-| `surface.default` | `text.critical.bold.default` | 4,5 | 6,32 | 6,05 |
-| `surface.default` | `text.information.bold.default` | 4,5 | 6,36 | 7,32 |
-| `surface.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 7,80 |
-| `surface.default` | `text.selected.default` | 4,5 | 7,19 | 12,55 |
-| `surface.default` | `icon.neutral.bold` | 3 | 7,42 | 14,30 |
-| `surface.default` | `icon.neutral.subtle` | 3 | 5,58 | 6,11 |
-| `surface.default` | `icon.success` | 3 | 3,59 | 9,08 |
-| `surface.default` | `icon.warning` | 3 | 5,93 | 12,11 |
-| `surface.default` | `icon.critical` | 3 | 4,73 | 8,77 |
-| `surface.default` | `icon.information` | 3 | 4,58 | 9,52 |
-| `surface.default` | `border.focused.default` | 3 | 2,96 ✗ | 7,80 |
-| `surface.inverted` | `text.inverted.boldest.default` | 4,5 | 14,52 | 14,52 |
-| `surface.inverted` | `icon.inverted` | 3 | 13,65 | 10,62 |
-| `surface.inverted` | `border.focused.inverted` | 3 | 12,23 | 8,88 |
+| `surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `surface.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,30 ✗ |
+| `surface.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
+| `surface.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
+| `surface.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
+| `surface.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
+| `surface.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
+| `surface.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
+| `surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
+| `surface.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
+| `surface.default` | `icon.success` | 3 | 3,59 | 7,02 |
+| `surface.default` | `icon.warning` | 3 | 5,93 | 9,36 |
+| `surface.default` | `icon.critical` | 3 | 4,73 | 6,78 |
+| `surface.default` | `icon.information` | 3 | 4,58 | 7,36 |
+| `surface.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
+| `surface.inverted` | `text.inverted.boldest.default` | 4,5 | 10,55 | 14,52 |
+| `surface.inverted` | `icon.inverted` | 3 | 9,92 | 10,62 |
+| `surface.inverted` | `border.focused.inverted` | 3 | 8,89 | 8,88 |
 | `surface.comete` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 11,96 | 11,96 |
 | `surface.comete` | `icon.on-dark-surface` | 3 | 11,96 | 11,96 |
-| `surface.sunken.default` | `text.default.boldest.default` | 4,5 | 13,20 | 16,66 |
-| `surface.sunken.hovered` | `text.default.boldest.default` | 4,5 | 12,84 | 15,82 |
-| `surface.sunken.pressed` | `text.default.boldest.default` | 4,5 | 10,79 | 15,13 |
-| `surface.sunken.default` | `text.default.subtle.default` | 4,5 | 6,75 | 9,62 |
-| `surface.sunken.hovered` | `text.default.subtle.default` | 4,5 | 6,56 | 9,13 |
-| `surface.sunken.pressed` | `text.default.subtle.default` | 4,5 | 5,52 | 8,73 |
-| `surface.sunken.default` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 4,50 |
-| `surface.sunken.hovered` | `text.default.subtlest.default` | 4,5 | 3,48 ✗ | 4,27 ✗ |
-| `surface.sunken.pressed` | `text.default.subtlest.default` | 4,5 | 2,93 ✗ | 4,09 ✗ |
-| `surface.sunken.default` | `text.success.bold.default` | 4,5 | 5,03 | 9,57 |
-| `surface.sunken.hovered` | `text.success.bold.default` | 4,5 | 4,89 | 9,08 |
-| `surface.sunken.pressed` | `text.success.bold.default` | 4,5 | 4,11 ✗ | 8,69 |
-| `surface.sunken.default` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 10,31 |
-| `surface.sunken.hovered` | `text.warning.bold.default` | 4,5 | 3,54 ✗ | 9,79 |
-| `surface.sunken.pressed` | `text.warning.bold.default` | 4,5 | 2,98 ✗ | 9,36 |
-| `surface.sunken.default` | `text.critical.bold.default` | 4,5 | 5,74 | 6,37 |
-| `surface.sunken.hovered` | `text.critical.bold.default` | 4,5 | 5,59 | 6,05 |
-| `surface.sunken.pressed` | `text.critical.bold.default` | 4,5 | 4,70 | 5,79 |
-| `surface.sunken.default` | `text.information.bold.default` | 4,5 | 5,79 | 7,71 |
-| `surface.sunken.hovered` | `text.information.bold.default` | 4,5 | 5,63 | 7,32 |
-| `surface.sunken.pressed` | `text.information.bold.default` | 4,5 | 4,73 | 7,00 |
-| `surface.sunken.default` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 8,21 |
-| `surface.sunken.hovered` | `text.comete.primary.bold.default` | 4,5 | 4,72 | 7,80 |
-| `surface.sunken.pressed` | `text.comete.primary.bold.default` | 4,5 | 3,97 ✗ | 7,46 |
-| `surface.sunken.default` | `text.selected.default` | 4,5 | 6,54 | 13,22 |
-| `surface.sunken.hovered` | `text.selected.default` | 4,5 | 6,36 | 12,55 |
-| `surface.sunken.pressed` | `text.selected.default` | 4,5 | 5,35 | 12,01 |
-| `surface.sunken.default` | `icon.neutral.bold` | 3 | 6,75 | 15,07 |
-| `surface.sunken.hovered` | `icon.neutral.bold` | 3 | 6,56 | 14,30 |
-| `surface.sunken.pressed` | `icon.neutral.bold` | 3 | 5,52 | 13,68 |
-| `surface.sunken.default` | `icon.neutral.subtle` | 3 | 5,08 | 6,43 |
-| `surface.sunken.hovered` | `icon.neutral.subtle` | 3 | 4,94 | 6,11 |
-| `surface.sunken.pressed` | `icon.neutral.subtle` | 3 | 4,15 | 5,84 |
-| `surface.sunken.default` | `icon.success` | 3 | 3,26 | 9,57 |
-| `surface.sunken.hovered` | `icon.success` | 3 | 3,17 | 9,08 |
-| `surface.sunken.pressed` | `icon.success` | 3 | 2,67 ✗ | 8,69 |
-| `surface.sunken.default` | `icon.warning` | 3 | 5,39 | 12,76 |
-| `surface.sunken.hovered` | `icon.warning` | 3 | 5,25 | 12,11 |
-| `surface.sunken.pressed` | `icon.warning` | 3 | 4,41 | 11,59 |
-| `surface.sunken.default` | `icon.critical` | 3 | 4,30 | 9,24 |
-| `surface.sunken.hovered` | `icon.critical` | 3 | 4,18 | 8,77 |
-| `surface.sunken.pressed` | `icon.critical` | 3 | 3,52 | 8,39 |
-| `surface.sunken.default` | `icon.information` | 3 | 4,17 | 10,03 |
-| `surface.sunken.hovered` | `icon.information` | 3 | 4,05 | 9,52 |
-| `surface.sunken.pressed` | `icon.information` | 3 | 3,41 | 9,11 |
-| `surface.sunken.default` | `border.focused.default` | 3 | 2,69 ✗ | 8,21 |
-| `surface.sunken.hovered` | `border.focused.default` | 3 | 2,62 ✗ | 7,80 |
-| `surface.sunken.pressed` | `border.focused.default` | 3 | 2,20 ✗ | 7,46 |
-| `surface.raise.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `surface.raise.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 9,92 |
-| `surface.raise.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 5,42 |
-| `surface.raise.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `surface.raise.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,72 |
-| `surface.raise.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 3,13 ✗ |
-| `surface.raise.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,30 ✗ |
-| `surface.raise.hovered` | `text.default.subtlest.default` | 4,5 | 3,71 ✗ | 2,68 ✗ |
-| `surface.raise.pressed` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 1,46 ✗ |
-| `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
-| `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 5,69 |
-| `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 3,11 ✗ |
-| `surface.raise.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
-| `surface.raise.hovered` | `text.warning.bold.default` | 4,5 | 3,77 ✗ | 6,14 |
-| `surface.raise.pressed` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 3,35 ✗ |
-| `surface.raise.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
-| `surface.raise.hovered` | `text.critical.bold.default` | 4,5 | 5,95 | 3,79 ✗ |
-| `surface.raise.pressed` | `text.critical.bold.default` | 4,5 | 5,74 | 2,07 ✗ |
-| `surface.raise.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
-| `surface.raise.hovered` | `text.information.bold.default` | 4,5 | 5,99 | 4,59 |
-| `surface.raise.pressed` | `text.information.bold.default` | 4,5 | 5,79 | 2,51 ✗ |
-| `surface.raise.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
-| `surface.raise.hovered` | `text.comete.primary.bold.default` | 4,5 | 5,02 | 4,89 |
-| `surface.raise.pressed` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 2,67 ✗ |
-| `surface.raise.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
-| `surface.raise.hovered` | `text.selected.default` | 4,5 | 6,77 | 7,87 |
-| `surface.raise.pressed` | `text.selected.default` | 4,5 | 6,54 | 4,30 ✗ |
-| `surface.raise.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
-| `surface.raise.hovered` | `icon.neutral.bold` | 3 | 6,99 | 8,97 |
-| `surface.raise.pressed` | `icon.neutral.bold` | 3 | 6,75 | 4,90 |
-| `surface.raise.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
-| `surface.raise.hovered` | `icon.neutral.subtle` | 3 | 5,26 | 3,83 |
-| `surface.raise.pressed` | `icon.neutral.subtle` | 3 | 5,08 | 2,09 ✗ |
-| `surface.raise.default` | `icon.success` | 3 | 3,59 | 7,02 |
-| `surface.raise.hovered` | `icon.success` | 3 | 3,38 | 5,69 |
-| `surface.raise.pressed` | `icon.success` | 3 | 3,26 | 3,11 |
-| `surface.raise.default` | `icon.warning` | 3 | 5,93 | 9,36 |
-| `surface.raise.hovered` | `icon.warning` | 3 | 5,59 | 7,59 |
-| `surface.raise.pressed` | `icon.warning` | 3 | 5,39 | 4,15 |
-| `surface.raise.default` | `icon.critical` | 3 | 4,73 | 6,78 |
-| `surface.raise.hovered` | `icon.critical` | 3 | 4,45 | 5,50 |
-| `surface.raise.pressed` | `icon.critical` | 3 | 4,30 | 3,00 |
-| `surface.raise.default` | `icon.information` | 3 | 4,58 | 7,36 |
-| `surface.raise.hovered` | `icon.information` | 3 | 4,31 | 5,97 |
-| `surface.raise.pressed` | `icon.information` | 3 | 4,17 | 3,26 |
-| `surface.raise.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
-| `surface.raise.hovered` | `border.focused.default` | 3 | 2,78 ✗ | 4,89 |
-| `surface.raise.pressed` | `border.focused.default` | 3 | 2,69 ✗ | 2,67 ✗ |
-| `surface.overlay.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `surface.overlay.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `surface.overlay.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,30 ✗ |
-| `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
-| `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
-| `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
-| `surface.overlay.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
-| `surface.overlay.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
-| `surface.overlay.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
-| `surface.overlay.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
-| `surface.overlay.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
-| `surface.overlay.default` | `icon.success` | 3 | 3,59 | 7,02 |
-| `surface.overlay.default` | `icon.warning` | 3 | 5,93 | 9,36 |
-| `surface.overlay.default` | `icon.critical` | 3 | 4,73 | 6,78 |
-| `surface.overlay.default` | `icon.information` | 3 | 4,58 | 7,36 |
-| `surface.overlay.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
+| `surface.sunken.default` | `text.default.boldest.default` | 4,5 | 13,20 | 15,82 |
+| `surface.sunken.default` | `text.default.subtle.default` | 4,5 | 6,75 | 9,13 |
+| `surface.sunken.default` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 4,27 ✗ |
+| `surface.sunken.default` | `text.success.bold.default` | 4,5 | 5,03 | 9,08 |
+| `surface.sunken.default` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 9,79 |
+| `surface.sunken.default` | `text.critical.bold.default` | 4,5 | 5,74 | 6,05 |
+| `surface.sunken.default` | `text.information.bold.default` | 4,5 | 5,79 | 7,32 |
+| `surface.sunken.default` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 7,80 |
+| `surface.sunken.default` | `text.selected.default` | 4,5 | 6,54 | 12,55 |
+| `surface.sunken.default` | `icon.neutral.bold` | 3 | 6,75 | 14,30 |
+| `surface.sunken.default` | `icon.neutral.subtle` | 3 | 5,08 | 6,11 |
+| `surface.sunken.default` | `icon.success` | 3 | 3,26 | 9,08 |
+| `surface.sunken.default` | `icon.warning` | 3 | 5,39 | 12,11 |
+| `surface.sunken.default` | `icon.critical` | 3 | 4,30 | 8,77 |
+| `surface.sunken.default` | `icon.information` | 3 | 4,17 | 9,52 |
+| `surface.sunken.default` | `border.focused.default` | 3 | 2,69 ✗ | 7,80 |
+| `surface.raise.default` | `text.default.boldest.default` | 4,5 | 14,52 | 13,47 |
+| `surface.raise.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 10,22 |
+| `surface.raise.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 7,34 |
+| `surface.raise.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,78 |
+| `surface.raise.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,89 |
+| `surface.raise.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
+| `surface.raise.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,64 ✗ |
+| `surface.raise.hovered` | `text.default.subtlest.default` | 4,5 | 3,71 ✗ | 2,76 ✗ |
+| `surface.raise.pressed` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 1,98 ✗ |
+| `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,74 |
+| `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 5,87 |
+| `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 4,21 ✗ |
+| `surface.raise.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 8,34 |
+| `surface.raise.hovered` | `text.warning.bold.default` | 4,5 | 3,77 ✗ | 6,32 |
+| `surface.raise.pressed` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 4,54 |
+| `surface.raise.default` | `text.critical.bold.default` | 4,5 | 6,32 | 5,15 |
+| `surface.raise.hovered` | `text.critical.bold.default` | 4,5 | 5,95 | 3,91 ✗ |
+| `surface.raise.pressed` | `text.critical.bold.default` | 4,5 | 5,74 | 2,81 ✗ |
+| `surface.raise.default` | `text.information.bold.default` | 4,5 | 6,36 | 6,24 |
+| `surface.raise.hovered` | `text.information.bold.default` | 4,5 | 5,99 | 4,73 |
+| `surface.raise.pressed` | `text.information.bold.default` | 4,5 | 5,79 | 3,40 ✗ |
+| `surface.raise.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,64 |
+| `surface.raise.hovered` | `text.comete.primary.bold.default` | 4,5 | 5,02 | 5,03 |
+| `surface.raise.pressed` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 3,62 ✗ |
+| `surface.raise.default` | `text.selected.default` | 4,5 | 7,19 | 10,69 |
+| `surface.raise.hovered` | `text.selected.default` | 4,5 | 6,77 | 8,11 |
+| `surface.raise.pressed` | `text.selected.default` | 4,5 | 6,54 | 5,82 |
+| `surface.raise.default` | `icon.neutral.bold` | 3 | 7,42 | 12,18 |
+| `surface.raise.hovered` | `icon.neutral.bold` | 3 | 6,99 | 9,24 |
+| `surface.raise.pressed` | `icon.neutral.bold` | 3 | 6,75 | 6,64 |
+| `surface.raise.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,20 |
+| `surface.raise.hovered` | `icon.neutral.subtle` | 3 | 5,26 | 3,94 |
+| `surface.raise.pressed` | `icon.neutral.subtle` | 3 | 5,08 | 2,83 ✗ |
+| `surface.raise.default` | `icon.success` | 3 | 3,59 | 7,74 |
+| `surface.raise.hovered` | `icon.success` | 3 | 3,38 | 5,87 |
+| `surface.raise.pressed` | `icon.success` | 3 | 3,26 | 4,21 |
+| `surface.raise.default` | `icon.warning` | 3 | 5,93 | 10,32 |
+| `surface.raise.hovered` | `icon.warning` | 3 | 5,59 | 7,82 |
+| `surface.raise.pressed` | `icon.warning` | 3 | 5,39 | 5,62 |
+| `surface.raise.default` | `icon.critical` | 3 | 4,73 | 7,47 |
+| `surface.raise.hovered` | `icon.critical` | 3 | 4,45 | 5,66 |
+| `surface.raise.pressed` | `icon.critical` | 3 | 4,30 | 4,07 |
+| `surface.raise.default` | `icon.information` | 3 | 4,58 | 8,11 |
+| `surface.raise.hovered` | `icon.information` | 3 | 4,31 | 6,15 |
+| `surface.raise.pressed` | `icon.information` | 3 | 4,17 | 4,42 |
+| `surface.raise.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,64 |
+| `surface.raise.hovered` | `border.focused.default` | 3 | 2,78 ✗ | 5,03 |
+| `surface.raise.pressed` | `border.focused.default` | 3 | 2,69 ✗ | 3,62 |
+| `surface.overlay.default` | `text.default.boldest.default` | 4,5 | 14,52 | 15,13 |
+| `surface.overlay.default` | `text.default.subtle.default` | 4,5 | 7,42 | 8,73 |
+| `surface.overlay.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 4,09 ✗ |
+| `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 8,69 |
+| `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 9,36 |
+| `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 5,79 |
+| `surface.overlay.default` | `text.information.bold.default` | 4,5 | 6,36 | 7,00 |
+| `surface.overlay.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 7,46 |
+| `surface.overlay.default` | `text.selected.default` | 4,5 | 7,19 | 12,01 |
+| `surface.overlay.default` | `icon.neutral.bold` | 3 | 7,42 | 13,68 |
+| `surface.overlay.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,84 |
+| `surface.overlay.default` | `icon.success` | 3 | 3,59 | 8,69 |
+| `surface.overlay.default` | `icon.warning` | 3 | 5,93 | 11,59 |
+| `surface.overlay.default` | `icon.critical` | 3 | 4,73 | 8,39 |
+| `surface.overlay.default` | `icon.information` | 3 | 4,58 | 9,11 |
+| `surface.overlay.default` | `border.focused.default` | 3 | 2,96 ✗ | 7,46 |
 | `avatar.color.neutral.background.default` | `avatar.color.neutral.text` | 4,5 | 12,34 | 8,59 |
 | `avatar.color.neutral.background.hovered` | `avatar.color.neutral.text` | 4,5 | 10,67 | 6,97 |
 | `avatar.color.neutral.background.pressed` | `avatar.color.neutral.text` | 4,5 | 7,88 | 5,25 |
@@ -3122,9 +3088,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `banner.color.success.background` | `banner.color.success.icon` | 3 | 5,54 | 5,54 |
 | `banner.color.information.background` | `banner.color.information.text` | 4,5 | 4,58 | 4,58 |
 | `banner.color.information.background` | `banner.color.information.icon` | 3 | 4,58 | 4,58 |
-| `bottom-nav.color.background` | `bottom-nav.color.item.label.default` | 4,5 | 7,42 | 9,13 |
-| `bottom-nav.color.background` | `bottom-nav.color.item.label.selected` | 4,5 | 7,19 | 12,55 |
-| `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 3,94 | 4,27 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.label.default` | 4,5 | 7,42 | 7,05 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.label.selected` | 4,5 | 7,19 | 9,70 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 3,94 | 3,30 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.label.selected` | 4,5 | 6,06 | 8,92 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.icon.selected` | 3 | 3,39 | 7,35 |
 | `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,01 | 1,99 ✗ |
@@ -3245,15 +3211,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.icon` | 3 | 6,66 | 6,66 |
 | `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.icon` | 3 | 8,78 | 4,71 |
 | `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.icon` | 3 | 10,30 | 3,15 |
-| `card.color.raised.surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `card.color.raised.surface.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 9,92 |
-| `card.color.raised.surface.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 5,42 |
-| `card.color.raised.surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `card.color.raised.surface.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,72 |
-| `card.color.raised.surface.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 3,13 ✗ |
-| `card.color.raised.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
-| `card.color.raised.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 8,97 |
-| `card.color.raised.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 4,90 |
+| `card.color.raised.surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 13,47 |
+| `card.color.raised.surface.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 10,22 |
+| `card.color.raised.surface.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 7,34 |
+| `card.color.raised.surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,78 |
+| `card.color.raised.surface.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,89 |
+| `card.color.raised.surface.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
+| `card.color.raised.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 12,18 |
+| `card.color.raised.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 9,24 |
+| `card.color.raised.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 6,64 |
 | `card.color.subtle.neutral.background.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
 | `card.color.subtle.neutral.background.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
 | `card.color.subtle.neutral.background.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
@@ -3362,16 +3328,16 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.subtle.accent.blue-grey.background.default` | `icon.neutral.bold` | 3 | 6,33 | 10,17 |
 | `card.color.subtle.accent.blue-grey.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
 | `card.color.subtle.accent.blue-grey.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
-| `page-bar.color.compact.background` | `page-bar.color.title` | 4,5 | 14,52 | 15,82 |
+| `page-bar.color.compact.background` | `page-bar.color.title` | 4,5 | 14,52 | 12,22 |
 | `quick-actions-menu.item.color.background.default` | `quick-actions-menu.item.color.text` | 4,5 | 13,65 | 9,98 |
 | `quick-actions-menu.item.color.background.hovered` | `quick-actions-menu.item.color.text` | 4,5 | 12,34 | 8,59 |
 | `quick-actions-menu.item.color.background.pressed` | `quick-actions-menu.item.color.text` | 4,5 | 10,67 | 6,97 |
-| `side-nav.color.surface.background` | `side-nav.color.header.title` | 4,5 | 14,52 | 15,82 |
-| `side-nav.color.surface.background` | `side-nav.color.header.subtitle` | 4,5 | 7,42 | 9,13 |
-| `side-nav.color.surface.background` | `side-nav.color.item.text` | 4,5 | 7,42 | 9,13 |
-| `side-nav.color.surface.background` | `side-nav.color.section-title` | 4,5 | 7,42 | 9,13 |
-| `side-nav.color.surface.background` | `side-nav.color.empty.title` | 4,5 | 14,52 | 15,82 |
-| `side-nav.color.surface.background` | `side-nav.color.empty.description` | 4,5 | 7,42 | 9,13 |
+| `side-nav.color.surface.background` | `side-nav.color.header.title` | 4,5 | 14,52 | 12,22 |
+| `side-nav.color.surface.background` | `side-nav.color.header.subtitle` | 4,5 | 7,42 | 7,05 |
+| `side-nav.color.surface.background` | `side-nav.color.item.text` | 4,5 | 7,42 | 7,05 |
+| `side-nav.color.surface.background` | `side-nav.color.section-title` | 4,5 | 7,42 | 7,05 |
+| `side-nav.color.surface.background` | `side-nav.color.empty.title` | 4,5 | 14,52 | 12,22 |
+| `side-nav.color.surface.background` | `side-nav.color.empty.description` | 4,5 | 7,42 | 7,05 |
 | `side-nav.color.item-selected.background.default` | `side-nav.color.item-selected.text` | 4,5 | 6,06 | 8,92 |
 | `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
 | `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |

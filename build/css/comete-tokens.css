@@ -604,11 +604,9 @@
   --background-cycle-day-bold-pressed: #f68909; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #429aef; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
   --surface-default: #ffffff; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
-  --surface-inverted: #252a2c; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
+  --surface-inverted: #3d3f43; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
   --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
   --surface-sunken-default: #f4f4f4; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
-  --surface-sunken-hovered: #f0f1f2; /** État survolé de surface.sunken.default. */
-  --surface-sunken-pressed: #dddee1; /** État pressé de surface.sunken.default. */
   --surface-raise-default: #ffffff; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
   --surface-raise-hovered: #f8f8f8; /** État survolé de surface.raise.default. */
   --surface-raise-pressed: #f4f4f4; /** État pressé de surface.raise.default. */
@@ -1525,16 +1523,14 @@
   --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
   --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
-  --surface-default: #1d1d1f; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
+  --surface-default: #303134; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
   --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
   --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --surface-sunken-default: #18181a; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
-  --surface-sunken-hovered: #1d1d1f; /** État survolé de surface.sunken.default. */
-  --surface-sunken-pressed: #202124; /** État pressé de surface.sunken.default. */
-  --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
-  --surface-raise-hovered: #3d3f43; /** État survolé de surface.raise.default. */
-  --surface-raise-pressed: #63666b; /** État pressé de surface.raise.default. */
-  --surface-overlay-default: #303134; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
+  --surface-sunken-default: #1d1d1f; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
+  --surface-raise-default: #292a2e; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
+  --surface-raise-hovered: #3b3d42; /** État survolé de surface.raise.default. */
+  --surface-raise-pressed: #505258; /** État pressé de surface.raise.default. */
+  --surface-overlay-default: #202124; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
   --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
@@ -2445,16 +2441,14 @@
     --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
     --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
     --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
-    --surface-default: #1d1d1f; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
+    --surface-default: #303134; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
     --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
     --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
-    --surface-sunken-default: #18181a; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
-    --surface-sunken-hovered: #1d1d1f; /** État survolé de surface.sunken.default. */
-    --surface-sunken-pressed: #202124; /** État pressé de surface.sunken.default. */
-    --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
-    --surface-raise-hovered: #3d3f43; /** État survolé de surface.raise.default. */
-    --surface-raise-pressed: #63666b; /** État pressé de surface.raise.default. */
-    --surface-overlay-default: #303134; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
+    --surface-sunken-default: #1d1d1f; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
+    --surface-raise-default: #292a2e; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
+    --surface-raise-hovered: #3b3d42; /** État survolé de surface.raise.default. */
+    --surface-raise-pressed: #505258; /** État pressé de surface.raise.default. */
+    --surface-overlay-default: #202124; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
     --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */

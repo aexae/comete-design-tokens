@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.73.0",
+ "version": "0.74.0",
  "theme": "dark",
  "backdrop": "#303134",
  "tokens": {
@@ -1800,6 +1800,7 @@
   "illustrationScreenColorSurface": 3420464,
   "illustrationStrokeColorIcon": 16573377,
   "pageBarColorTitle": 16316663,
+  "pageBarColorSubtitle": 12894645,
   "pageBarColorCompactBackground": 3420464,
   "pageBarColorCompactBorder": 5065279,
   "pageBarSizeCompactMinHeight": 56,
@@ -11020,6 +11021,11 @@
   },
   {
    "name": "pageBarColorTitle",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "pageBarColorSubtitle",
    "type": "color",
    "tier": "component"
   },

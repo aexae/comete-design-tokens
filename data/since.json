@@ -1119,6 +1119,7 @@
  "--page-bar-border-width-compact": "0.31.0",
  "--page-bar-color-compact-background": "0.31.0",
  "--page-bar-color-compact-border": "0.31.0",
+ "--page-bar-color-subtitle": "0.74.0",
  "--page-bar-color-title": "0.31.0",
  "--page-bar-size-compact-min-height": "0.31.0",
  "--page-bar-spacing-compact-padding-y": "0.31.0",

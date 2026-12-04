@@ -3726,6 +3726,7 @@
   --illustration-screen-color-surface: var(--surface-default); /** Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. */
   --illustration-stroke-color-icon: var(--icon-comete-primary); /** Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. */
   --page-bar-color-title: var(--text-default-boldest-default); /** Titre de la barre de page */
+  --page-bar-color-subtitle: var(--text-default-subtle-default); /** Sous-titre de la barre de page, sous le titre. Exemples : site actif, entité. */
   --page-bar-color-compact-background: var(--surface-default); /** Fond de la barre compacte, épinglée en haut au défilement */
   --page-bar-color-compact-border: var(--border-neutral-subtlest); /** Filet bas de la barre compacte */
   --page-bar-spacing-gap: var(--space100); /** Espace entre les zones leading, titre et trailing */

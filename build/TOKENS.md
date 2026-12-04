@@ -1,4 +1,4 @@
-# Tokens Comète 0.73.0
+# Tokens Comète 0.74.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -875,7 +875,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (637)
+## Composants (638)
 
 ### autosave-indicator
 
@@ -1487,6 +1487,7 @@ Tokens de la PageBar, barre de titre de page, en version large et compacte.
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `page-bar.color.title` | `--page-bar-color-title` | `#252a2c` | `#f7f8f8` | Titre de la barre de page |
+| `page-bar.color.subtitle` | `--page-bar-color-subtitle` | `#49585b` | `#b5c1c4` | Sous-titre de la barre de page, sous le titre. Exemples : site actif, entité. |
 | `page-bar.color.compact.background` | `--page-bar-color-compact-background` | `#ffffff` | `#303134` | Fond de la barre compacte, épinglée en haut au défilement |
 | `page-bar.color.compact.border` | `--page-bar-color-compact-border` | `#eaedee` | `#3f4a4d` | Filet bas de la barre compacte |
 | `page-bar.size.compact.min-height` | `--page-bar-size-compact-min-height` | `56px` | = | Hauteur minimale de la barre compacte, hors zone de sécurité iOS |
@@ -2543,7 +2544,7 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (794 paires, 298 sous le seuil)
+## Contrastes (795 paires, 298 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
@@ -3331,6 +3332,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.subtle.accent.blue-grey.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
 | `card.color.subtle.accent.blue-grey.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
 | `page-bar.color.compact.background` | `page-bar.color.title` | 4,5 | 14,52 | 12,22 |
+| `page-bar.color.compact.background` | `page-bar.color.subtitle` | 4,5 | 7,42 | 7,05 |
 | `quick-actions-menu.item.color.background.default` | `quick-actions-menu.item.color.text` | 4,5 | 13,65 | 9,98 |
 | `quick-actions-menu.item.color.background.hovered` | `quick-actions-menu.item.color.text` | 4,5 | 12,34 | 8,59 |
 | `quick-actions-menu.item.color.background.pressed` | `quick-actions-menu.item.color.text` | 4,5 | 10,67 | 6,97 |

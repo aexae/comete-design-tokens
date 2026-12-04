@@ -696,3 +696,10 @@ Contexte : avec `data-theme` posé sur un bloc et non sur `<html>`, les tokens d
 - `:root` reste en dernier dans chaque liste de sélecteurs, pour que les outils qui lisent le CSS par le motif `:root {` continuent de fonctionner.
 - Les primitives restent sur `:root` seul : elles ne dépendent pas du thème.
 - Un test garde les sélecteurs et vérifie qu’aucun token lisant le thème ne reste sur `:root` seul.
+
+## 2026-12-04 : sous-titre de la barre de page (0.74.0)
+
+Contexte : l'outil terrain MCE affiche le site actif sous le titre de la barre de page (propriété `subtitle` de ❖ PageBar dans Figma). Axel demande de publier.
+
+- Nouveau token `page-bar.color.subtitle`, alias de `text.default.subtle.default`.
+- Ajouté aux paires de contraste du fond compact, à côté du titre.

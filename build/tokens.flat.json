@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.73.0",
- "count": 1940,
+ "version": "0.74.0",
+ "count": 1941,
  "groups": [
   {
    "path": "background",
@@ -23783,6 +23783,18 @@
    "since": "0.31.0"
   },
   {
+   "path": "page-bar.color.subtitle",
+   "css": "--page-bar-color-subtitle",
+   "tier": "component",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "text.default.subtle.default",
+   "description": "Sous-titre de la barre de page, sous le titre. Exemples : site actif, entité.",
+   "deprecated": null,
+   "since": "0.74.0"
+  },
+  {
    "path": "page-bar.color.compact.background",
    "css": "--page-bar-color-compact-background",
    "tier": "component",
@@ -23794,7 +23806,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "page-bar.color.title"
+     "page-bar.color.title",
+     "page-bar.color.subtitle"
     ]
    },
    "since": "0.31.0"
@@ -31216,6 +31229,14 @@
    "min": 4.5,
    "light": 14.52,
    "dark": 12.22
+  },
+  {
+   "background": "page-bar.color.compact.background",
+   "with": "page-bar.color.subtitle",
+   "role": "text",
+   "min": 4.5,
+   "light": 7.42,
+   "dark": 7.05
   },
   {
    "background": "quick-actions-menu.item.color.background.default",

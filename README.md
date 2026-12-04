@@ -335,6 +335,7 @@ Le même workflow crée la **GitHub Release** du tag et y attache `comete-tokens
 3. Toute modification sémantique doit être faite **dans les deux thèmes**
 4. Un token de composant (`tokens/component/<composant>/tokens.json`) suit la règle de nommage ci-dessus, et le composant est ajouté à `COMPONENTS` dans `build.ts`
 5. Toute `$description` créée ou modifiée suit la règle « Descriptions des tokens » ci-dessus, et la description de la variable Figma reçoit le même texte
+   (synchronisation : `pnpm figma:descriptions check`, exécuter `build/figma-sync/check.js` dans Figma par le plugin, enregistrer son résultat dans `build/figma-sync/check-result.json`, puis `pnpm figma:descriptions apply` et exécuter les `apply-N.js` produits. Un second `check` doit trouver 0 écart)
 6. `pnpm build && pnpm test`
 7. Committer les sources **et** `build/css/comete-tokens.css`
 

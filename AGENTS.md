@@ -54,7 +54,10 @@ Après une correction, lancer `pnpm descriptions:baseline` pour retirer l'écart
 4. **La mémoire de Claude Code** du projet DS contient la règle (`feedback_token_descriptions_rule`).
 
 Limite : une description saisie directement dans Figma n'est vérifiée par rien. Toujours écrire
-le texte dans le JSON d'abord, puis le recopier tel quel dans la variable Figma.
+le texte dans le JSON d'abord, puis le reporter dans Figma avec `pnpm figma:descriptions`
+(`scripts/figma-descriptions.ts` : `check` compare les empreintes, `apply` écrit les écarts, le
+JSON fait foi). Les scripts générés s'exécutent dans Figma par le plugin (MCP `use_figma`), car
+l'API REST des variables est réservée au plan Enterprise.
 
 ## Contrastes
 

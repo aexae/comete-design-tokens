@@ -22,11 +22,18 @@ Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour ch
 
 ## Surfaces : écarts Figma ↔ code relevés le 2026-12-03
 
-- **Valeurs sombres** : dans Figma, `surface/default` vaut `dark-grey/solid/400`, `surface/raise/default` et `surface/overlay` `dark-grey/solid/200`, `surface/sunken` `dark-grey/solid/300`, `surface/raise/hovered` `dark-grey/solid/100` et `pressed` `dark-grey/solid/50`. Le code a `100`, `300`, `300`, `50`, `400` et `500`. Ou bien la rampe `dark-grey` a été renumérotée dans Figma, ou bien les alias divergent. À trancher (Axel) avant d’aligner.
+- ~~**Valeurs sombres**~~ : FAIT en 0.71.0, revérifié le 2026-12-05 (toutes les surfaces de Figma et du code identiques, clair et sombre). Note d’origine : dans Figma, `surface/default` vaut `dark-grey/solid/400`, `surface/raise/default` et `surface/overlay` `dark-grey/solid/200`, `surface/sunken` `dark-grey/solid/300`, `surface/raise/hovered` `dark-grey/solid/100` et `pressed` `dark-grey/solid/50`. Le code a `100`, `300`, `300`, `50`, `400` et `500`. Ou bien la rampe `dark-grey` a été renumérotée dans Figma, ou bien les alias divergent. À trancher (Axel) avant d’aligner.
 - ~~**`surface.sunken.hovered` et `pressed`**~~ : FAIT en 0.71.0, retirés (Axel). Absents de Figma (`surface/sunken` sans état), présents dans le code et consommés par InputContainer.
 - **Spotlight** : aucune page Figma trouvée, contour overlay non vérifié côté Figma.
 
-## Contrastes sous le seuil à l’état par défaut (0.64.0, 60 paires, détail dans TOKENS.md)
+## Contrastes sous le seuil, recompte du 2026-12-05 (0.74.0, détail dans TOKENS.md)
+
+- **67 paires au repos** (60 en 0.64.0), 368 en comptant les états survolé et pressé. Toutes figurent dans `tests/contrast.baseline.json`, aucune nouvelle régression.
+- **Surfaces sombres** : les valeurs de Figma reportées en 0.71.0 ont fait disparaître la plupart des 23 paires annoncées. Il reste `text.default.subtlest.default` sous 4,5 sur toutes les surfaces sombres (3,30 sur `surface.default`, 3,64 sur `raise`, 4,09 sur `overlay`, 4,27 sur `sunken`), et en clair (3,58 à 3,94). `text.critical.bold` sur la page sombre passe désormais.
+- **Toujours ouverts** : la description de `background.cycle.day.bold` prescrit toujours `text.default.boldest.default` (1,62 en sombre). `neutral.bold` sombre avec texte ou icône inversés (2,60 et 1,90). `cycle.night.bold` sombre (2,30). `border.focused.default` en clair sur les surfaces (2,69 à 2,96). `text.warning.bold` en clair (3,64 à 4,01). Icônes de famille sur fonds subtle en clair (1,61 à 2,86). Action de la BottomNav sombre (1,99). `button.color.contained.subtlest` (2,32 et 3,35).
+- **Assumés** (DECISIONS) : turquoise (2,50), teal sombre (3,57), Button contained et Card bold comete et brand.
+
+## Contrastes sous le seuil à l’état par défaut (0.64.0, 60 paires, historique)
 
 - **Description à corriger** : `background.cycle.day.bold` prescrit `text.default.boldest.default`, qui devient clair en sombre (1,62:1). Il faudrait `text.on-light-surface.neutral.boldest.default`.
 - **Fonds pleins** : `neutral.bold` sombre avec texte inversé (2,6), `accent.turquoise.bold` avec texte blanc (2,5 partout, Button et Card compris), `accent.teal.bold` et `brand.bold` sombres (3,57 et 4,03), `cycle.night.bold` sombre (2,3).
@@ -59,8 +66,8 @@ Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour ch
 
 - ~~**`logo/placeholder/default`**~~ : créé dans le code en 0.60.0.
 - **Sans équivalent Figma** : `easing.emphasized` (à créer dans `base/easing`), `quick-actions-menu.item.elevation` (l'élévation passe par un style d'effet dans Figma, attendu).
-- **17 variables `DEPRECATED-*` de Figma sans syntaxe de code** (`border/success`, `skeleton/default`, `text/day`…) : déjà retirées du code, à supprimer de Figma quand plus aucun nœud ne les lie.
-- **Synchro future** : toute description modifiée dans le JSON doit être recopiée dans Figma. Un script de comparaison (empreintes, comme celui du 2026-12-02) serait à outiller dans `scripts/` pour la rejouer en un geste.
+- **Variables `DEPRECATED` de Figma** : 439 variables sans aucune liaison supprimées le 2026-12-05 (428 de `DEPRECATED-components`, 11 de `semantics`). Restent 415 : 410 liées à des nœuds (Tag, Calendar, TextField, Checkbox, Radio, Select, Tabs, Menu, Badge, `slot/text`…) et 5 cibles d’alias. Elles partiront avec la migration de ces composants vers la collection `component`. Note d’origine : **17 variables `DEPRECATED-*` de Figma sans syntaxe de code** (`border/success`, `skeleton/default`, `text/day`…) : déjà retirées du code, à supprimer de Figma quand plus aucun nœud ne les lie.
+- ~~**Synchro future**~~ : outillée le 2026-12-05 (`pnpm figma:descriptions`). Premier passage sur 0.74.0 : 1 813 variables identiques, 0 écart. Sans variable Figma : `page-bar.color.subtitle` (0.74.0, à créer dans Figma) et `quick-actions-menu.item.elevation` (style d’effet, attendu).
 
 ## Descriptions des tokens, audit du 2026-12-02 (règle validée, README)
 

@@ -32,7 +32,8 @@
     "descriptions:apply": "tsx scripts/set-descriptions.ts",
     "contrast:baseline": "tsx scripts/contrast-baseline.ts",
     "emails:colors": "tsx scripts/email-colors.ts",
-    "tokens:sort": "tsx scripts/token-order.ts"
+    "tokens:sort": "tsx scripts/token-order.ts",
+    "figma:descriptions": "tsx scripts/figma-descriptions.ts"
   },
   "devDependencies": {
     "@types/node": "^25.0.3",

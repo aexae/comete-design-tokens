@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-05 — Synchronisation des descriptions vers Figma outillée, nettoyage des variables dépréciées
+
+- **Décision** (Axel, « ok » au plan du 2026-12-04) : `pnpm figma:descriptions` (`scripts/figma-descriptions.ts`) remplace la synchronisation manuelle. `check` produit un script en lecture seule qui compare des empreintes FNV-1a (16 Ko pour 1 941 tokens), `apply` produit les scripts d’écriture des seuls écarts. Le JSON fait foi. Raison : l’API REST des variables exige le plan Enterprise, le plugin reste le seul accès en écriture.
+- **Premier passage (0.74.0)** : 1 813 variables identiques, 0 écart. Sans variable Figma : `page-bar.color.subtitle` et `quick-actions-menu.item.elevation`.
+- **Décision** (Axel, « supprime les variables DEPRECATED inutilisées ») : suppression dans Figma des 439 variables dépréciées liées à aucun nœud des 84 pages, à aucun style local et à aucune variable par alias. Les 415 autres restent. Limite : un fichier Figma abonné à la bibliothèque qui lierait une variable supprimée la verra manquante à la prochaine mise à jour de la bibliothèque.
+
 ## 2026-12-04 — Couleurs sombres de brand, critical et cycle calées sur Figma (0.69.0)
 
 - **Décision** (Axel) : sur les écarts relevés entre les variables Figma et les tokens 0.68.0, Figma fait foi. Les alias sont repris tels quels : `background.brand.bold` sombre en `comete.blue` 700, 600, 500, `text.brand.boldest` sombre en 200, 100, 50, `text.critical.boldest` sombre en `red` 200, 100, 50, `border.cycle.day.subtle` en `orange.300` (clair) et `orange.700` (sombre).

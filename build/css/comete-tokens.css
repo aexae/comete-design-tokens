@@ -3717,6 +3717,8 @@
   --illustration-backdrop-color-surface: var(--surface-sunken-default); /** Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. */
   --illustration-device-color-background: var(--background-comete-primary-bold-default); /** Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. */
   --illustration-object-color-icon: var(--icon-on-light-surface-comete-primary); /** Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. */
+  --illustration-result-color-success-background: var(--background-success-bold-default); /** Pastille de résultat réussi d’une illustration, posée sur l’écran ou la scène. Exemples : badge lu dans NfcBadgeScan. Symbole en icon.on-dark-surface. */
+  --illustration-result-color-critical-background: var(--background-critical-bold-default); /** Pastille de résultat en échec d’une illustration, posée sur l’écran ou la scène. Exemples : échec de lecture dans NfcBadgeScan. Symbole en icon.on-dark-surface. */
   --illustration-screen-color-surface: var(--surface-default); /** Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. */
   --illustration-stroke-color-icon: var(--icon-comete-primary); /** Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. */
   --page-bar-color-title: var(--text-default-boldest-default); /** Titre de la barre de page */

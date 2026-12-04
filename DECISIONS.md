@@ -679,3 +679,10 @@ Contexte : Axel a revu les variables `surface/*` dans Figma et validé leurs val
 - Clair : `surface.inverted` sur `dark-grey.solid.400`.
 - `surface.sunken.hovered` et `pressed` sont retirés dans les deux thèmes (Axel, 04/12) : absents de Figma. Changement cassant, le seul usage connu (survol d’InputContainer) passe sur `surface.sunken.default`.
 - Liste de référence des contrastes régénérée avec l’accord d’Axel : une paire de plus (`text.default.subtlest.default` sur `surface.sunken.default` en sombre), trois paires de moins sur `surface.raise.pressed` sombre.
+
+## 2026-12-04 : pastilles de résultat des illustrations (0.72.0)
+
+Contexte : les pastilles de succès et d’échec de `NfcBadgeScan` lisaient directement les sémantiques, faute de token `illustration` dédié. Axel demande d’ajouter les variables manquantes (success, critical).
+
+- Nouvel enfant `result` : `illustration.result.color.success.background` et `illustration.result.color.critical.background`, alias de `background.success.bold.default` et `background.critical.bold.default`.
+- Le symbole posé sur la pastille reste sur `icon.on-dark-surface`, sans token de composant (même règle que pour les icônes du bouton, Axel, 04/12).

@@ -389,3 +389,10 @@ Figma fait foi (Axel). Neuf valeurs diffèrent. Alignement essayé puis retiré 
 - [ ] Aucun contrôle visuel des composants en sombre après ce changement (Storybook).
 - [ ] InputContainer du design system lisait `surface.sunken.hovered` au survol : remplacé par `surface.sunken.default`. Un champ survolé mériterait un token `background.field.hovered`, à décider (Axel).
 - [ ] `docs/inventaire-tokens.md` cite encore `surface.sunken.hovered` et `pressed` : inventaire daté, non régénéré.
+
+## 2026-12-04 : thème posé sur un bloc (recommandation, en attente d’Axel)
+
+- [ ] Les tokens de composant sont déclarés sur `:root` seulement : leurs `var(--sémantique)` sont résolus à la racine, un bloc `data-theme="dark"` garde donc les couleurs de composant du thème de la racine. Recommandation : émettre le bloc des composants sous `:root, [data-theme]` dans `build.ts`.
+- [ ] Le thème clair n’est déclaré que sur `:root` : un bloc `data-theme="light"` dans une page sombre ne repasse pas en clair. Recommandation : émettre le sémantique clair sous `:root, [data-theme="light"]`.
+- [ ] Aucun test ne garde ces sélecteurs : ajouter un test sur le CSS généré, et une story de thème imbriqué côté design system.
+- [ ] Pastilles de résultat : `icon.on-dark-surface` (blanc) sur `background.critical.bold.default` n’est pas couvert par un test de contraste propre aux illustrations.

@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.71.0",
- "count": 1938,
+ "version": "0.72.0",
+ "count": 1940,
  "groups": [
   {
    "path": "background",
@@ -606,7 +606,7 @@
   {
    "path": "illustration",
    "tier": "component",
-   "description": "Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair et traits d’un dessin.",
+   "description": "Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair, traits et pastille de résultat d’un dessin.",
    "since": "0.70.0"
   },
   {
@@ -23721,6 +23721,30 @@
    "description": "Corps d’un objet clair dessiné, de teinte fixe quel que soit le thème. Exemples : carte d’un badge.",
    "deprecated": null,
    "since": "0.70.0"
+  },
+  {
+   "path": "illustration.result.color.success.background",
+   "css": "--illustration-result-color-success-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#00784d",
+   "dark": "#00784d",
+   "alias": "background.success.bold.default",
+   "description": "Pastille de résultat réussi d’une illustration, posée sur l’écran ou la scène. Exemples : badge lu dans NfcBadgeScan. Symbole en icon.on-dark-surface.",
+   "deprecated": null,
+   "since": "0.72.0"
+  },
+  {
+   "path": "illustration.result.color.critical.background",
+   "css": "--illustration-result-color-critical-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#e12121",
+   "dark": "#e12121",
+   "alias": "background.critical.bold.default",
+   "description": "Pastille de résultat en échec d’une illustration, posée sur l’écran ou la scène. Exemples : échec de lecture dans NfcBadgeScan. Symbole en icon.on-dark-surface.",
+   "deprecated": null,
+   "since": "0.72.0"
   },
   {
    "path": "illustration.screen.color.surface",

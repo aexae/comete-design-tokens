@@ -1,4 +1,4 @@
-# Tokens Comète 0.71.0
+# Tokens Comète 0.72.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -875,7 +875,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (635)
+## Composants (637)
 
 ### autosave-indicator
 
@@ -1464,7 +1464,7 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 
 ### illustration
 
-Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair et traits d’un dessin.
+Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair, traits et pastille de résultat d’un dessin.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -1475,6 +1475,8 @@ Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair
 | `illustration.object.color.icon` | `--illustration-object-color-icon` | `#2354aa` | = | Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. |
 | `illustration.object.color.subtle.background` | `--illustration-object-color-subtle-background` | `#c1e3fc` | = | Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. |
 | `illustration.object.color.subtlest.background` | `--illustration-object-color-subtlest-background` | `#dceefd` | = | Corps d’un objet clair dessiné, de teinte fixe quel que soit le thème. Exemples : carte d’un badge. |
+| `illustration.result.color.success.background` | `--illustration-result-color-success-background` | `#00784d` | = | Pastille de résultat réussi d’une illustration, posée sur l’écran ou la scène. Exemples : badge lu dans NfcBadgeScan. Symbole en icon.on-dark-surface. |
+| `illustration.result.color.critical.background` | `--illustration-result-color-critical-background` | `#e12121` | = | Pastille de résultat en échec d’une illustration, posée sur l’écran ou la scène. Exemples : échec de lecture dans NfcBadgeScan. Symbole en icon.on-dark-surface. |
 | `illustration.screen.color.surface` | `--illustration-screen-color-surface` | `#ffffff` | `#303134` | Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. |
 | `illustration.stroke.color.icon` | `--illustration-stroke-color-icon` | `#2354aa` | `#c1e3fc` | Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. |
 

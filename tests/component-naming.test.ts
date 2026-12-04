@@ -18,7 +18,7 @@ const COMPLIANT = ["card", "illustration"];
  */
 const CHILDREN: Record<string, string[]> = {
   card: ["drag-handle", "skeleton"],
-  illustration: ["backdrop", "device", "object", "screen", "stroke"],
+  illustration: ["backdrop", "device", "object", "result", "screen", "stroke"],
 };
 
 /** Fichiers hors composants soumis à la règle d'ordre. */

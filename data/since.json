@@ -1044,6 +1044,8 @@
  "--illustration-object-color-icon": "0.70.0",
  "--illustration-object-color-subtle-background": "0.70.0",
  "--illustration-object-color-subtlest-background": "0.70.0",
+ "--illustration-result-color-critical-background": "0.72.0",
+ "--illustration-result-color-success-background": "0.72.0",
  "--illustration-screen-color-surface": "0.70.0",
  "--illustration-stroke-color-icon": "0.70.0",
  "--letter-spacing-negative-extra-tight": "0.14.0",

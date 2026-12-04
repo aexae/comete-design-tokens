@@ -16,3 +16,6 @@
 
 # inventaire généré par `pnpm inventory` (dépend du design system local)
 /build/inventory.json
+
+# scripts générés par `pnpm figma:descriptions` (exécutés dans Figma, jetables)
+/build/figma-sync/

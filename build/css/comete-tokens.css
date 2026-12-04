@@ -1544,9 +1544,9 @@
   --surface-overlay-accent-turquoise: #00373a; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-accent-magenta: #47102d; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-accent-blue-grey: #1e2533; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
-  --surface-mask-default: rgba(5, 12, 31, 0.49); /** Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
-  --surface-mask-hovered: rgba(8, 15, 33, 0.31); /** État survolé de surface.mask.default (média cliquable). */
-  --surface-mask-pressed: rgba(11, 18, 14, 0.14); /** État pressé de surface.mask.default (média cliquable). */
+  --surface-mask-default: rgba(155, 180, 202, 0.5); /** Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
+  --surface-mask-hovered: rgba(191, 219, 248, 0.28); /** État survolé de surface.mask.default (média cliquable). */
+  --surface-mask-pressed: rgba(166, 197, 226, 0.16); /** État pressé de surface.mask.default (média cliquable). */
   --text-default-default: #f7f8f8; /** DEPRECATED : utiliser text.default.boldest.default. */
   --text-default-subtlest-default: #6f8488; /** Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. */
   --text-default-subtlest-hovered: #8d9fa3; /** État survolé de text.default.subtlest.default. */
@@ -2464,9 +2464,9 @@
     --surface-overlay-accent-turquoise: #00373a; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-accent-magenta: #47102d; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-accent-blue-grey: #1e2533; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
-    --surface-mask-default: rgba(5, 12, 31, 0.49); /** Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
-    --surface-mask-hovered: rgba(8, 15, 33, 0.31); /** État survolé de surface.mask.default (média cliquable). */
-    --surface-mask-pressed: rgba(11, 18, 14, 0.14); /** État pressé de surface.mask.default (média cliquable). */
+    --surface-mask-default: rgba(155, 180, 202, 0.5); /** Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. */
+    --surface-mask-hovered: rgba(191, 219, 248, 0.28); /** État survolé de surface.mask.default (média cliquable). */
+    --surface-mask-pressed: rgba(166, 197, 226, 0.16); /** État pressé de surface.mask.default (média cliquable). */
     --text-default-default: #f7f8f8; /** DEPRECATED : utiliser text.default.boldest.default. */
     --text-default-subtlest-default: #6f8488; /** Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. */
     --text-default-subtlest-hovered: #8d9fa3; /** État survolé de text.default.subtlest.default. */
@@ -3219,6 +3219,10 @@
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-opacity-disabled: var(--opacity-disabled); /** Opacité d’une carte désactivée, posée sur la carte entière. */
+  --illustration-object-color-bold-background: var(--comete-blue-300); /** Détail figuré sur un objet clair dessiné. Exemples : lignes de texte d’un badge. */
+  --illustration-object-color-boldest-background: var(--comete-blue-600); /** Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. */
+  --illustration-object-color-subtle-background: var(--comete-blue-200); /** Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. */
+  --illustration-object-color-subtlest-background: var(--comete-blue-100); /** Corps d’un objet clair dessiné, de teinte fixe quel que soit le thème. Exemples : carte d’un badge. */
   --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte, hors zone de sécurité iOS */
   --page-size-content-max-width-wide: var(--breakpoint-laptop); /** Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. */
   --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d’un item, qui contient la pastille d’icône et son padding vertical. */
@@ -3716,6 +3720,11 @@
   --card-radius: var(--radius100); /** Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. */
   --card-skeleton-spacing-gap: var(--space100); /** Écart entre les squelettes d’une carte en chargement. */
   --card-skeleton-spacing-padding: var(--space200); /** Marge intérieure d’une carte en chargement. */
+  --illustration-backdrop-color-surface: var(--surface-sunken-default); /** Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. */
+  --illustration-device-color-background: var(--background-comete-primary-bold-default); /** Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. */
+  --illustration-object-color-icon: var(--icon-on-light-surface-comete-primary); /** Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. */
+  --illustration-screen-color-surface: var(--surface-default); /** Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. */
+  --illustration-stroke-color-icon: var(--icon-comete-primary); /** Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. */
   --page-bar-color-title: var(--text-default-boldest-default); /** Titre de la barre de page */
   --page-bar-color-compact-background: var(--surface-default); /** Fond de la barre compacte, épinglée en haut au défilement */
   --page-bar-color-compact-border: var(--border-neutral-subtlest); /** Filet bas de la barre compacte */

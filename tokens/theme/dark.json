@@ -2130,17 +2130,17 @@
       "$description": "Voiles locaux posés sur un élément. Pour la couche modale plein écran, utiliser blanket.",
       "default": {
         "$type": "color",
-        "$value": "{grey.alpha.500A}",
+        "$value": "{dark-grey.alpha.500A}",
         "$description": "Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default."
       },
       "hovered": {
         "$type": "color",
-        "$value": "{grey.alpha.400A}",
+        "$value": "{dark-grey.alpha.400A}",
         "$description": "État survolé de surface.mask.default (média cliquable)."
       },
       "pressed": {
         "$type": "color",
-        "$value": "{grey.alpha.300A}",
+        "$value": "{dark-grey.alpha.300A}",
         "$description": "État pressé de surface.mask.default (média cliquable)."
       }
     }

@@ -351,3 +351,32 @@ les développeurs. Aucune écriture effectuée.
    primitives vers la couche sémantique) ou repartir de zéro ?
 3. Portée : couleur seule, ou aussi dimensions / radius / typographie par
    composant ?
+
+## Famille `illustration` (2026-12-04)
+
+- **Non livrée** : sources, build et version 0.70.0 prêts dans la copie de travail `comete-design-tokens-illustration` (branche `feat/illustration-tokens`), rien de commité.
+- **Variables Figma** : à publier depuis le fichier Comète pour que les illustrations puissent s'y relier.
+- **Contrastes non déclarés** : les surfaces de la famille ne déclarent pas de paires. Les ondes sur l'écran et le symbole sur le badge mériteraient un seuil de 3 pour 1.
+- **Liste blanche du build** : un composant absent de `COMPONENTS` dans `build.ts` sort dans `TOKENS.md` et `tokens.flat.json` mais pas dans le CSS, sans erreur. À garder par un test.
+
+## Surfaces : écart entre Figma et les tokens (2026-12-04)
+
+Figma fait foi (Axel). Neuf valeurs diffèrent. Alignement essayé puis retiré : il fait tomber 12 paires de contraste sous leur seuil en sombre, ce qui demande un arbitrage.
+
+| Token | Tokens 0.69.0 | Figma |
+|---|---|---|
+| `surface.inverted` (clair) | `cool-grey.950` | `dark-grey.solid.400` |
+| `surface.default` (sombre) | `dark-grey.solid.100` | `dark-grey.solid.300` |
+| `surface.sunken.default` (sombre) | `dark-grey.solid.50` | `dark-grey.solid.200` |
+| `surface.raise.default` (sombre) | `dark-grey.solid.300` | `grey.solid.900` |
+| `surface.raise.hovered` (sombre) | `dark-grey.solid.400` | `grey.solid.800` |
+| `surface.raise.pressed` (sombre) | `dark-grey.solid.500` | `grey.solid.700` |
+| `surface.overlay.default` (sombre) | `dark-grey.solid.300` | `grey.solid.950` |
+
+- `surface.sunken.hovered` et `pressed` n'existent pas dans Figma. Avec le nouveau repos, l'état pressé actuel vaudrait le repos : il faut deux valeurs, à décider.
+- Paires en échec après alignement, surtout sur `surface.raise` : `text.default.subtle`, `text.critical.bold`, `text.comete.primary.bold`, `text.information.bold`, `text.success.bold`, `icon.neutral.subtle`, `icon.critical`, `icon.information`, `icon.success`, et `text.default.subtlest` sur `surface.sunken`.
+
+## 2026-12-04 : suites de `surface.mask` sombre (0.70.0)
+
+- [ ] `blanket.*` pointe sur `surface.mask.*` (dans le code comme dans Figma) : en thème sombre, le voile plein écran sous Drawer, ModalDialog, QuickActionsMenu et Spotlight devient un voile clair translucide. À contrôler visuellement dans Storybook après la montée de version du design system.
+- [ ] Aucun test de contraste ne couvre un contenu posé sur `surface.mask` (spinner, texte de chargement) : à ajouter si un tel contenu existe.

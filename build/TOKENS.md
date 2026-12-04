@@ -1,4 +1,4 @@
-# Tokens Comète 0.69.0
+# Tokens Comète 0.70.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -227,9 +227,9 @@ Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche 
 | `surface.raise.hovered` | `--surface-raise-hovered` | `#f8f8f8` | `#3d3f43` | État survolé de surface.raise.default. |
 | `surface.raise.pressed` | `--surface-raise-pressed` | `#f4f4f4` | `#63666b` | État pressé de surface.raise.default. |
 | `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#303134` | Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. |
-| `surface.mask.default` | `--surface-mask-default` | `rgba(5, 12, 31, 0.49)` | = | Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. |
-| `surface.mask.hovered` | `--surface-mask-hovered` | `rgba(8, 15, 33, 0.31)` | = | État survolé de surface.mask.default (média cliquable). |
-| `surface.mask.pressed` | `--surface-mask-pressed` | `rgba(11, 18, 14, 0.14)` | = | État pressé de surface.mask.default (média cliquable). |
+| `surface.mask.default` | `--surface-mask-default` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. |
+| `surface.mask.hovered` | `--surface-mask-hovered` | `rgba(8, 15, 33, 0.31)` | `rgba(191, 219, 248, 0.28)` | État survolé de surface.mask.default (média cliquable). |
+| `surface.mask.pressed` | `--surface-mask-pressed` | `rgba(11, 18, 14, 0.14)` | `rgba(166, 197, 226, 0.16)` | État pressé de surface.mask.default (média cliquable). |
 
 ### text
 
@@ -877,7 +877,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (626)
+## Composants (635)
 
 ### autosave-indicator
 
@@ -1006,9 +1006,9 @@ Voile plein écran sous une couche modale. Un seul à la fois.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `blanket.default` | `--blanket-default` | `rgba(5, 12, 31, 0.49)` | = | Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. |
-| `blanket.hovered` | `--blanket-hovered` | `rgba(8, 15, 33, 0.31)` | = | État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
-| `blanket.pressed` | `--blanket-pressed` | `rgba(11, 18, 14, 0.14)` | = | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
+| `blanket.default` | `--blanket-default` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. |
+| `blanket.hovered` | `--blanket-hovered` | `rgba(8, 15, 33, 0.31)` | `rgba(191, 219, 248, 0.28)` | État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
+| `blanket.pressed` | `--blanket-pressed` | `rgba(11, 18, 14, 0.14)` | `rgba(166, 197, 226, 0.16)` | État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). |
 
 ### bottom-nav
 
@@ -1464,6 +1464,22 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.skeleton.spacing.gap` | `--card-skeleton-spacing-gap` | `8px` | = | Écart entre les squelettes d’une carte en chargement. |
 | `card.skeleton.spacing.padding` | `--card-skeleton-spacing-padding` | `16px` | = | Marge intérieure d’une carte en chargement. |
 
+### illustration
+
+Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair et traits d’un dessin.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `illustration.backdrop.color.surface` | `--illustration-backdrop-color-surface` | `#f4f4f4` | `#18181a` | Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. |
+| `illustration.device.color.background` | `--illustration-device-color-background` | `#2467d1` | = | Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. |
+| `illustration.object.color.bold.background` | `--illustration-object-color-bold-background` | `#97d2f9` | = | Détail figuré sur un objet clair dessiné. Exemples : lignes de texte d’un badge. |
+| `illustration.object.color.boldest.background` | `--illustration-object-color-boldest-background` | `#2c7ee4` | = | Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. |
+| `illustration.object.color.icon` | `--illustration-object-color-icon` | `#2354aa` | = | Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. |
+| `illustration.object.color.subtle.background` | `--illustration-object-color-subtle-background` | `#c1e3fc` | = | Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. |
+| `illustration.object.color.subtlest.background` | `--illustration-object-color-subtlest-background` | `#dceefd` | = | Corps d’un objet clair dessiné, de teinte fixe quel que soit le thème. Exemples : carte d’un badge. |
+| `illustration.screen.color.surface` | `--illustration-screen-color-surface` | `#ffffff` | `#1d1d1f` | Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. |
+| `illustration.stroke.color.icon` | `--illustration-stroke-color-icon` | `#2354aa` | `#c1e3fc` | Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. |
+
 ### page-bar
 
 Tokens de la PageBar, barre de titre de page, en version large et compacte.
@@ -1514,7 +1530,7 @@ Tokens du QuickActionsMenu, liste d’actions ouverte par le bouton central de l
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `quick-actions-menu.color.blanket` | `--quick-actions-menu-color-blanket` | `rgba(5, 12, 31, 0.49)` | = | Voile plein écran sous les items |
+| `quick-actions-menu.color.blanket` | `--quick-actions-menu-color-blanket` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile plein écran sous les items |
 | `quick-actions-menu.list.spacing.padding` | `--quick-actions-menu-list-spacing-padding` | `16px` | = | Marge intérieure de la liste, en haut et sur les côtés |
 | `quick-actions-menu.list.spacing.padding-bottom` | `--quick-actions-menu-list-spacing-padding-bottom` | `128px` | = | Place réservée en bas de la liste au bouton d’action et à la barre, hors zone de sécurité |
 | `quick-actions-menu.list.spacing.gap` | `--quick-actions-menu-list-spacing-gap` | `12px` | = | Écart entre deux items |

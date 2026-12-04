@@ -10,7 +10,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { orderViolations } from "../scripts/token-order.js";
 
-const COMPLIANT = ["card"];
+const COMPLIANT = ["card", "illustration"];
 
 /**
  * Enfants déclarés de chaque famille conforme. Seuls eux peuvent précéder la catégorie :
@@ -18,6 +18,7 @@ const COMPLIANT = ["card"];
  */
 const CHILDREN: Record<string, string[]> = {
   card: ["drag-handle", "skeleton"],
+  illustration: ["backdrop", "device", "object", "screen", "stroke"],
 };
 
 /** Fichiers hors composants soumis à la règle d'ordre. */
@@ -73,7 +74,10 @@ function violations({ path, value }: Leaf): string[] {
     const family = typeof value === "string" ? /^\{([\w-]+)\./.exec(value)?.[1] : undefined;
     if (!property || !COLOR_FAMILIES.has(property))
       return [`${name} : la propriété de couleur (avant l'état) est une famille sémantique`];
-    if (property !== family)
+    // Une échelle propre au composant pointe sur une primitive (README, « Valeur ») : la propriété
+    // nomme alors le rôle peint, elle ne peut pas reprendre la famille d'un alias sémantique.
+    const aliasesSemantic = family !== undefined && COLOR_FAMILIES.has(family);
+    if (aliasesSemantic && property !== family)
       return [`${name} : la propriété (${property}) doit être la famille de l'alias (${family})`];
     const variants = rest.slice(0, withState ? -2 : -1);
     if (variants.some((segment) => COLOR_FAMILIES.has(segment)))

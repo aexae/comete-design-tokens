@@ -99,6 +99,7 @@ const COMPONENTS = new Set([
   "quick-actions-menu",
   "blanket",
   "card",
+  "illustration",
 ]);
 const isComponentToken = (token: { path: string[] }) => COMPONENTS.has(token.path[0] ?? "");
 const componentSD = new StyleDictionary({

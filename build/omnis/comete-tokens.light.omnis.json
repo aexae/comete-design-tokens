@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.69.0",
+ "version": "0.70.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1790,6 +1790,15 @@
   "cardRadius": 8,
   "cardSkeletonSpacingGap": 8,
   "cardSkeletonSpacingPadding": 16,
+  "illustrationBackdropColorSurface": 16053492,
+  "illustrationDeviceColorBackground": 13723428,
+  "illustrationObjectColorBoldBackground": 16372375,
+  "illustrationObjectColorBoldestBackground": 14974508,
+  "illustrationObjectColorIcon": 11162659,
+  "illustrationObjectColorSubtleBackground": 16573377,
+  "illustrationObjectColorSubtlestBackground": 16641756,
+  "illustrationScreenColorSurface": 16777215,
+  "illustrationStrokeColorIcon": 11162659,
   "pageBarColorTitle": 2894373,
   "pageBarColorCompactBackground": 16777215,
   "pageBarColorCompactBorder": 15658474,
@@ -10962,6 +10971,51 @@
   {
    "name": "cardSkeletonSpacingPadding",
    "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationBackdropColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationDeviceColorBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorBoldBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorBoldestBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorSubtleBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorSubtlestBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationScreenColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationStrokeColorIcon",
+   "type": "color",
    "tier": "component"
   },
   {

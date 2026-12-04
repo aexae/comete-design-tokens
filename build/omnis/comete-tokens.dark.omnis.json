@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.69.0",
+ "version": "0.70.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -565,9 +565,9 @@
   "surfaceOverlayAccentTurquoise": 3815168,
   "surfaceOverlayAccentMagenta": 2953287,
   "surfaceOverlayAccentBlueGrey": 3351838,
-  "surfaceMaskDefault": 2037009,
-  "surfaceMaskHovered": 2103574,
-  "surfaceMaskPressed": 1907482,
+  "surfaceMaskDefault": 7694684,
+  "surfaceMaskHovered": 5984842,
+  "surfaceMaskPressed": 4077619,
   "textDefaultDefault": 16316663,
   "textDefaultSubtlestDefault": 8946799,
   "textDefaultSubtlestHovered": 10723213,
@@ -1361,9 +1361,9 @@
   "bannerSpacingGap": 12,
   "bannerSpacingPadding": 12,
   "bannerSizeIcon": 24,
-  "blanketDefault": 2037009,
-  "blanketHovered": 2103574,
-  "blanketPressed": 1907482,
+  "blanketDefault": 7694684,
+  "blanketHovered": 5984842,
+  "blanketPressed": 4077619,
   "bottomNavColorBackground": 2039069,
   "bottomNavColorItemLabelDefault": 12894645,
   "bottomNavColorItemLabelSelected": 16573377,
@@ -1790,6 +1790,15 @@
   "cardRadius": 8,
   "cardSkeletonSpacingGap": 8,
   "cardSkeletonSpacingPadding": 16,
+  "illustrationBackdropColorSurface": 1710104,
+  "illustrationDeviceColorBackground": 13723428,
+  "illustrationObjectColorBoldBackground": 16372375,
+  "illustrationObjectColorBoldestBackground": 14974508,
+  "illustrationObjectColorIcon": 11162659,
+  "illustrationObjectColorSubtleBackground": 16573377,
+  "illustrationObjectColorSubtlestBackground": 16641756,
+  "illustrationScreenColorSurface": 2039069,
+  "illustrationStrokeColorIcon": 16573377,
   "pageBarColorTitle": 16316663,
   "pageBarColorCompactBackground": 2039069,
   "pageBarColorCompactBorder": 5065279,
@@ -1813,7 +1822,7 @@
   "pageSpacingGutterLaptop": 24,
   "pageSpacingSkeletonGap": 24,
   "pageSpacingStatePaddingY": 48,
-  "quickActionsMenuColorBlanket": 2037009,
+  "quickActionsMenuColorBlanket": 7694684,
   "quickActionsMenuListSpacingPadding": 16,
   "quickActionsMenuListSpacingPaddingBottom": 128,
   "quickActionsMenuListSpacingGap": 12,
@@ -10962,6 +10971,51 @@
   {
    "name": "cardSkeletonSpacingPadding",
    "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationBackdropColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationDeviceColorBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorBoldBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorBoldestBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorSubtleBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationObjectColorSubtlestBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationScreenColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "illustrationStrokeColorIcon",
+   "type": "color",
    "tier": "component"
   },
   {

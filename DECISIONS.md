@@ -649,3 +649,24 @@ changement Noto Sans en attente de livraison (session précédente).
 **Clés JSON** : clés plates hyphénées (`text["subtle-inverted"]`), comme `border.selected-inverted`, car `text.subtle` est déjà une feuille (impossible de la nester).
 
 **Statut** : ajouté + build + typecheck/lint/test OK. Non commité, non publié (en attente de « livre »).
+
+## 2026-12-04 : famille de composant `illustration` (0.70.0)
+
+Contexte : refonte des illustrations Comète en aplats. Axel a posé dans Figma (fichier Comète-icons, cadre 2082:63) la palette de l'animation NFC en clair et en sombre, et confirmé le 04/12 qu'elle vaut pour cette animation. Elle sera enrichie quand les autres illustrations seront reprises.
+
+- Neuf tokens : `illustration.backdrop.color.surface`, `illustration.device.color.background`, `illustration.object.color.subtlest|subtle|bold|boldest.background`, `illustration.object.color.icon`, `illustration.screen.color.surface`, `illustration.stroke.color.icon`.
+- Le disque de fond suit `surface.sunken` : il s'efface sur une page elle-même en `surface.sunken`, accepté par Axel. Les illustrations se posent sur `surface.default`.
+- L'objet clair (badge) garde sa teinte dans les deux thèmes : ses quatre niveaux pointent sur les primitives `comete.blue.100`, `200`, `300` et `600`, faute de fond sémantique qui ne s'inverse pas. Le symbole posé dessus suit `icon.on-light-surface.comete.primary`.
+- La coque de l'appareil suit `background.comete.primary.bold`, identique dans les deux thèmes. Le marine de la première version est abandonné, il ne tenait pas en sombre.
+- Les ondes suivent `icon.comete.primary` et non un token de fond (accord d'Axel).
+- Pas d'ombre dans les illustrations : aucun token d'ombre à créer.
+- `tests/component-naming.test.ts` accepte qu'une couleur de composant pointe sur une primitive (règle « Valeur » du README, échelle propre au composant). La propriété nomme alors le rôle peint. Assouplissement fait par Claude, à confirmer par Axel.
+- Figma fait foi sur les surfaces (Axel, 04/12). L'alignement n'est pas fait, voir TODO.
+
+## 2026-12-04 : `surface.mask` sombre calé sur Figma (0.70.0)
+
+Contexte : Axel a mis à jour les variables `surface/mask/*` dans Figma et demandé de reporter le changement dans le code.
+
+- En thème sombre, `surface.mask.default`, `hovered` et `pressed` pointent sur `dark-grey.alpha.500A`, `400A` et `300A` (ils pointaient sur `grey.alpha.*`, soit un voile foncé sur fond foncé, peu visible).
+- Le thème clair ne change pas (`grey.alpha.500A`, `400A`, `300A`).
+- Les primitives alpha sont identiques entre Figma et le code, aucune valeur nouvelle.

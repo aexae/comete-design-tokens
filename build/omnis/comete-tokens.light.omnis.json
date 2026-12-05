@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.78.0",
+ "version": "0.79.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1867,6 +1867,28 @@
   "cardRadius": 8,
   "cardSkeletonSpacingGap": 8,
   "cardSkeletonSpacingPadding": 16,
+  "drawerBodySpacingPaddingBottom": 24,
+  "drawerBorderWidth": 1,
+  "drawerColorBlanket": 9537668,
+  "drawerColorBorder": 15658474,
+  "drawerColorSurface": 16777215,
+  "drawerFooterSpacingPaddingBottom": 24,
+  "drawerFooterSpacingPaddingTop": 16,
+  "drawerHandleColorBackground": 5986377,
+  "drawerHandleSizeLength": 32,
+  "drawerHandleSizeThickness": 4,
+  "drawerHeaderSpacingPaddingY": 16,
+  "drawerRadius": 16,
+  "drawerSizeMedium": 480,
+  "drawerSizeNarrow": 320,
+  "drawerSizeWide": 640,
+  "drawerSpacingGap": 8,
+  "drawerSpacingPaddingX": 24,
+  "drawerStackColorBlanket": 9537668,
+  "drawerStackOpacityShade": 0.25,
+  "drawerStackSpacingInset": 10,
+  "drawerSubtitleColorText": 5986377,
+  "drawerTitleColorText": 2894373,
   "illustrationBackdropColorSurface": 16053492,
   "illustrationDeviceColorBackground": 13723428,
   "illustrationObjectColorBoldBackground": 16372375,
@@ -11448,6 +11470,116 @@
   {
    "name": "cardSkeletonSpacingPadding",
    "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerBodySpacingPaddingBottom",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerBorderWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerColorBlanket",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "drawerColorBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "drawerColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "drawerFooterSpacingPaddingBottom",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerFooterSpacingPaddingTop",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerHandleColorBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "drawerHandleSizeLength",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerHandleSizeThickness",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerHeaderSpacingPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerSizeMedium",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerSizeNarrow",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerSizeWide",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerStackColorBlanket",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "drawerStackOpacityShade",
+   "type": "number",
+   "tier": "component"
+  },
+  {
+   "name": "drawerStackSpacingInset",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerSubtitleColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "drawerTitleColorText",
+   "type": "color",
    "tier": "component"
   },
   {

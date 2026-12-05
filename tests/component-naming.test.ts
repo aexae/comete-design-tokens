@@ -10,7 +10,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { orderViolations } from "../scripts/token-order.js";
 
-const COMPLIANT = ["badge", "card", "illustration"];
+const COMPLIANT = ["badge", "card", "drawer", "illustration"];
 
 /**
  * Enfants déclarés de chaque famille conforme. Seuls eux peuvent précéder la catégorie :
@@ -19,6 +19,7 @@ const COMPLIANT = ["badge", "card", "illustration"];
 const CHILDREN: Record<string, string[]> = {
   badge: ["cutout"],
   card: ["drag-handle", "skeleton"],
+  drawer: ["body", "footer", "handle", "header", "stack", "subtitle", "title"],
   illustration: ["backdrop", "device", "object", "result", "screen", "stroke"],
 };
 

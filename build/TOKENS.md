@@ -1,4 +1,4 @@
-# Tokens Comète 0.78.0
+# Tokens Comète 0.79.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -883,7 +883,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (701)
+## Composants (728)
 
 ### autosave-indicator
 
@@ -1539,6 +1539,40 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.radius` | `--card-radius` | `8px` | = | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
 | `card.skeleton.spacing.gap` | `--card-skeleton-spacing-gap` | `8px` | = | Écart entre les squelettes d’une carte en chargement. |
 | `card.skeleton.spacing.padding` | `--card-skeleton-spacing-padding` | `16px` | = | Marge intérieure d’une carte en chargement. |
+
+### drawer
+
+Panneau qui glisse depuis un bord de l’écran, pour une tâche secondaire sans quitter la page : détails, filtres, édition courte, navigation sous tablet.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `drawer.body.spacing.padding-bottom` | `--drawer-body-spacing-padding-bottom` | `24px` | = | Marge sous le contenu défilant du drawer, qui le décolle du bord bas en fin de défilement. |
+| `drawer.border-width` | `--drawer-border-width` | `1px` | = | Épaisseur du contour du drawer. |
+| `drawer.color.blanket` | `--drawer-color-blanket` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile plein écran sous un drawer modal (mode overlay). Un seul voile pour toute une pile de drawers. |
+| `drawer.color.border` | `--drawer-color-border` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour du drawer, qui le détache de la page quand son ombre se voit peu. |
+| `drawer.color.surface` | `--drawer-color-surface` | `#ffffff` | `#202124` | Surface du drawer, en mode overlay comme en mode inline. |
+| `drawer.duration.enter` | `--drawer-duration-enter` | `300ms` | = | Durée du glissement d’entrée du drawer et du fondu de son voile. À combiner avec drawer.easing.enter. |
+| `drawer.duration.exit` | `--drawer-duration-exit` | `200ms` | = | Durée du glissement de sortie du drawer, plus courte que l’entrée. À combiner avec drawer.easing.exit. |
+| `drawer.easing.enter` | `--drawer-easing-enter` | `cubic-bezier(0, 0, 0.38, 0.9)` | = | Courbe du glissement d’entrée du drawer, qui décélère en arrivant. |
+| `drawer.easing.exit` | `--drawer-easing-exit` | `cubic-bezier(0.2, 0, 1, 0.9)` | = | Courbe du glissement de sortie du drawer, qui accélère en partant. |
+| `drawer.elevation` | `--drawer-elevation` | `0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f` | = | Ombre du drawer en mode overlay. En mode inline, le drawer n’a pas d’ombre. |
+| `drawer.footer.spacing.padding-bottom` | `--drawer-footer-spacing-padding-bottom` | `24px` | = | Marge sous les actions du pied du drawer. |
+| `drawer.footer.spacing.padding-top` | `--drawer-footer-spacing-padding-top` | `16px` | = | Marge au-dessus des actions du pied du drawer, entre le contenu et les boutons. |
+| `drawer.handle.color.background` | `--drawer-handle-color-background` | `#49585b` | `#596b70` | Poignée de glissement d’un drawer bottom, qui se tire vers le bas pour le fermer. |
+| `drawer.handle.size.length` | `--drawer-handle-size-length` | `32px` | = | Longueur de la poignée de glissement d’un drawer bottom. |
+| `drawer.handle.size.thickness` | `--drawer-handle-size-thickness` | `4px` | = | Épaisseur de la poignée de glissement d’un drawer bottom. |
+| `drawer.header.spacing.padding-y` | `--drawer-header-spacing-padding-y` | `16px` | = | Marge verticale de l’en-tête du drawer, autour du titre, du bouton retour et du bouton fermer. |
+| `drawer.radius` | `--drawer-radius` | `16px` | = | Coins du drawer côté contenu, les coins collés au bord de l’écran restant droits. Aucun coin en taille full ni sous tablet. |
+| `drawer.size.medium` | `--drawer-size-medium` | `480px` | = | Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. |
+| `drawer.size.narrow` | `--drawer-size-narrow` | `320px` | = | Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. |
+| `drawer.size.wide` | `--drawer-size-wide` | `640px` | = | Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. |
+| `drawer.spacing.gap` | `--drawer-spacing-gap` | `8px` | = | Écart entre les éléments de l’en-tête et entre les boutons du pied du drawer. |
+| `drawer.spacing.padding-x` | `--drawer-spacing-padding-x` | `24px` | = | Marge horizontale de l’en-tête, du contenu et du pied du drawer. |
+| `drawer.stack.color.blanket` | `--drawer-stack-color-blanket` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile qui assombrit un drawer recouvert par un autre drawer empilé, plus dense à chaque niveau. |
+| `drawer.stack.opacity.shade` | `--drawer-stack-opacity-shade` | `0.25` | = | Part du voile posée sur un drawer recouvert, par niveau d’empilement. Exemple : fiche d’agent ouverte depuis une liste dans un drawer. |
+| `drawer.stack.spacing.inset` | `--drawer-stack-spacing-inset` | `10px` | = | Retrait d’un drawer recouvert sur ses bords libres, par niveau d’empilement, pour qu’il dépasse derrière le drawer du dessus. |
+| `drawer.subtitle.color.text` | `--drawer-subtitle-color-text` | `#49585b` | `#b5c1c4` | Sous-titre de l’en-tête du drawer, sous le titre. Exemples : site d’un agent, nombre de résultats filtrés. |
+| `drawer.title.color.text` | `--drawer-title-color-text` | `#252a2c` | `#f7f8f8` | Titre de l’en-tête du drawer, qui donne son nom accessible au panneau. |
 
 ### illustration
 

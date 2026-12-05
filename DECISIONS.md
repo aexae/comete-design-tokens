@@ -2,6 +2,16 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-05 — famille `drawer` (0.79.0)
+
+- **Décision** (Axel, refonte du Drawer, lots 1 et 2) : largeurs en px au lieu de pourcentages,
+  `narrow` 320, `medium` 480 (défaut), `wide` 640, alignées sur Atlassian et Carbon. `extended`
+  et `full` restent en pourcentage dans le code (90 et 100 %). Rayon 16 px (`Radius200`), comme
+  Figma et Material 3. Couleurs, ombre, marges, durées et courbes passent par `drawer.*`.
+- **Empilement** : gardé pour la MCE (`drawer.stack.*` : voile par niveau et retrait des bords).
+  Le mode « push » est supprimé du DS.
+- **Poignée** : réservée au drawer `bottom` (`drawer.handle.*`).
+
 ## 2026-12-05 — `icon.comete.secondary` gardé tel quel
 
 - **Décision** (Axel, « on laisse icon.comete.secondary tel quel ») : le jaune de marque reste en `comete.yellow.500` en clair, à 1,61:1 sur `background.comete.secondary.subtle`. Raison : icône décorative, qui ne porte pas seule une information, donc hors du seuil de 3:1. La paire reste dans la liste de référence des contrastes.

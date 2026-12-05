@@ -101,6 +101,7 @@ const COMPONENTS = new Set([
   "card",
   "illustration",
   "badge",
+  "drawer",
 ]);
 const isComponentToken = (token: { path: string[] }) => COMPONENTS.has(token.path[0] ?? "");
 const componentSD = new StyleDictionary({

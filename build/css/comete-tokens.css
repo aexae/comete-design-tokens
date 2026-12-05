@@ -3224,6 +3224,9 @@
   --avatar-group-spacing-overlap-xlarge: -16px; /** Chevauchement des avatars xlarge empilés, en marge négative proportionnelle au diamètre. */
   --avatar-group-spacing-overlap-xxlarge: -24px; /** Chevauchement des avatars xxlarge empilés, en marge négative proportionnelle au diamètre. */
   --avatar-group-spacing-overlap-xxxlarge: -32px; /** Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. */
+  --drawer-size-medium: 480px; /** Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. */
+  --drawer-size-narrow: 320px; /** Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. */
+  --drawer-size-wide: 640px; /** Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. */
   --page-toolbar-size-search-min-width: 160px; /** Largeur minimale du champ de recherche (placeholder lisible). */
   --page-toolbar-size-search-max-width: 240px; /** Largeur maximale du champ de recherche. */
   --page-size-content-max-width-medium: 960px; /** Largeur maximale du contenu de la Page en contentWidth medium. Exemples : page de détail, assistant en plusieurs étapes. */
@@ -3269,6 +3272,13 @@
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-opacity-disabled: var(--opacity-disabled); /** Opacité d’une carte désactivée, posée sur la carte entière. */
+  --drawer-duration-enter: var(--duration-slow); /** Durée du glissement d’entrée du drawer et du fondu de son voile. À combiner avec drawer.easing.enter. */
+  --drawer-duration-exit: var(--duration-normal); /** Durée du glissement de sortie du drawer, plus courte que l’entrée. À combiner avec drawer.easing.exit. */
+  --drawer-easing-enter: var(--easing-entrance); /** Courbe du glissement d’entrée du drawer, qui décélère en arrivant. */
+  --drawer-easing-exit: var(--easing-exit); /** Courbe du glissement de sortie du drawer, qui accélère en partant. */
+  --drawer-handle-size-length: var(--size400); /** Longueur de la poignée de glissement d’un drawer bottom. */
+  --drawer-handle-size-thickness: var(--size050); /** Épaisseur de la poignée de glissement d’un drawer bottom. */
+  --drawer-stack-opacity-shade: var(--opacity-25); /** Part du voile posée sur un drawer recouvert, par niveau d’empilement. Exemple : fiche d’agent ouverte depuis une liste dans un drawer. */
   --illustration-object-color-bold-background: var(--comete-blue-300); /** Détail figuré sur un objet clair dessiné. Exemples : lignes de texte d’un badge. */
   --illustration-object-color-boldest-background: var(--comete-blue-600); /** Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. */
   --illustration-object-color-subtle-background: var(--comete-blue-200); /** Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. */
@@ -3828,6 +3838,20 @@
   --card-radius: var(--radius100); /** Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. */
   --card-skeleton-spacing-gap: var(--space100); /** Écart entre les squelettes d’une carte en chargement. */
   --card-skeleton-spacing-padding: var(--space200); /** Marge intérieure d’une carte en chargement. */
+  --drawer-body-spacing-padding-bottom: var(--space300); /** Marge sous le contenu défilant du drawer, qui le décolle du bord bas en fin de défilement. */
+  --drawer-border-width: var(--border-width-default); /** Épaisseur du contour du drawer. */
+  --drawer-color-surface: var(--surface-overlay-default); /** Surface du drawer, en mode overlay comme en mode inline. */
+  --drawer-elevation: var(--elevation-xlarge); /** Ombre du drawer en mode overlay. En mode inline, le drawer n’a pas d’ombre. */
+  --drawer-footer-spacing-padding-bottom: var(--space300); /** Marge sous les actions du pied du drawer. */
+  --drawer-footer-spacing-padding-top: var(--space200); /** Marge au-dessus des actions du pied du drawer, entre le contenu et les boutons. */
+  --drawer-handle-color-background: var(--background-neutral-bold-default); /** Poignée de glissement d’un drawer bottom, qui se tire vers le bas pour le fermer. */
+  --drawer-header-spacing-padding-y: var(--space200); /** Marge verticale de l’en-tête du drawer, autour du titre, du bouton retour et du bouton fermer. */
+  --drawer-radius: var(--radius200); /** Coins du drawer côté contenu, les coins collés au bord de l’écran restant droits. Aucun coin en taille full ni sous tablet. */
+  --drawer-spacing-gap: var(--space100); /** Écart entre les éléments de l’en-tête et entre les boutons du pied du drawer. */
+  --drawer-spacing-padding-x: var(--space300); /** Marge horizontale de l’en-tête, du contenu et du pied du drawer. */
+  --drawer-stack-spacing-inset: var(--space125); /** Retrait d’un drawer recouvert sur ses bords libres, par niveau d’empilement, pour qu’il dépasse derrière le drawer du dessus. */
+  --drawer-subtitle-color-text: var(--text-neutral-subtle-default); /** Sous-titre de l’en-tête du drawer, sous le titre. Exemples : site d’un agent, nombre de résultats filtrés. */
+  --drawer-title-color-text: var(--text-neutral-boldest-default); /** Titre de l’en-tête du drawer, qui donne son nom accessible au panneau. */
   --illustration-backdrop-color-surface: var(--surface-sunken-default); /** Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. */
   --illustration-device-color-background: var(--background-comete-primary-bold-default); /** Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. */
   --illustration-object-color-icon: var(--icon-on-light-surface-comete-primary); /** Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. */
@@ -3917,5 +3941,8 @@
   --button-radius-default: var(--control-radius-default); /** Rayon des coins du bouton en densité default. */
   --button-radius-touch: var(--control-radius-touch); /** Rayon des coins du bouton en densité touch. */
   --card-color-raised-border: var(--border-surface-raise); /** Contour de la carte raised. */
+  --drawer-color-blanket: var(--blanket-default); /** Voile plein écran sous un drawer modal (mode overlay). Un seul voile pour toute une pile de drawers. */
+  --drawer-color-border: var(--border-surface-overlay); /** Contour du drawer, qui le détache de la page quand son ombre se voit peu. */
+  --drawer-stack-color-blanket: var(--blanket-default); /** Voile qui assombrit un drawer recouvert par un autre drawer empilé, plus dense à chaque niveau. */
   --quick-actions-menu-color-blanket: var(--blanket-default); /** Voile plein écran sous les items */
 }

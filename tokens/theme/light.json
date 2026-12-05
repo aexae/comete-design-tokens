@@ -2148,17 +2148,17 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{cool-grey.500}",
+          "$value": "{cool-grey.600}",
           "$description": "Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé."
         },
         "hovered": {
           "$type": "color",
-          "$value": "{cool-grey.600}",
+          "$value": "{cool-grey.700}",
           "$description": "État survolé de text.default.subtlest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{cool-grey.700}",
+          "$value": "{cool-grey.800}",
           "$description": "État pressé de text.default.subtlest.default."
         }
       },

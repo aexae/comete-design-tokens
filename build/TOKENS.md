@@ -1,4 +1,4 @@
-# Tokens Comète 0.74.0
+# Tokens Comète 0.75.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -249,9 +249,9 @@ Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, 
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `text.default.subtlest.default` | `--text-default-subtlest-default` | `#6f8488` | = | Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. |
-| `text.default.subtlest.hovered` | `--text-default-subtlest-hovered` | `#596b70` | `#8d9fa3` | État survolé de text.default.subtlest.default. |
-| `text.default.subtlest.pressed` | `--text-default-subtlest-pressed` | `#49585b` | `#b5c1c4` | État pressé de text.default.subtlest.default. |
+| `text.default.subtlest.default` | `--text-default-subtlest-default` | `#596b70` | `#6f8488` | Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. |
+| `text.default.subtlest.hovered` | `--text-default-subtlest-hovered` | `#49585b` | `#8d9fa3` | État survolé de text.default.subtlest.default. |
+| `text.default.subtlest.pressed` | `--text-default-subtlest-pressed` | `#3f4a4d` | `#b5c1c4` | État pressé de text.default.subtlest.default. |
 | `text.default.subtle.default` | `--text-default-subtle-default` | `#49585b` | `#b5c1c4` | Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.default.boldest.default). |
 | `text.default.subtle.hovered` | `--text-default-subtle-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de text.default.subtle.default. |
 | `text.default.subtle.pressed` | `--text-default-subtle-pressed` | `#374043` | `#eaedee` | État pressé de text.default.subtle.default. |
@@ -1059,7 +1059,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.contained.subtle.background.default` | `--button-color-contained-subtle-background-default` | `#eaedee` | `#3f4a4d` | Fond au repos du bouton contained subtle. Même fond que contained neutral, seul le texte diffère. |
 | `button.color.contained.subtle.background.hovered` | `--button-color-contained-subtle-background-hovered` | `#d8dedf` | `#49585b` | État survolé de button.color.contained.subtle.background.default. |
 | `button.color.contained.subtle.background.pressed` | `--button-color-contained-subtle-background-pressed` | `#b5c1c4` | `#596b70` | État pressé de button.color.contained.subtle.background.default. |
-| `button.color.contained.subtlest.text.default` | `--button-color-contained-subtlest-text-default` | `#6f8488` | = | Texte au repos du bouton contained subtlest. |
+| `button.color.contained.subtlest.text.default` | `--button-color-contained-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton contained subtlest. |
 | `button.color.contained.subtlest.background.default` | `--button-color-contained-subtlest-background-default` | `#eaedee` | `#3f4a4d` | Fond au repos du bouton contained subtlest. Même fond que contained neutral, seul le texte diffère. |
 | `button.color.contained.subtlest.background.hovered` | `--button-color-contained-subtlest-background-hovered` | `#d8dedf` | `#49585b` | État survolé de button.color.contained.subtlest.background.default. |
 | `button.color.contained.subtlest.background.pressed` | `--button-color-contained-subtlest-background-pressed` | `#b5c1c4` | `#596b70` | État pressé de button.color.contained.subtlest.background.default. |
@@ -1119,7 +1119,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.outlined.subtle.border.default` | `--button-color-outlined-subtle-border-default` | `#b5c1c4` | `#6f8488` | Bordure au repos du bouton outlined subtle. |
 | `button.color.outlined.subtle.background.hovered` | `--button-color-outlined-subtle-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton outlined subtle au survol. Transparent au repos. |
 | `button.color.outlined.subtle.background.pressed` | `--button-color-outlined-subtle-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton outlined subtle à l’appui. Transparent au repos. |
-| `button.color.outlined.subtlest.text.default` | `--button-color-outlined-subtlest-text-default` | `#6f8488` | = | Texte au repos du bouton outlined subtlest. |
+| `button.color.outlined.subtlest.text.default` | `--button-color-outlined-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton outlined subtlest. |
 | `button.color.outlined.subtlest.border.default` | `--button-color-outlined-subtlest-border-default` | `#eaedee` | `#3f4a4d` | Bordure au repos du bouton outlined subtlest. |
 | `button.color.outlined.subtlest.background.hovered` | `--button-color-outlined-subtlest-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton outlined subtlest au survol. Transparent au repos. |
 | `button.color.outlined.subtlest.background.pressed` | `--button-color-outlined-subtlest-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton outlined subtlest à l’appui. Transparent au repos. |
@@ -1176,7 +1176,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.subtle.subtle.text.default` | `--button-color-subtle-subtle-text-default` | `#49585b` | `#b5c1c4` | Texte au repos du bouton subtle subtle. |
 | `button.color.subtle.subtle.background.hovered` | `--button-color-subtle-subtle-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton subtle subtle au survol. Transparent au repos. |
 | `button.color.subtle.subtle.background.pressed` | `--button-color-subtle-subtle-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton subtle subtle à l’appui. Transparent au repos. |
-| `button.color.subtle.subtlest.text.default` | `--button-color-subtle-subtlest-text-default` | `#6f8488` | = | Texte au repos du bouton subtle subtlest. |
+| `button.color.subtle.subtlest.text.default` | `--button-color-subtle-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton subtle subtlest. |
 | `button.color.subtle.subtlest.background.hovered` | `--button-color-subtle-subtlest-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton subtle subtlest au survol. Transparent au repos. |
 | `button.color.subtle.subtlest.background.pressed` | `--button-color-subtle-subtlest-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton subtle subtlest à l’appui. Transparent au repos. |
 | `button.color.subtle.comete.text.default` | `--button-color-subtle-comete-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton subtle comete. |
@@ -1236,9 +1236,9 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link.subtle.text.default` | `--button-color-link-subtle-text-default` | `#49585b` | `#b5c1c4` | Texte au repos du bouton link subtle. |
 | `button.color.link.subtle.text.hovered` | `--button-color-link-subtle-text-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de button.color.link.subtle.text.default. |
 | `button.color.link.subtle.text.pressed` | `--button-color-link-subtle-text-pressed` | `#374043` | `#eaedee` | État pressé de button.color.link.subtle.text.default. |
-| `button.color.link.subtlest.text.default` | `--button-color-link-subtlest-text-default` | `#6f8488` | = | Texte au repos du bouton link subtlest. |
-| `button.color.link.subtlest.text.hovered` | `--button-color-link-subtlest-text-hovered` | `#596b70` | `#8d9fa3` | État survolé de button.color.link.subtlest.text.default. |
-| `button.color.link.subtlest.text.pressed` | `--button-color-link-subtlest-text-pressed` | `#49585b` | `#b5c1c4` | État pressé de button.color.link.subtlest.text.default. |
+| `button.color.link.subtlest.text.default` | `--button-color-link-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton link subtlest. |
+| `button.color.link.subtlest.text.hovered` | `--button-color-link-subtlest-text-hovered` | `#49585b` | `#8d9fa3` | État survolé de button.color.link.subtlest.text.default. |
+| `button.color.link.subtlest.text.pressed` | `--button-color-link-subtlest-text-pressed` | `#3f4a4d` | `#b5c1c4` | État pressé de button.color.link.subtlest.text.default. |
 | `button.color.link.brand.text.default` | `--button-color-link-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton link brand. |
 | `button.color.link.brand.text.hovered` | `--button-color-link-brand-text-hovered` | `#2354aa` | `#97d2f9` | État survolé de button.color.link.brand.text.default. |
 | `button.color.link.brand.text.pressed` | `--button-color-link-brand-text-pressed` | `#224986` | `#c1e3fc` | État pressé de button.color.link.brand.text.default. |
@@ -1281,9 +1281,9 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link-subtle.subtle.text.default` | `--button-color-link-subtle-subtle-text-default` | `#49585b` | `#b5c1c4` | Texte au repos du bouton link-subtle subtle. |
 | `button.color.link-subtle.subtle.text.hovered` | `--button-color-link-subtle-subtle-text-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de button.color.link-subtle.subtle.text.default. |
 | `button.color.link-subtle.subtle.text.pressed` | `--button-color-link-subtle-subtle-text-pressed` | `#374043` | `#eaedee` | État pressé de button.color.link-subtle.subtle.text.default. |
-| `button.color.link-subtle.subtlest.text.default` | `--button-color-link-subtle-subtlest-text-default` | `#6f8488` | = | Texte au repos du bouton link-subtle subtlest. |
-| `button.color.link-subtle.subtlest.text.hovered` | `--button-color-link-subtle-subtlest-text-hovered` | `#596b70` | `#8d9fa3` | État survolé de button.color.link-subtle.subtlest.text.default. |
-| `button.color.link-subtle.subtlest.text.pressed` | `--button-color-link-subtle-subtlest-text-pressed` | `#49585b` | `#b5c1c4` | État pressé de button.color.link-subtle.subtlest.text.default. |
+| `button.color.link-subtle.subtlest.text.default` | `--button-color-link-subtle-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton link-subtle subtlest. |
+| `button.color.link-subtle.subtlest.text.hovered` | `--button-color-link-subtle-subtlest-text-hovered` | `#49585b` | `#8d9fa3` | État survolé de button.color.link-subtle.subtlest.text.default. |
+| `button.color.link-subtle.subtlest.text.pressed` | `--button-color-link-subtle-subtlest-text-pressed` | `#3f4a4d` | `#b5c1c4` | État pressé de button.color.link-subtle.subtlest.text.default. |
 | `button.color.link-subtle.brand.text.default` | `--button-color-link-subtle-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton link-subtle brand. |
 | `button.color.link-subtle.brand.text.hovered` | `--button-color-link-subtle-brand-text-hovered` | `#2354aa` | `#97d2f9` | État survolé de button.color.link-subtle.brand.text.default. |
 | `button.color.link-subtle.brand.text.pressed` | `--button-color-link-subtle-brand-text-pressed` | `#224986` | `#c1e3fc` | État pressé de button.color.link-subtle.brand.text.default. |
@@ -2938,7 +2938,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.cycle.day.bold.pressed` | `icon.on-light-surface` | 3 | 5,88 | 12,01 |
 | `surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
 | `surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `surface.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,30 ✗ |
+| `surface.default` | `text.default.subtlest.default` | 4,5 | 5,58 | 3,30 ✗ |
 | `surface.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
 | `surface.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
 | `surface.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
@@ -2959,7 +2959,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.comete` | `icon.on-dark-surface` | 3 | 11,96 | 11,96 |
 | `surface.sunken.default` | `text.default.boldest.default` | 4,5 | 13,20 | 15,82 |
 | `surface.sunken.default` | `text.default.subtle.default` | 4,5 | 6,75 | 9,13 |
-| `surface.sunken.default` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 4,27 ✗ |
+| `surface.sunken.default` | `text.default.subtlest.default` | 4,5 | 5,08 | 4,27 ✗ |
 | `surface.sunken.default` | `text.success.bold.default` | 4,5 | 5,03 | 9,08 |
 | `surface.sunken.default` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 9,79 |
 | `surface.sunken.default` | `text.critical.bold.default` | 4,5 | 5,74 | 6,05 |
@@ -2979,9 +2979,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.raise.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,78 |
 | `surface.raise.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,89 |
 | `surface.raise.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
-| `surface.raise.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 3,64 ✗ |
-| `surface.raise.hovered` | `text.default.subtlest.default` | 4,5 | 3,71 ✗ | 2,76 ✗ |
-| `surface.raise.pressed` | `text.default.subtlest.default` | 4,5 | 3,58 ✗ | 1,98 ✗ |
+| `surface.raise.default` | `text.default.subtlest.default` | 4,5 | 5,58 | 3,64 ✗ |
+| `surface.raise.hovered` | `text.default.subtlest.default` | 4,5 | 5,26 | 2,76 ✗ |
+| `surface.raise.pressed` | `text.default.subtlest.default` | 4,5 | 5,08 | 1,98 ✗ |
 | `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,74 |
 | `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 5,87 |
 | `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 4,21 ✗ |
@@ -3023,7 +3023,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.raise.pressed` | `border.focused.default` | 3 | 2,69 ✗ | 3,62 |
 | `surface.overlay.default` | `text.default.boldest.default` | 4,5 | 14,52 | 15,13 |
 | `surface.overlay.default` | `text.default.subtle.default` | 4,5 | 7,42 | 8,73 |
-| `surface.overlay.default` | `text.default.subtlest.default` | 4,5 | 3,94 ✗ | 4,09 ✗ |
+| `surface.overlay.default` | `text.default.subtlest.default` | 4,5 | 5,58 | 4,09 ✗ |
 | `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 8,69 |
 | `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 9,36 |
 | `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 5,79 |
@@ -3103,9 +3103,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `button.color.contained.subtle.background.default` | `button.color.contained.subtle.text.default` | 4,5 | 6,31 | 4,96 |
 | `button.color.contained.subtle.background.hovered` | `button.color.contained.subtle.text.default` | 4,5 | 5,45 | 4,02 ✗ |
 | `button.color.contained.subtle.background.pressed` | `button.color.contained.subtle.text.default` | 4,5 | 4,02 ✗ | 3,03 ✗ |
-| `button.color.contained.subtlest.background.default` | `button.color.contained.subtlest.text.default` | 4,5 | 3,35 ✗ | 2,32 ✗ |
-| `button.color.contained.subtlest.background.hovered` | `button.color.contained.subtlest.text.default` | 4,5 | 2,89 ✗ | 1,88 ✗ |
-| `button.color.contained.subtlest.background.pressed` | `button.color.contained.subtlest.text.default` | 4,5 | 2,14 ✗ | 1,42 ✗ |
+| `button.color.contained.subtlest.background.default` | `button.color.contained.subtlest.text.default` | 4,5 | 4,74 | 2,32 ✗ |
+| `button.color.contained.subtlest.background.hovered` | `button.color.contained.subtlest.text.default` | 4,5 | 4,10 ✗ | 1,88 ✗ |
+| `button.color.contained.subtlest.background.pressed` | `button.color.contained.subtlest.text.default` | 4,5 | 3,03 ✗ | 1,42 ✗ |
 | `button.color.contained.comete.background.default` | `button.color.contained.comete.text.default` | 4,5 | 5,34 | 5,34 |
 | `button.color.contained.comete.background.hovered` | `button.color.contained.comete.text.default` | 4,5 | 7,19 | 4,03 ✗ |
 | `button.color.contained.comete.background.pressed` | `button.color.contained.comete.text.default` | 4,5 | 8,88 | 2,96 ✗ |

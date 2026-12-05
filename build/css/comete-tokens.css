@@ -626,9 +626,9 @@
   --surface-mask-hovered: rgba(8, 15, 33, 0.31); /** État survolé de surface.mask.default (média cliquable). */
   --surface-mask-pressed: rgba(11, 18, 14, 0.14); /** État pressé de surface.mask.default (média cliquable). */
   --text-default-default: #252a2c; /** DEPRECATED : utiliser text.default.boldest.default. */
-  --text-default-subtlest-default: #6f8488; /** Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. */
-  --text-default-subtlest-hovered: #596b70; /** État survolé de text.default.subtlest.default. */
-  --text-default-subtlest-pressed: #49585b; /** État pressé de text.default.subtlest.default. */
+  --text-default-subtlest-default: #596b70; /** Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. */
+  --text-default-subtlest-hovered: #49585b; /** État survolé de text.default.subtlest.default. */
+  --text-default-subtlest-pressed: #3f4a4d; /** État pressé de text.default.subtlest.default. */
   --text-default-subtle-default: #49585b; /** Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.default.boldest.default). */
   --text-default-subtle-hovered: #3f4a4d; /** État survolé de text.default.subtle.default. */
   --text-default-subtle-pressed: #374043; /** État pressé de text.default.subtle.default. */
@@ -640,9 +640,9 @@
   --text-default-boldest-pressed: #3f4a4d; /** État pressé de text.default.boldest.default. */
   --text-default-hovered: #374043; /** DEPRECATED : utiliser text.default.boldest.hovered. */
   --text-default-pressed: #3f4a4d; /** DEPRECATED : utiliser text.default.boldest.pressed. */
-  --text-subtlest-default: #6f8488; /** DEPRECATED : utiliser text.default.subtlest.default. */
-  --text-subtlest-hovered: #596b70; /** DEPRECATED : utiliser text.default.subtlest.hovered. */
-  --text-subtlest-pressed: #49585b; /** DEPRECATED : utiliser text.default.subtlest.pressed. */
+  --text-subtlest-default: #596b70; /** DEPRECATED : utiliser text.default.subtlest.default. */
+  --text-subtlest-hovered: #49585b; /** DEPRECATED : utiliser text.default.subtlest.hovered. */
+  --text-subtlest-pressed: #3f4a4d; /** DEPRECATED : utiliser text.default.subtlest.pressed. */
   --text-subtle-default: #49585b; /** DEPRECATED : utiliser text.default.subtle.default. */
   --text-subtle-hovered: #3f4a4d; /** DEPRECATED : utiliser text.default.subtle.hovered. */
   --text-subtle-pressed: #374043; /** DEPRECATED : utiliser text.default.subtle.pressed. */

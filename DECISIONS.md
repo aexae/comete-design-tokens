@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-05 — `text.default.subtlest` plus foncé en clair, `text.warning.bold` assumé (0.75.0)
+
+- **Décision** (Axel) : `text.default.subtlest` passe en clair sur `cool-grey` 600, 700, 800 (repos, survol, pressé), comme dans Figma. Le sombre reste en 500, 400, 300.
+- **Effet** : en clair, le texte discret passe AA sur toutes les surfaces (5,58 sur la page, 5,08 sur `surface.sunken`) et sur le Button contained subtlest (4,74). Sept paires ne restent sous le seuil qu’en sombre (3,30 à 4,27, Button subtlest 2,32).
+- **Assumé** (Axel) : `text.warning.bold` en clair (3,64 à 4,01 sur les surfaces). « Je suis au max » : `orange` 700, 800, 900, sous `boldest` en 800, 900, 950.
+
 ## 2026-12-05 — Synchronisation des descriptions vers Figma outillée, nettoyage des variables dépréciées
 
 - **Décision** (Axel, « ok » au plan du 2026-12-04) : `pnpm figma:descriptions` (`scripts/figma-descriptions.ts`) remplace la synchronisation manuelle. `check` produit un script en lecture seule qui compare des empreintes FNV-1a (16 Ko pour 1 941 tokens), `apply` produit les scripts d’écriture des seuls écarts. Le JSON fait foi. Raison : l’API REST des variables exige le plan Enterprise, le plugin reste le seul accès en écriture.

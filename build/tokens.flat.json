@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.74.0",
+ "version": "0.75.0",
  "count": 1941,
  "groups": [
   {
@@ -8493,9 +8493,9 @@
    "css": "--text-default-subtlest-default",
    "tier": "theme",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
-   "alias": "cool-grey.500",
+   "alias": "cool-grey.600",
    "description": "Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé.",
    "deprecated": null,
    "since": "0.52.0"
@@ -8505,9 +8505,9 @@
    "css": "--text-default-subtlest-hovered",
    "tier": "theme",
    "type": "color",
-   "light": "#596b70",
+   "light": "#49585b",
    "dark": "#8d9fa3",
-   "alias": "cool-grey.600",
+   "alias": "cool-grey.700",
    "description": "État survolé de text.default.subtlest.default.",
    "deprecated": null,
    "since": "0.52.0"
@@ -8517,9 +8517,9 @@
    "css": "--text-default-subtlest-pressed",
    "tier": "theme",
    "type": "color",
-   "light": "#49585b",
+   "light": "#3f4a4d",
    "dark": "#b5c1c4",
-   "alias": "cool-grey.700",
+   "alias": "cool-grey.800",
    "description": "État pressé de text.default.subtlest.default.",
    "deprecated": null,
    "since": "0.52.0"
@@ -8661,7 +8661,7 @@
    "css": "--text-subtlest-default",
    "tier": "theme",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
    "alias": "text.default.subtlest.default",
    "description": "DEPRECATED : utiliser text.default.subtlest.default.",
@@ -8673,7 +8673,7 @@
    "css": "--text-subtlest-hovered",
    "tier": "theme",
    "type": "color",
-   "light": "#596b70",
+   "light": "#49585b",
    "dark": "#8d9fa3",
    "alias": "text.default.subtlest.hovered",
    "description": "DEPRECATED : utiliser text.default.subtlest.hovered.",
@@ -8685,7 +8685,7 @@
    "css": "--text-subtlest-pressed",
    "tier": "theme",
    "type": "color",
-   "light": "#49585b",
+   "light": "#3f4a4d",
    "dark": "#b5c1c4",
    "alias": "text.default.subtlest.pressed",
    "description": "DEPRECATED : utiliser text.default.subtlest.pressed.",
@@ -18625,7 +18625,7 @@
    "css": "--button-color-contained-subtlest-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
    "alias": "text.default.subtlest.default",
    "description": "Texte au repos du bouton contained subtlest.",
@@ -19405,7 +19405,7 @@
    "css": "--button-color-outlined-subtlest-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
    "alias": "text.default.subtlest.default",
    "description": "Texte au repos du bouton outlined subtlest.",
@@ -20089,7 +20089,7 @@
    "css": "--button-color-subtle-subtlest-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
    "alias": "text.default.subtlest.default",
    "description": "Texte au repos du bouton subtle subtlest.",
@@ -20809,7 +20809,7 @@
    "css": "--button-color-link-subtlest-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
    "alias": "text.default.subtlest.default",
    "description": "Texte au repos du bouton link subtlest.",
@@ -20821,7 +20821,7 @@
    "css": "--button-color-link-subtlest-text-hovered",
    "tier": "component",
    "type": "color",
-   "light": "#596b70",
+   "light": "#49585b",
    "dark": "#8d9fa3",
    "alias": "text.default.subtlest.hovered",
    "description": "État survolé de button.color.link.subtlest.text.default.",
@@ -20833,7 +20833,7 @@
    "css": "--button-color-link-subtlest-text-pressed",
    "tier": "component",
    "type": "color",
-   "light": "#49585b",
+   "light": "#3f4a4d",
    "dark": "#b5c1c4",
    "alias": "text.default.subtlest.pressed",
    "description": "État pressé de button.color.link.subtlest.text.default.",
@@ -21349,7 +21349,7 @@
    "css": "--button-color-link-subtle-subtlest-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#6f8488",
+   "light": "#596b70",
    "dark": "#6f8488",
    "alias": "text.default.subtlest.default",
    "description": "Texte au repos du bouton link-subtle subtlest.",
@@ -21361,7 +21361,7 @@
    "css": "--button-color-link-subtle-subtlest-text-hovered",
    "tier": "component",
    "type": "color",
-   "light": "#596b70",
+   "light": "#49585b",
    "dark": "#8d9fa3",
    "alias": "text.default.subtlest.hovered",
    "description": "État survolé de button.color.link-subtle.subtlest.text.default.",
@@ -21373,7 +21373,7 @@
    "css": "--button-color-link-subtle-subtlest-text-pressed",
    "tier": "component",
    "type": "color",
-   "light": "#49585b",
+   "light": "#3f4a4d",
    "dark": "#b5c1c4",
    "alias": "text.default.subtlest.pressed",
    "description": "État pressé de button.color.link-subtle.subtlest.text.default.",
@@ -28083,7 +28083,7 @@
    "with": "text.default.subtlest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.94,
+   "light": 5.58,
    "dark": 3.3
   },
   {
@@ -28251,7 +28251,7 @@
    "with": "text.default.subtlest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.58,
+   "light": 5.08,
    "dark": 4.27
   },
   {
@@ -28411,7 +28411,7 @@
    "with": "text.default.subtlest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.94,
+   "light": 5.58,
    "dark": 3.64
   },
   {
@@ -28419,7 +28419,7 @@
    "with": "text.default.subtlest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.71,
+   "light": 5.26,
    "dark": 2.76
   },
   {
@@ -28427,7 +28427,7 @@
    "with": "text.default.subtlest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.58,
+   "light": 5.08,
    "dark": 1.98
   },
   {
@@ -28763,7 +28763,7 @@
    "with": "text.default.subtlest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.94,
+   "light": 5.58,
    "dark": 4.09
   },
   {
@@ -29403,7 +29403,7 @@
    "with": "button.color.contained.subtlest.text.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.35,
+   "light": 4.74,
    "dark": 2.32
   },
   {
@@ -29411,7 +29411,7 @@
    "with": "button.color.contained.subtlest.text.default",
    "role": "text",
    "min": 4.5,
-   "light": 2.89,
+   "light": 4.1,
    "dark": 1.88
   },
   {
@@ -29419,7 +29419,7 @@
    "with": "button.color.contained.subtlest.text.default",
    "role": "text",
    "min": 4.5,
-   "light": 2.14,
+   "light": 3.03,
    "dark": 1.42
   },
   {

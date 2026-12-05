@@ -6,7 +6,7 @@
 
 ## Thème de bloc, suites de la 0.76.0 (2026-12-05)
 
-- **Variables Figma à créer** : `background/skeleton/default`, `background/scrollbar/default`, `background/scrollbar/hovered`, `background/scroll-shadow/default` n’existent que dans le code tant qu’elles ne sont pas créées dans le fichier du design system.
+- ~~**Variables Figma à créer**~~ : `background/skeleton/default`, `background/scrollbar/default`, `background/scrollbar/hovered`, `background/scroll-shadow/default` créées dans la collection `semantics`. Reste à publier la bibliothèque Figma.
 - **Pouce d’ascenseur unifié** : le pouce de ScrollArea fonce d’un cran en thème clair (choix de Claude, à confirmer par Axel, DECISIONS du 2026-12-05).
 - **`color-scheme` sur `:root`** : une page sans fond explicite prend le fond sombre du navigateur en thème sombre, et une iframe d’un autre thème devient opaque. Sans effet connu sur le design system, à vérifier dans les applications (comete_webapp, Comète SQL ne lit pas le CSS).
 - **`light-dark()`** : à réétudier quand les versions minimales de WebView seront connues. Supprimerait la redéclaration des alias sur chaque bloc thémé.

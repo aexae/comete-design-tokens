@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-06 — `drawer.radius` scindé en `side` et `bottom` (0.80.0)
+
+- **Décision** (Axel) : 12 px (`Radius150`) sur les drawers left et right, 16 px (`Radius200`) gardés sur le drawer bottom. `drawer.radius` devient `drawer.radius.side` et `drawer.radius.bottom`.
+- **Retrait sans dépréciation** de `drawer.radius` : publié la veille en 0.79.0, utilisé seulement par le DS, qui passe aux deux nouveaux tokens dans la même livraison.
+- Le mode inline n’a aucun coin (panneau collé au bord de son conteneur).
+
 ## 2026-12-05 — famille `drawer` (0.79.0)
 
 - **Décision** (Axel, refonte du Drawer, lots 1 et 2) : largeurs en px au lieu de pourcentages,

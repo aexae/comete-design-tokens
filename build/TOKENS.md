@@ -1,4 +1,4 @@
-# Tokens Comète 0.79.0
+# Tokens Comète 0.80.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -883,7 +883,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (728)
+## Composants (729)
 
 ### autosave-indicator
 
@@ -1562,7 +1562,8 @@ Panneau qui glisse depuis un bord de l’écran, pour une tâche secondaire sans
 | `drawer.handle.size.length` | `--drawer-handle-size-length` | `32px` | = | Longueur de la poignée de glissement d’un drawer bottom. |
 | `drawer.handle.size.thickness` | `--drawer-handle-size-thickness` | `4px` | = | Épaisseur de la poignée de glissement d’un drawer bottom. |
 | `drawer.header.spacing.padding-y` | `--drawer-header-spacing-padding-y` | `16px` | = | Marge verticale de l’en-tête du drawer, autour du titre, du bouton retour et du bouton fermer. |
-| `drawer.radius` | `--drawer-radius` | `16px` | = | Coins du drawer côté contenu, les coins collés au bord de l’écran restant droits. Aucun coin en taille full ni sous tablet. |
+| `drawer.radius.bottom` | `--drawer-radius-bottom` | `16px` | = | Coins hauts d’un drawer bottom, les coins collés au bas de l’écran restant droits. Aucun coin en taille full ni sous tablet. |
+| `drawer.radius.side` | `--drawer-radius-side` | `12px` | = | Coins côté contenu d’un drawer left ou right en mode overlay, les coins collés au bord de l’écran restant droits. Aucun coin en mode inline, en taille full ni sous tablet. |
 | `drawer.size.medium` | `--drawer-size-medium` | `480px` | = | Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. |
 | `drawer.size.narrow` | `--drawer-size-narrow` | `320px` | = | Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. |
 | `drawer.size.wide` | `--drawer-size-wide` | `640px` | = | Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. |

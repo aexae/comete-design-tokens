@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.79.0",
+ "version": "0.80.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1878,7 +1878,8 @@
   "drawerHandleSizeLength": 32,
   "drawerHandleSizeThickness": 4,
   "drawerHeaderSpacingPaddingY": 16,
-  "drawerRadius": 16,
+  "drawerRadiusBottom": 16,
+  "drawerRadiusSide": 12,
   "drawerSizeMedium": 480,
   "drawerSizeNarrow": 320,
   "drawerSizeWide": 640,
@@ -11528,7 +11529,12 @@
    "tier": "component"
   },
   {
-   "name": "drawerRadius",
+   "name": "drawerRadiusBottom",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "drawerRadiusSide",
    "type": "dimension",
    "tier": "component"
   },

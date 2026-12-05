@@ -6,6 +6,7 @@
  *   <link rel="stylesheet" href="comete-tokens.css">
  *   <html data-theme="light">  ou  <html data-theme="dark">
  *   Un bloc peut porter son propre data-theme : sémantique et composants y sont redéclarés.
+ *   Chaque thème pose aussi color-scheme : contrôles natifs et ascenseurs suivent le thème.
  *
  * AUTO-GENERATED — DO NOT EDIT MANUALLY
  */
@@ -413,6 +414,7 @@
 /* ── Semantic (light = default) ──────────────────────────────── */
 [data-theme="light"],
 :root {
+  color-scheme: light;
   --background-neutral-subtlest-default: #f7f8f8; /** Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default. */
   --background-neutral-subtlest-hovered: #eaedee; /** État survolé de background.neutral.subtlest.default. */
   --background-neutral-subtlest-pressed: #d8dedf; /** État pressé de background.neutral.subtlest.default. */
@@ -605,6 +607,10 @@
   --background-cycle-day-bold-hovered: #fca013; /** État survolé de background.cycle.day.bold.default. */
   --background-cycle-day-bold-pressed: #f68909; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #429aef; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
+  --background-scroll-shadow-default: #d8dedf; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
+  --background-scrollbar-default: #6f8488; /** Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. */
+  --background-scrollbar-hovered: #596b70; /** État survolé de background.scrollbar.default. */
+  --background-skeleton-default: rgba(9, 9, 11, 0.08); /** Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. */
   --surface-default: #ffffff; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
   --surface-inverted: #3d3f43; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
   --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
@@ -1328,11 +1334,8 @@
 }
 
 /* ── Semantic (dark) ─────────────────────────────────────────── */
-/**
- * Do not edit directly, this file was auto-generated.
- */
-
 [data-theme="dark"] {
+  color-scheme: dark;
   --background-neutral-subtlest-default: #374043; /** Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default. */
   --background-neutral-subtlest-hovered: #3f4a4d; /** État survolé de background.neutral.subtlest.default. */
   --background-neutral-subtlest-pressed: #49585b; /** État pressé de background.neutral.subtlest.default. */
@@ -1525,6 +1528,10 @@
   --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
   --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
+  --background-scroll-shadow-default: #1d1d1f; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
+  --background-scrollbar-default: #8d9fa3; /** Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. */
+  --background-scrollbar-hovered: #b5c1c4; /** État survolé de background.scrollbar.default. */
+  --background-skeleton-default: rgba(255, 255, 255, 0.08); /** Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. */
   --surface-default: #303134; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
   --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
   --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
@@ -2247,10 +2254,10 @@
   --logo-placeholder-default: #d8dedf; /** Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). */
 }
 
-
 /* ── Fallback: prefers-color-scheme ──────────────────────────── */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --background-neutral-subtlest-default: #374043; /** Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default. */
     --background-neutral-subtlest-hovered: #3f4a4d; /** État survolé de background.neutral.subtlest.default. */
     --background-neutral-subtlest-pressed: #49585b; /** État pressé de background.neutral.subtlest.default. */
@@ -2443,6 +2450,10 @@
     --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
     --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
     --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
+    --background-scroll-shadow-default: #1d1d1f; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
+    --background-scrollbar-default: #8d9fa3; /** Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. */
+    --background-scrollbar-hovered: #b5c1c4; /** État survolé de background.scrollbar.default. */
+    --background-skeleton-default: rgba(255, 255, 255, 0.08); /** Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. */
     --surface-default: #303134; /** Surface de base de la page et des conteneurs à plat. Exemples : page, Table, List, SideNav, BottomNav, PageBar. Porte une profondeur, pas un sens : pour un fond qui signifie, utiliser background.*. */
     --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
     --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */

@@ -586,6 +586,7 @@ const unified = `/**
  *   <link rel="stylesheet" href="comete-tokens.css">
  *   <html data-theme="light">  ou  <html data-theme="dark">
  *   Un bloc peut porter son propre data-theme : sémantique et composants y sont redéclarés.
+ *   Chaque thème pose aussi color-scheme : contrôles natifs et ascenseurs suivent le thème.
  *
  * AUTO-GENERATED — DO NOT EDIT MANUALLY
  */
@@ -596,15 +597,20 @@ ${primitives}
 /* ── Semantic (light = default) ──────────────────────────────── */
 [data-theme="light"],
 :root {
+  color-scheme: light;
 ${extractVars(lightCSS)}
 }
 
 /* ── Semantic (dark) ─────────────────────────────────────────── */
-${darkCSS}
+[data-theme="dark"] {
+  color-scheme: dark;
+${extractVars(darkCSS)}
+}
 
 /* ── Fallback: prefers-color-scheme ──────────────────────────── */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    color-scheme: dark;
 ${extractVars(darkCSS, "    ")}
   }
 }

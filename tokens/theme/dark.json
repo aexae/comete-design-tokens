@@ -1868,6 +1868,35 @@
         "$value": "{comete.blue.400}",
         "$description": "Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default."
       }
+    },
+    "scroll-shadow": {
+      "$description": "Ombre qui signale un contenu défilant masqué.",
+      "default": {
+        "$type": "color",
+        "$value": "{dark-grey.solid.100}",
+        "$description": "Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog."
+      }
+    },
+    "scrollbar": {
+      "$description": "Pouce des ascenseurs stylés, avec son état survolé.",
+      "default": {
+        "$type": "color",
+        "$value": "{cool-grey.400}",
+        "$description": "Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu."
+      },
+      "hovered": {
+        "$type": "color",
+        "$value": "{cool-grey.300}",
+        "$description": "État survolé de background.scrollbar.default."
+      }
+    },
+    "skeleton": {
+      "$description": "Remplissage des emplacements en cours de chargement.",
+      "default": {
+        "$type": "color",
+        "$value": "{white.8}",
+        "$description": "Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement."
+      }
     }
   },
   "surface": {
@@ -1896,7 +1925,9 @@
               "icon.success",
               "icon.warning",
               "icon.critical",
-              "icon.information"
+              "icon.information",
+              "background.scrollbar.default",
+              "background.scrollbar.hovered"
             ],
             "border": [
               "border.focused.default"

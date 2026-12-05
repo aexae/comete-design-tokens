@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.75.0",
- "count": 1941,
+ "version": "0.76.0",
+ "count": 1945,
  "groups": [
   {
    "path": "background",
@@ -86,6 +86,24 @@
    "tier": "theme",
    "description": "Indicateur de focus quand il ne peut pas être une bordure.",
    "since": "0.14.0"
+  },
+  {
+   "path": "background.scroll-shadow",
+   "tier": "theme",
+   "description": "Ombre qui signale un contenu défilant masqué.",
+   "since": "0.76.0"
+  },
+  {
+   "path": "background.scrollbar",
+   "tier": "theme",
+   "description": "Pouce des ascenseurs stylés, avec son état survolé.",
+   "since": "0.76.0"
+  },
+  {
+   "path": "background.skeleton",
+   "tier": "theme",
+   "description": "Remplissage des emplacements en cours de chargement.",
+   "since": "0.76.0"
   },
   {
    "path": "surface",
@@ -8122,6 +8140,54 @@
    "since": "0.14.0"
   },
   {
+   "path": "background.scroll-shadow.default",
+   "css": "--background-scroll-shadow-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#d8dedf",
+   "dark": "#1d1d1f",
+   "alias": "cool-grey.200",
+   "description": "Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog.",
+   "deprecated": null,
+   "since": "0.76.0"
+  },
+  {
+   "path": "background.scrollbar.default",
+   "css": "--background-scrollbar-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#6f8488",
+   "dark": "#8d9fa3",
+   "alias": "cool-grey.500",
+   "description": "Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu.",
+   "deprecated": null,
+   "since": "0.76.0"
+  },
+  {
+   "path": "background.scrollbar.hovered",
+   "css": "--background-scrollbar-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#596b70",
+   "dark": "#b5c1c4",
+   "alias": "cool-grey.600",
+   "description": "État survolé de background.scrollbar.default.",
+   "deprecated": null,
+   "since": "0.76.0"
+  },
+  {
+   "path": "background.skeleton.default",
+   "css": "--background-skeleton-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "rgba(9, 9, 11, 0.08)",
+   "dark": "rgba(255, 255, 255, 0.08)",
+   "alias": "black.8",
+   "description": "Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement.",
+   "deprecated": null,
+   "since": "0.76.0"
+  },
+  {
    "path": "surface.default",
    "css": "--surface-default",
    "tier": "theme",
@@ -8149,7 +8215,9 @@
      "icon.success",
      "icon.warning",
      "icon.critical",
-     "icon.information"
+     "icon.information",
+     "background.scrollbar.default",
+     "background.scrollbar.hovered"
     ],
     "border": [
      "border.focused.default"
@@ -28181,6 +28249,22 @@
    "min": 3,
    "light": 4.58,
    "dark": 7.36
+  },
+  {
+   "background": "surface.default",
+   "with": "background.scrollbar.default",
+   "role": "icon",
+   "min": 3,
+   "light": 3.94,
+   "dark": 4.72
+  },
+  {
+   "background": "surface.default",
+   "with": "background.scrollbar.hovered",
+   "role": "icon",
+   "min": 3,
+   "light": 5.58,
+   "dark": 7.05
   },
   {
    "background": "surface.default",

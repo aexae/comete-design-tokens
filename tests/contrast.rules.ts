@@ -38,12 +38,12 @@ export function failingPairs(contrast: ContrastResult[]): string[] {
   return [...out].sort();
 }
 
-/** Fonds sémantiques qui doivent déclarer leurs paires (hors translucides posés sur une surface inversée, hors voiles). */
+/** Fonds sémantiques qui doivent déclarer leurs paires (hors translucides posés sur une surface inversée, hors voiles, hors remplissages qui ne portent aucun contenu : squelette, pouce d'ascenseur, ombre de défilement). */
 export function backgroundsWithoutPairs(tokens: FlatToken[]): string[] {
   return tokens
     .filter((t) => t.tier === "theme" && !t.deprecated && !t.pairs)
     .filter((t) => /^background\..+\.default$|^surface\./.test(t.path))
-    .filter((t) => !/^background\.(inverted|focused)\.|^surface\.mask\./.test(t.path))
+    .filter((t) => !/^background\.(inverted|focused|scroll-shadow|scrollbar|skeleton)\.|^surface\.mask\./.test(t.path))
     .filter((t) => !/\.(hovered|pressed)$/.test(t.path))
     .map((t) => t.path)
     .sort();

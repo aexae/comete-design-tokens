@@ -715,3 +715,17 @@ Contexte : l'outil terrain MCE affiche le site actif sous le titre de la barre d
 
 - Nouveau token `page-bar.color.subtitle`, alias de `text.default.subtle.default`.
 - Ajouté aux paires de contraste du fond compact, à côté du titre.
+
+## 2026-12-05 : thème de bloc robuste, color-scheme et tokens de mécanique (0.76.0)
+
+Contexte : rapport « Thème posé sur un bloc : pratiques du marché et recommandations » (12 design systems étudiés). Axel demande de traiter tout le rapport et autorise la création de tokens.
+
+- `color-scheme` est posé par chaque sélecteur de thème : `light` sous `[data-theme="light"], :root`, `dark` sous `[data-theme="dark"]` et dans le repli `prefers-color-scheme`. Contrôles natifs et ascenseurs non stylés suivent le thème, sur `<html>` comme sur un bloc (modèle Atlassian, Carbon, Spectrum).
+- Quatre sémantiques portent une différence de thème que le design system écrivait en règles `[data-theme="dark"] .composant` (17 règles, fausses dans un bloc clair imbriqué dans une page sombre) :
+  - `background.skeleton.default` : `black.8` en clair, `white.8` en sombre.
+  - `background.scrollbar.default` et `hovered` : `cool-grey.500` et `600` en clair, `400` et `300` en sombre.
+  - `background.scroll-shadow.default` : `cool-grey.200` en clair, `dark-grey.solid.100` en sombre.
+- Ces fonds ne portent aucun contenu : ils sont dispensés de paires de contraste (`tests/contrast.rules.ts`). Le pouce est en revanche déclaré comme élément posé sur `surface.default` (seuil 3:1, WCAG 1.4.11).
+- Choix de Claude, à confirmer par Axel : un seul pouce d’ascenseur. Le design system en avait deux en clair (`grey.solid.500` pour ScrollArea, `cool-grey.500` pour les zones défilantes natives). La valeur retenue est celle des zones natives, qui reste dans la rampe `cool-grey`. Le pouce de ScrollArea fonce donc d’un cran en clair. Le sombre ne change pas.
+- Le README documente le contrat de sélecteurs à viser pour surcharger un token, et renvoie les outils vers `tokens.flat.json`.
+

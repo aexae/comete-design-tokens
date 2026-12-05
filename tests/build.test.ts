@@ -113,6 +113,26 @@ describe("build output — thème posé sur un bloc", () => {
   });
 });
 
+// Chaque thème pose `color-scheme` : contrôles natifs, ascenseurs non stylés et `light-dark()`
+// suivent alors le thème, sur `<html>` comme sur un bloc (DECISIONS.md, 2026-12-05).
+describe("build output — color-scheme", () => {
+  it("should set color-scheme light on the light selector", () => {
+    expect(readOutput()).toContain('[data-theme="light"],\n:root {\n  color-scheme: light;');
+  });
+
+  it("should set color-scheme dark on the dark selector", () => {
+    expect(readOutput()).toContain('[data-theme="dark"] {\n  color-scheme: dark;');
+  });
+
+  it("should set color-scheme dark in the prefers-color-scheme fallback", () => {
+    expect(readOutput()).toContain(':root:not([data-theme="light"]) {\n    color-scheme: dark;');
+  });
+
+  it("should declare color-scheme exactly once per theme selector", () => {
+    expect(readOutput().match(/^\s*color-scheme:/gm)).toHaveLength(3);
+  });
+});
+
 function declaredProps(css: string, selector: string): string[] {
   const selectorIndex = css.indexOf(selector);
   if (selectorIndex === -1) {

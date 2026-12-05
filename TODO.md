@@ -4,6 +4,14 @@
 
 
 
+## Thème de bloc, suites de la 0.76.0 (2026-12-05)
+
+- **Variables Figma à créer** : `background/skeleton/default`, `background/scrollbar/default`, `background/scrollbar/hovered`, `background/scroll-shadow/default` n’existent que dans le code tant qu’elles ne sont pas créées dans le fichier du design system.
+- **Pouce d’ascenseur unifié** : le pouce de ScrollArea fonce d’un cran en thème clair (choix de Claude, à confirmer par Axel, DECISIONS du 2026-12-05).
+- **`color-scheme` sur `:root`** : une page sans fond explicite prend le fond sombre du navigateur en thème sombre, et une iframe d’un autre thème devient opaque. Sans effet connu sur le design system, à vérifier dans les applications (comete_webapp, Comète SQL ne lit pas le CSS).
+- **`light-dark()`** : à réétudier quand les versions minimales de WebView seront connues. Supprimerait la redéclaration des alias sur chaque bloc thémé.
+- **Troisième thème** : `[data-theme]` redéclare les composants pour toute valeur, mais seuls `light` et `dark` ont un sémantique. Une valeur inconnue garde le sémantique hérité.
+
 ## Tokens de composant à mettre en conformité (règles du 2026-12-03)
 
 Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour chaque famille : déclarer ses enfants dans `CHILDREN`, renommer en catégorie d’abord, `pnpm tokens:sort`, l’ajouter à `COMPLIANT`, puis renommer et recréer dans l’ordre ses variables Figma (code syntax compris), et suivre dans le DS.

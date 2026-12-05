@@ -1,10 +1,10 @@
-# Tokens Comète 0.75.0
+# Tokens Comète 0.76.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
 > Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).
 
-## Sémantiques (768)
+## Sémantiques (772)
 
 ### background
 
@@ -23,6 +23,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 - `background.field` : Remplissage des champs et contrôles de saisie.
 - `background.cycle` : Fonds du cycle jour et nuit, pour les plannings et les créneaux horaires.
 - `background.focused` : Indicateur de focus quand il ne peut pas être une bordure.
+- `background.scroll-shadow` : Ombre qui signale un contenu défilant masqué.
+- `background.scrollbar` : Pouce des ascenseurs stylés, avec son état survolé.
+- `background.skeleton` : Remplissage des emplacements en cours de chargement.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
@@ -205,6 +208,10 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.cycle.day.bold.hovered` | `--background-cycle-day-bold-hovered` | `#fca013` | `#ffd672` | État survolé de background.cycle.day.bold.default. |
 | `background.cycle.day.bold.pressed` | `--background-cycle-day-bold-pressed` | `#f68909` | `#ffe8a9` | État pressé de background.cycle.day.bold.default. |
 | `background.focused.default` | `--background-focused-default` | `#429aef` | `#66b8f4` | Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. |
+| `background.scroll-shadow.default` | `--background-scroll-shadow-default` | `#d8dedf` | `#1d1d1f` | Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. |
+| `background.scrollbar.default` | `--background-scrollbar-default` | `#6f8488` | `#8d9fa3` | Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. |
+| `background.scrollbar.hovered` | `--background-scrollbar-hovered` | `#596b70` | `#b5c1c4` | État survolé de background.scrollbar.default. |
+| `background.skeleton.default` | `--background-skeleton-default` | `rgba(9, 9, 11, 0.08)` | `rgba(255, 255, 255, 0.08)` | Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. |
 
 ### surface
 
@@ -2544,7 +2551,7 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (795 paires, 298 sous le seuil)
+## Contrastes (797 paires, 298 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
@@ -2951,6 +2958,8 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.default` | `icon.warning` | 3 | 5,93 | 9,36 |
 | `surface.default` | `icon.critical` | 3 | 4,73 | 6,78 |
 | `surface.default` | `icon.information` | 3 | 4,58 | 7,36 |
+| `surface.default` | `background.scrollbar.default` | 3 | 3,94 | 4,72 |
+| `surface.default` | `background.scrollbar.hovered` | 3 | 5,58 | 7,05 |
 | `surface.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
 | `surface.inverted` | `text.inverted.boldest.default` | 4,5 | 10,55 | 14,52 |
 | `surface.inverted` | `icon.inverted` | 3 | 9,92 | 10,62 |

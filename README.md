@@ -62,6 +62,36 @@ Trois niveaux de résolution :
 
 L'attribut peut aussi se poser sur un bloc (`<div data-theme="dark">`, aperçus clair et sombre côte à côte) : le sémantique et les tokens de composant sont redéclarés sur tout élément `[data-theme]`, le bloc est donc thémé en entier. Les primitives restent sur `:root`.
 
+Chaque sélecteur de thème pose aussi `color-scheme` (`light` ou `dark`) : les contrôles natifs, les ascenseurs non stylés et la fonction CSS `light-dark()` suivent le thème, sur `<html>` comme sur un bloc.
+
+### Surcharger un token sémantique (contrat de sélecteurs)
+
+Une application ou une marque peut redéfinir un token sémantique. La surcharge doit viser **les mêmes sélecteurs que ce fichier**, dans une feuille chargée après `comete-tokens.css` :
+
+```css
+/* Clair */
+[data-theme="light"],
+:root {
+  --background-brand-bold-default: #7a1fa2;
+}
+
+/* Sombre */
+[data-theme="dark"] {
+  --background-brand-bold-default: #c58af9;
+}
+
+/* Sombre choisi par le système, sans data-theme */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --background-brand-bold-default: #c58af9;
+  }
+}
+```
+
+Une surcharge posée sur `:root` seul est **écrasée dans tout bloc thémé** : un élément `[data-theme]` redéclare l’ensemble du sémantique. Un token de composant se surcharge sous `[data-theme], :root`. Ne jamais écrire de règle `[data-theme="dark"] .composant` : elle suit l’ancêtre sombre le plus lointain, pas le bloc le plus proche. La différence de thème se porte par un token.
+
+Pour lire les tokens depuis un outil, utiliser `build/tokens.flat.json` plutôt que de chercher un sélecteur dans le CSS : l’ordre et la liste des sélecteurs ne sont pas un contrat.
+
 ## Contenu
 
 Un fichier CSS — `build/css/comete-tokens.css` — contenant **629 custom properties** : 385 primitives et 244 tokens sémantiques (déclinés light + dark).

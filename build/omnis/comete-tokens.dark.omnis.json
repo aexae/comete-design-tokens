@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.75.0",
+ "version": "0.76.0",
  "theme": "dark",
  "backdrop": "#303134",
  "tokens": {
@@ -546,6 +546,10 @@
   "backgroundCycleDayBoldHovered": 7526143,
   "backgroundCycleDayBoldPressed": 11135231,
   "backgroundFocusedDefault": 16037990,
+  "backgroundScrollShadowDefault": 2039069,
+  "backgroundScrollbarDefault": 10723213,
+  "backgroundScrollbarHovered": 12894645,
+  "backgroundSkeletonDefault": 4473152,
   "surfaceDefault": 3420464,
   "surfaceInverted": 16777215,
   "surfaceComete": 6370846,
@@ -4751,6 +4755,26 @@
   },
   {
    "name": "backgroundFocusedDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundScrollShadowDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundScrollbarDefault",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundScrollbarHovered",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "backgroundSkeletonDefault",
    "type": "color",
    "tier": "theme"
   },

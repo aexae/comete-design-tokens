@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.77.0",
- "count": 1957,
+ "version": "0.78.0",
+ "count": 2020,
  "groups": [
   {
    "path": "background",
@@ -596,6 +596,12 @@
    "tier": "component",
    "description": "Tokens de l’AvatarGroup : anneau de séparation et chevauchement des avatars empilés.",
    "since": "0.24.0"
+  },
+  {
+   "path": "badge",
+   "tier": "component",
+   "description": "Tokens du Badge : niveaux high, medium et low par couleur, découpe, dimensions et état désactivé.",
+   "since": "0.78.0"
   },
   {
    "path": "banner",
@@ -6338,7 +6344,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#d0fbe2",
-   "dark": "#245041",
+   "dark": "#0e2d24",
    "alias": "green.100",
    "description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -6359,7 +6365,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#a4f6ca",
-   "dark": "#036240",
+   "dark": "#245041",
    "alias": "green.200",
    "description": "État survolé de background.success.subtlest.default.",
    "deprecated": null,
@@ -6371,7 +6377,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#6aebae",
-   "dark": "#00784d",
+   "dark": "#036240",
    "alias": "green.300",
    "description": "État pressé de background.success.subtlest.default.",
    "deprecated": null,
@@ -6515,7 +6521,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#fff6d4",
-   "dark": "#7e4210",
+   "dark": "#441f06",
    "alias": "orange.100",
    "description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -6536,7 +6542,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffe8a9",
-   "dark": "#9c4f10",
+   "dark": "#7e4210",
    "alias": "orange.200",
    "description": "État survolé de background.warning.subtlest.default.",
    "deprecated": null,
@@ -6548,7 +6554,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffd672",
-   "dark": "#c56509",
+   "dark": "#9c4f10",
    "alias": "orange.300",
    "description": "État pressé de background.warning.subtlest.default.",
    "deprecated": null,
@@ -6692,7 +6698,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffe1e1",
-   "dark": "#821a1a",
+   "dark": "#2e1717",
    "alias": "red.100",
    "description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -6713,7 +6719,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffc8c8",
-   "dark": "#9d1717",
+   "dark": "#821a1a",
    "alias": "red.200",
    "description": "État survolé de background.critical.subtlest.default.",
    "deprecated": null,
@@ -6725,7 +6731,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ffa2a2",
-   "dark": "#be1717",
+   "dark": "#9d1717",
    "alias": "red.300",
    "description": "État pressé de background.critical.subtlest.default.",
    "deprecated": null,
@@ -6869,7 +6875,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#ddf1ff",
-   "dark": "#034477",
+   "dark": "#023059",
    "alias": "blue.100",
    "description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -6890,7 +6896,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#b4e3ff",
-   "dark": "#005391",
+   "dark": "#034477",
    "alias": "blue.200",
    "description": "État survolé de background.information.subtlest.default.",
    "deprecated": null,
@@ -6902,7 +6908,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#71cdff",
-   "dark": "#0060b0",
+   "dark": "#005391",
    "alias": "blue.300",
    "description": "État pressé de background.information.subtlest.default.",
    "deprecated": null,
@@ -7046,7 +7052,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#e6e8f9",
-   "dark": "#453d72",
+   "dark": "#292442",
    "alias": "purple.100",
    "description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -7067,7 +7073,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#d1d4f4",
-   "dark": "#51458e",
+   "dark": "#453d72",
    "alias": "purple.200",
    "description": "État survolé de background.accent.purple.subtlest.default.",
    "deprecated": null,
@@ -7079,7 +7085,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#b5b8ec",
-   "dark": "#5e4db2",
+   "dark": "#51458e",
    "alias": "purple.300",
    "description": "État pressé de background.accent.purple.subtlest.default.",
    "deprecated": null,
@@ -7223,7 +7229,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#d5f1f8",
-   "dark": "#1f435a",
+   "dark": "#0f2b3d",
    "alias": "teal.100",
    "description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -7244,7 +7250,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#afe3f2",
-   "dark": "#215069",
+   "dark": "#1f435a",
    "alias": "teal.200",
    "description": "État survolé de background.accent.teal.subtlest.default.",
    "deprecated": null,
@@ -7256,7 +7262,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#79cee7",
-   "dark": "#1e6080",
+   "dark": "#215069",
    "alias": "teal.300",
    "description": "État pressé de background.accent.teal.subtlest.default.",
    "deprecated": null,
@@ -7312,7 +7318,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#1c759e",
-   "dark": "#1f92bb",
+   "dark": "#1c759e",
    "alias": "teal.600",
    "description": "Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
    "deprecated": null,
@@ -7332,7 +7338,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#1e6080",
-   "dark": "#42b2d7",
+   "dark": "#1f92bb",
    "alias": "teal.700",
    "description": "État survolé de background.accent.teal.bold.default.",
    "deprecated": null,
@@ -7344,7 +7350,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#215069",
-   "dark": "#79cee7",
+   "dark": "#42b2d7",
    "alias": "teal.800",
    "description": "État pressé de background.accent.teal.bold.default.",
    "deprecated": null,
@@ -7400,7 +7406,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#c0fffc",
-   "dark": "#045d5d",
+   "dark": "#00373a",
    "alias": "turquoise.100",
    "description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -7421,7 +7427,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#81fffb",
-   "dark": "#007271",
+   "dark": "#045d5d",
    "alias": "turquoise.200",
    "description": "État survolé de background.accent.turquoise.subtlest.default.",
    "deprecated": null,
@@ -7433,7 +7439,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#3afff9",
-   "dark": "#00918d",
+   "dark": "#007271",
    "alias": "turquoise.300",
    "description": "État pressé de background.accent.turquoise.subtlest.default.",
    "deprecated": null,
@@ -7491,14 +7497,14 @@
    "light": "#00b7b1",
    "dark": "#00b7b1",
    "alias": "turquoise.600",
-   "description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+   "description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.on-dark-surface.neutral.boldest.default"
+     "text.on-light-surface.neutral.boldest.default"
     ],
     "icon": [
-     "icon.on-dark-surface"
+     "icon.on-light-surface"
     ]
    },
    "since": "0.14.0"
@@ -7508,9 +7514,9 @@
    "css": "--background-accent-turquoise-bold-hovered",
    "tier": "theme",
    "type": "color",
-   "light": "#00918d",
+   "light": "#00e2d5",
    "dark": "#00e2d5",
-   "alias": "turquoise.700",
+   "alias": "turquoise.500",
    "description": "État survolé de background.accent.turquoise.bold.default.",
    "deprecated": null,
    "since": "0.14.0"
@@ -7520,9 +7526,9 @@
    "css": "--background-accent-turquoise-bold-pressed",
    "tier": "theme",
    "type": "color",
-   "light": "#007271",
+   "light": "#00ffef",
    "dark": "#00ffef",
-   "alias": "turquoise.800",
+   "alias": "turquoise.400",
    "description": "État pressé de background.accent.turquoise.bold.default.",
    "deprecated": null,
    "since": "0.14.0"
@@ -7577,7 +7583,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#f9eaf5",
-   "dark": "#762550",
+   "dark": "#47102d",
    "alias": "magenta.100",
    "description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -7598,7 +7604,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#f6d4eb",
-   "dark": "#8d275d",
+   "dark": "#762550",
    "alias": "magenta.200",
    "description": "État survolé de background.accent.magenta.subtlest.default.",
    "deprecated": null,
@@ -7610,7 +7616,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#efb2da",
-   "dark": "#aa2c6f",
+   "dark": "#8d275d",
    "alias": "magenta.300",
    "description": "État pressé de background.accent.magenta.subtlest.default.",
    "deprecated": null,
@@ -7754,7 +7760,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#eaedf4",
-   "dark": "#2c374b",
+   "dark": "#1e2533",
    "alias": "blue-grey.100",
    "description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
@@ -7775,7 +7781,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#d1d9e6",
-   "dark": "#32415a",
+   "dark": "#2c374b",
    "alias": "blue-grey.200",
    "description": "État survolé de background.accent.blue-grey.subtlest.default.",
    "deprecated": null,
@@ -7787,7 +7793,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#a8b9d1",
-   "dark": "#384b6c",
+   "dark": "#32415a",
    "alias": "blue-grey.300",
    "description": "État pressé de background.accent.blue-grey.subtlest.default.",
    "deprecated": null,
@@ -10799,7 +10805,7 @@
    "css": "--text-accent-turquoise-default",
    "tier": "theme",
    "type": "color",
-   "light": "#00918d",
+   "light": "#007271",
    "dark": "#00ffef",
    "alias": "text.accent.turquoise.bold.default",
    "description": "DEPRECATED : utiliser text.accent.turquoise.bold.default.",
@@ -10883,9 +10889,9 @@
    "css": "--text-accent-turquoise-bold-default",
    "tier": "theme",
    "type": "color",
-   "light": "#00918d",
+   "light": "#007271",
    "dark": "#00ffef",
-   "alias": "turquoise.700",
+   "alias": "turquoise.800",
    "description": "Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie.",
    "deprecated": null,
    "since": "0.52.0"
@@ -10895,9 +10901,9 @@
    "css": "--text-accent-turquoise-bold-hovered",
    "tier": "theme",
    "type": "color",
-   "light": "#007271",
+   "light": "#045d5d",
    "dark": "#3afff9",
-   "alias": "turquoise.800",
+   "alias": "turquoise.900",
    "description": "État survolé de text.accent.turquoise.bold.default.",
    "deprecated": null,
    "since": "0.52.0"
@@ -10907,9 +10913,9 @@
    "css": "--text-accent-turquoise-bold-pressed",
    "tier": "theme",
    "type": "color",
-   "light": "#045d5d",
+   "light": "#00373a",
    "dark": "#81fffb",
-   "alias": "turquoise.900",
+   "alias": "turquoise.950",
    "description": "État pressé de text.accent.turquoise.bold.default.",
    "deprecated": null,
    "since": "0.52.0"
@@ -10919,9 +10925,9 @@
    "css": "--text-accent-turquoise-boldest-default",
    "tier": "theme",
    "type": "color",
-   "light": "#007271",
+   "light": "#045d5d",
    "dark": "#3afff9",
-   "alias": "turquoise.800",
+   "alias": "turquoise.900",
    "description": "Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise.",
    "deprecated": null,
    "since": "0.52.0"
@@ -10931,9 +10937,9 @@
    "css": "--text-accent-turquoise-boldest-hovered",
    "tier": "theme",
    "type": "color",
-   "light": "#045d5d",
+   "light": "#00373a",
    "dark": "#81fffb",
-   "alias": "turquoise.900",
+   "alias": "turquoise.950",
    "description": "État survolé de text.accent.turquoise.boldest.default.",
    "deprecated": null,
    "since": "0.52.0"
@@ -10955,7 +10961,7 @@
    "css": "--text-accent-turquoise-hovered",
    "tier": "theme",
    "type": "color",
-   "light": "#007271",
+   "light": "#045d5d",
    "dark": "#3afff9",
    "alias": "text.accent.turquoise.bold.hovered",
    "description": "DEPRECATED : utiliser text.accent.turquoise.bold.hovered.",
@@ -10967,7 +10973,7 @@
    "css": "--text-accent-turquoise-pressed",
    "tier": "theme",
    "type": "color",
-   "light": "#045d5d",
+   "light": "#00373a",
    "dark": "#81fffb",
    "alias": "text.accent.turquoise.bold.pressed",
    "description": "DEPRECATED : utiliser text.accent.turquoise.bold.pressed.",
@@ -17488,7 +17494,7 @@
    "tier": "component",
    "type": "color",
    "light": "#e6e8f9",
-   "dark": "#453d72",
+   "dark": "#292442",
    "alias": "background.accent.purple.subtlest.default",
    "description": "Fond de l’avatar accent-purple. Texte en avatar.color.accent-purple.text, icône en avatar.color.accent-purple.icon.",
    "deprecated": null,
@@ -17508,7 +17514,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d4f4",
-   "dark": "#51458e",
+   "dark": "#453d72",
    "alias": "background.accent.purple.subtlest.hovered",
    "description": "État survolé de avatar.color.accent-purple.background.default.",
    "deprecated": null,
@@ -17520,7 +17526,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b5b8ec",
-   "dark": "#5e4db2",
+   "dark": "#51458e",
    "alias": "background.accent.purple.subtlest.pressed",
    "description": "État pressé de avatar.color.accent-purple.background.default.",
    "deprecated": null,
@@ -17556,7 +17562,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d5f1f8",
-   "dark": "#1f435a",
+   "dark": "#0f2b3d",
    "alias": "background.accent.teal.subtlest.default",
    "description": "Fond de l’avatar accent-teal. Texte en avatar.color.accent-teal.text, icône en avatar.color.accent-teal.icon.",
    "deprecated": null,
@@ -17576,7 +17582,7 @@
    "tier": "component",
    "type": "color",
    "light": "#afe3f2",
-   "dark": "#215069",
+   "dark": "#1f435a",
    "alias": "background.accent.teal.subtlest.hovered",
    "description": "État survolé de avatar.color.accent-teal.background.default.",
    "deprecated": null,
@@ -17588,7 +17594,7 @@
    "tier": "component",
    "type": "color",
    "light": "#79cee7",
-   "dark": "#1e6080",
+   "dark": "#215069",
    "alias": "background.accent.teal.subtlest.pressed",
    "description": "État pressé de avatar.color.accent-teal.background.default.",
    "deprecated": null,
@@ -17624,7 +17630,7 @@
    "tier": "component",
    "type": "color",
    "light": "#c0fffc",
-   "dark": "#045d5d",
+   "dark": "#00373a",
    "alias": "background.accent.turquoise.subtlest.default",
    "description": "Fond de l’avatar accent-turquoise. Texte en avatar.color.accent-turquoise.text, icône en avatar.color.accent-turquoise.icon.",
    "deprecated": null,
@@ -17644,7 +17650,7 @@
    "tier": "component",
    "type": "color",
    "light": "#81fffb",
-   "dark": "#007271",
+   "dark": "#045d5d",
    "alias": "background.accent.turquoise.subtlest.hovered",
    "description": "État survolé de avatar.color.accent-turquoise.background.default.",
    "deprecated": null,
@@ -17656,7 +17662,7 @@
    "tier": "component",
    "type": "color",
    "light": "#3afff9",
-   "dark": "#00918d",
+   "dark": "#007271",
    "alias": "background.accent.turquoise.subtlest.pressed",
    "description": "État pressé de avatar.color.accent-turquoise.background.default.",
    "deprecated": null,
@@ -17667,7 +17673,7 @@
    "css": "--avatar-color-accent-turquoise-text",
    "tier": "component",
    "type": "color",
-   "light": "#007271",
+   "light": "#045d5d",
    "dark": "#3afff9",
    "alias": "text.accent.turquoise.boldest.default",
    "description": "Initiales de l’avatar accent-turquoise",
@@ -17692,7 +17698,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f9eaf5",
-   "dark": "#762550",
+   "dark": "#47102d",
    "alias": "background.accent.magenta.subtlest.default",
    "description": "Fond de l’avatar accent-magenta. Texte en avatar.color.accent-magenta.text, icône en avatar.color.accent-magenta.icon.",
    "deprecated": null,
@@ -17712,7 +17718,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f6d4eb",
-   "dark": "#8d275d",
+   "dark": "#762550",
    "alias": "background.accent.magenta.subtlest.hovered",
    "description": "État survolé de avatar.color.accent-magenta.background.default.",
    "deprecated": null,
@@ -17724,7 +17730,7 @@
    "tier": "component",
    "type": "color",
    "light": "#efb2da",
-   "dark": "#aa2c6f",
+   "dark": "#8d275d",
    "alias": "background.accent.magenta.subtlest.pressed",
    "description": "État pressé de avatar.color.accent-magenta.background.default.",
    "deprecated": null,
@@ -17760,7 +17766,7 @@
    "tier": "component",
    "type": "color",
    "light": "#eaedf4",
-   "dark": "#2c374b",
+   "dark": "#1e2533",
    "alias": "background.accent.blue-grey.subtlest.default",
    "description": "Fond de l’avatar accent-blue-grey. Texte en avatar.color.accent-blue-grey.text, icône en avatar.color.accent-blue-grey.icon.",
    "deprecated": null,
@@ -17780,7 +17786,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d9e6",
-   "dark": "#32415a",
+   "dark": "#2c374b",
    "alias": "background.accent.blue-grey.subtlest.hovered",
    "description": "État survolé de avatar.color.accent-blue-grey.background.default.",
    "deprecated": null,
@@ -17792,7 +17798,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a8b9d1",
-   "dark": "#384b6c",
+   "dark": "#32415a",
    "alias": "background.accent.blue-grey.subtlest.pressed",
    "description": "État pressé de avatar.color.accent-blue-grey.background.default.",
    "deprecated": null,
@@ -18057,6 +18063,872 @@
    "description": "Opacité de l’avatar désactivé",
    "deprecated": null,
    "since": "0.24.0"
+  },
+  {
+   "path": "badge.color.high.accent.purple.background",
+   "css": "--badge-color-high-accent-purple-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#6e5dc6",
+   "dark": "#6e5dc6",
+   "alias": "background.accent.purple.bold.default",
+   "description": "Fond du badge high accent purple, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.purple.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.accent.purple.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.purple.text",
+   "css": "--badge-color-high-accent-purple-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high accent purple, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.teal.background",
+   "css": "--badge-color-high-accent-teal-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#1c759e",
+   "dark": "#1c759e",
+   "alias": "background.accent.teal.bold.default",
+   "description": "Fond du badge high accent teal, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.teal.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.accent.teal.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.teal.text",
+   "css": "--badge-color-high-accent-teal-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high accent teal, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.turquoise.background",
+   "css": "--badge-color-high-accent-turquoise-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#00b7b1",
+   "dark": "#00b7b1",
+   "alias": "background.accent.turquoise.bold.default",
+   "description": "Fond du badge high accent turquoise, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.turquoise.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.accent.turquoise.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.turquoise.text",
+   "css": "--badge-color-high-accent-turquoise-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#252a2c",
+   "alias": "text.on-light-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high accent turquoise, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.magenta.background",
+   "css": "--badge-color-high-accent-magenta-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#c63c8a",
+   "dark": "#c63c8a",
+   "alias": "background.accent.magenta.bold.default",
+   "description": "Fond du badge high accent magenta, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.magenta.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.accent.magenta.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.magenta.text",
+   "css": "--badge-color-high-accent-magenta-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high accent magenta, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.blue-grey.background",
+   "css": "--badge-color-high-accent-blue-grey-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#455d84",
+   "dark": "#455d84",
+   "alias": "background.accent.blue-grey.bold.default",
+   "description": "Fond du badge high accent blue-grey, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.blue-grey.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.accent.blue-grey.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.accent.blue-grey.text",
+   "css": "--badge-color-high-accent-blue-grey-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high accent blue-grey, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.critical.background",
+   "css": "--badge-color-high-critical-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#e12121",
+   "dark": "#e12121",
+   "alias": "background.critical.bold.default",
+   "description": "Fond du badge high critical, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.critical.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.critical.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.critical.text",
+   "css": "--badge-color-high-critical-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high critical, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.information.background",
+   "css": "--badge-color-high-information-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#0076d8",
+   "dark": "#0076d8",
+   "alias": "background.information.bold.default",
+   "description": "Fond du badge high information, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.information.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.information.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.information.text",
+   "css": "--badge-color-high-information-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high information, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.information-inverted.background",
+   "css": "--badge-color-high-information-inverted-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#252a2c",
+   "alias": "background.field.default",
+   "description": "Fond du badge high information-inverted, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.information-inverted.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.information-inverted.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.information-inverted.text",
+   "css": "--badge-color-high-information-inverted-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#0060b0",
+   "dark": "#26b5ff",
+   "alias": "text.information.bold.default",
+   "description": "Libellé posé sur le badge high information-inverted, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.neutral.background",
+   "css": "--badge-color-high-neutral-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#596b70",
+   "alias": "background.neutral.bold.default",
+   "description": "Fond du badge high neutral, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.neutral.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.neutral.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.neutral.text",
+   "css": "--badge-color-high-neutral-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high neutral, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.success.background",
+   "css": "--badge-color-high-success-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#00784d",
+   "dark": "#00784d",
+   "alias": "background.success.bold.default",
+   "description": "Fond du badge high success, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.success.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.success.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.success.text",
+   "css": "--badge-color-high-success-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high success, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.warning.background",
+   "css": "--badge-color-high-warning-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#feb939",
+   "dark": "#feb939",
+   "alias": "background.warning.bold.default",
+   "description": "Fond du badge high warning, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.warning.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.high.warning.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.high.warning.text",
+   "css": "--badge-color-high-warning-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#252a2c",
+   "alias": "text.on-light-surface.neutral.boldest.default",
+   "description": "Libellé posé sur le badge high warning, dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.accent.purple.icon",
+   "css": "--badge-color-low-accent-purple-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#6e5dc6",
+   "dark": "#b5b8ec",
+   "alias": "icon.accent.purple",
+   "description": "Pastille du badge low accent purple, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.accent.teal.icon",
+   "css": "--badge-color-low-accent-teal-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#1c759e",
+   "dark": "#79cee7",
+   "alias": "icon.accent.teal",
+   "description": "Pastille du badge low accent teal, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.accent.turquoise.icon",
+   "css": "--badge-color-low-accent-turquoise-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#00918d",
+   "dark": "#3afff9",
+   "alias": "icon.accent.turquoise",
+   "description": "Pastille du badge low accent turquoise, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.accent.magenta.icon",
+   "css": "--badge-color-low-accent-magenta-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#c63c8a",
+   "dark": "#efb2da",
+   "alias": "icon.accent.magenta",
+   "description": "Pastille du badge low accent magenta, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.accent.blue-grey.icon",
+   "css": "--badge-color-low-accent-blue-grey-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#58759f",
+   "dark": "#a8b9d1",
+   "alias": "icon.accent.blue-grey",
+   "description": "Pastille du badge low accent blue-grey, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.critical.icon",
+   "css": "--badge-color-low-critical-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#e12121",
+   "dark": "#ffa2a2",
+   "alias": "icon.critical",
+   "description": "Pastille du badge low critical, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.information.icon",
+   "css": "--badge-color-low-information-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#0076d8",
+   "dark": "#71cdff",
+   "alias": "icon.information",
+   "description": "Pastille du badge low information, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.information-inverted.background",
+   "css": "--badge-color-low-information-inverted-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#252a2c",
+   "alias": "background.field.default",
+   "description": "Pastille du badge low information-inverted, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.neutral.icon",
+   "css": "--badge-color-low-neutral-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#eaedee",
+   "alias": "icon.neutral.bold",
+   "description": "Pastille du badge low neutral, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.success.icon",
+   "css": "--badge-color-low-success-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#00784d",
+   "dark": "#2fd88e",
+   "alias": "icon.success",
+   "description": "Pastille du badge low success, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.low.warning.icon",
+   "css": "--badge-color-low-warning-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#9c4f10",
+   "dark": "#ffd672",
+   "alias": "icon.warning",
+   "description": "Pastille du badge low warning, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.purple.background",
+   "css": "--badge-color-medium-accent-purple-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#e6e8f9",
+   "dark": "#292442",
+   "alias": "background.accent.purple.subtlest.default",
+   "description": "Fond du badge medium accent purple, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.purple.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.accent.purple.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.purple.text",
+   "css": "--badge-color-medium-accent-purple-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#5e4db2",
+   "dark": "#9897e2",
+   "alias": "text.accent.purple.bold.default",
+   "description": "Libellé posé sur le badge medium accent purple.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.teal.background",
+   "css": "--badge-color-medium-accent-teal-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#d5f1f8",
+   "dark": "#0f2b3d",
+   "alias": "background.accent.teal.subtlest.default",
+   "description": "Fond du badge medium accent teal, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.teal.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.accent.teal.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.teal.text",
+   "css": "--badge-color-medium-accent-teal-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#1e6080",
+   "dark": "#42b2d7",
+   "alias": "text.accent.teal.bold.default",
+   "description": "Libellé posé sur le badge medium accent teal.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.turquoise.background",
+   "css": "--badge-color-medium-accent-turquoise-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#c0fffc",
+   "dark": "#00373a",
+   "alias": "background.accent.turquoise.subtlest.default",
+   "description": "Fond du badge medium accent turquoise, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.turquoise.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.accent.turquoise.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.turquoise.text",
+   "css": "--badge-color-medium-accent-turquoise-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#007271",
+   "dark": "#00ffef",
+   "alias": "text.accent.turquoise.bold.default",
+   "description": "Libellé posé sur le badge medium accent turquoise.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.magenta.background",
+   "css": "--badge-color-medium-accent-magenta-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#f9eaf5",
+   "dark": "#47102d",
+   "alias": "background.accent.magenta.subtlest.default",
+   "description": "Fond du badge medium accent magenta, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.magenta.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.accent.magenta.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.magenta.text",
+   "css": "--badge-color-medium-accent-magenta-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#aa2c6f",
+   "dark": "#e581c1",
+   "alias": "text.accent.magenta.bold.default",
+   "description": "Libellé posé sur le badge medium accent magenta.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.blue-grey.background",
+   "css": "--badge-color-medium-accent-blue-grey-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#eaedf4",
+   "dark": "#1e2533",
+   "alias": "background.accent.blue-grey.subtlest.default",
+   "description": "Fond du badge medium accent blue-grey, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.blue-grey.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.accent.blue-grey.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.accent.blue-grey.text",
+   "css": "--badge-color-medium-accent-blue-grey-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#384b6c",
+   "dark": "#7993b7",
+   "alias": "text.accent.blue-grey.bold.default",
+   "description": "Libellé posé sur le badge medium accent blue-grey.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.critical.background",
+   "css": "--badge-color-medium-critical-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffe1e1",
+   "dark": "#2e1717",
+   "alias": "background.critical.subtlest.default",
+   "description": "Fond du badge medium critical, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.critical.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.critical.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.critical.text",
+   "css": "--badge-color-medium-critical-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#be1717",
+   "dark": "#fc6d6d",
+   "alias": "text.critical.bold.default",
+   "description": "Libellé posé sur le badge medium critical.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.information.background",
+   "css": "--badge-color-medium-information-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#ddf1ff",
+   "dark": "#023059",
+   "alias": "background.information.subtlest.default",
+   "description": "Fond du badge medium information, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.information.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.information.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.information.text",
+   "css": "--badge-color-medium-information-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#0060b0",
+   "dark": "#26b5ff",
+   "alias": "text.information.bold.default",
+   "description": "Libellé posé sur le badge medium information.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.information-inverted.background",
+   "css": "--badge-color-medium-information-inverted-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#252a2c",
+   "alias": "background.field.default",
+   "description": "Fond du badge medium information-inverted, compteur plus discret que high. Exemple : compteur d’un ToggleButton sélectionné. Texte en badge.color.medium.information-inverted.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.information-inverted.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.information-inverted.text",
+   "css": "--badge-color-medium-information-inverted-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#2354aa",
+   "dark": "#c1e3fc",
+   "alias": "text.selected.default",
+   "description": "Libellé posé sur le badge medium information-inverted.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.neutral.background",
+   "css": "--badge-color-medium-neutral-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#eaedee",
+   "dark": "#3f4a4d",
+   "alias": "background.neutral.subtle.default",
+   "description": "Fond du badge medium neutral, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.neutral.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.neutral.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.neutral.text",
+   "css": "--badge-color-medium-neutral-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#f7f8f8",
+   "alias": "text.neutral.boldest.default",
+   "description": "Libellé posé sur le badge medium neutral.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.success.background",
+   "css": "--badge-color-medium-success-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#d0fbe2",
+   "dark": "#0e2d24",
+   "alias": "background.success.subtlest.default",
+   "description": "Fond du badge medium success, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.success.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.success.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.success.text",
+   "css": "--badge-color-medium-success-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#00784d",
+   "dark": "#2fd88e",
+   "alias": "text.success.bold.default",
+   "description": "Libellé posé sur le badge medium success.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.warning.background",
+   "css": "--badge-color-medium-warning-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#fff6d4",
+   "dark": "#441f06",
+   "alias": "background.warning.subtlest.default",
+   "description": "Fond du badge medium warning, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.warning.text.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "badge.color.medium.warning.text"
+    ]
+   },
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.color.medium.warning.text",
+   "css": "--badge-color-medium-warning-text",
+   "tier": "component",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#f7f8f8",
+   "alias": "text.neutral.boldest.default",
+   "description": "Libellé posé sur le badge medium warning.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.cutout.border-width",
+   "css": "--badge-cutout-border-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "2px",
+   "dark": "2px",
+   "alias": "Size025",
+   "description": "Épaisseur de l’anneau de découpe qui sépare le badge de l’élément qu’il chevauche. Exemples : Avatar, icône d’un BottomNavItem.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.cutout.color.surface",
+   "css": "--badge-cutout-color-surface",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#303134",
+   "alias": "surface.default",
+   "description": "Couleur de l’anneau de découpe, celle de la surface sous le badge. Un conteneur sur une autre surface la redéfinit. Exemples : Popover, Drawer, ModalDialog.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.opacity.disabled",
+   "css": "--badge-opacity-disabled",
+   "tier": "component",
+   "type": "number",
+   "light": "0.38",
+   "dark": "0.38",
+   "alias": "opacity.disabled",
+   "description": "Opacité d’un badge désactivé, posée sur le badge seul. Pas quand son conteneur est déjà estompé.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.radius",
+   "css": "--badge-radius",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1024px",
+   "dark": "1024px",
+   "alias": "RadiusRound",
+   "description": "Coins du badge, pilule pour high et medium, cercle pour low.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.size.dot",
+   "css": "--badge-size-dot",
+   "tier": "component",
+   "type": "dimension",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Size100",
+   "description": "Diamètre de la pastille du badge low.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.size.height",
+   "css": "--badge-size-height",
+   "tier": "component",
+   "type": "dimension",
+   "light": "16px",
+   "dark": "16px",
+   "alias": "Size200",
+   "description": "Hauteur du badge high et medium.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.size.min-width",
+   "css": "--badge-size-min-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "16px",
+   "dark": "16px",
+   "alias": "Size200",
+   "description": "Largeur minimale du badge high et medium, pour qu’un seul caractère donne un cercle.",
+   "deprecated": null,
+   "since": "0.78.0"
+  },
+  {
+   "path": "badge.spacing.padding-x",
+   "css": "--badge-spacing-padding-x",
+   "tier": "component",
+   "type": "dimension",
+   "light": "6px",
+   "dark": "6px",
+   "alias": "Space075",
+   "description": "Marge horizontale du libellé dans le badge high et medium.",
+   "deprecated": null,
+   "since": "0.78.0"
   },
   {
    "path": "banner.color.warning.background",
@@ -19268,7 +20140,7 @@
    "tier": "component",
    "type": "color",
    "light": "#1c759e",
-   "dark": "#1f92bb",
+   "dark": "#1c759e",
    "alias": "background.accent.teal.bold.default",
    "description": "Fond au repos du bouton contained accent-teal. Texte en button.color.contained.accent-teal.text.default.",
    "deprecated": null,
@@ -19285,7 +20157,7 @@
    "tier": "component",
    "type": "color",
    "light": "#1e6080",
-   "dark": "#42b2d7",
+   "dark": "#1f92bb",
    "alias": "background.accent.teal.bold.hovered",
    "description": "État survolé de button.color.contained.accent-teal.background.default.",
    "deprecated": null,
@@ -19297,7 +20169,7 @@
    "tier": "component",
    "type": "color",
    "light": "#215069",
-   "dark": "#79cee7",
+   "dark": "#42b2d7",
    "alias": "background.accent.teal.bold.pressed",
    "description": "État pressé de button.color.contained.accent-teal.background.default.",
    "deprecated": null,
@@ -19337,7 +20209,7 @@
    "css": "--button-color-contained-accent-turquoise-background-hovered",
    "tier": "component",
    "type": "color",
-   "light": "#00918d",
+   "light": "#00e2d5",
    "dark": "#00e2d5",
    "alias": "background.accent.turquoise.bold.hovered",
    "description": "État survolé de button.color.contained.accent-turquoise.background.default.",
@@ -19349,7 +20221,7 @@
    "css": "--button-color-contained-accent-turquoise-background-pressed",
    "tier": "component",
    "type": "color",
-   "light": "#007271",
+   "light": "#00ffef",
    "dark": "#00ffef",
    "alias": "background.accent.turquoise.bold.pressed",
    "description": "État pressé de button.color.contained.accent-turquoise.background.default.",
@@ -19361,9 +20233,9 @@
    "css": "--button-color-contained-accent-turquoise-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#ffffff",
-   "dark": "#ffffff",
-   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "light": "#252a2c",
+   "dark": "#252a2c",
+   "alias": "text.on-light-surface.neutral.boldest.default",
    "description": "Texte au repos du bouton contained accent-turquoise.",
    "deprecated": null,
    "since": "0.24.0"
@@ -19744,7 +20616,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a4f6ca",
-   "dark": "#036240",
+   "dark": "#245041",
    "alias": "background.success.subtlest.hovered",
    "description": "Fond du bouton outlined success au survol. Transparent au repos.",
    "deprecated": null,
@@ -19756,7 +20628,7 @@
    "tier": "component",
    "type": "color",
    "light": "#6aebae",
-   "dark": "#00784d",
+   "dark": "#036240",
    "alias": "background.success.subtlest.pressed",
    "description": "Fond du bouton outlined success à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -19792,7 +20664,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffc8c8",
-   "dark": "#9d1717",
+   "dark": "#821a1a",
    "alias": "background.critical.subtlest.hovered",
    "description": "Fond du bouton outlined critical au survol. Transparent au repos.",
    "deprecated": null,
@@ -19804,7 +20676,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffa2a2",
-   "dark": "#be1717",
+   "dark": "#9d1717",
    "alias": "background.critical.subtlest.pressed",
    "description": "Fond du bouton outlined critical à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -19840,7 +20712,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffe8a9",
-   "dark": "#9c4f10",
+   "dark": "#7e4210",
    "alias": "background.warning.subtlest.hovered",
    "description": "Fond du bouton outlined warning au survol. Transparent au repos.",
    "deprecated": null,
@@ -19852,7 +20724,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffd672",
-   "dark": "#c56509",
+   "dark": "#9c4f10",
    "alias": "background.warning.subtlest.pressed",
    "description": "Fond du bouton outlined warning à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -19888,7 +20760,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b4e3ff",
-   "dark": "#005391",
+   "dark": "#034477",
    "alias": "background.information.subtlest.hovered",
    "description": "Fond du bouton outlined information au survol. Transparent au repos.",
    "deprecated": null,
@@ -19900,7 +20772,7 @@
    "tier": "component",
    "type": "color",
    "light": "#71cdff",
-   "dark": "#0060b0",
+   "dark": "#005391",
    "alias": "background.information.subtlest.pressed",
    "description": "Fond du bouton outlined information à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -19984,7 +20856,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d4f4",
-   "dark": "#51458e",
+   "dark": "#453d72",
    "alias": "background.accent.purple.subtlest.hovered",
    "description": "Fond du bouton outlined accent-purple au survol. Transparent au repos.",
    "deprecated": null,
@@ -19996,7 +20868,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b5b8ec",
-   "dark": "#5e4db2",
+   "dark": "#51458e",
    "alias": "background.accent.purple.subtlest.pressed",
    "description": "Fond du bouton outlined accent-purple à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20032,7 +20904,7 @@
    "tier": "component",
    "type": "color",
    "light": "#afe3f2",
-   "dark": "#215069",
+   "dark": "#1f435a",
    "alias": "background.accent.teal.subtlest.hovered",
    "description": "Fond du bouton outlined accent-teal au survol. Transparent au repos.",
    "deprecated": null,
@@ -20044,7 +20916,7 @@
    "tier": "component",
    "type": "color",
    "light": "#79cee7",
-   "dark": "#1e6080",
+   "dark": "#215069",
    "alias": "background.accent.teal.subtlest.pressed",
    "description": "Fond du bouton outlined accent-teal à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20067,7 +20939,7 @@
    "css": "--button-color-outlined-accent-turquoise-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#00918d",
+   "light": "#007271",
    "dark": "#00ffef",
    "alias": "text.accent.turquoise.bold.default",
    "description": "Texte au repos du bouton outlined accent-turquoise.",
@@ -20080,7 +20952,7 @@
    "tier": "component",
    "type": "color",
    "light": "#81fffb",
-   "dark": "#007271",
+   "dark": "#045d5d",
    "alias": "background.accent.turquoise.subtlest.hovered",
    "description": "Fond du bouton outlined accent-turquoise au survol. Transparent au repos.",
    "deprecated": null,
@@ -20092,7 +20964,7 @@
    "tier": "component",
    "type": "color",
    "light": "#3afff9",
-   "dark": "#00918d",
+   "dark": "#007271",
    "alias": "background.accent.turquoise.subtlest.pressed",
    "description": "Fond du bouton outlined accent-turquoise à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20128,7 +21000,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f6d4eb",
-   "dark": "#8d275d",
+   "dark": "#762550",
    "alias": "background.accent.magenta.subtlest.hovered",
    "description": "Fond du bouton outlined accent-magenta au survol. Transparent au repos.",
    "deprecated": null,
@@ -20140,7 +21012,7 @@
    "tier": "component",
    "type": "color",
    "light": "#efb2da",
-   "dark": "#aa2c6f",
+   "dark": "#8d275d",
    "alias": "background.accent.magenta.subtlest.pressed",
    "description": "Fond du bouton outlined accent-magenta à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20176,7 +21048,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d9e6",
-   "dark": "#32415a",
+   "dark": "#2c374b",
    "alias": "background.accent.blue-grey.subtlest.hovered",
    "description": "Fond du bouton outlined accent-blue-grey au survol. Transparent au repos.",
    "deprecated": null,
@@ -20188,7 +21060,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a8b9d1",
-   "dark": "#384b6c",
+   "dark": "#32415a",
    "alias": "background.accent.blue-grey.subtlest.pressed",
    "description": "Fond du bouton outlined accent-blue-grey à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20392,7 +21264,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a4f6ca",
-   "dark": "#036240",
+   "dark": "#245041",
    "alias": "background.success.subtlest.hovered",
    "description": "Fond du bouton subtle success au survol. Transparent au repos.",
    "deprecated": null,
@@ -20404,7 +21276,7 @@
    "tier": "component",
    "type": "color",
    "light": "#6aebae",
-   "dark": "#00784d",
+   "dark": "#036240",
    "alias": "background.success.subtlest.pressed",
    "description": "Fond du bouton subtle success à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20428,7 +21300,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffc8c8",
-   "dark": "#9d1717",
+   "dark": "#821a1a",
    "alias": "background.critical.subtlest.hovered",
    "description": "Fond du bouton subtle critical au survol. Transparent au repos.",
    "deprecated": null,
@@ -20440,7 +21312,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffa2a2",
-   "dark": "#be1717",
+   "dark": "#9d1717",
    "alias": "background.critical.subtlest.pressed",
    "description": "Fond du bouton subtle critical à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20464,7 +21336,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffe8a9",
-   "dark": "#9c4f10",
+   "dark": "#7e4210",
    "alias": "background.warning.subtlest.hovered",
    "description": "Fond du bouton subtle warning au survol. Transparent au repos.",
    "deprecated": null,
@@ -20476,7 +21348,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffd672",
-   "dark": "#c56509",
+   "dark": "#9c4f10",
    "alias": "background.warning.subtlest.pressed",
    "description": "Fond du bouton subtle warning à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20500,7 +21372,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b4e3ff",
-   "dark": "#005391",
+   "dark": "#034477",
    "alias": "background.information.subtlest.hovered",
    "description": "Fond du bouton subtle information au survol. Transparent au repos.",
    "deprecated": null,
@@ -20512,7 +21384,7 @@
    "tier": "component",
    "type": "color",
    "light": "#71cdff",
-   "dark": "#0060b0",
+   "dark": "#005391",
    "alias": "background.information.subtlest.pressed",
    "description": "Fond du bouton subtle information à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20572,7 +21444,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d4f4",
-   "dark": "#51458e",
+   "dark": "#453d72",
    "alias": "background.accent.purple.subtlest.hovered",
    "description": "Fond du bouton subtle accent-purple au survol. Transparent au repos.",
    "deprecated": null,
@@ -20584,7 +21456,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b5b8ec",
-   "dark": "#5e4db2",
+   "dark": "#51458e",
    "alias": "background.accent.purple.subtlest.pressed",
    "description": "Fond du bouton subtle accent-purple à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20608,7 +21480,7 @@
    "tier": "component",
    "type": "color",
    "light": "#afe3f2",
-   "dark": "#215069",
+   "dark": "#1f435a",
    "alias": "background.accent.teal.subtlest.hovered",
    "description": "Fond du bouton subtle accent-teal au survol. Transparent au repos.",
    "deprecated": null,
@@ -20620,7 +21492,7 @@
    "tier": "component",
    "type": "color",
    "light": "#79cee7",
-   "dark": "#1e6080",
+   "dark": "#215069",
    "alias": "background.accent.teal.subtlest.pressed",
    "description": "Fond du bouton subtle accent-teal à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20631,7 +21503,7 @@
    "css": "--button-color-subtle-accent-turquoise-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#00918d",
+   "light": "#007271",
    "dark": "#00ffef",
    "alias": "text.accent.turquoise.bold.default",
    "description": "Texte au repos du bouton subtle accent-turquoise.",
@@ -20644,7 +21516,7 @@
    "tier": "component",
    "type": "color",
    "light": "#81fffb",
-   "dark": "#007271",
+   "dark": "#045d5d",
    "alias": "background.accent.turquoise.subtlest.hovered",
    "description": "Fond du bouton subtle accent-turquoise au survol. Transparent au repos.",
    "deprecated": null,
@@ -20656,7 +21528,7 @@
    "tier": "component",
    "type": "color",
    "light": "#3afff9",
-   "dark": "#00918d",
+   "dark": "#007271",
    "alias": "background.accent.turquoise.subtlest.pressed",
    "description": "Fond du bouton subtle accent-turquoise à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20680,7 +21552,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f6d4eb",
-   "dark": "#8d275d",
+   "dark": "#762550",
    "alias": "background.accent.magenta.subtlest.hovered",
    "description": "Fond du bouton subtle accent-magenta au survol. Transparent au repos.",
    "deprecated": null,
@@ -20692,7 +21564,7 @@
    "tier": "component",
    "type": "color",
    "light": "#efb2da",
-   "dark": "#aa2c6f",
+   "dark": "#8d275d",
    "alias": "background.accent.magenta.subtlest.pressed",
    "description": "Fond du bouton subtle accent-magenta à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -20716,7 +21588,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d9e6",
-   "dark": "#32415a",
+   "dark": "#2c374b",
    "alias": "background.accent.blue-grey.subtlest.hovered",
    "description": "Fond du bouton subtle accent-blue-grey au survol. Transparent au repos.",
    "deprecated": null,
@@ -20728,7 +21600,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a8b9d1",
-   "dark": "#384b6c",
+   "dark": "#32415a",
    "alias": "background.accent.blue-grey.subtlest.pressed",
    "description": "Fond du bouton subtle accent-blue-grey à l’appui. Transparent au repos.",
    "deprecated": null,
@@ -21171,7 +22043,7 @@
    "css": "--button-color-link-accent-turquoise-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#00918d",
+   "light": "#007271",
    "dark": "#00ffef",
    "alias": "text.accent.turquoise.bold.default",
    "description": "Texte au repos du bouton link accent-turquoise.",
@@ -21183,7 +22055,7 @@
    "css": "--button-color-link-accent-turquoise-text-hovered",
    "tier": "component",
    "type": "color",
-   "light": "#007271",
+   "light": "#045d5d",
    "dark": "#3afff9",
    "alias": "text.accent.turquoise.bold.hovered",
    "description": "État survolé de button.color.link.accent-turquoise.text.default.",
@@ -21195,7 +22067,7 @@
    "css": "--button-color-link-accent-turquoise-text-pressed",
    "tier": "component",
    "type": "color",
-   "light": "#045d5d",
+   "light": "#00373a",
    "dark": "#81fffb",
    "alias": "text.accent.turquoise.bold.pressed",
    "description": "État pressé de button.color.link.accent-turquoise.text.default.",
@@ -21711,7 +22583,7 @@
    "css": "--button-color-link-subtle-accent-turquoise-text-default",
    "tier": "component",
    "type": "color",
-   "light": "#00918d",
+   "light": "#007271",
    "dark": "#00ffef",
    "alias": "text.accent.turquoise.bold.default",
    "description": "Texte au repos du bouton link-subtle accent-turquoise.",
@@ -21723,7 +22595,7 @@
    "css": "--button-color-link-subtle-accent-turquoise-text-hovered",
    "tier": "component",
    "type": "color",
-   "light": "#007271",
+   "light": "#045d5d",
    "dark": "#3afff9",
    "alias": "text.accent.turquoise.bold.hovered",
    "description": "État survolé de button.color.link-subtle.accent-turquoise.text.default.",
@@ -21735,7 +22607,7 @@
    "css": "--button-color-link-subtle-accent-turquoise-text-pressed",
    "tier": "component",
    "type": "color",
-   "light": "#045d5d",
+   "light": "#00373a",
    "dark": "#81fffb",
    "alias": "text.accent.turquoise.bold.pressed",
    "description": "État pressé de button.color.link-subtle.accent-turquoise.text.default.",
@@ -22681,7 +23553,7 @@
    "tier": "component",
    "type": "color",
    "light": "#1c759e",
-   "dark": "#1f92bb",
+   "dark": "#1c759e",
    "alias": "background.accent.teal.bold.default",
    "description": "Fond de la carte bold accent teal au repos. Texte en card.color.bold.accent.teal.text.",
    "deprecated": null,
@@ -22701,7 +23573,7 @@
    "tier": "component",
    "type": "color",
    "light": "#1e6080",
-   "dark": "#42b2d7",
+   "dark": "#1f92bb",
    "alias": "background.accent.teal.bold.hovered",
    "description": "État survolé de card.color.bold.accent.teal.background.default.",
    "deprecated": null,
@@ -22713,7 +23585,7 @@
    "tier": "component",
    "type": "color",
    "light": "#215069",
-   "dark": "#79cee7",
+   "dark": "#42b2d7",
    "alias": "background.accent.teal.bold.pressed",
    "description": "État pressé de card.color.bold.accent.teal.background.default.",
    "deprecated": null,
@@ -22768,7 +23640,7 @@
    "css": "--card-color-bold-accent-turquoise-background-hovered",
    "tier": "component",
    "type": "color",
-   "light": "#00918d",
+   "light": "#00e2d5",
    "dark": "#00e2d5",
    "alias": "background.accent.turquoise.bold.hovered",
    "description": "État survolé de card.color.bold.accent.turquoise.background.default.",
@@ -22780,7 +23652,7 @@
    "css": "--card-color-bold-accent-turquoise-background-pressed",
    "tier": "component",
    "type": "color",
-   "light": "#007271",
+   "light": "#00ffef",
    "dark": "#00ffef",
    "alias": "background.accent.turquoise.bold.pressed",
    "description": "État pressé de card.color.bold.accent.turquoise.background.default.",
@@ -22792,9 +23664,9 @@
    "css": "--card-color-bold-accent-turquoise-icon",
    "tier": "component",
    "type": "color",
-   "light": "#ffffff",
-   "dark": "#ffffff",
-   "alias": "icon.on-dark-surface",
+   "light": "#252a2c",
+   "dark": "#252a2c",
+   "alias": "icon.on-light-surface",
    "description": "Icônes posées sur la carte bold accent turquoise, dans les deux thèmes.",
    "deprecated": null,
    "since": "0.67.0"
@@ -22804,9 +23676,9 @@
    "css": "--card-color-bold-accent-turquoise-text",
    "tier": "component",
    "type": "color",
-   "light": "#ffffff",
-   "dark": "#ffffff",
-   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "light": "#252a2c",
+   "dark": "#252a2c",
+   "alias": "text.on-light-surface.neutral.boldest.default",
    "description": "Texte posé sur la carte bold accent turquoise, dans les deux thèmes.",
    "deprecated": null,
    "since": "0.67.0"
@@ -23301,7 +24173,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d0fbe2",
-   "dark": "#245041",
+   "dark": "#0e2d24",
    "alias": "background.success.subtlest.default",
    "description": "Fond de la carte subtle success au repos.",
    "deprecated": null,
@@ -23322,7 +24194,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a4f6ca",
-   "dark": "#036240",
+   "dark": "#245041",
    "alias": "background.success.subtlest.hovered",
    "description": "État survolé de card.color.subtle.success.background.default.",
    "deprecated": null,
@@ -23334,7 +24206,7 @@
    "tier": "component",
    "type": "color",
    "light": "#6aebae",
-   "dark": "#00784d",
+   "dark": "#036240",
    "alias": "background.success.subtlest.pressed",
    "description": "État pressé de card.color.subtle.success.background.default.",
    "deprecated": null,
@@ -23346,7 +24218,7 @@
    "tier": "component",
    "type": "color",
    "light": "#fff6d4",
-   "dark": "#7e4210",
+   "dark": "#441f06",
    "alias": "background.warning.subtlest.default",
    "description": "Fond de la carte subtle warning au repos.",
    "deprecated": null,
@@ -23367,7 +24239,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffe8a9",
-   "dark": "#9c4f10",
+   "dark": "#7e4210",
    "alias": "background.warning.subtlest.hovered",
    "description": "État survolé de card.color.subtle.warning.background.default.",
    "deprecated": null,
@@ -23379,7 +24251,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffd672",
-   "dark": "#c56509",
+   "dark": "#9c4f10",
    "alias": "background.warning.subtlest.pressed",
    "description": "État pressé de card.color.subtle.warning.background.default.",
    "deprecated": null,
@@ -23391,7 +24263,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffe1e1",
-   "dark": "#821a1a",
+   "dark": "#2e1717",
    "alias": "background.critical.subtlest.default",
    "description": "Fond de la carte subtle critical au repos.",
    "deprecated": null,
@@ -23412,7 +24284,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffc8c8",
-   "dark": "#9d1717",
+   "dark": "#821a1a",
    "alias": "background.critical.subtlest.hovered",
    "description": "État survolé de card.color.subtle.critical.background.default.",
    "deprecated": null,
@@ -23424,7 +24296,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ffa2a2",
-   "dark": "#be1717",
+   "dark": "#9d1717",
    "alias": "background.critical.subtlest.pressed",
    "description": "État pressé de card.color.subtle.critical.background.default.",
    "deprecated": null,
@@ -23436,7 +24308,7 @@
    "tier": "component",
    "type": "color",
    "light": "#ddf1ff",
-   "dark": "#034477",
+   "dark": "#023059",
    "alias": "background.information.subtlest.default",
    "description": "Fond de la carte subtle information au repos.",
    "deprecated": null,
@@ -23457,7 +24329,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b4e3ff",
-   "dark": "#005391",
+   "dark": "#034477",
    "alias": "background.information.subtlest.hovered",
    "description": "État survolé de card.color.subtle.information.background.default.",
    "deprecated": null,
@@ -23469,7 +24341,7 @@
    "tier": "component",
    "type": "color",
    "light": "#71cdff",
-   "dark": "#0060b0",
+   "dark": "#005391",
    "alias": "background.information.subtlest.pressed",
    "description": "État pressé de card.color.subtle.information.background.default.",
    "deprecated": null,
@@ -23481,7 +24353,7 @@
    "tier": "component",
    "type": "color",
    "light": "#e6e8f9",
-   "dark": "#453d72",
+   "dark": "#292442",
    "alias": "background.accent.purple.subtlest.default",
    "description": "Fond de la carte subtle accent purple au repos.",
    "deprecated": null,
@@ -23502,7 +24374,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d4f4",
-   "dark": "#51458e",
+   "dark": "#453d72",
    "alias": "background.accent.purple.subtlest.hovered",
    "description": "État survolé de card.color.subtle.accent.purple.background.default.",
    "deprecated": null,
@@ -23514,7 +24386,7 @@
    "tier": "component",
    "type": "color",
    "light": "#b5b8ec",
-   "dark": "#5e4db2",
+   "dark": "#51458e",
    "alias": "background.accent.purple.subtlest.pressed",
    "description": "État pressé de card.color.subtle.accent.purple.background.default.",
    "deprecated": null,
@@ -23526,7 +24398,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d5f1f8",
-   "dark": "#1f435a",
+   "dark": "#0f2b3d",
    "alias": "background.accent.teal.subtlest.default",
    "description": "Fond de la carte subtle accent teal au repos.",
    "deprecated": null,
@@ -23547,7 +24419,7 @@
    "tier": "component",
    "type": "color",
    "light": "#afe3f2",
-   "dark": "#215069",
+   "dark": "#1f435a",
    "alias": "background.accent.teal.subtlest.hovered",
    "description": "État survolé de card.color.subtle.accent.teal.background.default.",
    "deprecated": null,
@@ -23559,7 +24431,7 @@
    "tier": "component",
    "type": "color",
    "light": "#79cee7",
-   "dark": "#1e6080",
+   "dark": "#215069",
    "alias": "background.accent.teal.subtlest.pressed",
    "description": "État pressé de card.color.subtle.accent.teal.background.default.",
    "deprecated": null,
@@ -23571,7 +24443,7 @@
    "tier": "component",
    "type": "color",
    "light": "#c0fffc",
-   "dark": "#045d5d",
+   "dark": "#00373a",
    "alias": "background.accent.turquoise.subtlest.default",
    "description": "Fond de la carte subtle accent turquoise au repos.",
    "deprecated": null,
@@ -23592,7 +24464,7 @@
    "tier": "component",
    "type": "color",
    "light": "#81fffb",
-   "dark": "#007271",
+   "dark": "#045d5d",
    "alias": "background.accent.turquoise.subtlest.hovered",
    "description": "État survolé de card.color.subtle.accent.turquoise.background.default.",
    "deprecated": null,
@@ -23604,7 +24476,7 @@
    "tier": "component",
    "type": "color",
    "light": "#3afff9",
-   "dark": "#00918d",
+   "dark": "#007271",
    "alias": "background.accent.turquoise.subtlest.pressed",
    "description": "État pressé de card.color.subtle.accent.turquoise.background.default.",
    "deprecated": null,
@@ -23616,7 +24488,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f9eaf5",
-   "dark": "#762550",
+   "dark": "#47102d",
    "alias": "background.accent.magenta.subtlest.default",
    "description": "Fond de la carte subtle accent magenta au repos.",
    "deprecated": null,
@@ -23637,7 +24509,7 @@
    "tier": "component",
    "type": "color",
    "light": "#f6d4eb",
-   "dark": "#8d275d",
+   "dark": "#762550",
    "alias": "background.accent.magenta.subtlest.hovered",
    "description": "État survolé de card.color.subtle.accent.magenta.background.default.",
    "deprecated": null,
@@ -23649,7 +24521,7 @@
    "tier": "component",
    "type": "color",
    "light": "#efb2da",
-   "dark": "#aa2c6f",
+   "dark": "#8d275d",
    "alias": "background.accent.magenta.subtlest.pressed",
    "description": "État pressé de card.color.subtle.accent.magenta.background.default.",
    "deprecated": null,
@@ -23661,7 +24533,7 @@
    "tier": "component",
    "type": "color",
    "light": "#eaedf4",
-   "dark": "#2c374b",
+   "dark": "#1e2533",
    "alias": "background.accent.blue-grey.subtlest.default",
    "description": "Fond de la carte subtle accent blue-grey au repos.",
    "deprecated": null,
@@ -23682,7 +24554,7 @@
    "tier": "component",
    "type": "color",
    "light": "#d1d9e6",
-   "dark": "#32415a",
+   "dark": "#2c374b",
    "alias": "background.accent.blue-grey.subtlest.hovered",
    "description": "État survolé de card.color.subtle.accent.blue-grey.background.default.",
    "deprecated": null,
@@ -23694,7 +24566,7 @@
    "tier": "component",
    "type": "color",
    "light": "#a8b9d1",
-   "dark": "#384b6c",
+   "dark": "#32415a",
    "alias": "background.accent.blue-grey.subtlest.pressed",
    "description": "État pressé de card.color.subtle.accent.blue-grey.background.default.",
    "deprecated": null,
@@ -26134,7 +27006,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.9,
-   "dark": 4.93
+   "dark": 7.98
   },
   {
    "background": "background.success.subtlest.hovered",
@@ -26142,7 +27014,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.38,
-   "dark": 4.01
+   "dark": 4.93
   },
   {
    "background": "background.success.subtlest.pressed",
@@ -26150,7 +27022,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.72,
-   "dark": 2.99
+   "dark": 4.01
   },
   {
    "background": "background.success.subtlest.default",
@@ -26158,7 +27030,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.85,
-   "dark": 8.59
+   "dark": 13.9
   },
   {
    "background": "background.success.subtlest.hovered",
@@ -26166,7 +27038,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.49,
-   "dark": 6.99
+   "dark": 8.59
   },
   {
    "background": "background.success.subtlest.pressed",
@@ -26174,7 +27046,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.75,
-   "dark": 5.2
+   "dark": 6.99
   },
   {
    "background": "background.success.subtlest.default",
@@ -26182,7 +27054,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.9,
-   "dark": 4.93
+   "dark": 7.98
   },
   {
    "background": "background.success.subtlest.hovered",
@@ -26190,7 +27062,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.38,
-   "dark": 4.01
+   "dark": 4.93
   },
   {
    "background": "background.success.subtlest.pressed",
@@ -26198,7 +27070,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.72,
-   "dark": 2.99
+   "dark": 4.01
   },
   {
    "background": "background.success.subtle.default",
@@ -26350,7 +27222,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.7,
-   "dark": 4.57
+   "dark": 8.46
   },
   {
    "background": "background.warning.subtlest.hovered",
@@ -26358,7 +27230,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.31,
-   "dark": 3.45
+   "dark": 4.57
   },
   {
    "background": "background.warning.subtlest.pressed",
@@ -26366,7 +27238,7 @@
    "role": "text",
    "min": 4.5,
    "light": 2.88,
-   "dark": 2.33
+   "dark": 3.45
   },
   {
    "background": "background.warning.subtlest.default",
@@ -26374,7 +27246,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.4,
-   "dark": 7.38
+   "dark": 13.66
   },
   {
    "background": "background.warning.subtlest.hovered",
@@ -26382,7 +27254,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.01,
-   "dark": 5.58
+   "dark": 7.38
   },
   {
    "background": "background.warning.subtlest.pressed",
@@ -26390,7 +27262,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.45,
-   "dark": 3.77
+   "dark": 5.58
   },
   {
    "background": "background.warning.subtlest.default",
@@ -26398,7 +27270,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.48,
-   "dark": 5.65
+   "dark": 10.46
   },
   {
    "background": "background.warning.subtlest.hovered",
@@ -26406,7 +27278,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.91,
-   "dark": 4.27
+   "dark": 5.65
   },
   {
    "background": "background.warning.subtlest.pressed",
@@ -26414,7 +27286,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.27,
-   "dark": 2.88
+   "dark": 4.27
   },
   {
    "background": "background.warning.subtle.default",
@@ -26566,7 +27438,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.15,
-   "dark": 3.57
+   "dark": 6.03
   },
   {
    "background": "background.critical.subtlest.hovered",
@@ -26574,7 +27446,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.32,
-   "dark": 2.94
+   "dark": 3.57
   },
   {
    "background": "background.critical.subtlest.pressed",
@@ -26582,7 +27454,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.29,
-   "dark": 2.27
+   "dark": 2.94
   },
   {
    "background": "background.critical.subtlest.default",
@@ -26590,7 +27462,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.83,
-   "dark": 9.35
+   "dark": 15.78
   },
   {
    "background": "background.critical.subtlest.hovered",
@@ -26598,7 +27470,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.92,
-   "dark": 7.68
+   "dark": 9.35
   },
   {
    "background": "background.critical.subtlest.pressed",
@@ -26606,7 +27478,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.57,
-   "dark": 5.94
+   "dark": 7.68
   },
   {
    "background": "background.critical.subtlest.default",
@@ -26614,7 +27486,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.85,
-   "dark": 5.18
+   "dark": 8.75
   },
   {
    "background": "background.critical.subtlest.hovered",
@@ -26622,7 +27494,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.23,
-   "dark": 4.26
+   "dark": 5.18
   },
   {
    "background": "background.critical.subtlest.pressed",
@@ -26630,7 +27502,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.46,
-   "dark": 3.29
+   "dark": 4.26
   },
   {
    "background": "background.critical.subtle.default",
@@ -26782,7 +27654,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.48,
-   "dark": 4.36
+   "dark": 5.82
   },
   {
    "background": "background.information.subtlest.hovered",
@@ -26790,7 +27662,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.66,
-   "dark": 3.45
+   "dark": 4.36
   },
   {
    "background": "background.information.subtlest.pressed",
@@ -26798,7 +27670,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.6,
-   "dark": 2.77
+   "dark": 3.45
   },
   {
    "background": "background.information.subtlest.default",
@@ -26806,7 +27678,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.52,
-   "dark": 9.41
+   "dark": 12.57
   },
   {
    "background": "background.information.subtlest.hovered",
@@ -26814,7 +27686,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.63,
-   "dark": 7.46
+   "dark": 9.41
   },
   {
    "background": "background.information.subtlest.pressed",
@@ -26822,7 +27694,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.21,
-   "dark": 5.98
+   "dark": 7.46
   },
   {
    "background": "background.information.subtlest.default",
@@ -26830,7 +27702,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.95,
-   "dark": 5.66
+   "dark": 7.57
   },
   {
    "background": "background.information.subtlest.hovered",
@@ -26838,7 +27710,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.35,
-   "dark": 4.49
+   "dark": 5.66
   },
   {
    "background": "background.information.subtlest.pressed",
@@ -26846,7 +27718,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.59,
-   "dark": 3.6
+   "dark": 4.49
   },
   {
    "background": "background.information.subtle.default",
@@ -26998,7 +27870,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.43,
-   "dark": 3.63
+   "dark": 5.51
   },
   {
    "background": "background.accent.purple.subtlest.hovered",
@@ -27006,7 +27878,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.54,
-   "dark": 3.03
+   "dark": 3.63
   },
   {
    "background": "background.accent.purple.subtlest.pressed",
@@ -27014,7 +27886,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.47,
-   "dark": 2.47
+   "dark": 3.03
   },
   {
    "background": "background.accent.purple.subtlest.default",
@@ -27022,7 +27894,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.95,
-   "dark": 9.12
+   "dark": 13.85
   },
   {
    "background": "background.accent.purple.subtlest.hovered",
@@ -27030,7 +27902,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.98,
-   "dark": 7.62
+   "dark": 9.12
   },
   {
    "background": "background.accent.purple.subtlest.pressed",
@@ -27038,7 +27910,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.63,
-   "dark": 6.21
+   "dark": 7.62
   },
   {
    "background": "background.accent.purple.subtlest.default",
@@ -27046,7 +27918,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.27,
-   "dark": 5.1
+   "dark": 7.74
   },
   {
    "background": "background.accent.purple.subtlest.hovered",
@@ -27054,7 +27926,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.57,
-   "dark": 4.26
+   "dark": 5.1
   },
   {
    "background": "background.accent.purple.subtlest.pressed",
@@ -27062,7 +27934,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.73,
-   "dark": 3.47
+   "dark": 4.26
   },
   {
    "background": "background.accent.purple.subtle.default",
@@ -27214,7 +28086,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.84,
-   "dark": 4.27
+   "dark": 5.99
   },
   {
    "background": "background.accent.teal.subtlest.hovered",
@@ -27222,7 +28094,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.96,
-   "dark": 3.55
+   "dark": 4.27
   },
   {
    "background": "background.accent.teal.subtlest.pressed",
@@ -27230,7 +28102,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.88,
-   "dark": 2.82
+   "dark": 3.55
   },
   {
    "background": "background.accent.teal.subtlest.default",
@@ -27238,7 +28110,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.29,
-   "dark": 9.83
+   "dark": 13.77
   },
   {
    "background": "background.accent.teal.subtlest.hovered",
@@ -27246,7 +28118,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.44,
-   "dark": 8.17
+   "dark": 9.83
   },
   {
    "background": "background.accent.teal.subtlest.pressed",
@@ -27254,7 +28126,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.16,
-   "dark": 6.49
+   "dark": 8.17
   },
   {
    "background": "background.accent.teal.subtlest.default",
@@ -27262,7 +28134,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.35,
-   "dark": 5.87
+   "dark": 8.23
   },
   {
    "background": "background.accent.teal.subtlest.hovered",
@@ -27270,7 +28142,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.69,
-   "dark": 4.88
+   "dark": 5.87
   },
   {
    "background": "background.accent.teal.subtlest.pressed",
@@ -27278,7 +28150,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.89,
-   "dark": 3.88
+   "dark": 4.88
   },
   {
    "background": "background.accent.teal.subtle.default",
@@ -27334,7 +28206,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.14,
-   "dark": 3.57
+   "dark": 5.14
   },
   {
    "background": "background.accent.teal.bold.hovered",
@@ -27342,7 +28214,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.91,
-   "dark": 2.45
+   "dark": 3.57
   },
   {
    "background": "background.accent.teal.bold.pressed",
@@ -27350,7 +28222,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.69,
-   "dark": 1.78
+   "dark": 2.45
   },
   {
    "background": "background.accent.teal.bold.default",
@@ -27358,7 +28230,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.14,
-   "dark": 3.57
+   "dark": 5.14
   },
   {
    "background": "background.accent.teal.bold.hovered",
@@ -27366,7 +28238,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.91,
-   "dark": 2.45
+   "dark": 3.57
   },
   {
    "background": "background.accent.teal.bold.pressed",
@@ -27374,7 +28246,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.69,
-   "dark": 1.78
+   "dark": 2.45
   },
   {
    "background": "background.accent.teal.boldest.default",
@@ -27429,24 +28301,24 @@
    "with": "text.accent.turquoise.bold.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.49,
-   "dark": 6.06
+   "light": 5.2,
+   "dark": 10.3
   },
   {
    "background": "background.accent.turquoise.subtlest.hovered",
    "with": "text.accent.turquoise.bold.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.24,
-   "dark": 4.54
+   "light": 4.84,
+   "dark": 6.06
   },
   {
    "background": "background.accent.turquoise.subtlest.pressed",
    "with": "text.accent.turquoise.bold.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.1,
-   "dark": 3.05
+   "light": 4.62,
+   "dark": 4.54
   },
   {
    "background": "background.accent.turquoise.subtlest.default",
@@ -27454,7 +28326,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.1,
-   "dark": 7.23
+   "dark": 12.28
   },
   {
    "background": "background.accent.turquoise.subtlest.hovered",
@@ -27462,7 +28334,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.19,
-   "dark": 5.41
+   "dark": 7.23
   },
   {
    "background": "background.accent.turquoise.subtlest.pressed",
@@ -27470,7 +28342,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.65,
-   "dark": 3.63
+   "dark": 5.41
   },
   {
    "background": "background.accent.turquoise.subtlest.default",
@@ -27478,7 +28350,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.49,
-   "dark": 6.18
+   "dark": 10.48
   },
   {
    "background": "background.accent.turquoise.subtlest.hovered",
@@ -27486,7 +28358,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.24,
-   "dark": 4.62
+   "dark": 6.18
   },
   {
    "background": "background.accent.turquoise.subtlest.pressed",
@@ -27494,14 +28366,14 @@
    "role": "icon",
    "min": 3,
    "light": 3.1,
-   "dark": 3.1
+   "dark": 4.62
   },
   {
    "background": "background.accent.turquoise.subtle.default",
    "with": "text.accent.turquoise.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 4.84,
+   "light": 6.46,
    "dark": 4.62
   },
   {
@@ -27509,7 +28381,7 @@
    "with": "text.accent.turquoise.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 4.62,
+   "light": 6.18,
    "dark": 3.1
   },
   {
@@ -27517,7 +28389,7 @@
    "with": "text.accent.turquoise.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 4.54,
+   "light": 6.06,
    "dark": 2
   },
   {
@@ -27546,51 +28418,51 @@
   },
   {
    "background": "background.accent.turquoise.bold.default",
-   "with": "text.on-dark-surface.neutral.boldest.default",
+   "with": "text.on-light-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 2.5,
-   "dark": 2.5
+   "light": 5.81,
+   "dark": 5.81
   },
   {
    "background": "background.accent.turquoise.bold.hovered",
-   "with": "text.on-dark-surface.neutral.boldest.default",
+   "with": "text.on-light-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.86,
-   "dark": 1.64
+   "light": 8.88,
+   "dark": 8.88
   },
   {
    "background": "background.accent.turquoise.bold.pressed",
-   "with": "text.on-dark-surface.neutral.boldest.default",
+   "with": "text.on-light-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
-   "light": 5.76,
-   "dark": 1.27
+   "light": 11.44,
+   "dark": 11.44
   },
   {
    "background": "background.accent.turquoise.bold.default",
-   "with": "icon.on-dark-surface",
+   "with": "icon.on-light-surface",
    "role": "icon",
    "min": 3,
-   "light": 2.5,
-   "dark": 2.5
+   "light": 5.81,
+   "dark": 5.81
   },
   {
    "background": "background.accent.turquoise.bold.hovered",
-   "with": "icon.on-dark-surface",
+   "with": "icon.on-light-surface",
    "role": "icon",
    "min": 3,
-   "light": 3.86,
-   "dark": 1.64
+   "light": 8.88,
+   "dark": 8.88
   },
   {
    "background": "background.accent.turquoise.bold.pressed",
-   "with": "icon.on-dark-surface",
+   "with": "icon.on-light-surface",
    "role": "icon",
    "min": 3,
-   "light": 5.76,
-   "dark": 1.27
+   "light": 11.44,
+   "dark": 11.44
   },
   {
    "background": "background.accent.turquoise.boldest.default",
@@ -27646,7 +28518,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.49,
-   "dark": 3.83
+   "dark": 5.97
   },
   {
    "background": "background.accent.magenta.subtlest.hovered",
@@ -27654,7 +28526,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.71,
-   "dark": 3.19
+   "dark": 3.83
   },
   {
    "background": "background.accent.magenta.subtlest.pressed",
@@ -27662,7 +28534,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.65,
-   "dark": 2.5
+   "dark": 3.19
   },
   {
    "background": "background.accent.magenta.subtlest.default",
@@ -27670,7 +28542,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.53,
-   "dark": 9.18
+   "dark": 14.3
   },
   {
    "background": "background.accent.magenta.subtlest.hovered",
@@ -27678,7 +28550,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.74,
-   "dark": 7.65
+   "dark": 9.18
   },
   {
    "background": "background.accent.magenta.subtlest.pressed",
@@ -27686,7 +28558,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.33,
-   "dark": 5.98
+   "dark": 7.65
   },
   {
    "background": "background.accent.magenta.subtlest.default",
@@ -27694,7 +28566,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.1,
-   "dark": 5.6
+   "dark": 8.73
   },
   {
    "background": "background.accent.magenta.subtlest.hovered",
@@ -27702,7 +28574,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.52,
-   "dark": 4.67
+   "dark": 5.6
   },
   {
    "background": "background.accent.magenta.subtlest.pressed",
@@ -27710,7 +28582,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.73,
-   "dark": 3.65
+   "dark": 4.67
   },
   {
    "background": "background.accent.magenta.subtle.default",
@@ -27862,7 +28734,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.49,
-   "dark": 3.8
+   "dark": 4.88
   },
   {
    "background": "background.accent.blue-grey.subtlest.hovered",
@@ -27870,7 +28742,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.18,
-   "dark": 3.27
+   "dark": 3.8
   },
   {
    "background": "background.accent.blue-grey.subtlest.pressed",
@@ -27878,7 +28750,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.4,
-   "dark": 2.79
+   "dark": 3.27
   },
   {
    "background": "background.accent.blue-grey.subtlest.default",
@@ -27886,7 +28758,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.39,
-   "dark": 11.25
+   "dark": 14.43
   },
   {
    "background": "background.accent.blue-grey.subtlest.hovered",
@@ -27894,7 +28766,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.22,
-   "dark": 9.68
+   "dark": 11.25
   },
   {
    "background": "background.accent.blue-grey.subtlest.pressed",
@@ -27902,7 +28774,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.28,
-   "dark": 8.25
+   "dark": 9.68
   },
   {
    "background": "background.accent.blue-grey.subtlest.default",
@@ -27910,7 +28782,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.02,
-   "dark": 6
+   "dark": 7.7
   },
   {
    "background": "background.accent.blue-grey.subtlest.hovered",
@@ -27918,7 +28790,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.31,
-   "dark": 5.16
+   "dark": 6
   },
   {
    "background": "background.accent.blue-grey.subtlest.pressed",
@@ -27926,7 +28798,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.36,
-   "dark": 4.4
+   "dark": 5.16
   },
   {
    "background": "background.accent.blue-grey.subtle.default",
@@ -29206,7 +30078,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.67,
-   "dark": 5.1
+   "dark": 7.74
   },
   {
    "background": "avatar.color.accent-purple.background.hovered",
@@ -29214,7 +30086,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.57,
-   "dark": 4.26
+   "dark": 5.1
   },
   {
    "background": "avatar.color.accent-purple.background.pressed",
@@ -29222,7 +30094,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.26,
-   "dark": 3.47
+   "dark": 4.26
   },
   {
    "background": "avatar.color.accent-purple.background.default",
@@ -29230,7 +30102,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.27,
-   "dark": 5.1
+   "dark": 7.74
   },
   {
    "background": "avatar.color.accent-purple.background.hovered",
@@ -29238,7 +30110,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.57,
-   "dark": 4.26
+   "dark": 5.1
   },
   {
    "background": "avatar.color.accent-purple.background.pressed",
@@ -29246,7 +30118,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.73,
-   "dark": 3.47
+   "dark": 4.26
   },
   {
    "background": "avatar.color.accent-teal.background.default",
@@ -29254,7 +30126,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.35,
-   "dark": 5.87
+   "dark": 8.23
   },
   {
    "background": "avatar.color.accent-teal.background.hovered",
@@ -29262,7 +30134,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.25,
-   "dark": 4.88
+   "dark": 5.87
   },
   {
    "background": "avatar.color.accent-teal.background.pressed",
@@ -29270,7 +30142,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.88,
-   "dark": 3.88
+   "dark": 4.88
   },
   {
    "background": "avatar.color.accent-teal.background.default",
@@ -29278,7 +30150,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.35,
-   "dark": 5.87
+   "dark": 8.23
   },
   {
    "background": "avatar.color.accent-teal.background.hovered",
@@ -29286,7 +30158,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.69,
-   "dark": 4.88
+   "dark": 5.87
   },
   {
    "background": "avatar.color.accent-teal.background.pressed",
@@ -29294,31 +30166,31 @@
    "role": "icon",
    "min": 3,
    "light": 2.89,
-   "dark": 3.88
+   "dark": 4.88
   },
   {
    "background": "avatar.color.accent-turquoise.background.default",
    "with": "avatar.color.accent-turquoise.text",
    "role": "text",
    "min": 4.5,
-   "light": 5.2,
-   "dark": 6.18
+   "light": 6.94,
+   "dark": 10.48
   },
   {
    "background": "avatar.color.accent-turquoise.background.hovered",
    "with": "avatar.color.accent-turquoise.text",
    "role": "text",
    "min": 4.5,
-   "light": 4.84,
-   "dark": 4.62
+   "light": 6.46,
+   "dark": 6.18
   },
   {
    "background": "avatar.color.accent-turquoise.background.pressed",
    "with": "avatar.color.accent-turquoise.text",
    "role": "text",
    "min": 4.5,
-   "light": 4.62,
-   "dark": 3.1
+   "light": 6.18,
+   "dark": 4.62
   },
   {
    "background": "avatar.color.accent-turquoise.background.default",
@@ -29326,7 +30198,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.49,
-   "dark": 6.18
+   "dark": 10.48
   },
   {
    "background": "avatar.color.accent-turquoise.background.hovered",
@@ -29334,7 +30206,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.24,
-   "dark": 4.62
+   "dark": 6.18
   },
   {
    "background": "avatar.color.accent-turquoise.background.pressed",
@@ -29342,7 +30214,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.1,
-   "dark": 3.1
+   "dark": 4.62
   },
   {
    "background": "avatar.color.accent-magenta.background.default",
@@ -29350,7 +30222,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.02,
-   "dark": 5.6
+   "dark": 8.73
   },
   {
    "background": "avatar.color.accent-magenta.background.hovered",
@@ -29358,7 +30230,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.02,
-   "dark": 4.67
+   "dark": 5.6
   },
   {
    "background": "avatar.color.accent-magenta.background.pressed",
@@ -29366,7 +30238,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.67,
-   "dark": 3.65
+   "dark": 4.67
   },
   {
    "background": "avatar.color.accent-magenta.background.default",
@@ -29374,7 +30246,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.1,
-   "dark": 5.6
+   "dark": 8.73
   },
   {
    "background": "avatar.color.accent-magenta.background.hovered",
@@ -29382,7 +30254,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.52,
-   "dark": 4.67
+   "dark": 5.6
   },
   {
    "background": "avatar.color.accent-magenta.background.pressed",
@@ -29390,7 +30262,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.73,
-   "dark": 3.65
+   "dark": 4.67
   },
   {
    "background": "avatar.color.accent-blue-grey.background.default",
@@ -29398,7 +30270,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.79,
-   "dark": 6
+   "dark": 7.7
   },
   {
    "background": "avatar.color.accent-blue-grey.background.hovered",
@@ -29406,7 +30278,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.25,
-   "dark": 5.16
+   "dark": 6
   },
   {
    "background": "avatar.color.accent-blue-grey.background.pressed",
@@ -29414,7 +30286,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.16,
-   "dark": 4.4
+   "dark": 5.16
   },
   {
    "background": "avatar.color.accent-blue-grey.background.default",
@@ -29422,7 +30294,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.02,
-   "dark": 6
+   "dark": 7.7
   },
   {
    "background": "avatar.color.accent-blue-grey.background.hovered",
@@ -29430,7 +30302,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.31,
-   "dark": 5.16
+   "dark": 6
   },
   {
    "background": "avatar.color.accent-blue-grey.background.pressed",
@@ -29438,7 +30310,7 @@
    "role": "icon",
    "min": 3,
    "light": 2.36,
-   "dark": 4.4
+   "dark": 5.16
   },
   {
    "background": "avatar.color.selected.background",
@@ -29455,6 +30327,182 @@
    "min": 3,
    "light": 3.39,
    "dark": 7.35
+  },
+  {
+   "background": "badge.color.high.accent.purple.background",
+   "with": "badge.color.high.accent.purple.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.19,
+   "dark": 5.19
+  },
+  {
+   "background": "badge.color.high.accent.teal.background",
+   "with": "badge.color.high.accent.teal.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.14,
+   "dark": 5.14
+  },
+  {
+   "background": "badge.color.high.accent.turquoise.background",
+   "with": "badge.color.high.accent.turquoise.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.81,
+   "dark": 5.81
+  },
+  {
+   "background": "badge.color.high.accent.magenta.background",
+   "with": "badge.color.high.accent.magenta.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 4.76,
+   "dark": 4.76
+  },
+  {
+   "background": "badge.color.high.accent.blue-grey.background",
+   "with": "badge.color.high.accent.blue-grey.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.66,
+   "dark": 6.66
+  },
+  {
+   "background": "badge.color.high.critical.background",
+   "with": "badge.color.high.critical.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 4.73,
+   "dark": 4.73
+  },
+  {
+   "background": "badge.color.high.information.background",
+   "with": "badge.color.high.information.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 4.58,
+   "dark": 4.58
+  },
+  {
+   "background": "badge.color.high.information-inverted.background",
+   "with": "badge.color.high.information-inverted.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.36,
+   "dark": 6.32
+  },
+  {
+   "background": "badge.color.high.neutral.background",
+   "with": "badge.color.high.neutral.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 7.42,
+   "dark": 5.58
+  },
+  {
+   "background": "badge.color.high.success.background",
+   "with": "badge.color.high.success.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.54,
+   "dark": 5.54
+  },
+  {
+   "background": "badge.color.high.warning.background",
+   "with": "badge.color.high.warning.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 8.44,
+   "dark": 8.44
+  },
+  {
+   "background": "badge.color.medium.accent.purple.background",
+   "with": "badge.color.medium.accent.purple.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.43,
+   "dark": 5.51
+  },
+  {
+   "background": "badge.color.medium.accent.teal.background",
+   "with": "badge.color.medium.accent.teal.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.84,
+   "dark": 5.99
+  },
+  {
+   "background": "badge.color.medium.accent.turquoise.background",
+   "with": "badge.color.medium.accent.turquoise.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.2,
+   "dark": 10.3
+  },
+  {
+   "background": "badge.color.medium.accent.magenta.background",
+   "with": "badge.color.medium.accent.magenta.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.49,
+   "dark": 5.97
+  },
+  {
+   "background": "badge.color.medium.accent.blue-grey.background",
+   "with": "badge.color.medium.accent.blue-grey.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 7.49,
+   "dark": 4.88
+  },
+  {
+   "background": "badge.color.medium.critical.background",
+   "with": "badge.color.medium.critical.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.15,
+   "dark": 6.03
+  },
+  {
+   "background": "badge.color.medium.information.background",
+   "with": "badge.color.medium.information.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.48,
+   "dark": 5.82
+  },
+  {
+   "background": "badge.color.medium.information-inverted.background",
+   "with": "badge.color.medium.information-inverted.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 7.19,
+   "dark": 10.83
+  },
+  {
+   "background": "badge.color.medium.neutral.background",
+   "with": "badge.color.medium.neutral.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 12.34,
+   "dark": 8.59
+  },
+  {
+   "background": "badge.color.medium.success.background",
+   "with": "badge.color.medium.success.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 4.9,
+   "dark": 7.98
+  },
+  {
+   "background": "badge.color.medium.warning.background",
+   "with": "badge.color.medium.warning.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 13.4,
+   "dark": 13.66
   },
   {
    "background": "banner.color.warning.background",
@@ -29830,7 +30878,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.14,
-   "dark": 3.57
+   "dark": 5.14
   },
   {
    "background": "button.color.contained.accent-teal.background.hovered",
@@ -29838,7 +30886,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.91,
-   "dark": 2.45
+   "dark": 3.57
   },
   {
    "background": "button.color.contained.accent-teal.background.pressed",
@@ -29846,31 +30894,31 @@
    "role": "text",
    "min": 4.5,
    "light": 8.69,
-   "dark": 1.78
+   "dark": 2.45
   },
   {
    "background": "button.color.contained.accent-turquoise.background.default",
    "with": "button.color.contained.accent-turquoise.text.default",
    "role": "text",
    "min": 4.5,
-   "light": 2.5,
-   "dark": 2.5
+   "light": 5.81,
+   "dark": 5.81
   },
   {
    "background": "button.color.contained.accent-turquoise.background.hovered",
    "with": "button.color.contained.accent-turquoise.text.default",
    "role": "text",
    "min": 4.5,
-   "light": 3.86,
-   "dark": 1.64
+   "light": 8.88,
+   "dark": 8.88
   },
   {
    "background": "button.color.contained.accent-turquoise.background.pressed",
    "with": "button.color.contained.accent-turquoise.text.default",
    "role": "text",
    "min": 4.5,
-   "light": 5.76,
-   "dark": 1.27
+   "light": 11.44,
+   "dark": 11.44
   },
   {
    "background": "button.color.contained.accent-magenta.background.default",
@@ -30334,7 +31382,7 @@
    "role": "text",
    "min": 4.5,
    "light": 5.14,
-   "dark": 3.57
+   "dark": 5.14
   },
   {
    "background": "card.color.bold.accent.teal.background.hovered",
@@ -30342,7 +31390,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.91,
-   "dark": 2.45
+   "dark": 3.57
   },
   {
    "background": "card.color.bold.accent.teal.background.pressed",
@@ -30350,7 +31398,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.69,
-   "dark": 1.78
+   "dark": 2.45
   },
   {
    "background": "card.color.bold.accent.teal.background.default",
@@ -30358,7 +31406,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.14,
-   "dark": 3.57
+   "dark": 5.14
   },
   {
    "background": "card.color.bold.accent.teal.background.hovered",
@@ -30366,7 +31414,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.91,
-   "dark": 2.45
+   "dark": 3.57
   },
   {
    "background": "card.color.bold.accent.teal.background.pressed",
@@ -30374,55 +31422,55 @@
    "role": "icon",
    "min": 3,
    "light": 8.69,
-   "dark": 1.78
+   "dark": 2.45
   },
   {
    "background": "card.color.bold.accent.turquoise.background.default",
    "with": "card.color.bold.accent.turquoise.text",
    "role": "text",
    "min": 4.5,
-   "light": 2.5,
-   "dark": 2.5
+   "light": 5.81,
+   "dark": 5.81
   },
   {
    "background": "card.color.bold.accent.turquoise.background.hovered",
    "with": "card.color.bold.accent.turquoise.text",
    "role": "text",
    "min": 4.5,
-   "light": 3.86,
-   "dark": 1.64
+   "light": 8.88,
+   "dark": 8.88
   },
   {
    "background": "card.color.bold.accent.turquoise.background.pressed",
    "with": "card.color.bold.accent.turquoise.text",
    "role": "text",
    "min": 4.5,
-   "light": 5.76,
-   "dark": 1.27
+   "light": 11.44,
+   "dark": 11.44
   },
   {
    "background": "card.color.bold.accent.turquoise.background.default",
    "with": "card.color.bold.accent.turquoise.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.5,
-   "dark": 2.5
+   "light": 5.81,
+   "dark": 5.81
   },
   {
    "background": "card.color.bold.accent.turquoise.background.hovered",
    "with": "card.color.bold.accent.turquoise.icon",
    "role": "icon",
    "min": 3,
-   "light": 3.86,
-   "dark": 1.64
+   "light": 8.88,
+   "dark": 8.88
   },
   {
    "background": "card.color.bold.accent.turquoise.background.pressed",
    "with": "card.color.bold.accent.turquoise.icon",
    "role": "icon",
    "min": 3,
-   "light": 5.76,
-   "dark": 1.27
+   "light": 11.44,
+   "dark": 11.44
   },
   {
    "background": "card.color.bold.accent.magenta.background.default",
@@ -30814,7 +31862,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.85,
-   "dark": 8.59
+   "dark": 13.9
   },
   {
    "background": "card.color.subtle.success.background.hovered",
@@ -30822,7 +31870,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.49,
-   "dark": 6.99
+   "dark": 8.59
   },
   {
    "background": "card.color.subtle.success.background.pressed",
@@ -30830,7 +31878,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.75,
-   "dark": 5.2
+   "dark": 6.99
   },
   {
    "background": "card.color.subtle.success.background.default",
@@ -30838,23 +31886,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.56,
+   "dark": 8.02
+  },
+  {
+   "background": "card.color.subtle.success.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.87,
    "dark": 4.95
   },
   {
-   "background": "card.color.subtle.success.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.87,
-   "dark": 4.03
-  },
-  {
    "background": "card.color.subtle.success.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.98,
-   "dark": 3
+   "dark": 4.03
   },
   {
    "background": "card.color.subtle.success.background.default",
@@ -30862,7 +31910,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.56,
-   "dark": 7.76
+   "dark": 12.57
   },
   {
    "background": "card.color.subtle.success.background.hovered",
@@ -30870,7 +31918,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.87,
-   "dark": 6.32
+   "dark": 7.76
   },
   {
    "background": "card.color.subtle.success.background.pressed",
@@ -30878,7 +31926,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.98,
-   "dark": 4.7
+   "dark": 6.32
   },
   {
    "background": "card.color.subtle.warning.background.default",
@@ -30886,7 +31934,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.4,
-   "dark": 7.38
+   "dark": 13.66
   },
   {
    "background": "card.color.subtle.warning.background.hovered",
@@ -30894,7 +31942,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.01,
-   "dark": 5.58
+   "dark": 7.38
   },
   {
    "background": "card.color.subtle.warning.background.pressed",
@@ -30902,7 +31950,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.45,
-   "dark": 3.77
+   "dark": 5.58
   },
   {
    "background": "card.color.subtle.warning.background.default",
@@ -30910,23 +31958,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.85,
+   "dark": 7.89
+  },
+  {
+   "background": "card.color.subtle.warning.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.14,
    "dark": 4.26
   },
   {
-   "background": "card.color.subtle.warning.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 6.14,
-   "dark": 3.22
-  },
-  {
    "background": "card.color.subtle.warning.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.34,
-   "dark": 2.17
+   "dark": 3.22
   },
   {
    "background": "card.color.subtle.warning.background.default",
@@ -30934,7 +31982,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.85,
-   "dark": 6.67
+   "dark": 12.36
   },
   {
    "background": "card.color.subtle.warning.background.hovered",
@@ -30942,7 +31990,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.14,
-   "dark": 5.04
+   "dark": 6.67
   },
   {
    "background": "card.color.subtle.warning.background.pressed",
@@ -30950,7 +31998,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.34,
-   "dark": 3.41
+   "dark": 5.04
   },
   {
    "background": "card.color.subtle.critical.background.default",
@@ -30958,7 +32006,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.83,
-   "dark": 9.35
+   "dark": 15.78
   },
   {
    "background": "card.color.subtle.critical.background.hovered",
@@ -30966,7 +32014,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.92,
-   "dark": 7.68
+   "dark": 9.35
   },
   {
    "background": "card.color.subtle.critical.background.pressed",
@@ -30974,7 +32022,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.57,
-   "dark": 5.94
+   "dark": 7.68
   },
   {
    "background": "card.color.subtle.critical.background.default",
@@ -30982,23 +32030,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.05,
+   "dark": 9.1
+  },
+  {
+   "background": "card.color.subtle.critical.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.07,
    "dark": 5.39
   },
   {
-   "background": "card.color.subtle.critical.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.07,
-   "dark": 4.43
-  },
-  {
    "background": "card.color.subtle.critical.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 3.87,
-   "dark": 3.43
+   "dark": 4.43
   },
   {
    "background": "card.color.subtle.critical.background.default",
@@ -31006,7 +32054,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.05,
-   "dark": 8.45
+   "dark": 14.26
   },
   {
    "background": "card.color.subtle.critical.background.hovered",
@@ -31014,7 +32062,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.07,
-   "dark": 6.95
+   "dark": 8.45
   },
   {
    "background": "card.color.subtle.critical.background.pressed",
@@ -31022,7 +32070,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.87,
-   "dark": 5.37
+   "dark": 6.95
   },
   {
    "background": "card.color.subtle.information.background.default",
@@ -31030,7 +32078,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.52,
-   "dark": 9.41
+   "dark": 12.57
   },
   {
    "background": "card.color.subtle.information.background.hovered",
@@ -31038,7 +32086,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.63,
-   "dark": 7.46
+   "dark": 9.41
   },
   {
    "background": "card.color.subtle.information.background.pressed",
@@ -31046,7 +32094,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.21,
-   "dark": 5.98
+   "dark": 7.46
   },
   {
    "background": "card.color.subtle.information.background.default",
@@ -31054,23 +32102,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.4,
+   "dark": 7.26
+  },
+  {
+   "background": "card.color.subtle.information.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.43,
    "dark": 5.43
   },
   {
-   "background": "card.color.subtle.information.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.43,
-   "dark": 4.3
-  },
-  {
    "background": "card.color.subtle.information.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.2,
-   "dark": 3.45
+   "dark": 4.3
   },
   {
    "background": "card.color.subtle.information.background.default",
@@ -31078,7 +32126,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.4,
-   "dark": 8.51
+   "dark": 11.37
   },
   {
    "background": "card.color.subtle.information.background.hovered",
@@ -31086,7 +32134,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.43,
-   "dark": 6.74
+   "dark": 8.51
   },
   {
    "background": "card.color.subtle.information.background.pressed",
@@ -31094,7 +32142,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.2,
-   "dark": 5.41
+   "dark": 6.74
   },
   {
    "background": "card.color.subtle.accent.purple.background.default",
@@ -31102,7 +32150,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.95,
-   "dark": 9.12
+   "dark": 13.85
   },
   {
    "background": "card.color.subtle.accent.purple.background.hovered",
@@ -31110,7 +32158,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.98,
-   "dark": 7.62
+   "dark": 9.12
   },
   {
    "background": "card.color.subtle.accent.purple.background.pressed",
@@ -31118,7 +32166,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.63,
-   "dark": 6.21
+   "dark": 7.62
   },
   {
    "background": "card.color.subtle.accent.purple.background.default",
@@ -31126,23 +32174,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.1,
+   "dark": 7.99
+  },
+  {
+   "background": "card.color.subtle.accent.purple.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.1,
    "dark": 5.26
   },
   {
-   "background": "card.color.subtle.accent.purple.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.1,
-   "dark": 4.39
-  },
-  {
    "background": "card.color.subtle.accent.purple.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 3.9,
-   "dark": 3.58
+   "dark": 4.39
   },
   {
    "background": "card.color.subtle.accent.purple.background.default",
@@ -31150,7 +32198,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.1,
-   "dark": 8.25
+   "dark": 12.52
   },
   {
    "background": "card.color.subtle.accent.purple.background.hovered",
@@ -31158,7 +32206,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.1,
-   "dark": 6.89
+   "dark": 8.25
   },
   {
    "background": "card.color.subtle.accent.purple.background.pressed",
@@ -31166,7 +32214,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.9,
-   "dark": 5.61
+   "dark": 6.89
   },
   {
    "background": "card.color.subtle.accent.teal.background.default",
@@ -31174,7 +32222,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.29,
-   "dark": 9.83
+   "dark": 13.77
   },
   {
    "background": "card.color.subtle.accent.teal.background.hovered",
@@ -31182,7 +32230,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.44,
-   "dark": 8.17
+   "dark": 9.83
   },
   {
    "background": "card.color.subtle.accent.teal.background.pressed",
@@ -31190,7 +32238,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.16,
-   "dark": 6.49
+   "dark": 8.17
   },
   {
    "background": "card.color.subtle.accent.teal.background.default",
@@ -31198,23 +32246,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.28,
+   "dark": 7.95
+  },
+  {
+   "background": "card.color.subtle.accent.teal.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.33,
    "dark": 5.67
   },
   {
-   "background": "card.color.subtle.accent.teal.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.33,
-   "dark": 4.71
-  },
-  {
    "background": "card.color.subtle.accent.teal.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.17,
-   "dark": 3.75
+   "dark": 4.71
   },
   {
    "background": "card.color.subtle.accent.teal.background.default",
@@ -31222,7 +32270,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.28,
-   "dark": 8.88
+   "dark": 12.45
   },
   {
    "background": "card.color.subtle.accent.teal.background.hovered",
@@ -31230,7 +32278,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.33,
-   "dark": 7.39
+   "dark": 8.88
   },
   {
    "background": "card.color.subtle.accent.teal.background.pressed",
@@ -31238,7 +32286,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.17,
-   "dark": 5.87
+   "dark": 7.39
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.default",
@@ -31246,7 +32294,7 @@
    "role": "text",
    "min": 4.5,
    "light": 13.1,
-   "dark": 7.23
+   "dark": 12.28
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.hovered",
@@ -31254,7 +32302,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.19,
-   "dark": 5.41
+   "dark": 7.23
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.pressed",
@@ -31262,7 +32310,7 @@
    "role": "text",
    "min": 4.5,
    "light": 11.65,
-   "dark": 3.63
+   "dark": 5.41
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.default",
@@ -31270,23 +32318,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.7,
+   "dark": 7.09
+  },
+  {
+   "background": "card.color.subtle.accent.turquoise.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.23,
    "dark": 4.17
   },
   {
-   "background": "card.color.subtle.accent.turquoise.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 6.23,
-   "dark": 3.12
-  },
-  {
    "background": "card.color.subtle.accent.turquoise.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.95,
-   "dark": 2.1
+   "dark": 3.12
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.default",
@@ -31294,7 +32342,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.7,
-   "dark": 6.54
+   "dark": 11.1
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.hovered",
@@ -31302,7 +32350,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.23,
-   "dark": 4.9
+   "dark": 6.54
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.pressed",
@@ -31310,7 +32358,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.95,
-   "dark": 3.28
+   "dark": 4.9
   },
   {
    "background": "card.color.subtle.accent.magenta.background.default",
@@ -31318,7 +32366,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.53,
-   "dark": 9.18
+   "dark": 14.3
   },
   {
    "background": "card.color.subtle.accent.magenta.background.hovered",
@@ -31326,7 +32374,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.74,
-   "dark": 7.65
+   "dark": 9.18
   },
   {
    "background": "card.color.subtle.accent.magenta.background.pressed",
@@ -31334,7 +32382,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.33,
-   "dark": 5.98
+   "dark": 7.65
   },
   {
    "background": "card.color.subtle.accent.magenta.background.default",
@@ -31342,23 +32390,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.4,
+   "dark": 8.25
+  },
+  {
+   "background": "card.color.subtle.accent.magenta.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.49,
    "dark": 5.3
   },
   {
-   "background": "card.color.subtle.accent.magenta.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.49,
-   "dark": 4.41
-  },
-  {
    "background": "card.color.subtle.accent.magenta.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.26,
-   "dark": 3.45
+   "dark": 4.41
   },
   {
    "background": "card.color.subtle.accent.magenta.background.default",
@@ -31366,7 +32414,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.4,
-   "dark": 8.3
+   "dark": 12.93
   },
   {
    "background": "card.color.subtle.accent.magenta.background.hovered",
@@ -31374,7 +32422,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.49,
-   "dark": 6.92
+   "dark": 8.3
   },
   {
    "background": "card.color.subtle.accent.magenta.background.pressed",
@@ -31382,7 +32430,7 @@
    "role": "icon",
    "min": 3,
    "light": 4.26,
-   "dark": 5.41
+   "dark": 6.92
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.default",
@@ -31390,7 +32438,7 @@
    "role": "text",
    "min": 4.5,
    "light": 12.39,
-   "dark": 11.25
+   "dark": 14.43
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.hovered",
@@ -31398,7 +32446,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.22,
-   "dark": 9.68
+   "dark": 11.25
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.pressed",
@@ -31406,7 +32454,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.28,
-   "dark": 8.25
+   "dark": 9.68
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.default",
@@ -31414,23 +32462,23 @@
    "role": "text",
    "min": 4.5,
    "light": 6.33,
+   "dark": 8.33
+  },
+  {
+   "background": "card.color.subtle.accent.blue-grey.background.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.22,
    "dark": 6.49
   },
   {
-   "background": "card.color.subtle.accent.blue-grey.background.hovered",
-   "with": "text.neutral.subtle.default",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.22,
-   "dark": 5.58
-  },
-  {
    "background": "card.color.subtle.accent.blue-grey.background.pressed",
    "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 3.72,
-   "dark": 4.76
+   "dark": 5.58
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.default",
@@ -31438,7 +32486,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.33,
-   "dark": 10.17
+   "dark": 13.05
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.hovered",
@@ -31446,7 +32494,7 @@
    "role": "icon",
    "min": 3,
    "light": 5.22,
-   "dark": 8.75
+   "dark": 10.17
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.pressed",
@@ -31454,7 +32502,7 @@
    "role": "icon",
    "min": 3,
    "light": 3.72,
-   "dark": 7.46
+   "dark": 8.75
   },
   {
    "background": "page-bar.color.compact.background",

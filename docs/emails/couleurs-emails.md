@@ -1,6 +1,6 @@
-<!-- Généré par `pnpm emails:colors` (comete-design-tokens 0.77.0) depuis docs/emails/couleurs.json. Ne pas éditer à la main. -->
+<!-- Généré par `pnpm emails:colors` (comete-design-tokens 0.78.0) depuis docs/emails/couleurs.json. Ne pas éditer à la main. -->
 
-Thème clair uniquement. Valeurs de `@aexae/comete-design-tokens` 0.77.0. Chaque couleur est écrite en dur dans l’email (un email ne lit pas les variables CSS), avec le nom du token en commentaire.
+Thème clair uniquement. Valeurs de `@aexae/comete-design-tokens` 0.78.0. Chaque couleur est écrite en dur dans l’email (un email ne lit pas les variables CSS), avec le nom du token en commentaire.
 
 | Usage dans l’email | Token | Valeur | Contraste |
 |---|---|---|---|

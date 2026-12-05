@@ -562,9 +562,9 @@
   --background-accent-turquoise-subtle-default: #81fffb; /** Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default. */
   --background-accent-turquoise-subtle-hovered: #3afff9; /** État survolé de background.accent.turquoise.subtle.default. */
   --background-accent-turquoise-subtle-pressed: #00ffef; /** État pressé de background.accent.turquoise.subtle.default. */
-  --background-accent-turquoise-bold-default: #00b7b1; /** Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --background-accent-turquoise-bold-hovered: #00918d; /** État survolé de background.accent.turquoise.bold.default. */
-  --background-accent-turquoise-bold-pressed: #007271; /** État pressé de background.accent.turquoise.bold.default. */
+  --background-accent-turquoise-bold-default: #00b7b1; /** Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default. */
+  --background-accent-turquoise-bold-hovered: #00e2d5; /** État survolé de background.accent.turquoise.bold.default. */
+  --background-accent-turquoise-bold-pressed: #00ffef; /** État pressé de background.accent.turquoise.bold.default. */
   --background-accent-turquoise-boldest-default: #007271; /** Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. */
   --background-accent-turquoise-boldest-hovered: #045d5d; /** État survolé de background.accent.turquoise.boldest.default. */
   --background-accent-turquoise-boldest-pressed: #00373a; /** État pressé de background.accent.turquoise.boldest.default. */
@@ -818,21 +818,21 @@
   --text-accent-teal-boldest-pressed: #0f2b3d; /** État pressé de text.accent.teal.boldest.default. */
   --text-accent-teal-hovered: #215069; /** DEPRECATED : utiliser text.accent.teal.bold.hovered. */
   --text-accent-teal-pressed: #1f435a; /** DEPRECATED : utiliser text.accent.teal.bold.pressed. */
-  --text-accent-turquoise-default: #00918d; /** DEPRECATED : utiliser text.accent.turquoise.bold.default. */
+  --text-accent-turquoise-default: #007271; /** DEPRECATED : utiliser text.accent.turquoise.bold.default. */
   --text-accent-turquoise-subtlest-default: #00e2d5; /** Texte de l’accent turquoise tertiaire, pour une mention discrète. Pas pour un texte essentiel. */
   --text-accent-turquoise-subtlest-hovered: #00b7b1; /** État survolé de text.accent.turquoise.subtlest.default. */
   --text-accent-turquoise-subtlest-pressed: #00918d; /** État pressé de text.accent.turquoise.subtlest.default. */
   --text-accent-turquoise-subtle-default: #00b7b1; /** Texte de l’accent turquoise secondaire, aux côtés de text.accent.turquoise.bold.default. */
   --text-accent-turquoise-subtle-hovered: #00918d; /** État survolé de text.accent.turquoise.subtle.default. */
   --text-accent-turquoise-subtle-pressed: #007271; /** État pressé de text.accent.turquoise.subtle.default. */
-  --text-accent-turquoise-bold-default: #00918d; /** Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie. */
-  --text-accent-turquoise-bold-hovered: #007271; /** État survolé de text.accent.turquoise.bold.default. */
-  --text-accent-turquoise-bold-pressed: #045d5d; /** État pressé de text.accent.turquoise.bold.default. */
-  --text-accent-turquoise-boldest-default: #007271; /** Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise. */
-  --text-accent-turquoise-boldest-hovered: #045d5d; /** État survolé de text.accent.turquoise.boldest.default. */
+  --text-accent-turquoise-bold-default: #007271; /** Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie. */
+  --text-accent-turquoise-bold-hovered: #045d5d; /** État survolé de text.accent.turquoise.bold.default. */
+  --text-accent-turquoise-bold-pressed: #00373a; /** État pressé de text.accent.turquoise.bold.default. */
+  --text-accent-turquoise-boldest-default: #045d5d; /** Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise. */
+  --text-accent-turquoise-boldest-hovered: #00373a; /** État survolé de text.accent.turquoise.boldest.default. */
   --text-accent-turquoise-boldest-pressed: #00373a; /** État pressé de text.accent.turquoise.boldest.default. */
-  --text-accent-turquoise-hovered: #007271; /** DEPRECATED : utiliser text.accent.turquoise.bold.hovered. */
-  --text-accent-turquoise-pressed: #045d5d; /** DEPRECATED : utiliser text.accent.turquoise.bold.pressed. */
+  --text-accent-turquoise-hovered: #045d5d; /** DEPRECATED : utiliser text.accent.turquoise.bold.hovered. */
+  --text-accent-turquoise-pressed: #00373a; /** DEPRECATED : utiliser text.accent.turquoise.bold.pressed. */
   --text-accent-magenta-default: #aa2c6f; /** DEPRECATED : utiliser text.accent.magenta.bold.default. */
   --text-accent-magenta-subtlest-default: #da62ac; /** Texte de l’accent magenta tertiaire, pour une mention discrète. Pas pour un texte essentiel. */
   --text-accent-magenta-subtlest-hovered: #c63c8a; /** État survolé de text.accent.magenta.subtlest.default. */
@@ -1417,9 +1417,9 @@
   --background-selected-bold-default: #c1e3fc; /** Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default. */
   --background-selected-bold-hovered: #dceefd; /** État survolé de background.selected.bold.default. */
   --background-selected-bold-pressed: #f0f8fe; /** État pressé de background.selected.bold.default. */
-  --background-success-subtlest-default: #245041; /** Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. */
-  --background-success-subtlest-hovered: #036240; /** État survolé de background.success.subtlest.default. */
-  --background-success-subtlest-pressed: #00784d; /** État pressé de background.success.subtlest.default. */
+  --background-success-subtlest-default: #0e2d24; /** Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. */
+  --background-success-subtlest-hovered: #245041; /** État survolé de background.success.subtlest.default. */
+  --background-success-subtlest-pressed: #036240; /** État pressé de background.success.subtlest.default. */
   --background-success-subtle-default: #036240; /** Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default. */
   --background-success-subtle-hovered: #00784d; /** État survolé de background.success.subtle.default. */
   --background-success-subtle-pressed: #009b60; /** État pressé de background.success.subtle.default. */
@@ -1429,9 +1429,9 @@
   --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. */
   --background-success-boldest-hovered: #d0fbe2; /** État survolé de background.success.boldest.default. */
   --background-success-boldest-pressed: #ebfef4; /** État pressé de background.success.boldest.default. */
-  --background-warning-subtlest-default: #7e4210; /** Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. */
-  --background-warning-subtlest-hovered: #9c4f10; /** État survolé de background.warning.subtlest.default. */
-  --background-warning-subtlest-pressed: #c56509; /** État pressé de background.warning.subtlest.default. */
+  --background-warning-subtlest-default: #441f06; /** Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. */
+  --background-warning-subtlest-hovered: #7e4210; /** État survolé de background.warning.subtlest.default. */
+  --background-warning-subtlest-pressed: #9c4f10; /** État pressé de background.warning.subtlest.default. */
   --background-warning-subtle-default: #9c4f10; /** Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default. */
   --background-warning-subtle-hovered: #c56509; /** État survolé de background.warning.subtle.default. */
   --background-warning-subtle-pressed: #f68909; /** État pressé de background.warning.subtle.default. */
@@ -1441,9 +1441,9 @@
   --background-warning-boldest-default: #ffe8a9; /** Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. */
   --background-warning-boldest-hovered: #fff6d4; /** État survolé de background.warning.boldest.default. */
   --background-warning-boldest-pressed: #fffbed; /** État pressé de background.warning.boldest.default. */
-  --background-critical-subtlest-default: #821a1a; /** Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. */
-  --background-critical-subtlest-hovered: #9d1717; /** État survolé de background.critical.subtlest.default. */
-  --background-critical-subtlest-pressed: #be1717; /** État pressé de background.critical.subtlest.default. */
+  --background-critical-subtlest-default: #2e1717; /** Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. */
+  --background-critical-subtlest-hovered: #821a1a; /** État survolé de background.critical.subtlest.default. */
+  --background-critical-subtlest-pressed: #9d1717; /** État pressé de background.critical.subtlest.default. */
   --background-critical-subtle-default: #9d1717; /** Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default. */
   --background-critical-subtle-hovered: #be1717; /** État survolé de background.critical.subtle.default. */
   --background-critical-subtle-pressed: #e12121; /** État pressé de background.critical.subtle.default. */
@@ -1453,9 +1453,9 @@
   --background-critical-boldest-default: #ffc8c8; /** Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. */
   --background-critical-boldest-hovered: #ffe1e1; /** État survolé de background.critical.boldest.default. */
   --background-critical-boldest-pressed: #fef2f2; /** État pressé de background.critical.boldest.default. */
-  --background-information-subtlest-default: #034477; /** Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. */
-  --background-information-subtlest-hovered: #005391; /** État survolé de background.information.subtlest.default. */
-  --background-information-subtlest-pressed: #0060b0; /** État pressé de background.information.subtlest.default. */
+  --background-information-subtlest-default: #023059; /** Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. */
+  --background-information-subtlest-hovered: #034477; /** État survolé de background.information.subtlest.default. */
+  --background-information-subtlest-pressed: #005391; /** État pressé de background.information.subtlest.default. */
   --background-information-subtle-default: #005391; /** Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default. */
   --background-information-subtle-hovered: #0060b0; /** État survolé de background.information.subtle.default. */
   --background-information-subtle-pressed: #0076d8; /** État pressé de background.information.subtle.default. */
@@ -1465,9 +1465,9 @@
   --background-information-boldest-default: #b4e3ff; /** Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. */
   --background-information-boldest-hovered: #ddf1ff; /** État survolé de background.information.boldest.default. */
   --background-information-boldest-pressed: #eff8ff; /** État pressé de background.information.boldest.default. */
-  --background-accent-purple-subtlest-default: #453d72; /** Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. */
-  --background-accent-purple-subtlest-hovered: #51458e; /** État survolé de background.accent.purple.subtlest.default. */
-  --background-accent-purple-subtlest-pressed: #5e4db2; /** État pressé de background.accent.purple.subtlest.default. */
+  --background-accent-purple-subtlest-default: #292442; /** Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. */
+  --background-accent-purple-subtlest-hovered: #453d72; /** État survolé de background.accent.purple.subtlest.default. */
+  --background-accent-purple-subtlest-pressed: #51458e; /** État pressé de background.accent.purple.subtlest.default. */
   --background-accent-purple-subtle-default: #51458e; /** Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default. */
   --background-accent-purple-subtle-hovered: #5e4db2; /** État survolé de background.accent.purple.subtle.default. */
   --background-accent-purple-subtle-pressed: #6e5dc6; /** État pressé de background.accent.purple.subtle.default. */
@@ -1477,33 +1477,33 @@
   --background-accent-purple-boldest-default: #d1d4f4; /** Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. */
   --background-accent-purple-boldest-hovered: #e6e8f9; /** État survolé de background.accent.purple.boldest.default. */
   --background-accent-purple-boldest-pressed: #f3f0ff; /** État pressé de background.accent.purple.boldest.default. */
-  --background-accent-teal-subtlest-default: #1f435a; /** Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. */
-  --background-accent-teal-subtlest-hovered: #215069; /** État survolé de background.accent.teal.subtlest.default. */
-  --background-accent-teal-subtlest-pressed: #1e6080; /** État pressé de background.accent.teal.subtlest.default. */
+  --background-accent-teal-subtlest-default: #0f2b3d; /** Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. */
+  --background-accent-teal-subtlest-hovered: #1f435a; /** État survolé de background.accent.teal.subtlest.default. */
+  --background-accent-teal-subtlest-pressed: #215069; /** État pressé de background.accent.teal.subtlest.default. */
   --background-accent-teal-subtle-default: #215069; /** Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default. */
   --background-accent-teal-subtle-hovered: #1e6080; /** État survolé de background.accent.teal.subtle.default. */
   --background-accent-teal-subtle-pressed: #1c759e; /** État pressé de background.accent.teal.subtle.default. */
-  --background-accent-teal-bold-default: #1f92bb; /** Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
-  --background-accent-teal-bold-hovered: #42b2d7; /** État survolé de background.accent.teal.bold.default. */
-  --background-accent-teal-bold-pressed: #79cee7; /** État pressé de background.accent.teal.bold.default. */
+  --background-accent-teal-bold-default: #1c759e; /** Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-accent-teal-bold-hovered: #1f92bb; /** État survolé de background.accent.teal.bold.default. */
+  --background-accent-teal-bold-pressed: #42b2d7; /** État pressé de background.accent.teal.bold.default. */
   --background-accent-teal-boldest-default: #afe3f2; /** Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. */
   --background-accent-teal-boldest-hovered: #d5f1f8; /** État survolé de background.accent.teal.boldest.default. */
   --background-accent-teal-boldest-pressed: #eefafd; /** État pressé de background.accent.teal.boldest.default. */
-  --background-accent-turquoise-subtlest-default: #045d5d; /** Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. */
-  --background-accent-turquoise-subtlest-hovered: #007271; /** État survolé de background.accent.turquoise.subtlest.default. */
-  --background-accent-turquoise-subtlest-pressed: #00918d; /** État pressé de background.accent.turquoise.subtlest.default. */
+  --background-accent-turquoise-subtlest-default: #00373a; /** Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. */
+  --background-accent-turquoise-subtlest-hovered: #045d5d; /** État survolé de background.accent.turquoise.subtlest.default. */
+  --background-accent-turquoise-subtlest-pressed: #007271; /** État pressé de background.accent.turquoise.subtlest.default. */
   --background-accent-turquoise-subtle-default: #007271; /** Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default. */
   --background-accent-turquoise-subtle-hovered: #00918d; /** État survolé de background.accent.turquoise.subtle.default. */
   --background-accent-turquoise-subtle-pressed: #00b7b1; /** État pressé de background.accent.turquoise.subtle.default. */
-  --background-accent-turquoise-bold-default: #00b7b1; /** Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
+  --background-accent-turquoise-bold-default: #00b7b1; /** Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default. */
   --background-accent-turquoise-bold-hovered: #00e2d5; /** État survolé de background.accent.turquoise.bold.default. */
   --background-accent-turquoise-bold-pressed: #00ffef; /** État pressé de background.accent.turquoise.bold.default. */
   --background-accent-turquoise-boldest-default: #81fffb; /** Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. */
   --background-accent-turquoise-boldest-hovered: #c0fffc; /** État survolé de background.accent.turquoise.boldest.default. */
   --background-accent-turquoise-boldest-pressed: #edfffd; /** État pressé de background.accent.turquoise.boldest.default. */
-  --background-accent-magenta-subtlest-default: #762550; /** Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. */
-  --background-accent-magenta-subtlest-hovered: #8d275d; /** État survolé de background.accent.magenta.subtlest.default. */
-  --background-accent-magenta-subtlest-pressed: #aa2c6f; /** État pressé de background.accent.magenta.subtlest.default. */
+  --background-accent-magenta-subtlest-default: #47102d; /** Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. */
+  --background-accent-magenta-subtlest-hovered: #762550; /** État survolé de background.accent.magenta.subtlest.default. */
+  --background-accent-magenta-subtlest-pressed: #8d275d; /** État pressé de background.accent.magenta.subtlest.default. */
   --background-accent-magenta-subtle-default: #8d275d; /** Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default. */
   --background-accent-magenta-subtle-hovered: #aa2c6f; /** État survolé de background.accent.magenta.subtle.default. */
   --background-accent-magenta-subtle-pressed: #c63c8a; /** État pressé de background.accent.magenta.subtle.default. */
@@ -1513,9 +1513,9 @@
   --background-accent-magenta-boldest-default: #f6d4eb; /** Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. */
   --background-accent-magenta-boldest-hovered: #f9eaf5; /** État survolé de background.accent.magenta.boldest.default. */
   --background-accent-magenta-boldest-pressed: #fcf3f9; /** État pressé de background.accent.magenta.boldest.default. */
-  --background-accent-blue-grey-subtlest-default: #2c374b; /** Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. */
-  --background-accent-blue-grey-subtlest-hovered: #32415a; /** État survolé de background.accent.blue-grey.subtlest.default. */
-  --background-accent-blue-grey-subtlest-pressed: #384b6c; /** État pressé de background.accent.blue-grey.subtlest.default. */
+  --background-accent-blue-grey-subtlest-default: #1e2533; /** Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. */
+  --background-accent-blue-grey-subtlest-hovered: #2c374b; /** État survolé de background.accent.blue-grey.subtlest.default. */
+  --background-accent-blue-grey-subtlest-pressed: #32415a; /** État pressé de background.accent.blue-grey.subtlest.default. */
   --background-accent-blue-grey-subtle-default: #32415a; /** Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default. */
   --background-accent-blue-grey-subtle-hovered: #384b6c; /** État survolé de background.accent.blue-grey.subtle.default. */
   --background-accent-blue-grey-subtle-pressed: #455d84; /** État pressé de background.accent.blue-grey.subtle.default. */
@@ -2351,9 +2351,9 @@
     --background-selected-bold-default: #c1e3fc; /** Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default. */
     --background-selected-bold-hovered: #dceefd; /** État survolé de background.selected.bold.default. */
     --background-selected-bold-pressed: #f0f8fe; /** État pressé de background.selected.bold.default. */
-    --background-success-subtlest-default: #245041; /** Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. */
-    --background-success-subtlest-hovered: #036240; /** État survolé de background.success.subtlest.default. */
-    --background-success-subtlest-pressed: #00784d; /** État pressé de background.success.subtlest.default. */
+    --background-success-subtlest-default: #0e2d24; /** Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. */
+    --background-success-subtlest-hovered: #245041; /** État survolé de background.success.subtlest.default. */
+    --background-success-subtlest-pressed: #036240; /** État pressé de background.success.subtlest.default. */
     --background-success-subtle-default: #036240; /** Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default. */
     --background-success-subtle-hovered: #00784d; /** État survolé de background.success.subtle.default. */
     --background-success-subtle-pressed: #009b60; /** État pressé de background.success.subtle.default. */
@@ -2363,9 +2363,9 @@
     --background-success-boldest-default: #a4f6ca; /** Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. */
     --background-success-boldest-hovered: #d0fbe2; /** État survolé de background.success.boldest.default. */
     --background-success-boldest-pressed: #ebfef4; /** État pressé de background.success.boldest.default. */
-    --background-warning-subtlest-default: #7e4210; /** Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. */
-    --background-warning-subtlest-hovered: #9c4f10; /** État survolé de background.warning.subtlest.default. */
-    --background-warning-subtlest-pressed: #c56509; /** État pressé de background.warning.subtlest.default. */
+    --background-warning-subtlest-default: #441f06; /** Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. */
+    --background-warning-subtlest-hovered: #7e4210; /** État survolé de background.warning.subtlest.default. */
+    --background-warning-subtlest-pressed: #9c4f10; /** État pressé de background.warning.subtlest.default. */
     --background-warning-subtle-default: #9c4f10; /** Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default. */
     --background-warning-subtle-hovered: #c56509; /** État survolé de background.warning.subtle.default. */
     --background-warning-subtle-pressed: #f68909; /** État pressé de background.warning.subtle.default. */
@@ -2375,9 +2375,9 @@
     --background-warning-boldest-default: #ffe8a9; /** Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. */
     --background-warning-boldest-hovered: #fff6d4; /** État survolé de background.warning.boldest.default. */
     --background-warning-boldest-pressed: #fffbed; /** État pressé de background.warning.boldest.default. */
-    --background-critical-subtlest-default: #821a1a; /** Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. */
-    --background-critical-subtlest-hovered: #9d1717; /** État survolé de background.critical.subtlest.default. */
-    --background-critical-subtlest-pressed: #be1717; /** État pressé de background.critical.subtlest.default. */
+    --background-critical-subtlest-default: #2e1717; /** Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. */
+    --background-critical-subtlest-hovered: #821a1a; /** État survolé de background.critical.subtlest.default. */
+    --background-critical-subtlest-pressed: #9d1717; /** État pressé de background.critical.subtlest.default. */
     --background-critical-subtle-default: #9d1717; /** Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default. */
     --background-critical-subtle-hovered: #be1717; /** État survolé de background.critical.subtle.default. */
     --background-critical-subtle-pressed: #e12121; /** État pressé de background.critical.subtle.default. */
@@ -2387,9 +2387,9 @@
     --background-critical-boldest-default: #ffc8c8; /** Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. */
     --background-critical-boldest-hovered: #ffe1e1; /** État survolé de background.critical.boldest.default. */
     --background-critical-boldest-pressed: #fef2f2; /** État pressé de background.critical.boldest.default. */
-    --background-information-subtlest-default: #034477; /** Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. */
-    --background-information-subtlest-hovered: #005391; /** État survolé de background.information.subtlest.default. */
-    --background-information-subtlest-pressed: #0060b0; /** État pressé de background.information.subtlest.default. */
+    --background-information-subtlest-default: #023059; /** Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. */
+    --background-information-subtlest-hovered: #034477; /** État survolé de background.information.subtlest.default. */
+    --background-information-subtlest-pressed: #005391; /** État pressé de background.information.subtlest.default. */
     --background-information-subtle-default: #005391; /** Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default. */
     --background-information-subtle-hovered: #0060b0; /** État survolé de background.information.subtle.default. */
     --background-information-subtle-pressed: #0076d8; /** État pressé de background.information.subtle.default. */
@@ -2399,9 +2399,9 @@
     --background-information-boldest-default: #b4e3ff; /** Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. */
     --background-information-boldest-hovered: #ddf1ff; /** État survolé de background.information.boldest.default. */
     --background-information-boldest-pressed: #eff8ff; /** État pressé de background.information.boldest.default. */
-    --background-accent-purple-subtlest-default: #453d72; /** Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. */
-    --background-accent-purple-subtlest-hovered: #51458e; /** État survolé de background.accent.purple.subtlest.default. */
-    --background-accent-purple-subtlest-pressed: #5e4db2; /** État pressé de background.accent.purple.subtlest.default. */
+    --background-accent-purple-subtlest-default: #292442; /** Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. */
+    --background-accent-purple-subtlest-hovered: #453d72; /** État survolé de background.accent.purple.subtlest.default. */
+    --background-accent-purple-subtlest-pressed: #51458e; /** État pressé de background.accent.purple.subtlest.default. */
     --background-accent-purple-subtle-default: #51458e; /** Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default. */
     --background-accent-purple-subtle-hovered: #5e4db2; /** État survolé de background.accent.purple.subtle.default. */
     --background-accent-purple-subtle-pressed: #6e5dc6; /** État pressé de background.accent.purple.subtle.default. */
@@ -2411,33 +2411,33 @@
     --background-accent-purple-boldest-default: #d1d4f4; /** Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. */
     --background-accent-purple-boldest-hovered: #e6e8f9; /** État survolé de background.accent.purple.boldest.default. */
     --background-accent-purple-boldest-pressed: #f3f0ff; /** État pressé de background.accent.purple.boldest.default. */
-    --background-accent-teal-subtlest-default: #1f435a; /** Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. */
-    --background-accent-teal-subtlest-hovered: #215069; /** État survolé de background.accent.teal.subtlest.default. */
-    --background-accent-teal-subtlest-pressed: #1e6080; /** État pressé de background.accent.teal.subtlest.default. */
+    --background-accent-teal-subtlest-default: #0f2b3d; /** Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. */
+    --background-accent-teal-subtlest-hovered: #1f435a; /** État survolé de background.accent.teal.subtlest.default. */
+    --background-accent-teal-subtlest-pressed: #215069; /** État pressé de background.accent.teal.subtlest.default. */
     --background-accent-teal-subtle-default: #215069; /** Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default. */
     --background-accent-teal-subtle-hovered: #1e6080; /** État survolé de background.accent.teal.subtle.default. */
     --background-accent-teal-subtle-pressed: #1c759e; /** État pressé de background.accent.teal.subtle.default. */
-    --background-accent-teal-bold-default: #1f92bb; /** Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
-    --background-accent-teal-bold-hovered: #42b2d7; /** État survolé de background.accent.teal.bold.default. */
-    --background-accent-teal-bold-pressed: #79cee7; /** État pressé de background.accent.teal.bold.default. */
+    --background-accent-teal-bold-default: #1c759e; /** Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
+    --background-accent-teal-bold-hovered: #1f92bb; /** État survolé de background.accent.teal.bold.default. */
+    --background-accent-teal-bold-pressed: #42b2d7; /** État pressé de background.accent.teal.bold.default. */
     --background-accent-teal-boldest-default: #afe3f2; /** Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. */
     --background-accent-teal-boldest-hovered: #d5f1f8; /** État survolé de background.accent.teal.boldest.default. */
     --background-accent-teal-boldest-pressed: #eefafd; /** État pressé de background.accent.teal.boldest.default. */
-    --background-accent-turquoise-subtlest-default: #045d5d; /** Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. */
-    --background-accent-turquoise-subtlest-hovered: #007271; /** État survolé de background.accent.turquoise.subtlest.default. */
-    --background-accent-turquoise-subtlest-pressed: #00918d; /** État pressé de background.accent.turquoise.subtlest.default. */
+    --background-accent-turquoise-subtlest-default: #00373a; /** Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. */
+    --background-accent-turquoise-subtlest-hovered: #045d5d; /** État survolé de background.accent.turquoise.subtlest.default. */
+    --background-accent-turquoise-subtlest-pressed: #007271; /** État pressé de background.accent.turquoise.subtlest.default. */
     --background-accent-turquoise-subtle-default: #007271; /** Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default. */
     --background-accent-turquoise-subtle-hovered: #00918d; /** État survolé de background.accent.turquoise.subtle.default. */
     --background-accent-turquoise-subtle-pressed: #00b7b1; /** État pressé de background.accent.turquoise.subtle.default. */
-    --background-accent-turquoise-bold-default: #00b7b1; /** Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. */
+    --background-accent-turquoise-bold-default: #00b7b1; /** Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default. */
     --background-accent-turquoise-bold-hovered: #00e2d5; /** État survolé de background.accent.turquoise.bold.default. */
     --background-accent-turquoise-bold-pressed: #00ffef; /** État pressé de background.accent.turquoise.bold.default. */
     --background-accent-turquoise-boldest-default: #81fffb; /** Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. */
     --background-accent-turquoise-boldest-hovered: #c0fffc; /** État survolé de background.accent.turquoise.boldest.default. */
     --background-accent-turquoise-boldest-pressed: #edfffd; /** État pressé de background.accent.turquoise.boldest.default. */
-    --background-accent-magenta-subtlest-default: #762550; /** Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. */
-    --background-accent-magenta-subtlest-hovered: #8d275d; /** État survolé de background.accent.magenta.subtlest.default. */
-    --background-accent-magenta-subtlest-pressed: #aa2c6f; /** État pressé de background.accent.magenta.subtlest.default. */
+    --background-accent-magenta-subtlest-default: #47102d; /** Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. */
+    --background-accent-magenta-subtlest-hovered: #762550; /** État survolé de background.accent.magenta.subtlest.default. */
+    --background-accent-magenta-subtlest-pressed: #8d275d; /** État pressé de background.accent.magenta.subtlest.default. */
     --background-accent-magenta-subtle-default: #8d275d; /** Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default. */
     --background-accent-magenta-subtle-hovered: #aa2c6f; /** État survolé de background.accent.magenta.subtle.default. */
     --background-accent-magenta-subtle-pressed: #c63c8a; /** État pressé de background.accent.magenta.subtle.default. */
@@ -2447,9 +2447,9 @@
     --background-accent-magenta-boldest-default: #f6d4eb; /** Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. */
     --background-accent-magenta-boldest-hovered: #f9eaf5; /** État survolé de background.accent.magenta.boldest.default. */
     --background-accent-magenta-boldest-pressed: #fcf3f9; /** État pressé de background.accent.magenta.boldest.default. */
-    --background-accent-blue-grey-subtlest-default: #2c374b; /** Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. */
-    --background-accent-blue-grey-subtlest-hovered: #32415a; /** État survolé de background.accent.blue-grey.subtlest.default. */
-    --background-accent-blue-grey-subtlest-pressed: #384b6c; /** État pressé de background.accent.blue-grey.subtlest.default. */
+    --background-accent-blue-grey-subtlest-default: #1e2533; /** Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. */
+    --background-accent-blue-grey-subtlest-hovered: #2c374b; /** État survolé de background.accent.blue-grey.subtlest.default. */
+    --background-accent-blue-grey-subtlest-pressed: #32415a; /** État pressé de background.accent.blue-grey.subtlest.default. */
     --background-accent-blue-grey-subtle-default: #32415a; /** Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default. */
     --background-accent-blue-grey-subtle-hovered: #384b6c; /** État survolé de background.accent.blue-grey.subtle.default. */
     --background-accent-blue-grey-subtle-pressed: #455d84; /** État pressé de background.accent.blue-grey.subtle.default. */
@@ -3252,6 +3252,11 @@
   --avatar-size-xxxlarge-container: var(--size1600); /** Diamètre de l’avatar xxxlarge. */
   --avatar-size-xxxlarge-icon: var(--size800); /** Icône de l’avatar xxxlarge */
   --avatar-opacity-disabled: var(--opacity-disabled); /** Opacité de l’avatar désactivé */
+  --badge-cutout-border-width: var(--size025); /** Épaisseur de l’anneau de découpe qui sépare le badge de l’élément qu’il chevauche. Exemples : Avatar, icône d’un BottomNavItem. */
+  --badge-opacity-disabled: var(--opacity-disabled); /** Opacité d’un badge désactivé, posée sur le badge seul. Pas quand son conteneur est déjà estompé. */
+  --badge-size-dot: var(--size100); /** Diamètre de la pastille du badge low. */
+  --badge-size-height: var(--size200); /** Hauteur du badge high et medium. */
+  --badge-size-min-width: var(--size200); /** Largeur minimale du badge high et medium, pour qu’un seul caractère donne un cercle. */
   --banner-size-icon: var(--size300); /** Largeur et hauteur de l’icône du bandeau */
   --bottom-nav-size-item-icon: var(--size300); /** Icône d’un item */
   --bottom-nav-size-action-container: var(--size700); /** Diamètre du bouton d’action central */
@@ -3331,6 +3336,64 @@
   --avatar-color-selected-text: var(--text-selected-default); /** Initiales de l’avatar sélectionné */
   --avatar-color-selected-icon: var(--icon-selected); /** Icône de l’avatar sélectionné */
   --avatar-radius: var(--radius-round); /** Coin de l’avatar, toujours rond */
+  --badge-color-high-accent-purple-background: var(--background-accent-purple-bold-default); /** Fond du badge high accent purple, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.purple.text. */
+  --badge-color-high-accent-purple-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high accent purple, dans les deux thèmes. */
+  --badge-color-high-accent-teal-background: var(--background-accent-teal-bold-default); /** Fond du badge high accent teal, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.teal.text. */
+  --badge-color-high-accent-teal-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high accent teal, dans les deux thèmes. */
+  --badge-color-high-accent-turquoise-background: var(--background-accent-turquoise-bold-default); /** Fond du badge high accent turquoise, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.turquoise.text. */
+  --badge-color-high-accent-turquoise-text: var(--text-on-light-surface-neutral-boldest-default); /** Libellé posé sur le badge high accent turquoise, dans les deux thèmes. */
+  --badge-color-high-accent-magenta-background: var(--background-accent-magenta-bold-default); /** Fond du badge high accent magenta, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.magenta.text. */
+  --badge-color-high-accent-magenta-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high accent magenta, dans les deux thèmes. */
+  --badge-color-high-accent-blue-grey-background: var(--background-accent-blue-grey-bold-default); /** Fond du badge high accent blue-grey, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.blue-grey.text. */
+  --badge-color-high-accent-blue-grey-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high accent blue-grey, dans les deux thèmes. */
+  --badge-color-high-critical-background: var(--background-critical-bold-default); /** Fond du badge high critical, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.critical.text. */
+  --badge-color-high-critical-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high critical, dans les deux thèmes. */
+  --badge-color-high-information-background: var(--background-information-bold-default); /** Fond du badge high information, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.information.text. */
+  --badge-color-high-information-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high information, dans les deux thèmes. */
+  --badge-color-high-information-inverted-background: var(--background-field-default); /** Fond du badge high information-inverted, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.information-inverted.text. */
+  --badge-color-high-information-inverted-text: var(--text-information-bold-default); /** Libellé posé sur le badge high information-inverted, dans les deux thèmes. */
+  --badge-color-high-neutral-background: var(--background-neutral-bold-default); /** Fond du badge high neutral, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.neutral.text. */
+  --badge-color-high-neutral-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high neutral, dans les deux thèmes. */
+  --badge-color-high-success-background: var(--background-success-bold-default); /** Fond du badge high success, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.success.text. */
+  --badge-color-high-success-text: var(--text-on-dark-surface-neutral-boldest-default); /** Libellé posé sur le badge high success, dans les deux thèmes. */
+  --badge-color-high-warning-background: var(--background-warning-bold-default); /** Fond du badge high warning, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.warning.text. */
+  --badge-color-high-warning-text: var(--text-on-light-surface-neutral-boldest-default); /** Libellé posé sur le badge high warning, dans les deux thèmes. */
+  --badge-color-low-accent-purple-icon: var(--icon-accent-purple); /** Pastille du badge low accent purple, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-accent-teal-icon: var(--icon-accent-teal); /** Pastille du badge low accent teal, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-accent-turquoise-icon: var(--icon-accent-turquoise); /** Pastille du badge low accent turquoise, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-accent-magenta-icon: var(--icon-accent-magenta); /** Pastille du badge low accent magenta, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-accent-blue-grey-icon: var(--icon-accent-blue-grey); /** Pastille du badge low accent blue-grey, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-critical-icon: var(--icon-critical); /** Pastille du badge low critical, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-information-icon: var(--icon-information); /** Pastille du badge low information, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-information-inverted-background: var(--background-field-default); /** Pastille du badge low information-inverted, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-neutral-icon: var(--icon-neutral-bold); /** Pastille du badge low neutral, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-success-icon: var(--icon-success); /** Pastille du badge low success, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-low-warning-icon: var(--icon-warning); /** Pastille du badge low warning, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. */
+  --badge-color-medium-accent-purple-background: var(--background-accent-purple-subtlest-default); /** Fond du badge medium accent purple, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.purple.text. */
+  --badge-color-medium-accent-purple-text: var(--text-accent-purple-bold-default); /** Libellé posé sur le badge medium accent purple. */
+  --badge-color-medium-accent-teal-background: var(--background-accent-teal-subtlest-default); /** Fond du badge medium accent teal, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.teal.text. */
+  --badge-color-medium-accent-teal-text: var(--text-accent-teal-bold-default); /** Libellé posé sur le badge medium accent teal. */
+  --badge-color-medium-accent-turquoise-background: var(--background-accent-turquoise-subtlest-default); /** Fond du badge medium accent turquoise, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.turquoise.text. */
+  --badge-color-medium-accent-turquoise-text: var(--text-accent-turquoise-bold-default); /** Libellé posé sur le badge medium accent turquoise. */
+  --badge-color-medium-accent-magenta-background: var(--background-accent-magenta-subtlest-default); /** Fond du badge medium accent magenta, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.magenta.text. */
+  --badge-color-medium-accent-magenta-text: var(--text-accent-magenta-bold-default); /** Libellé posé sur le badge medium accent magenta. */
+  --badge-color-medium-accent-blue-grey-background: var(--background-accent-blue-grey-subtlest-default); /** Fond du badge medium accent blue-grey, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.blue-grey.text. */
+  --badge-color-medium-accent-blue-grey-text: var(--text-accent-blue-grey-bold-default); /** Libellé posé sur le badge medium accent blue-grey. */
+  --badge-color-medium-critical-background: var(--background-critical-subtlest-default); /** Fond du badge medium critical, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.critical.text. */
+  --badge-color-medium-critical-text: var(--text-critical-bold-default); /** Libellé posé sur le badge medium critical. */
+  --badge-color-medium-information-background: var(--background-information-subtlest-default); /** Fond du badge medium information, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.information.text. */
+  --badge-color-medium-information-text: var(--text-information-bold-default); /** Libellé posé sur le badge medium information. */
+  --badge-color-medium-information-inverted-background: var(--background-field-default); /** Fond du badge medium information-inverted, compteur plus discret que high. Exemple : compteur d’un ToggleButton sélectionné. Texte en badge.color.medium.information-inverted.text. */
+  --badge-color-medium-information-inverted-text: var(--text-selected-default); /** Libellé posé sur le badge medium information-inverted. */
+  --badge-color-medium-neutral-background: var(--background-neutral-subtle-default); /** Fond du badge medium neutral, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.neutral.text. */
+  --badge-color-medium-neutral-text: var(--text-neutral-boldest-default); /** Libellé posé sur le badge medium neutral. */
+  --badge-color-medium-success-background: var(--background-success-subtlest-default); /** Fond du badge medium success, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.success.text. */
+  --badge-color-medium-success-text: var(--text-success-bold-default); /** Libellé posé sur le badge medium success. */
+  --badge-color-medium-warning-background: var(--background-warning-subtlest-default); /** Fond du badge medium warning, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.warning.text. */
+  --badge-color-medium-warning-text: var(--text-neutral-boldest-default); /** Libellé posé sur le badge medium warning. */
+  --badge-cutout-color-surface: var(--surface-default); /** Couleur de l’anneau de découpe, celle de la surface sous le badge. Un conteneur sur une autre surface la redéfinit. Exemples : Popover, Drawer, ModalDialog. */
+  --badge-radius: var(--radius-round); /** Coins du badge, pilule pour high et medium, cercle pour low. */
+  --badge-spacing-padding-x: var(--space075); /** Marge horizontale du libellé dans le badge high et medium. */
   --banner-color-warning-background: var(--background-warning-bold-default); /** Fond du bandeau warning. Texte en banner.color.warning.text. */
   --banner-color-warning-text: var(--text-on-light-surface-neutral-boldest-default); /** Message du bandeau warning, foncé fixe pour rester lisible sur le fond warning. */
   --banner-color-warning-icon: var(--icon-on-light-surface); /** Icône contextuelle du bandeau warning */
@@ -3421,7 +3484,7 @@
   --button-color-contained-accent-turquoise-background-default: var(--background-accent-turquoise-bold-default); /** Fond au repos du bouton contained accent-turquoise. Texte en button.color.contained.accent-turquoise.text.default. */
   --button-color-contained-accent-turquoise-background-hovered: var(--background-accent-turquoise-bold-hovered); /** État survolé de button.color.contained.accent-turquoise.background.default. */
   --button-color-contained-accent-turquoise-background-pressed: var(--background-accent-turquoise-bold-pressed); /** État pressé de button.color.contained.accent-turquoise.background.default. */
-  --button-color-contained-accent-turquoise-text-default: var(--text-on-dark-surface-neutral-boldest-default); /** Texte au repos du bouton contained accent-turquoise. */
+  --button-color-contained-accent-turquoise-text-default: var(--text-on-light-surface-neutral-boldest-default); /** Texte au repos du bouton contained accent-turquoise. */
   --button-color-contained-accent-magenta-background-default: var(--background-accent-magenta-bold-default); /** Fond au repos du bouton contained accent-magenta. Texte en button.color.contained.accent-magenta.text.default. */
   --button-color-contained-accent-magenta-background-hovered: var(--background-accent-magenta-bold-hovered); /** État survolé de button.color.contained.accent-magenta.background.default. */
   --button-color-contained-accent-magenta-background-pressed: var(--background-accent-magenta-bold-pressed); /** État pressé de button.color.contained.accent-magenta.background.default. */
@@ -3692,8 +3755,8 @@
   --card-color-bold-accent-turquoise-background-default: var(--background-accent-turquoise-bold-default); /** Fond de la carte bold accent turquoise au repos. Texte en card.color.bold.accent.turquoise.text. */
   --card-color-bold-accent-turquoise-background-hovered: var(--background-accent-turquoise-bold-hovered); /** État survolé de card.color.bold.accent.turquoise.background.default. */
   --card-color-bold-accent-turquoise-background-pressed: var(--background-accent-turquoise-bold-pressed); /** État pressé de card.color.bold.accent.turquoise.background.default. */
-  --card-color-bold-accent-turquoise-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. */
-  --card-color-bold-accent-turquoise-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent turquoise, dans les deux thèmes. */
+  --card-color-bold-accent-turquoise-icon: var(--icon-on-light-surface); /** Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. */
+  --card-color-bold-accent-turquoise-text: var(--text-on-light-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent turquoise, dans les deux thèmes. */
   --card-color-bold-accent-magenta-background-default: var(--background-accent-magenta-bold-default); /** Fond de la carte bold accent magenta au repos. Texte en card.color.bold.accent.magenta.text. */
   --card-color-bold-accent-magenta-background-hovered: var(--background-accent-magenta-bold-hovered); /** État survolé de card.color.bold.accent.magenta.background.default. */
   --card-color-bold-accent-magenta-background-pressed: var(--background-accent-magenta-bold-pressed); /** État pressé de card.color.bold.accent.magenta.background.default. */

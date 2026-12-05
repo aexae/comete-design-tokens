@@ -10,13 +10,14 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { orderViolations } from "../scripts/token-order.js";
 
-const COMPLIANT = ["card", "illustration"];
+const COMPLIANT = ["badge", "card", "illustration"];
 
 /**
  * Enfants déclarés de chaque famille conforme. Seuls eux peuvent précéder la catégorie :
  * une variante (apparence, couleur, taille) se place après elle.
  */
 const CHILDREN: Record<string, string[]> = {
+  badge: ["cutout"],
   card: ["drag-handle", "skeleton"],
   illustration: ["backdrop", "device", "object", "result", "screen", "stroke"],
 };

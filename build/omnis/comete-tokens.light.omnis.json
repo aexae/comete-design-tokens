@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.77.0",
+ "version": "0.78.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -502,8 +502,8 @@
   "backgroundAccentTurquoiseSubtleHovered": 16383802,
   "backgroundAccentTurquoiseSubtlePressed": 15728384,
   "backgroundAccentTurquoiseBoldDefault": 11646720,
-  "backgroundAccentTurquoiseBoldHovered": 9277696,
-  "backgroundAccentTurquoiseBoldPressed": 7434752,
+  "backgroundAccentTurquoiseBoldHovered": 14017024,
+  "backgroundAccentTurquoiseBoldPressed": 15728384,
   "backgroundAccentTurquoiseBoldestDefault": 7434752,
   "backgroundAccentTurquoiseBoldestHovered": 6118660,
   "backgroundAccentTurquoiseBoldestPressed": 3815168,
@@ -757,21 +757,21 @@
   "textAccentTealBoldestPressed": 4008719,
   "textAccentTealHovered": 6901793,
   "textAccentTealPressed": 5915423,
-  "textAccentTurquoiseDefault": 9277696,
+  "textAccentTurquoiseDefault": 7434752,
   "textAccentTurquoiseSubtlestDefault": 14017024,
   "textAccentTurquoiseSubtlestHovered": 11646720,
   "textAccentTurquoiseSubtlestPressed": 9277696,
   "textAccentTurquoiseSubtleDefault": 11646720,
   "textAccentTurquoiseSubtleHovered": 9277696,
   "textAccentTurquoiseSubtlePressed": 7434752,
-  "textAccentTurquoiseBoldDefault": 9277696,
-  "textAccentTurquoiseBoldHovered": 7434752,
-  "textAccentTurquoiseBoldPressed": 6118660,
-  "textAccentTurquoiseBoldestDefault": 7434752,
-  "textAccentTurquoiseBoldestHovered": 6118660,
+  "textAccentTurquoiseBoldDefault": 7434752,
+  "textAccentTurquoiseBoldHovered": 6118660,
+  "textAccentTurquoiseBoldPressed": 3815168,
+  "textAccentTurquoiseBoldestDefault": 6118660,
+  "textAccentTurquoiseBoldestHovered": 3815168,
   "textAccentTurquoiseBoldestPressed": 3815168,
-  "textAccentTurquoiseHovered": 7434752,
-  "textAccentTurquoisePressed": 6118660,
+  "textAccentTurquoiseHovered": 6118660,
+  "textAccentTurquoisePressed": 3815168,
   "textAccentMagentaDefault": 7285930,
   "textAccentMagentaSubtlestDefault": 11297498,
   "textAccentMagentaSubtlestHovered": 9059526,
@@ -1326,7 +1326,7 @@
   "avatarColorAccentTurquoiseBackgroundDefault": 16580544,
   "avatarColorAccentTurquoiseBackgroundHovered": 16514945,
   "avatarColorAccentTurquoiseBackgroundPressed": 16383802,
-  "avatarColorAccentTurquoiseText": 7434752,
+  "avatarColorAccentTurquoiseText": 6118660,
   "avatarColorAccentTurquoiseIcon": 9277696,
   "avatarColorAccentMagentaBackgroundDefault": 16116473,
   "avatarColorAccentMagentaBackgroundHovered": 15455478,
@@ -1357,6 +1357,69 @@
   "avatarSizeXxxlargeIcon": 64,
   "avatarRadius": 1024,
   "avatarOpacityDisabled": 0.38,
+  "badgeColorHighAccentPurpleBackground": 13000046,
+  "badgeColorHighAccentPurpleText": 16777215,
+  "badgeColorHighAccentTealBackground": 10384668,
+  "badgeColorHighAccentTealText": 16777215,
+  "badgeColorHighAccentTurquoiseBackground": 11646720,
+  "badgeColorHighAccentTurquoiseText": 2894373,
+  "badgeColorHighAccentMagentaBackground": 9059526,
+  "badgeColorHighAccentMagentaText": 16777215,
+  "badgeColorHighAccentBlueGreyBackground": 8674629,
+  "badgeColorHighAccentBlueGreyText": 16777215,
+  "badgeColorHighCriticalBackground": 2171361,
+  "badgeColorHighCriticalText": 16777215,
+  "badgeColorHighInformationBackground": 14185984,
+  "badgeColorHighInformationText": 16777215,
+  "badgeColorHighInformationInvertedBackground": 16777215,
+  "badgeColorHighInformationInvertedText": 11558912,
+  "badgeColorHighNeutralBackground": 5986377,
+  "badgeColorHighNeutralText": 16777215,
+  "badgeColorHighSuccessBackground": 5076992,
+  "badgeColorHighSuccessText": 16777215,
+  "badgeColorHighWarningBackground": 3783166,
+  "badgeColorHighWarningText": 2894373,
+  "badgeColorLowAccentPurpleIcon": 13000046,
+  "badgeColorLowAccentTealIcon": 10384668,
+  "badgeColorLowAccentTurquoiseIcon": 9277696,
+  "badgeColorLowAccentMagentaIcon": 9059526,
+  "badgeColorLowAccentBlueGreyIcon": 10450264,
+  "badgeColorLowCriticalIcon": 2171361,
+  "badgeColorLowInformationIcon": 14185984,
+  "badgeColorLowInformationInvertedBackground": 16777215,
+  "badgeColorLowNeutralIcon": 5986377,
+  "badgeColorLowSuccessIcon": 5076992,
+  "badgeColorLowWarningIcon": 1068956,
+  "badgeColorMediumAccentPurpleBackground": 16378086,
+  "badgeColorMediumAccentPurpleText": 11685214,
+  "badgeColorMediumAccentTealBackground": 16314837,
+  "badgeColorMediumAccentTealText": 8413214,
+  "badgeColorMediumAccentTurquoiseBackground": 16580544,
+  "badgeColorMediumAccentTurquoiseText": 7434752,
+  "badgeColorMediumAccentMagentaBackground": 16116473,
+  "badgeColorMediumAccentMagentaText": 7285930,
+  "badgeColorMediumAccentBlueGreyBackground": 16051690,
+  "badgeColorMediumAccentBlueGreyText": 7097144,
+  "badgeColorMediumCriticalBackground": 14803455,
+  "badgeColorMediumCriticalText": 1513406,
+  "badgeColorMediumInformationBackground": 16773597,
+  "badgeColorMediumInformationText": 11558912,
+  "badgeColorMediumInformationInvertedBackground": 16777215,
+  "badgeColorMediumInformationInvertedText": 11162659,
+  "badgeColorMediumNeutralBackground": 15658474,
+  "badgeColorMediumNeutralText": 2894373,
+  "badgeColorMediumSuccessBackground": 14875600,
+  "badgeColorMediumSuccessText": 5076992,
+  "badgeColorMediumWarningBackground": 13956863,
+  "badgeColorMediumWarningText": 2894373,
+  "badgeCutoutBorderWidth": 2,
+  "badgeCutoutColorSurface": 16777215,
+  "badgeOpacityDisabled": 0.38,
+  "badgeRadius": 1024,
+  "badgeSizeDot": 8,
+  "badgeSizeHeight": 16,
+  "badgeSizeMinWidth": 16,
+  "badgeSpacingPaddingX": 6,
   "bannerColorWarningBackground": 3783166,
   "bannerColorWarningText": 2894373,
   "bannerColorWarningIcon": 2894373,
@@ -1453,9 +1516,9 @@
   "buttonColorContainedAccentTealBackgroundPressed": 6901793,
   "buttonColorContainedAccentTealTextDefault": 16777215,
   "buttonColorContainedAccentTurquoiseBackgroundDefault": 11646720,
-  "buttonColorContainedAccentTurquoiseBackgroundHovered": 9277696,
-  "buttonColorContainedAccentTurquoiseBackgroundPressed": 7434752,
-  "buttonColorContainedAccentTurquoiseTextDefault": 16777215,
+  "buttonColorContainedAccentTurquoiseBackgroundHovered": 14017024,
+  "buttonColorContainedAccentTurquoiseBackgroundPressed": 15728384,
+  "buttonColorContainedAccentTurquoiseTextDefault": 2894373,
   "buttonColorContainedAccentMagentaBackgroundDefault": 9059526,
   "buttonColorContainedAccentMagentaBackgroundHovered": 7285930,
   "buttonColorContainedAccentMagentaBackgroundPressed": 6104973,
@@ -1513,7 +1576,7 @@
   "buttonColorOutlinedAccentTealBackgroundHovered": 15917999,
   "buttonColorOutlinedAccentTealBackgroundPressed": 15191673,
   "buttonColorOutlinedAccentTurquoiseBorderDefault": 14017024,
-  "buttonColorOutlinedAccentTurquoiseTextDefault": 9277696,
+  "buttonColorOutlinedAccentTurquoiseTextDefault": 7434752,
   "buttonColorOutlinedAccentTurquoiseBackgroundHovered": 16514945,
   "buttonColorOutlinedAccentTurquoiseBackgroundPressed": 16383802,
   "buttonColorOutlinedAccentMagentaBorderDefault": 11297498,
@@ -1560,7 +1623,7 @@
   "buttonColorSubtleAccentTealTextDefault": 8413214,
   "buttonColorSubtleAccentTealBackgroundHovered": 15917999,
   "buttonColorSubtleAccentTealBackgroundPressed": 15191673,
-  "buttonColorSubtleAccentTurquoiseTextDefault": 9277696,
+  "buttonColorSubtleAccentTurquoiseTextDefault": 7434752,
   "buttonColorSubtleAccentTurquoiseBackgroundHovered": 16514945,
   "buttonColorSubtleAccentTurquoiseBackgroundPressed": 16383802,
   "buttonColorSubtleAccentMagentaTextDefault": 7285930,
@@ -1605,9 +1668,9 @@
   "buttonColorLinkAccentTealTextDefault": 8413214,
   "buttonColorLinkAccentTealTextHovered": 6901793,
   "buttonColorLinkAccentTealTextPressed": 5915423,
-  "buttonColorLinkAccentTurquoiseTextDefault": 9277696,
-  "buttonColorLinkAccentTurquoiseTextHovered": 7434752,
-  "buttonColorLinkAccentTurquoiseTextPressed": 6118660,
+  "buttonColorLinkAccentTurquoiseTextDefault": 7434752,
+  "buttonColorLinkAccentTurquoiseTextHovered": 6118660,
+  "buttonColorLinkAccentTurquoiseTextPressed": 3815168,
   "buttonColorLinkAccentMagentaTextDefault": 7285930,
   "buttonColorLinkAccentMagentaTextHovered": 6104973,
   "buttonColorLinkAccentMagentaTextPressed": 5252470,
@@ -1650,9 +1713,9 @@
   "buttonColorLinkSubtleAccentTealTextDefault": 8413214,
   "buttonColorLinkSubtleAccentTealTextHovered": 6901793,
   "buttonColorLinkSubtleAccentTealTextPressed": 5915423,
-  "buttonColorLinkSubtleAccentTurquoiseTextDefault": 9277696,
-  "buttonColorLinkSubtleAccentTurquoiseTextHovered": 7434752,
-  "buttonColorLinkSubtleAccentTurquoiseTextPressed": 6118660,
+  "buttonColorLinkSubtleAccentTurquoiseTextDefault": 7434752,
+  "buttonColorLinkSubtleAccentTurquoiseTextHovered": 6118660,
+  "buttonColorLinkSubtleAccentTurquoiseTextPressed": 3815168,
   "buttonColorLinkSubtleAccentMagentaTextDefault": 7285930,
   "buttonColorLinkSubtleAccentMagentaTextHovered": 6104973,
   "buttonColorLinkSubtleAccentMagentaTextPressed": 5252470,
@@ -1731,10 +1794,10 @@
   "cardColorBoldAccentTealIcon": 16777215,
   "cardColorBoldAccentTealText": 16777215,
   "cardColorBoldAccentTurquoiseBackgroundDefault": 11646720,
-  "cardColorBoldAccentTurquoiseBackgroundHovered": 9277696,
-  "cardColorBoldAccentTurquoiseBackgroundPressed": 7434752,
-  "cardColorBoldAccentTurquoiseIcon": 16777215,
-  "cardColorBoldAccentTurquoiseText": 16777215,
+  "cardColorBoldAccentTurquoiseBackgroundHovered": 14017024,
+  "cardColorBoldAccentTurquoiseBackgroundPressed": 15728384,
+  "cardColorBoldAccentTurquoiseIcon": 2894373,
+  "cardColorBoldAccentTurquoiseText": 2894373,
   "cardColorBoldAccentMagentaBackgroundDefault": 9059526,
   "cardColorBoldAccentMagentaBackgroundHovered": 7285930,
   "cardColorBoldAccentMagentaBackgroundPressed": 6104973,
@@ -8835,6 +8898,321 @@
   {
    "name": "avatarOpacityDisabled",
    "type": "number",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentPurpleBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentPurpleText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentTealBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentTealText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentTurquoiseBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentTurquoiseText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentMagentaBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentMagentaText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentBlueGreyBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighAccentBlueGreyText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighCriticalBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighCriticalText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighInformationBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighInformationText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighInformationInvertedBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighInformationInvertedText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighNeutralBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighNeutralText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighSuccessBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighSuccessText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighWarningBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorHighWarningText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowAccentPurpleIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowAccentTealIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowAccentTurquoiseIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowAccentMagentaIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowAccentBlueGreyIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowCriticalIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowInformationIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowInformationInvertedBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowNeutralIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowSuccessIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorLowWarningIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentPurpleBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentPurpleText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentTealBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentTealText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentTurquoiseBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentTurquoiseText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentMagentaBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentMagentaText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentBlueGreyBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumAccentBlueGreyText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumCriticalBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumCriticalText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumInformationBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumInformationText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumInformationInvertedBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumInformationInvertedText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumNeutralBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumNeutralText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumSuccessBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumSuccessText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumWarningBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeColorMediumWarningText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeCutoutBorderWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "badgeCutoutColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "badgeOpacityDisabled",
+   "type": "number",
+   "tier": "component"
+  },
+  {
+   "name": "badgeRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "badgeSizeDot",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "badgeSizeHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "badgeSizeMinWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "badgeSpacingPaddingX",
+   "type": "dimension",
    "tier": "component"
   },
   {

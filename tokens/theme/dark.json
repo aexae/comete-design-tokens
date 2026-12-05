@@ -637,7 +637,7 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{green.900}",
+          "$value": "{green.950}",
           "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
@@ -655,12 +655,12 @@
         },
         "hovered": {
           "$type": "color",
-          "$value": "{green.800}",
+          "$value": "{green.900}",
           "$description": "État survolé de background.success.subtlest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{green.700}",
+          "$value": "{green.800}",
           "$description": "État pressé de background.success.subtlest.default."
         }
       },
@@ -757,7 +757,7 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{orange.900}",
+          "$value": "{orange.950}",
           "$description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
@@ -775,12 +775,12 @@
         },
         "hovered": {
           "$type": "color",
-          "$value": "{orange.800}",
+          "$value": "{orange.900}",
           "$description": "État survolé de background.warning.subtlest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{orange.700}",
+          "$value": "{orange.800}",
           "$description": "État pressé de background.warning.subtlest.default."
         }
       },
@@ -877,7 +877,7 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{red.900}",
+          "$value": "{red.950}",
           "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
@@ -895,12 +895,12 @@
         },
         "hovered": {
           "$type": "color",
-          "$value": "{red.800}",
+          "$value": "{red.900}",
           "$description": "État survolé de background.critical.subtlest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{red.700}",
+          "$value": "{red.800}",
           "$description": "État pressé de background.critical.subtlest.default."
         }
       },
@@ -997,7 +997,7 @@
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{blue.900}",
+          "$value": "{blue.950}",
           "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
@@ -1015,12 +1015,12 @@
         },
         "hovered": {
           "$type": "color",
-          "$value": "{blue.800}",
+          "$value": "{blue.900}",
           "$description": "État survolé de background.information.subtlest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{blue.700}",
+          "$value": "{blue.800}",
           "$description": "État pressé de background.information.subtlest.default."
         }
       },
@@ -1118,7 +1118,7 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{purple.900}",
+            "$value": "{purple.950}",
             "$description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
@@ -1136,12 +1136,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{purple.800}",
+            "$value": "{purple.900}",
             "$description": "État survolé de background.accent.purple.subtlest.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{purple.700}",
+            "$value": "{purple.800}",
             "$description": "État pressé de background.accent.purple.subtlest.default."
           }
         },
@@ -1237,7 +1237,7 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{teal.900}",
+            "$value": "{teal.950}",
             "$description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
@@ -1255,12 +1255,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{teal.800}",
+            "$value": "{teal.900}",
             "$description": "État survolé de background.accent.teal.subtlest.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{teal.700}",
+            "$value": "{teal.800}",
             "$description": "État pressé de background.accent.teal.subtlest.default."
           }
         },
@@ -1296,7 +1296,7 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{teal.500}",
+            "$value": "{teal.600}",
             "$description": "Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
@@ -1313,12 +1313,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{teal.400}",
+            "$value": "{teal.500}",
             "$description": "État survolé de background.accent.teal.bold.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{teal.300}",
+            "$value": "{teal.400}",
             "$description": "État pressé de background.accent.teal.bold.default."
           }
         },
@@ -1356,7 +1356,7 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.900}",
+            "$value": "{turquoise.950}",
             "$description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
@@ -1374,12 +1374,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{turquoise.800}",
+            "$value": "{turquoise.900}",
             "$description": "État survolé de background.accent.turquoise.subtlest.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{turquoise.700}",
+            "$value": "{turquoise.800}",
             "$description": "État pressé de background.accent.turquoise.subtlest.default."
           }
         },
@@ -1416,15 +1416,15 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.600}",
-            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.on-dark-surface.neutral.boldest.default"
+                    "text.on-light-surface.neutral.boldest.default"
                   ],
                   "icon": [
-                    "icon.on-dark-surface"
+                    "icon.on-light-surface"
                   ]
                 }
               }
@@ -1475,7 +1475,7 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{magenta.900}",
+            "$value": "{magenta.950}",
             "$description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
@@ -1493,12 +1493,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{magenta.800}",
+            "$value": "{magenta.900}",
             "$description": "État survolé de background.accent.magenta.subtlest.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{magenta.700}",
+            "$value": "{magenta.800}",
             "$description": "État pressé de background.accent.magenta.subtlest.default."
           }
         },
@@ -1594,7 +1594,7 @@
         "subtlest": {
           "default": {
             "$type": "color",
-            "$value": "{blue-grey.900}",
+            "$value": "{blue-grey.950}",
             "$description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
@@ -1612,12 +1612,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{blue-grey.800}",
+            "$value": "{blue-grey.900}",
             "$description": "État survolé de background.accent.blue-grey.subtlest.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{blue-grey.700}",
+            "$value": "{blue-grey.800}",
             "$description": "État pressé de background.accent.blue-grey.subtlest.default."
           }
         },

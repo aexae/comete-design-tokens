@@ -1,4 +1,4 @@
-# Tokens Comète 0.77.0
+# Tokens Comète 0.78.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -86,9 +86,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.selected.bold.default` | `--background-selected-bold-default` | `#2354aa` | `#c1e3fc` | Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default. |
 | `background.selected.bold.hovered` | `--background-selected-bold-hovered` | `#224986` | `#dceefd` | État survolé de background.selected.bold.default. |
 | `background.selected.bold.pressed` | `--background-selected-bold-pressed` | `#1e3661` | `#f0f8fe` | État pressé de background.selected.bold.default. |
-| `background.success.subtlest.default` | `--background-success-subtlest-default` | `#d0fbe2` | `#245041` | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. |
-| `background.success.subtlest.hovered` | `--background-success-subtlest-hovered` | `#a4f6ca` | `#036240` | État survolé de background.success.subtlest.default. |
-| `background.success.subtlest.pressed` | `--background-success-subtlest-pressed` | `#6aebae` | `#00784d` | État pressé de background.success.subtlest.default. |
+| `background.success.subtlest.default` | `--background-success-subtlest-default` | `#d0fbe2` | `#0e2d24` | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. |
+| `background.success.subtlest.hovered` | `--background-success-subtlest-hovered` | `#a4f6ca` | `#245041` | État survolé de background.success.subtlest.default. |
+| `background.success.subtlest.pressed` | `--background-success-subtlest-pressed` | `#6aebae` | `#036240` | État pressé de background.success.subtlest.default. |
 | `background.success.subtle.default` | `--background-success-subtle-default` | `#a4f6ca` | `#036240` | Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default. |
 | `background.success.subtle.hovered` | `--background-success-subtle-hovered` | `#6aebae` | `#00784d` | État survolé de background.success.subtle.default. |
 | `background.success.subtle.pressed` | `--background-success-subtle-pressed` | `#2fd88e` | `#009b60` | État pressé de background.success.subtle.default. |
@@ -98,9 +98,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.success.boldest.default` | `--background-success-boldest-default` | `#036240` | `#a4f6ca` | Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. |
 | `background.success.boldest.hovered` | `--background-success-boldest-hovered` | `#245041` | `#d0fbe2` | État survolé de background.success.boldest.default. |
 | `background.success.boldest.pressed` | `--background-success-boldest-pressed` | `#0e2d24` | `#ebfef4` | État pressé de background.success.boldest.default. |
-| `background.warning.subtlest.default` | `--background-warning-subtlest-default` | `#fff6d4` | `#7e4210` | Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. |
-| `background.warning.subtlest.hovered` | `--background-warning-subtlest-hovered` | `#ffe8a9` | `#9c4f10` | État survolé de background.warning.subtlest.default. |
-| `background.warning.subtlest.pressed` | `--background-warning-subtlest-pressed` | `#ffd672` | `#c56509` | État pressé de background.warning.subtlest.default. |
+| `background.warning.subtlest.default` | `--background-warning-subtlest-default` | `#fff6d4` | `#441f06` | Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. |
+| `background.warning.subtlest.hovered` | `--background-warning-subtlest-hovered` | `#ffe8a9` | `#7e4210` | État survolé de background.warning.subtlest.default. |
+| `background.warning.subtlest.pressed` | `--background-warning-subtlest-pressed` | `#ffd672` | `#9c4f10` | État pressé de background.warning.subtlest.default. |
 | `background.warning.subtle.default` | `--background-warning-subtle-default` | `#ffe8a9` | `#9c4f10` | Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default. |
 | `background.warning.subtle.hovered` | `--background-warning-subtle-hovered` | `#ffd672` | `#c56509` | État survolé de background.warning.subtle.default. |
 | `background.warning.subtle.pressed` | `--background-warning-subtle-pressed` | `#feb939` | `#f68909` | État pressé de background.warning.subtle.default. |
@@ -110,9 +110,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.warning.boldest.default` | `--background-warning-boldest-default` | `#9c4f10` | `#ffe8a9` | Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. |
 | `background.warning.boldest.hovered` | `--background-warning-boldest-hovered` | `#7e4210` | `#fff6d4` | État survolé de background.warning.boldest.default. |
 | `background.warning.boldest.pressed` | `--background-warning-boldest-pressed` | `#441f06` | `#fffbed` | État pressé de background.warning.boldest.default. |
-| `background.critical.subtlest.default` | `--background-critical-subtlest-default` | `#ffe1e1` | `#821a1a` | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. |
-| `background.critical.subtlest.hovered` | `--background-critical-subtlest-hovered` | `#ffc8c8` | `#9d1717` | État survolé de background.critical.subtlest.default. |
-| `background.critical.subtlest.pressed` | `--background-critical-subtlest-pressed` | `#ffa2a2` | `#be1717` | État pressé de background.critical.subtlest.default. |
+| `background.critical.subtlest.default` | `--background-critical-subtlest-default` | `#ffe1e1` | `#2e1717` | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. |
+| `background.critical.subtlest.hovered` | `--background-critical-subtlest-hovered` | `#ffc8c8` | `#821a1a` | État survolé de background.critical.subtlest.default. |
+| `background.critical.subtlest.pressed` | `--background-critical-subtlest-pressed` | `#ffa2a2` | `#9d1717` | État pressé de background.critical.subtlest.default. |
 | `background.critical.subtle.default` | `--background-critical-subtle-default` | `#ffc8c8` | `#9d1717` | Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default. |
 | `background.critical.subtle.hovered` | `--background-critical-subtle-hovered` | `#ffa2a2` | `#be1717` | État survolé de background.critical.subtle.default. |
 | `background.critical.subtle.pressed` | `--background-critical-subtle-pressed` | `#fc6d6d` | `#e12121` | État pressé de background.critical.subtle.default. |
@@ -122,9 +122,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.critical.boldest.default` | `--background-critical-boldest-default` | `#9d1717` | `#ffc8c8` | Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. |
 | `background.critical.boldest.hovered` | `--background-critical-boldest-hovered` | `#821a1a` | `#ffe1e1` | État survolé de background.critical.boldest.default. |
 | `background.critical.boldest.pressed` | `--background-critical-boldest-pressed` | `#2e1717` | `#fef2f2` | État pressé de background.critical.boldest.default. |
-| `background.information.subtlest.default` | `--background-information-subtlest-default` | `#ddf1ff` | `#034477` | Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. |
-| `background.information.subtlest.hovered` | `--background-information-subtlest-hovered` | `#b4e3ff` | `#005391` | État survolé de background.information.subtlest.default. |
-| `background.information.subtlest.pressed` | `--background-information-subtlest-pressed` | `#71cdff` | `#0060b0` | État pressé de background.information.subtlest.default. |
+| `background.information.subtlest.default` | `--background-information-subtlest-default` | `#ddf1ff` | `#023059` | Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. |
+| `background.information.subtlest.hovered` | `--background-information-subtlest-hovered` | `#b4e3ff` | `#034477` | État survolé de background.information.subtlest.default. |
+| `background.information.subtlest.pressed` | `--background-information-subtlest-pressed` | `#71cdff` | `#005391` | État pressé de background.information.subtlest.default. |
 | `background.information.subtle.default` | `--background-information-subtle-default` | `#b4e3ff` | `#005391` | Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default. |
 | `background.information.subtle.hovered` | `--background-information-subtle-hovered` | `#71cdff` | `#0060b0` | État survolé de background.information.subtle.default. |
 | `background.information.subtle.pressed` | `--background-information-subtle-pressed` | `#26b5ff` | `#0076d8` | État pressé de background.information.subtle.default. |
@@ -134,9 +134,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.information.boldest.default` | `--background-information-boldest-default` | `#005391` | `#b4e3ff` | Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. |
 | `background.information.boldest.hovered` | `--background-information-boldest-hovered` | `#034477` | `#ddf1ff` | État survolé de background.information.boldest.default. |
 | `background.information.boldest.pressed` | `--background-information-boldest-pressed` | `#023059` | `#eff8ff` | État pressé de background.information.boldest.default. |
-| `background.accent.purple.subtlest.default` | `--background-accent-purple-subtlest-default` | `#e6e8f9` | `#453d72` | Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. |
-| `background.accent.purple.subtlest.hovered` | `--background-accent-purple-subtlest-hovered` | `#d1d4f4` | `#51458e` | État survolé de background.accent.purple.subtlest.default. |
-| `background.accent.purple.subtlest.pressed` | `--background-accent-purple-subtlest-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de background.accent.purple.subtlest.default. |
+| `background.accent.purple.subtlest.default` | `--background-accent-purple-subtlest-default` | `#e6e8f9` | `#292442` | Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. |
+| `background.accent.purple.subtlest.hovered` | `--background-accent-purple-subtlest-hovered` | `#d1d4f4` | `#453d72` | État survolé de background.accent.purple.subtlest.default. |
+| `background.accent.purple.subtlest.pressed` | `--background-accent-purple-subtlest-pressed` | `#b5b8ec` | `#51458e` | État pressé de background.accent.purple.subtlest.default. |
 | `background.accent.purple.subtle.default` | `--background-accent-purple-subtle-default` | `#d1d4f4` | `#51458e` | Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default. |
 | `background.accent.purple.subtle.hovered` | `--background-accent-purple-subtle-hovered` | `#b5b8ec` | `#5e4db2` | État survolé de background.accent.purple.subtle.default. |
 | `background.accent.purple.subtle.pressed` | `--background-accent-purple-subtle-pressed` | `#9897e2` | `#6e5dc6` | État pressé de background.accent.purple.subtle.default. |
@@ -146,33 +146,33 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.purple.boldest.default` | `--background-accent-purple-boldest-default` | `#51458e` | `#d1d4f4` | Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. |
 | `background.accent.purple.boldest.hovered` | `--background-accent-purple-boldest-hovered` | `#453d72` | `#e6e8f9` | État survolé de background.accent.purple.boldest.default. |
 | `background.accent.purple.boldest.pressed` | `--background-accent-purple-boldest-pressed` | `#292442` | `#f3f0ff` | État pressé de background.accent.purple.boldest.default. |
-| `background.accent.teal.subtlest.default` | `--background-accent-teal-subtlest-default` | `#d5f1f8` | `#1f435a` | Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. |
-| `background.accent.teal.subtlest.hovered` | `--background-accent-teal-subtlest-hovered` | `#afe3f2` | `#215069` | État survolé de background.accent.teal.subtlest.default. |
-| `background.accent.teal.subtlest.pressed` | `--background-accent-teal-subtlest-pressed` | `#79cee7` | `#1e6080` | État pressé de background.accent.teal.subtlest.default. |
+| `background.accent.teal.subtlest.default` | `--background-accent-teal-subtlest-default` | `#d5f1f8` | `#0f2b3d` | Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. |
+| `background.accent.teal.subtlest.hovered` | `--background-accent-teal-subtlest-hovered` | `#afe3f2` | `#1f435a` | État survolé de background.accent.teal.subtlest.default. |
+| `background.accent.teal.subtlest.pressed` | `--background-accent-teal-subtlest-pressed` | `#79cee7` | `#215069` | État pressé de background.accent.teal.subtlest.default. |
 | `background.accent.teal.subtle.default` | `--background-accent-teal-subtle-default` | `#afe3f2` | `#215069` | Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default. |
 | `background.accent.teal.subtle.hovered` | `--background-accent-teal-subtle-hovered` | `#79cee7` | `#1e6080` | État survolé de background.accent.teal.subtle.default. |
 | `background.accent.teal.subtle.pressed` | `--background-accent-teal-subtle-pressed` | `#42b2d7` | `#1c759e` | État pressé de background.accent.teal.subtle.default. |
-| `background.accent.teal.bold.default` | `--background-accent-teal-bold-default` | `#1c759e` | `#1f92bb` | Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. |
-| `background.accent.teal.bold.hovered` | `--background-accent-teal-bold-hovered` | `#1e6080` | `#42b2d7` | État survolé de background.accent.teal.bold.default. |
-| `background.accent.teal.bold.pressed` | `--background-accent-teal-bold-pressed` | `#215069` | `#79cee7` | État pressé de background.accent.teal.bold.default. |
+| `background.accent.teal.bold.default` | `--background-accent-teal-bold-default` | `#1c759e` | = | Fond de l’accent teal plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. |
+| `background.accent.teal.bold.hovered` | `--background-accent-teal-bold-hovered` | `#1e6080` | `#1f92bb` | État survolé de background.accent.teal.bold.default. |
+| `background.accent.teal.bold.pressed` | `--background-accent-teal-bold-pressed` | `#215069` | `#42b2d7` | État pressé de background.accent.teal.bold.default. |
 | `background.accent.teal.boldest.default` | `--background-accent-teal-boldest-default` | `#215069` | `#afe3f2` | Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. |
 | `background.accent.teal.boldest.hovered` | `--background-accent-teal-boldest-hovered` | `#1f435a` | `#d5f1f8` | État survolé de background.accent.teal.boldest.default. |
 | `background.accent.teal.boldest.pressed` | `--background-accent-teal-boldest-pressed` | `#0f2b3d` | `#eefafd` | État pressé de background.accent.teal.boldest.default. |
-| `background.accent.turquoise.subtlest.default` | `--background-accent-turquoise-subtlest-default` | `#c0fffc` | `#045d5d` | Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. |
-| `background.accent.turquoise.subtlest.hovered` | `--background-accent-turquoise-subtlest-hovered` | `#81fffb` | `#007271` | État survolé de background.accent.turquoise.subtlest.default. |
-| `background.accent.turquoise.subtlest.pressed` | `--background-accent-turquoise-subtlest-pressed` | `#3afff9` | `#00918d` | État pressé de background.accent.turquoise.subtlest.default. |
+| `background.accent.turquoise.subtlest.default` | `--background-accent-turquoise-subtlest-default` | `#c0fffc` | `#00373a` | Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. |
+| `background.accent.turquoise.subtlest.hovered` | `--background-accent-turquoise-subtlest-hovered` | `#81fffb` | `#045d5d` | État survolé de background.accent.turquoise.subtlest.default. |
+| `background.accent.turquoise.subtlest.pressed` | `--background-accent-turquoise-subtlest-pressed` | `#3afff9` | `#007271` | État pressé de background.accent.turquoise.subtlest.default. |
 | `background.accent.turquoise.subtle.default` | `--background-accent-turquoise-subtle-default` | `#81fffb` | `#007271` | Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default. |
 | `background.accent.turquoise.subtle.hovered` | `--background-accent-turquoise-subtle-hovered` | `#3afff9` | `#00918d` | État survolé de background.accent.turquoise.subtle.default. |
 | `background.accent.turquoise.subtle.pressed` | `--background-accent-turquoise-subtle-pressed` | `#00ffef` | `#00b7b1` | État pressé de background.accent.turquoise.subtle.default. |
-| `background.accent.turquoise.bold.default` | `--background-accent-turquoise-bold-default` | `#00b7b1` | = | Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default. |
-| `background.accent.turquoise.bold.hovered` | `--background-accent-turquoise-bold-hovered` | `#00918d` | `#00e2d5` | État survolé de background.accent.turquoise.bold.default. |
-| `background.accent.turquoise.bold.pressed` | `--background-accent-turquoise-bold-pressed` | `#007271` | `#00ffef` | État pressé de background.accent.turquoise.bold.default. |
+| `background.accent.turquoise.bold.default` | `--background-accent-turquoise-bold-default` | `#00b7b1` | = | Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default. |
+| `background.accent.turquoise.bold.hovered` | `--background-accent-turquoise-bold-hovered` | `#00e2d5` | = | État survolé de background.accent.turquoise.bold.default. |
+| `background.accent.turquoise.bold.pressed` | `--background-accent-turquoise-bold-pressed` | `#00ffef` | = | État pressé de background.accent.turquoise.bold.default. |
 | `background.accent.turquoise.boldest.default` | `--background-accent-turquoise-boldest-default` | `#007271` | `#81fffb` | Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. |
 | `background.accent.turquoise.boldest.hovered` | `--background-accent-turquoise-boldest-hovered` | `#045d5d` | `#c0fffc` | État survolé de background.accent.turquoise.boldest.default. |
 | `background.accent.turquoise.boldest.pressed` | `--background-accent-turquoise-boldest-pressed` | `#00373a` | `#edfffd` | État pressé de background.accent.turquoise.boldest.default. |
-| `background.accent.magenta.subtlest.default` | `--background-accent-magenta-subtlest-default` | `#f9eaf5` | `#762550` | Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. |
-| `background.accent.magenta.subtlest.hovered` | `--background-accent-magenta-subtlest-hovered` | `#f6d4eb` | `#8d275d` | État survolé de background.accent.magenta.subtlest.default. |
-| `background.accent.magenta.subtlest.pressed` | `--background-accent-magenta-subtlest-pressed` | `#efb2da` | `#aa2c6f` | État pressé de background.accent.magenta.subtlest.default. |
+| `background.accent.magenta.subtlest.default` | `--background-accent-magenta-subtlest-default` | `#f9eaf5` | `#47102d` | Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. |
+| `background.accent.magenta.subtlest.hovered` | `--background-accent-magenta-subtlest-hovered` | `#f6d4eb` | `#762550` | État survolé de background.accent.magenta.subtlest.default. |
+| `background.accent.magenta.subtlest.pressed` | `--background-accent-magenta-subtlest-pressed` | `#efb2da` | `#8d275d` | État pressé de background.accent.magenta.subtlest.default. |
 | `background.accent.magenta.subtle.default` | `--background-accent-magenta-subtle-default` | `#f6d4eb` | `#8d275d` | Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default. |
 | `background.accent.magenta.subtle.hovered` | `--background-accent-magenta-subtle-hovered` | `#efb2da` | `#aa2c6f` | État survolé de background.accent.magenta.subtle.default. |
 | `background.accent.magenta.subtle.pressed` | `--background-accent-magenta-subtle-pressed` | `#e581c1` | `#c63c8a` | État pressé de background.accent.magenta.subtle.default. |
@@ -182,9 +182,9 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.magenta.boldest.default` | `--background-accent-magenta-boldest-default` | `#8d275d` | `#f6d4eb` | Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. |
 | `background.accent.magenta.boldest.hovered` | `--background-accent-magenta-boldest-hovered` | `#762550` | `#f9eaf5` | État survolé de background.accent.magenta.boldest.default. |
 | `background.accent.magenta.boldest.pressed` | `--background-accent-magenta-boldest-pressed` | `#47102d` | `#fcf3f9` | État pressé de background.accent.magenta.boldest.default. |
-| `background.accent.blue-grey.subtlest.default` | `--background-accent-blue-grey-subtlest-default` | `#eaedf4` | `#2c374b` | Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. |
-| `background.accent.blue-grey.subtlest.hovered` | `--background-accent-blue-grey-subtlest-hovered` | `#d1d9e6` | `#32415a` | État survolé de background.accent.blue-grey.subtlest.default. |
-| `background.accent.blue-grey.subtlest.pressed` | `--background-accent-blue-grey-subtlest-pressed` | `#a8b9d1` | `#384b6c` | État pressé de background.accent.blue-grey.subtlest.default. |
+| `background.accent.blue-grey.subtlest.default` | `--background-accent-blue-grey-subtlest-default` | `#eaedf4` | `#1e2533` | Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. |
+| `background.accent.blue-grey.subtlest.hovered` | `--background-accent-blue-grey-subtlest-hovered` | `#d1d9e6` | `#2c374b` | État survolé de background.accent.blue-grey.subtlest.default. |
+| `background.accent.blue-grey.subtlest.pressed` | `--background-accent-blue-grey-subtlest-pressed` | `#a8b9d1` | `#32415a` | État pressé de background.accent.blue-grey.subtlest.default. |
 | `background.accent.blue-grey.subtle.default` | `--background-accent-blue-grey-subtle-default` | `#d1d9e6` | `#32415a` | Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default. |
 | `background.accent.blue-grey.subtle.hovered` | `--background-accent-blue-grey-subtle-hovered` | `#a8b9d1` | `#384b6c` | État survolé de background.accent.blue-grey.subtle.default. |
 | `background.accent.blue-grey.subtle.pressed` | `--background-accent-blue-grey-subtle-pressed` | `#7993b7` | `#455d84` | État pressé de background.accent.blue-grey.subtle.default. |
@@ -387,11 +387,11 @@ Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, 
 | `text.accent.turquoise.subtle.default` | `--text-accent-turquoise-subtle-default` | `#00b7b1` | `#00e2d5` | Texte de l’accent turquoise secondaire, aux côtés de text.accent.turquoise.bold.default. |
 | `text.accent.turquoise.subtle.hovered` | `--text-accent-turquoise-subtle-hovered` | `#00918d` | `#00ffef` | État survolé de text.accent.turquoise.subtle.default. |
 | `text.accent.turquoise.subtle.pressed` | `--text-accent-turquoise-subtle-pressed` | `#007271` | `#3afff9` | État pressé de text.accent.turquoise.subtle.default. |
-| `text.accent.turquoise.bold.default` | `--text-accent-turquoise-bold-default` | `#00918d` | `#00ffef` | Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie. |
-| `text.accent.turquoise.bold.hovered` | `--text-accent-turquoise-bold-hovered` | `#007271` | `#3afff9` | État survolé de text.accent.turquoise.bold.default. |
-| `text.accent.turquoise.bold.pressed` | `--text-accent-turquoise-bold-pressed` | `#045d5d` | `#81fffb` | État pressé de text.accent.turquoise.bold.default. |
-| `text.accent.turquoise.boldest.default` | `--text-accent-turquoise-boldest-default` | `#007271` | `#3afff9` | Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise. |
-| `text.accent.turquoise.boldest.hovered` | `--text-accent-turquoise-boldest-hovered` | `#045d5d` | `#81fffb` | État survolé de text.accent.turquoise.boldest.default. |
+| `text.accent.turquoise.bold.default` | `--text-accent-turquoise-bold-default` | `#007271` | `#00ffef` | Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie. |
+| `text.accent.turquoise.bold.hovered` | `--text-accent-turquoise-bold-hovered` | `#045d5d` | `#3afff9` | État survolé de text.accent.turquoise.bold.default. |
+| `text.accent.turquoise.bold.pressed` | `--text-accent-turquoise-bold-pressed` | `#00373a` | `#81fffb` | État pressé de text.accent.turquoise.bold.default. |
+| `text.accent.turquoise.boldest.default` | `--text-accent-turquoise-boldest-default` | `#045d5d` | `#3afff9` | Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise. |
+| `text.accent.turquoise.boldest.hovered` | `--text-accent-turquoise-boldest-hovered` | `#00373a` | `#81fffb` | État survolé de text.accent.turquoise.boldest.default. |
 | `text.accent.turquoise.boldest.pressed` | `--text-accent-turquoise-boldest-pressed` | `#00373a` | `#c0fffc` | État pressé de text.accent.turquoise.boldest.default. |
 | `text.accent.magenta.subtlest.default` | `--text-accent-magenta-subtlest-default` | `#da62ac` | `#c63c8a` | Texte de l’accent magenta tertiaire, pour une mention discrète. Pas pour un texte essentiel. |
 | `text.accent.magenta.subtlest.hovered` | `--text-accent-magenta-subtlest-hovered` | `#c63c8a` | `#da62ac` | État survolé de text.accent.magenta.subtlest.default. |
@@ -883,7 +883,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (638)
+## Composants (701)
 
 ### autosave-indicator
 
@@ -936,29 +936,29 @@ Tokens de l’Avatar : tailles, couleurs par variante, sélection, opacité dés
 | `avatar.color.comete.background.pressed` | `--avatar-color-comete-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de avatar.color.comete.background.default. |
 | `avatar.color.comete.text` | `--avatar-color-comete-text` | `#2354aa` | `#97d2f9` | Initiales de l’avatar comete |
 | `avatar.color.comete.icon` | `--avatar-color-comete-icon` | `#2354aa` | `#c1e3fc` | Icône de l’avatar comete |
-| `avatar.color.accent-purple.background.default` | `--avatar-color-accent-purple-background-default` | `#e6e8f9` | `#453d72` | Fond de l’avatar accent-purple. Texte en avatar.color.accent-purple.text, icône en avatar.color.accent-purple.icon. |
-| `avatar.color.accent-purple.background.hovered` | `--avatar-color-accent-purple-background-hovered` | `#d1d4f4` | `#51458e` | État survolé de avatar.color.accent-purple.background.default. |
-| `avatar.color.accent-purple.background.pressed` | `--avatar-color-accent-purple-background-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de avatar.color.accent-purple.background.default. |
+| `avatar.color.accent-purple.background.default` | `--avatar-color-accent-purple-background-default` | `#e6e8f9` | `#292442` | Fond de l’avatar accent-purple. Texte en avatar.color.accent-purple.text, icône en avatar.color.accent-purple.icon. |
+| `avatar.color.accent-purple.background.hovered` | `--avatar-color-accent-purple-background-hovered` | `#d1d4f4` | `#453d72` | État survolé de avatar.color.accent-purple.background.default. |
+| `avatar.color.accent-purple.background.pressed` | `--avatar-color-accent-purple-background-pressed` | `#b5b8ec` | `#51458e` | État pressé de avatar.color.accent-purple.background.default. |
 | `avatar.color.accent-purple.text` | `--avatar-color-accent-purple-text` | `#51458e` | `#b5b8ec` | Initiales de l’avatar accent-purple |
 | `avatar.color.accent-purple.icon` | `--avatar-color-accent-purple-icon` | `#6e5dc6` | `#b5b8ec` | Icône de l’avatar accent-purple |
-| `avatar.color.accent-teal.background.default` | `--avatar-color-accent-teal-background-default` | `#d5f1f8` | `#1f435a` | Fond de l’avatar accent-teal. Texte en avatar.color.accent-teal.text, icône en avatar.color.accent-teal.icon. |
-| `avatar.color.accent-teal.background.hovered` | `--avatar-color-accent-teal-background-hovered` | `#afe3f2` | `#215069` | État survolé de avatar.color.accent-teal.background.default. |
-| `avatar.color.accent-teal.background.pressed` | `--avatar-color-accent-teal-background-pressed` | `#79cee7` | `#1e6080` | État pressé de avatar.color.accent-teal.background.default. |
+| `avatar.color.accent-teal.background.default` | `--avatar-color-accent-teal-background-default` | `#d5f1f8` | `#0f2b3d` | Fond de l’avatar accent-teal. Texte en avatar.color.accent-teal.text, icône en avatar.color.accent-teal.icon. |
+| `avatar.color.accent-teal.background.hovered` | `--avatar-color-accent-teal-background-hovered` | `#afe3f2` | `#1f435a` | État survolé de avatar.color.accent-teal.background.default. |
+| `avatar.color.accent-teal.background.pressed` | `--avatar-color-accent-teal-background-pressed` | `#79cee7` | `#215069` | État pressé de avatar.color.accent-teal.background.default. |
 | `avatar.color.accent-teal.text` | `--avatar-color-accent-teal-text` | `#215069` | `#79cee7` | Initiales de l’avatar accent-teal |
 | `avatar.color.accent-teal.icon` | `--avatar-color-accent-teal-icon` | `#1c759e` | `#79cee7` | Icône de l’avatar accent-teal |
-| `avatar.color.accent-turquoise.background.default` | `--avatar-color-accent-turquoise-background-default` | `#c0fffc` | `#045d5d` | Fond de l’avatar accent-turquoise. Texte en avatar.color.accent-turquoise.text, icône en avatar.color.accent-turquoise.icon. |
-| `avatar.color.accent-turquoise.background.hovered` | `--avatar-color-accent-turquoise-background-hovered` | `#81fffb` | `#007271` | État survolé de avatar.color.accent-turquoise.background.default. |
-| `avatar.color.accent-turquoise.background.pressed` | `--avatar-color-accent-turquoise-background-pressed` | `#3afff9` | `#00918d` | État pressé de avatar.color.accent-turquoise.background.default. |
-| `avatar.color.accent-turquoise.text` | `--avatar-color-accent-turquoise-text` | `#007271` | `#3afff9` | Initiales de l’avatar accent-turquoise |
+| `avatar.color.accent-turquoise.background.default` | `--avatar-color-accent-turquoise-background-default` | `#c0fffc` | `#00373a` | Fond de l’avatar accent-turquoise. Texte en avatar.color.accent-turquoise.text, icône en avatar.color.accent-turquoise.icon. |
+| `avatar.color.accent-turquoise.background.hovered` | `--avatar-color-accent-turquoise-background-hovered` | `#81fffb` | `#045d5d` | État survolé de avatar.color.accent-turquoise.background.default. |
+| `avatar.color.accent-turquoise.background.pressed` | `--avatar-color-accent-turquoise-background-pressed` | `#3afff9` | `#007271` | État pressé de avatar.color.accent-turquoise.background.default. |
+| `avatar.color.accent-turquoise.text` | `--avatar-color-accent-turquoise-text` | `#045d5d` | `#3afff9` | Initiales de l’avatar accent-turquoise |
 | `avatar.color.accent-turquoise.icon` | `--avatar-color-accent-turquoise-icon` | `#00918d` | `#3afff9` | Icône de l’avatar accent-turquoise |
-| `avatar.color.accent-magenta.background.default` | `--avatar-color-accent-magenta-background-default` | `#f9eaf5` | `#762550` | Fond de l’avatar accent-magenta. Texte en avatar.color.accent-magenta.text, icône en avatar.color.accent-magenta.icon. |
-| `avatar.color.accent-magenta.background.hovered` | `--avatar-color-accent-magenta-background-hovered` | `#f6d4eb` | `#8d275d` | État survolé de avatar.color.accent-magenta.background.default. |
-| `avatar.color.accent-magenta.background.pressed` | `--avatar-color-accent-magenta-background-pressed` | `#efb2da` | `#aa2c6f` | État pressé de avatar.color.accent-magenta.background.default. |
+| `avatar.color.accent-magenta.background.default` | `--avatar-color-accent-magenta-background-default` | `#f9eaf5` | `#47102d` | Fond de l’avatar accent-magenta. Texte en avatar.color.accent-magenta.text, icône en avatar.color.accent-magenta.icon. |
+| `avatar.color.accent-magenta.background.hovered` | `--avatar-color-accent-magenta-background-hovered` | `#f6d4eb` | `#762550` | État survolé de avatar.color.accent-magenta.background.default. |
+| `avatar.color.accent-magenta.background.pressed` | `--avatar-color-accent-magenta-background-pressed` | `#efb2da` | `#8d275d` | État pressé de avatar.color.accent-magenta.background.default. |
 | `avatar.color.accent-magenta.text` | `--avatar-color-accent-magenta-text` | `#8d275d` | `#efb2da` | Initiales de l’avatar accent-magenta |
 | `avatar.color.accent-magenta.icon` | `--avatar-color-accent-magenta-icon` | `#c63c8a` | `#efb2da` | Icône de l’avatar accent-magenta |
-| `avatar.color.accent-blue-grey.background.default` | `--avatar-color-accent-blue-grey-background-default` | `#eaedf4` | `#2c374b` | Fond de l’avatar accent-blue-grey. Texte en avatar.color.accent-blue-grey.text, icône en avatar.color.accent-blue-grey.icon. |
-| `avatar.color.accent-blue-grey.background.hovered` | `--avatar-color-accent-blue-grey-background-hovered` | `#d1d9e6` | `#32415a` | État survolé de avatar.color.accent-blue-grey.background.default. |
-| `avatar.color.accent-blue-grey.background.pressed` | `--avatar-color-accent-blue-grey-background-pressed` | `#a8b9d1` | `#384b6c` | État pressé de avatar.color.accent-blue-grey.background.default. |
+| `avatar.color.accent-blue-grey.background.default` | `--avatar-color-accent-blue-grey-background-default` | `#eaedf4` | `#1e2533` | Fond de l’avatar accent-blue-grey. Texte en avatar.color.accent-blue-grey.text, icône en avatar.color.accent-blue-grey.icon. |
+| `avatar.color.accent-blue-grey.background.hovered` | `--avatar-color-accent-blue-grey-background-hovered` | `#d1d9e6` | `#2c374b` | État survolé de avatar.color.accent-blue-grey.background.default. |
+| `avatar.color.accent-blue-grey.background.pressed` | `--avatar-color-accent-blue-grey-background-pressed` | `#a8b9d1` | `#32415a` | État pressé de avatar.color.accent-blue-grey.background.default. |
 | `avatar.color.accent-blue-grey.text` | `--avatar-color-accent-blue-grey-text` | `#32415a` | `#a8b9d1` | Initiales de l’avatar accent-blue-grey |
 | `avatar.color.accent-blue-grey.icon` | `--avatar-color-accent-blue-grey-icon` | `#58759f` | `#a8b9d1` | Icône de l’avatar accent-blue-grey |
 | `avatar.color.selected.background` | `--avatar-color-selected-background` | `#dceefd` | `#1e3661` | Fond de l’avatar sélectionné, prime sur la couleur et les états |
@@ -980,6 +980,76 @@ Tokens de l’Avatar : tailles, couleurs par variante, sélection, opacité dés
 | `avatar.size.xxxlarge.icon` | `--avatar-size-xxxlarge-icon` | `64px` | = | Icône de l’avatar xxxlarge |
 | `avatar.radius` | `--avatar-radius` | `1024px` | = | Coin de l’avatar, toujours rond |
 | `avatar.opacity.disabled` | `--avatar-opacity-disabled` | `0.38` | = | Opacité de l’avatar désactivé |
+
+### badge
+
+Tokens du Badge : niveaux high, medium et low par couleur, découpe, dimensions et état désactivé.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `badge.color.high.accent.purple.background` | `--badge-color-high-accent-purple-background` | `#6e5dc6` | = | Fond du badge high accent purple, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.purple.text. |
+| `badge.color.high.accent.purple.text` | `--badge-color-high-accent-purple-text` | `#ffffff` | = | Libellé posé sur le badge high accent purple, dans les deux thèmes. |
+| `badge.color.high.accent.teal.background` | `--badge-color-high-accent-teal-background` | `#1c759e` | = | Fond du badge high accent teal, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.teal.text. |
+| `badge.color.high.accent.teal.text` | `--badge-color-high-accent-teal-text` | `#ffffff` | = | Libellé posé sur le badge high accent teal, dans les deux thèmes. |
+| `badge.color.high.accent.turquoise.background` | `--badge-color-high-accent-turquoise-background` | `#00b7b1` | = | Fond du badge high accent turquoise, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.turquoise.text. |
+| `badge.color.high.accent.turquoise.text` | `--badge-color-high-accent-turquoise-text` | `#252a2c` | = | Libellé posé sur le badge high accent turquoise, dans les deux thèmes. |
+| `badge.color.high.accent.magenta.background` | `--badge-color-high-accent-magenta-background` | `#c63c8a` | = | Fond du badge high accent magenta, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.magenta.text. |
+| `badge.color.high.accent.magenta.text` | `--badge-color-high-accent-magenta-text` | `#ffffff` | = | Libellé posé sur le badge high accent magenta, dans les deux thèmes. |
+| `badge.color.high.accent.blue-grey.background` | `--badge-color-high-accent-blue-grey-background` | `#455d84` | = | Fond du badge high accent blue-grey, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.accent.blue-grey.text. |
+| `badge.color.high.accent.blue-grey.text` | `--badge-color-high-accent-blue-grey-text` | `#ffffff` | = | Libellé posé sur le badge high accent blue-grey, dans les deux thèmes. |
+| `badge.color.high.critical.background` | `--badge-color-high-critical-background` | `#e12121` | = | Fond du badge high critical, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.critical.text. |
+| `badge.color.high.critical.text` | `--badge-color-high-critical-text` | `#ffffff` | = | Libellé posé sur le badge high critical, dans les deux thèmes. |
+| `badge.color.high.information.background` | `--badge-color-high-information-background` | `#0076d8` | = | Fond du badge high information, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.information.text. |
+| `badge.color.high.information.text` | `--badge-color-high-information-text` | `#ffffff` | = | Libellé posé sur le badge high information, dans les deux thèmes. |
+| `badge.color.high.information-inverted.background` | `--badge-color-high-information-inverted-background` | `#ffffff` | `#252a2c` | Fond du badge high information-inverted, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.information-inverted.text. |
+| `badge.color.high.information-inverted.text` | `--badge-color-high-information-inverted-text` | `#0060b0` | `#26b5ff` | Libellé posé sur le badge high information-inverted, dans les deux thèmes. |
+| `badge.color.high.neutral.background` | `--badge-color-high-neutral-background` | `#49585b` | `#596b70` | Fond du badge high neutral, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.neutral.text. |
+| `badge.color.high.neutral.text` | `--badge-color-high-neutral-text` | `#ffffff` | = | Libellé posé sur le badge high neutral, dans les deux thèmes. |
+| `badge.color.high.success.background` | `--badge-color-high-success-background` | `#00784d` | = | Fond du badge high success, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.success.text. |
+| `badge.color.high.success.text` | `--badge-color-high-success-text` | `#ffffff` | = | Libellé posé sur le badge high success, dans les deux thèmes. |
+| `badge.color.high.warning.background` | `--badge-color-high-warning-background` | `#feb939` | = | Fond du badge high warning, compteur qui doit ressortir. Exemples : notification d’un Avatar, d’un BottomNavItem. Texte en badge.color.high.warning.text. |
+| `badge.color.high.warning.text` | `--badge-color-high-warning-text` | `#252a2c` | = | Libellé posé sur le badge high warning, dans les deux thèmes. |
+| `badge.color.low.accent.purple.icon` | `--badge-color-low-accent-purple-icon` | `#6e5dc6` | `#b5b8ec` | Pastille du badge low accent purple, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.accent.teal.icon` | `--badge-color-low-accent-teal-icon` | `#1c759e` | `#79cee7` | Pastille du badge low accent teal, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.accent.turquoise.icon` | `--badge-color-low-accent-turquoise-icon` | `#00918d` | `#3afff9` | Pastille du badge low accent turquoise, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.accent.magenta.icon` | `--badge-color-low-accent-magenta-icon` | `#c63c8a` | `#efb2da` | Pastille du badge low accent magenta, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.accent.blue-grey.icon` | `--badge-color-low-accent-blue-grey-icon` | `#58759f` | `#a8b9d1` | Pastille du badge low accent blue-grey, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.critical.icon` | `--badge-color-low-critical-icon` | `#e12121` | `#ffa2a2` | Pastille du badge low critical, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.information.icon` | `--badge-color-low-information-icon` | `#0076d8` | `#71cdff` | Pastille du badge low information, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.information-inverted.background` | `--badge-color-low-information-inverted-background` | `#ffffff` | `#252a2c` | Pastille du badge low information-inverted, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.neutral.icon` | `--badge-color-low-neutral-icon` | `#49585b` | `#eaedee` | Pastille du badge low neutral, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.success.icon` | `--badge-color-low-success-icon` | `#00784d` | `#2fd88e` | Pastille du badge low success, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.low.warning.icon` | `--badge-color-low-warning-icon` | `#9c4f10` | `#ffd672` | Pastille du badge low warning, signal sans chiffre lisible sur la surface. Exemples : présence d’un Avatar, élément non lu d’une List. |
+| `badge.color.medium.accent.purple.background` | `--badge-color-medium-accent-purple-background` | `#e6e8f9` | `#292442` | Fond du badge medium accent purple, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.purple.text. |
+| `badge.color.medium.accent.purple.text` | `--badge-color-medium-accent-purple-text` | `#5e4db2` | `#9897e2` | Libellé posé sur le badge medium accent purple. |
+| `badge.color.medium.accent.teal.background` | `--badge-color-medium-accent-teal-background` | `#d5f1f8` | `#0f2b3d` | Fond du badge medium accent teal, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.teal.text. |
+| `badge.color.medium.accent.teal.text` | `--badge-color-medium-accent-teal-text` | `#1e6080` | `#42b2d7` | Libellé posé sur le badge medium accent teal. |
+| `badge.color.medium.accent.turquoise.background` | `--badge-color-medium-accent-turquoise-background` | `#c0fffc` | `#00373a` | Fond du badge medium accent turquoise, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.turquoise.text. |
+| `badge.color.medium.accent.turquoise.text` | `--badge-color-medium-accent-turquoise-text` | `#007271` | `#00ffef` | Libellé posé sur le badge medium accent turquoise. |
+| `badge.color.medium.accent.magenta.background` | `--badge-color-medium-accent-magenta-background` | `#f9eaf5` | `#47102d` | Fond du badge medium accent magenta, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.magenta.text. |
+| `badge.color.medium.accent.magenta.text` | `--badge-color-medium-accent-magenta-text` | `#aa2c6f` | `#e581c1` | Libellé posé sur le badge medium accent magenta. |
+| `badge.color.medium.accent.blue-grey.background` | `--badge-color-medium-accent-blue-grey-background` | `#eaedf4` | `#1e2533` | Fond du badge medium accent blue-grey, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.accent.blue-grey.text. |
+| `badge.color.medium.accent.blue-grey.text` | `--badge-color-medium-accent-blue-grey-text` | `#384b6c` | `#7993b7` | Libellé posé sur le badge medium accent blue-grey. |
+| `badge.color.medium.critical.background` | `--badge-color-medium-critical-background` | `#ffe1e1` | `#2e1717` | Fond du badge medium critical, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.critical.text. |
+| `badge.color.medium.critical.text` | `--badge-color-medium-critical-text` | `#be1717` | `#fc6d6d` | Libellé posé sur le badge medium critical. |
+| `badge.color.medium.information.background` | `--badge-color-medium-information-background` | `#ddf1ff` | `#023059` | Fond du badge medium information, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.information.text. |
+| `badge.color.medium.information.text` | `--badge-color-medium-information-text` | `#0060b0` | `#26b5ff` | Libellé posé sur le badge medium information. |
+| `badge.color.medium.information-inverted.background` | `--badge-color-medium-information-inverted-background` | `#ffffff` | `#252a2c` | Fond du badge medium information-inverted, compteur plus discret que high. Exemple : compteur d’un ToggleButton sélectionné. Texte en badge.color.medium.information-inverted.text. |
+| `badge.color.medium.information-inverted.text` | `--badge-color-medium-information-inverted-text` | `#2354aa` | `#c1e3fc` | Libellé posé sur le badge medium information-inverted. |
+| `badge.color.medium.neutral.background` | `--badge-color-medium-neutral-background` | `#eaedee` | `#3f4a4d` | Fond du badge medium neutral, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.neutral.text. |
+| `badge.color.medium.neutral.text` | `--badge-color-medium-neutral-text` | `#252a2c` | `#f7f8f8` | Libellé posé sur le badge medium neutral. |
+| `badge.color.medium.success.background` | `--badge-color-medium-success-background` | `#d0fbe2` | `#0e2d24` | Fond du badge medium success, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.success.text. |
+| `badge.color.medium.success.text` | `--badge-color-medium-success-text` | `#00784d` | `#2fd88e` | Libellé posé sur le badge medium success. |
+| `badge.color.medium.warning.background` | `--badge-color-medium-warning-background` | `#fff6d4` | `#441f06` | Fond du badge medium warning, compteur plus discret que high. Exemple : compteur discret dans une liste. Texte en badge.color.medium.warning.text. |
+| `badge.color.medium.warning.text` | `--badge-color-medium-warning-text` | `#252a2c` | `#f7f8f8` | Libellé posé sur le badge medium warning. |
+| `badge.cutout.border-width` | `--badge-cutout-border-width` | `2px` | = | Épaisseur de l’anneau de découpe qui sépare le badge de l’élément qu’il chevauche. Exemples : Avatar, icône d’un BottomNavItem. |
+| `badge.cutout.color.surface` | `--badge-cutout-color-surface` | `#ffffff` | `#303134` | Couleur de l’anneau de découpe, celle de la surface sous le badge. Un conteneur sur une autre surface la redéfinit. Exemples : Popover, Drawer, ModalDialog. |
+| `badge.opacity.disabled` | `--badge-opacity-disabled` | `0.38` | = | Opacité d’un badge désactivé, posée sur le badge seul. Pas quand son conteneur est déjà estompé. |
+| `badge.radius` | `--badge-radius` | `1024px` | = | Coins du badge, pilule pour high et medium, cercle pour low. |
+| `badge.size.dot` | `--badge-size-dot` | `8px` | = | Diamètre de la pastille du badge low. |
+| `badge.size.height` | `--badge-size-height` | `16px` | = | Hauteur du badge high et medium. |
+| `badge.size.min-width` | `--badge-size-min-width` | `16px` | = | Largeur minimale du badge high et medium, pour qu’un seul caractère donne un cercle. |
+| `badge.spacing.padding-x` | `--badge-spacing-padding-x` | `6px` | = | Marge horizontale du libellé dans le badge high et medium. |
 
 ### banner
 
@@ -1099,14 +1169,14 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.contained.accent-purple.background.hovered` | `--button-color-contained-accent-purple-background-hovered` | `#5e4db2` | `#8270db` | État survolé de button.color.contained.accent-purple.background.default. |
 | `button.color.contained.accent-purple.background.pressed` | `--button-color-contained-accent-purple-background-pressed` | `#453d72` | `#9897e2` | État pressé de button.color.contained.accent-purple.background.default. |
 | `button.color.contained.accent-purple.text.default` | `--button-color-contained-accent-purple-text-default` | `#ffffff` | = | Texte au repos du bouton contained accent-purple. |
-| `button.color.contained.accent-teal.background.default` | `--button-color-contained-accent-teal-background-default` | `#1c759e` | `#1f92bb` | Fond au repos du bouton contained accent-teal. Texte en button.color.contained.accent-teal.text.default. |
-| `button.color.contained.accent-teal.background.hovered` | `--button-color-contained-accent-teal-background-hovered` | `#1e6080` | `#42b2d7` | État survolé de button.color.contained.accent-teal.background.default. |
-| `button.color.contained.accent-teal.background.pressed` | `--button-color-contained-accent-teal-background-pressed` | `#215069` | `#79cee7` | État pressé de button.color.contained.accent-teal.background.default. |
+| `button.color.contained.accent-teal.background.default` | `--button-color-contained-accent-teal-background-default` | `#1c759e` | = | Fond au repos du bouton contained accent-teal. Texte en button.color.contained.accent-teal.text.default. |
+| `button.color.contained.accent-teal.background.hovered` | `--button-color-contained-accent-teal-background-hovered` | `#1e6080` | `#1f92bb` | État survolé de button.color.contained.accent-teal.background.default. |
+| `button.color.contained.accent-teal.background.pressed` | `--button-color-contained-accent-teal-background-pressed` | `#215069` | `#42b2d7` | État pressé de button.color.contained.accent-teal.background.default. |
 | `button.color.contained.accent-teal.text.default` | `--button-color-contained-accent-teal-text-default` | `#ffffff` | = | Texte au repos du bouton contained accent-teal. |
 | `button.color.contained.accent-turquoise.background.default` | `--button-color-contained-accent-turquoise-background-default` | `#00b7b1` | = | Fond au repos du bouton contained accent-turquoise. Texte en button.color.contained.accent-turquoise.text.default. |
-| `button.color.contained.accent-turquoise.background.hovered` | `--button-color-contained-accent-turquoise-background-hovered` | `#00918d` | `#00e2d5` | État survolé de button.color.contained.accent-turquoise.background.default. |
-| `button.color.contained.accent-turquoise.background.pressed` | `--button-color-contained-accent-turquoise-background-pressed` | `#007271` | `#00ffef` | État pressé de button.color.contained.accent-turquoise.background.default. |
-| `button.color.contained.accent-turquoise.text.default` | `--button-color-contained-accent-turquoise-text-default` | `#ffffff` | = | Texte au repos du bouton contained accent-turquoise. |
+| `button.color.contained.accent-turquoise.background.hovered` | `--button-color-contained-accent-turquoise-background-hovered` | `#00e2d5` | = | État survolé de button.color.contained.accent-turquoise.background.default. |
+| `button.color.contained.accent-turquoise.background.pressed` | `--button-color-contained-accent-turquoise-background-pressed` | `#00ffef` | = | État pressé de button.color.contained.accent-turquoise.background.default. |
+| `button.color.contained.accent-turquoise.text.default` | `--button-color-contained-accent-turquoise-text-default` | `#252a2c` | = | Texte au repos du bouton contained accent-turquoise. |
 | `button.color.contained.accent-magenta.background.default` | `--button-color-contained-accent-magenta-background-default` | `#c63c8a` | = | Fond au repos du bouton contained accent-magenta. Texte en button.color.contained.accent-magenta.text.default. |
 | `button.color.contained.accent-magenta.background.hovered` | `--button-color-contained-accent-magenta-background-hovered` | `#aa2c6f` | `#da62ac` | État survolé de button.color.contained.accent-magenta.background.default. |
 | `button.color.contained.accent-magenta.background.pressed` | `--button-color-contained-accent-magenta-background-pressed` | `#8d275d` | `#e581c1` | État pressé de button.color.contained.accent-magenta.background.default. |
@@ -1137,44 +1207,44 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.outlined.comete.background.pressed` | `--button-color-outlined-comete-background-pressed` | `#97d2f9` | `#2467d1` | Fond du bouton outlined comete à l’appui. Transparent au repos. |
 | `button.color.outlined.success.text.default` | `--button-color-outlined-success-text-default` | `#00784d` | `#2fd88e` | Texte au repos du bouton outlined success. |
 | `button.color.outlined.success.border.default` | `--button-color-outlined-success-border-default` | `#009b60` | `#0abf76` | Bordure au repos du bouton outlined success. |
-| `button.color.outlined.success.background.hovered` | `--button-color-outlined-success-background-hovered` | `#a4f6ca` | `#036240` | Fond du bouton outlined success au survol. Transparent au repos. |
-| `button.color.outlined.success.background.pressed` | `--button-color-outlined-success-background-pressed` | `#6aebae` | `#00784d` | Fond du bouton outlined success à l’appui. Transparent au repos. |
+| `button.color.outlined.success.background.hovered` | `--button-color-outlined-success-background-hovered` | `#a4f6ca` | `#245041` | Fond du bouton outlined success au survol. Transparent au repos. |
+| `button.color.outlined.success.background.pressed` | `--button-color-outlined-success-background-pressed` | `#6aebae` | `#036240` | Fond du bouton outlined success à l’appui. Transparent au repos. |
 | `button.color.outlined.critical.text.default` | `--button-color-outlined-critical-text-default` | `#be1717` | `#fc6d6d` | Texte au repos du bouton outlined critical. |
 | `button.color.outlined.critical.border.default` | `--button-color-outlined-critical-border-default` | `#e12121` | `#f44040` | Bordure au repos du bouton outlined critical. |
-| `button.color.outlined.critical.background.hovered` | `--button-color-outlined-critical-background-hovered` | `#ffc8c8` | `#9d1717` | Fond du bouton outlined critical au survol. Transparent au repos. |
-| `button.color.outlined.critical.background.pressed` | `--button-color-outlined-critical-background-pressed` | `#ffa2a2` | `#be1717` | Fond du bouton outlined critical à l’appui. Transparent au repos. |
+| `button.color.outlined.critical.background.hovered` | `--button-color-outlined-critical-background-hovered` | `#ffc8c8` | `#821a1a` | Fond du bouton outlined critical au survol. Transparent au repos. |
+| `button.color.outlined.critical.background.pressed` | `--button-color-outlined-critical-background-pressed` | `#ffa2a2` | `#9d1717` | Fond du bouton outlined critical à l’appui. Transparent au repos. |
 | `button.color.outlined.warning.text.default` | `--button-color-outlined-warning-text-default` | `#c56509` | `#feb939` | Texte au repos du bouton outlined warning. |
 | `button.color.outlined.warning.border.default` | `--button-color-outlined-warning-border-default` | `#f68909` | `#fca013` | Bordure au repos du bouton outlined warning. |
-| `button.color.outlined.warning.background.hovered` | `--button-color-outlined-warning-background-hovered` | `#ffe8a9` | `#9c4f10` | Fond du bouton outlined warning au survol. Transparent au repos. |
-| `button.color.outlined.warning.background.pressed` | `--button-color-outlined-warning-background-pressed` | `#ffd672` | `#c56509` | Fond du bouton outlined warning à l’appui. Transparent au repos. |
+| `button.color.outlined.warning.background.hovered` | `--button-color-outlined-warning-background-hovered` | `#ffe8a9` | `#7e4210` | Fond du bouton outlined warning au survol. Transparent au repos. |
+| `button.color.outlined.warning.background.pressed` | `--button-color-outlined-warning-background-pressed` | `#ffd672` | `#9c4f10` | Fond du bouton outlined warning à l’appui. Transparent au repos. |
 | `button.color.outlined.information.text.default` | `--button-color-outlined-information-text-default` | `#0060b0` | `#26b5ff` | Texte au repos du bouton outlined information. |
 | `button.color.outlined.information.border.default` | `--button-color-outlined-information-border-default` | `#0076d8` | `#009bfe` | Bordure au repos du bouton outlined information. |
-| `button.color.outlined.information.background.hovered` | `--button-color-outlined-information-background-hovered` | `#b4e3ff` | `#005391` | Fond du bouton outlined information au survol. Transparent au repos. |
-| `button.color.outlined.information.background.pressed` | `--button-color-outlined-information-background-pressed` | `#71cdff` | `#0060b0` | Fond du bouton outlined information à l’appui. Transparent au repos. |
+| `button.color.outlined.information.background.hovered` | `--button-color-outlined-information-background-hovered` | `#b4e3ff` | `#034477` | Fond du bouton outlined information au survol. Transparent au repos. |
+| `button.color.outlined.information.background.pressed` | `--button-color-outlined-information-background-pressed` | `#71cdff` | `#005391` | Fond du bouton outlined information à l’appui. Transparent au repos. |
 | `button.color.outlined.brand.border.default` | `--button-color-outlined-brand-border-default` | `#224986` | `#dceefd` | Bordure au repos du bouton outlined brand. |
 | `button.color.outlined.brand.text.default` | `--button-color-outlined-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton outlined brand. |
 | `button.color.outlined.brand.background.hovered` | `--button-color-outlined-brand-background-hovered` | `#c1e3fc` | `#2354aa` | Fond du bouton outlined brand au survol. Transparent au repos. |
 | `button.color.outlined.brand.background.pressed` | `--button-color-outlined-brand-background-pressed` | `#97d2f9` | `#2467d1` | Fond du bouton outlined brand à l’appui. Transparent au repos. |
 | `button.color.outlined.accent-purple.border.default` | `--button-color-outlined-accent-purple-border-default` | `#8270db` | = | Bordure au repos du bouton outlined accent-purple. |
 | `button.color.outlined.accent-purple.text.default` | `--button-color-outlined-accent-purple-text-default` | `#5e4db2` | `#9897e2` | Texte au repos du bouton outlined accent-purple. |
-| `button.color.outlined.accent-purple.background.hovered` | `--button-color-outlined-accent-purple-background-hovered` | `#d1d4f4` | `#51458e` | Fond du bouton outlined accent-purple au survol. Transparent au repos. |
-| `button.color.outlined.accent-purple.background.pressed` | `--button-color-outlined-accent-purple-background-pressed` | `#b5b8ec` | `#5e4db2` | Fond du bouton outlined accent-purple à l’appui. Transparent au repos. |
+| `button.color.outlined.accent-purple.background.hovered` | `--button-color-outlined-accent-purple-background-hovered` | `#d1d4f4` | `#453d72` | Fond du bouton outlined accent-purple au survol. Transparent au repos. |
+| `button.color.outlined.accent-purple.background.pressed` | `--button-color-outlined-accent-purple-background-pressed` | `#b5b8ec` | `#51458e` | Fond du bouton outlined accent-purple à l’appui. Transparent au repos. |
 | `button.color.outlined.accent-teal.border.default` | `--button-color-outlined-accent-teal-border-default` | `#1f92bb` | = | Bordure au repos du bouton outlined accent-teal. |
 | `button.color.outlined.accent-teal.text.default` | `--button-color-outlined-accent-teal-text-default` | `#1e6080` | `#42b2d7` | Texte au repos du bouton outlined accent-teal. |
-| `button.color.outlined.accent-teal.background.hovered` | `--button-color-outlined-accent-teal-background-hovered` | `#afe3f2` | `#215069` | Fond du bouton outlined accent-teal au survol. Transparent au repos. |
-| `button.color.outlined.accent-teal.background.pressed` | `--button-color-outlined-accent-teal-background-pressed` | `#79cee7` | `#1e6080` | Fond du bouton outlined accent-teal à l’appui. Transparent au repos. |
+| `button.color.outlined.accent-teal.background.hovered` | `--button-color-outlined-accent-teal-background-hovered` | `#afe3f2` | `#1f435a` | Fond du bouton outlined accent-teal au survol. Transparent au repos. |
+| `button.color.outlined.accent-teal.background.pressed` | `--button-color-outlined-accent-teal-background-pressed` | `#79cee7` | `#215069` | Fond du bouton outlined accent-teal à l’appui. Transparent au repos. |
 | `button.color.outlined.accent-turquoise.border.default` | `--button-color-outlined-accent-turquoise-border-default` | `#00e2d5` | = | Bordure au repos du bouton outlined accent-turquoise. |
-| `button.color.outlined.accent-turquoise.text.default` | `--button-color-outlined-accent-turquoise-text-default` | `#00918d` | `#00ffef` | Texte au repos du bouton outlined accent-turquoise. |
-| `button.color.outlined.accent-turquoise.background.hovered` | `--button-color-outlined-accent-turquoise-background-hovered` | `#81fffb` | `#007271` | Fond du bouton outlined accent-turquoise au survol. Transparent au repos. |
-| `button.color.outlined.accent-turquoise.background.pressed` | `--button-color-outlined-accent-turquoise-background-pressed` | `#3afff9` | `#00918d` | Fond du bouton outlined accent-turquoise à l’appui. Transparent au repos. |
+| `button.color.outlined.accent-turquoise.text.default` | `--button-color-outlined-accent-turquoise-text-default` | `#007271` | `#00ffef` | Texte au repos du bouton outlined accent-turquoise. |
+| `button.color.outlined.accent-turquoise.background.hovered` | `--button-color-outlined-accent-turquoise-background-hovered` | `#81fffb` | `#045d5d` | Fond du bouton outlined accent-turquoise au survol. Transparent au repos. |
+| `button.color.outlined.accent-turquoise.background.pressed` | `--button-color-outlined-accent-turquoise-background-pressed` | `#3afff9` | `#007271` | Fond du bouton outlined accent-turquoise à l’appui. Transparent au repos. |
 | `button.color.outlined.accent-magenta.border.default` | `--button-color-outlined-accent-magenta-border-default` | `#da62ac` | = | Bordure au repos du bouton outlined accent-magenta. |
 | `button.color.outlined.accent-magenta.text.default` | `--button-color-outlined-accent-magenta-text-default` | `#aa2c6f` | `#e581c1` | Texte au repos du bouton outlined accent-magenta. |
-| `button.color.outlined.accent-magenta.background.hovered` | `--button-color-outlined-accent-magenta-background-hovered` | `#f6d4eb` | `#8d275d` | Fond du bouton outlined accent-magenta au survol. Transparent au repos. |
-| `button.color.outlined.accent-magenta.background.pressed` | `--button-color-outlined-accent-magenta-background-pressed` | `#efb2da` | `#aa2c6f` | Fond du bouton outlined accent-magenta à l’appui. Transparent au repos. |
+| `button.color.outlined.accent-magenta.background.hovered` | `--button-color-outlined-accent-magenta-background-hovered` | `#f6d4eb` | `#762550` | Fond du bouton outlined accent-magenta au survol. Transparent au repos. |
+| `button.color.outlined.accent-magenta.background.pressed` | `--button-color-outlined-accent-magenta-background-pressed` | `#efb2da` | `#8d275d` | Fond du bouton outlined accent-magenta à l’appui. Transparent au repos. |
 | `button.color.outlined.accent-blue-grey.border.default` | `--button-color-outlined-accent-blue-grey-border-default` | `#58759f` | = | Bordure au repos du bouton outlined accent-blue-grey. |
 | `button.color.outlined.accent-blue-grey.text.default` | `--button-color-outlined-accent-blue-grey-text-default` | `#384b6c` | `#7993b7` | Texte au repos du bouton outlined accent-blue-grey. |
-| `button.color.outlined.accent-blue-grey.background.hovered` | `--button-color-outlined-accent-blue-grey-background-hovered` | `#d1d9e6` | `#32415a` | Fond du bouton outlined accent-blue-grey au survol. Transparent au repos. |
-| `button.color.outlined.accent-blue-grey.background.pressed` | `--button-color-outlined-accent-blue-grey-background-pressed` | `#a8b9d1` | `#384b6c` | Fond du bouton outlined accent-blue-grey à l’appui. Transparent au repos. |
+| `button.color.outlined.accent-blue-grey.background.hovered` | `--button-color-outlined-accent-blue-grey-background-hovered` | `#d1d9e6` | `#2c374b` | Fond du bouton outlined accent-blue-grey au survol. Transparent au repos. |
+| `button.color.outlined.accent-blue-grey.background.pressed` | `--button-color-outlined-accent-blue-grey-background-pressed` | `#a8b9d1` | `#32415a` | Fond du bouton outlined accent-blue-grey à l’appui. Transparent au repos. |
 | `button.color.subtle.neutral.text.default` | `--button-color-subtle-neutral-text-default` | `#252a2c` | `#f7f8f8` | Texte au repos du bouton subtle neutral. |
 | `button.color.subtle.neutral.background.hovered` | `--button-color-subtle-neutral-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton subtle neutral au survol. Transparent au repos. |
 | `button.color.subtle.neutral.background.pressed` | `--button-color-subtle-neutral-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton subtle neutral à l’appui. Transparent au repos. |
@@ -1191,35 +1261,35 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.subtle.comete.background.hovered` | `--button-color-subtle-comete-background-hovered` | `#c1e3fc` | `#2354aa` | Fond du bouton subtle comete au survol. Transparent au repos. |
 | `button.color.subtle.comete.background.pressed` | `--button-color-subtle-comete-background-pressed` | `#97d2f9` | `#2467d1` | Fond du bouton subtle comete à l’appui. Transparent au repos. |
 | `button.color.subtle.success.text.default` | `--button-color-subtle-success-text-default` | `#00784d` | `#2fd88e` | Texte au repos du bouton subtle success. |
-| `button.color.subtle.success.background.hovered` | `--button-color-subtle-success-background-hovered` | `#a4f6ca` | `#036240` | Fond du bouton subtle success au survol. Transparent au repos. |
-| `button.color.subtle.success.background.pressed` | `--button-color-subtle-success-background-pressed` | `#6aebae` | `#00784d` | Fond du bouton subtle success à l’appui. Transparent au repos. |
+| `button.color.subtle.success.background.hovered` | `--button-color-subtle-success-background-hovered` | `#a4f6ca` | `#245041` | Fond du bouton subtle success au survol. Transparent au repos. |
+| `button.color.subtle.success.background.pressed` | `--button-color-subtle-success-background-pressed` | `#6aebae` | `#036240` | Fond du bouton subtle success à l’appui. Transparent au repos. |
 | `button.color.subtle.critical.text.default` | `--button-color-subtle-critical-text-default` | `#be1717` | `#fc6d6d` | Texte au repos du bouton subtle critical. |
-| `button.color.subtle.critical.background.hovered` | `--button-color-subtle-critical-background-hovered` | `#ffc8c8` | `#9d1717` | Fond du bouton subtle critical au survol. Transparent au repos. |
-| `button.color.subtle.critical.background.pressed` | `--button-color-subtle-critical-background-pressed` | `#ffa2a2` | `#be1717` | Fond du bouton subtle critical à l’appui. Transparent au repos. |
+| `button.color.subtle.critical.background.hovered` | `--button-color-subtle-critical-background-hovered` | `#ffc8c8` | `#821a1a` | Fond du bouton subtle critical au survol. Transparent au repos. |
+| `button.color.subtle.critical.background.pressed` | `--button-color-subtle-critical-background-pressed` | `#ffa2a2` | `#9d1717` | Fond du bouton subtle critical à l’appui. Transparent au repos. |
 | `button.color.subtle.warning.text.default` | `--button-color-subtle-warning-text-default` | `#c56509` | `#feb939` | Texte au repos du bouton subtle warning. |
-| `button.color.subtle.warning.background.hovered` | `--button-color-subtle-warning-background-hovered` | `#ffe8a9` | `#9c4f10` | Fond du bouton subtle warning au survol. Transparent au repos. |
-| `button.color.subtle.warning.background.pressed` | `--button-color-subtle-warning-background-pressed` | `#ffd672` | `#c56509` | Fond du bouton subtle warning à l’appui. Transparent au repos. |
+| `button.color.subtle.warning.background.hovered` | `--button-color-subtle-warning-background-hovered` | `#ffe8a9` | `#7e4210` | Fond du bouton subtle warning au survol. Transparent au repos. |
+| `button.color.subtle.warning.background.pressed` | `--button-color-subtle-warning-background-pressed` | `#ffd672` | `#9c4f10` | Fond du bouton subtle warning à l’appui. Transparent au repos. |
 | `button.color.subtle.information.text.default` | `--button-color-subtle-information-text-default` | `#0060b0` | `#26b5ff` | Texte au repos du bouton subtle information. |
-| `button.color.subtle.information.background.hovered` | `--button-color-subtle-information-background-hovered` | `#b4e3ff` | `#005391` | Fond du bouton subtle information au survol. Transparent au repos. |
-| `button.color.subtle.information.background.pressed` | `--button-color-subtle-information-background-pressed` | `#71cdff` | `#0060b0` | Fond du bouton subtle information à l’appui. Transparent au repos. |
+| `button.color.subtle.information.background.hovered` | `--button-color-subtle-information-background-hovered` | `#b4e3ff` | `#034477` | Fond du bouton subtle information au survol. Transparent au repos. |
+| `button.color.subtle.information.background.pressed` | `--button-color-subtle-information-background-pressed` | `#71cdff` | `#005391` | Fond du bouton subtle information à l’appui. Transparent au repos. |
 | `button.color.subtle.brand.text.default` | `--button-color-subtle-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton subtle brand. |
 | `button.color.subtle.brand.background.hovered` | `--button-color-subtle-brand-background-hovered` | `#c1e3fc` | `#2354aa` | Fond du bouton subtle brand au survol. Transparent au repos. |
 | `button.color.subtle.brand.background.pressed` | `--button-color-subtle-brand-background-pressed` | `#97d2f9` | `#2467d1` | Fond du bouton subtle brand à l’appui. Transparent au repos. |
 | `button.color.subtle.accent-purple.text.default` | `--button-color-subtle-accent-purple-text-default` | `#5e4db2` | `#9897e2` | Texte au repos du bouton subtle accent-purple. |
-| `button.color.subtle.accent-purple.background.hovered` | `--button-color-subtle-accent-purple-background-hovered` | `#d1d4f4` | `#51458e` | Fond du bouton subtle accent-purple au survol. Transparent au repos. |
-| `button.color.subtle.accent-purple.background.pressed` | `--button-color-subtle-accent-purple-background-pressed` | `#b5b8ec` | `#5e4db2` | Fond du bouton subtle accent-purple à l’appui. Transparent au repos. |
+| `button.color.subtle.accent-purple.background.hovered` | `--button-color-subtle-accent-purple-background-hovered` | `#d1d4f4` | `#453d72` | Fond du bouton subtle accent-purple au survol. Transparent au repos. |
+| `button.color.subtle.accent-purple.background.pressed` | `--button-color-subtle-accent-purple-background-pressed` | `#b5b8ec` | `#51458e` | Fond du bouton subtle accent-purple à l’appui. Transparent au repos. |
 | `button.color.subtle.accent-teal.text.default` | `--button-color-subtle-accent-teal-text-default` | `#1e6080` | `#42b2d7` | Texte au repos du bouton subtle accent-teal. |
-| `button.color.subtle.accent-teal.background.hovered` | `--button-color-subtle-accent-teal-background-hovered` | `#afe3f2` | `#215069` | Fond du bouton subtle accent-teal au survol. Transparent au repos. |
-| `button.color.subtle.accent-teal.background.pressed` | `--button-color-subtle-accent-teal-background-pressed` | `#79cee7` | `#1e6080` | Fond du bouton subtle accent-teal à l’appui. Transparent au repos. |
-| `button.color.subtle.accent-turquoise.text.default` | `--button-color-subtle-accent-turquoise-text-default` | `#00918d` | `#00ffef` | Texte au repos du bouton subtle accent-turquoise. |
-| `button.color.subtle.accent-turquoise.background.hovered` | `--button-color-subtle-accent-turquoise-background-hovered` | `#81fffb` | `#007271` | Fond du bouton subtle accent-turquoise au survol. Transparent au repos. |
-| `button.color.subtle.accent-turquoise.background.pressed` | `--button-color-subtle-accent-turquoise-background-pressed` | `#3afff9` | `#00918d` | Fond du bouton subtle accent-turquoise à l’appui. Transparent au repos. |
+| `button.color.subtle.accent-teal.background.hovered` | `--button-color-subtle-accent-teal-background-hovered` | `#afe3f2` | `#1f435a` | Fond du bouton subtle accent-teal au survol. Transparent au repos. |
+| `button.color.subtle.accent-teal.background.pressed` | `--button-color-subtle-accent-teal-background-pressed` | `#79cee7` | `#215069` | Fond du bouton subtle accent-teal à l’appui. Transparent au repos. |
+| `button.color.subtle.accent-turquoise.text.default` | `--button-color-subtle-accent-turquoise-text-default` | `#007271` | `#00ffef` | Texte au repos du bouton subtle accent-turquoise. |
+| `button.color.subtle.accent-turquoise.background.hovered` | `--button-color-subtle-accent-turquoise-background-hovered` | `#81fffb` | `#045d5d` | Fond du bouton subtle accent-turquoise au survol. Transparent au repos. |
+| `button.color.subtle.accent-turquoise.background.pressed` | `--button-color-subtle-accent-turquoise-background-pressed` | `#3afff9` | `#007271` | Fond du bouton subtle accent-turquoise à l’appui. Transparent au repos. |
 | `button.color.subtle.accent-magenta.text.default` | `--button-color-subtle-accent-magenta-text-default` | `#aa2c6f` | `#e581c1` | Texte au repos du bouton subtle accent-magenta. |
-| `button.color.subtle.accent-magenta.background.hovered` | `--button-color-subtle-accent-magenta-background-hovered` | `#f6d4eb` | `#8d275d` | Fond du bouton subtle accent-magenta au survol. Transparent au repos. |
-| `button.color.subtle.accent-magenta.background.pressed` | `--button-color-subtle-accent-magenta-background-pressed` | `#efb2da` | `#aa2c6f` | Fond du bouton subtle accent-magenta à l’appui. Transparent au repos. |
+| `button.color.subtle.accent-magenta.background.hovered` | `--button-color-subtle-accent-magenta-background-hovered` | `#f6d4eb` | `#762550` | Fond du bouton subtle accent-magenta au survol. Transparent au repos. |
+| `button.color.subtle.accent-magenta.background.pressed` | `--button-color-subtle-accent-magenta-background-pressed` | `#efb2da` | `#8d275d` | Fond du bouton subtle accent-magenta à l’appui. Transparent au repos. |
 | `button.color.subtle.accent-blue-grey.text.default` | `--button-color-subtle-accent-blue-grey-text-default` | `#384b6c` | `#7993b7` | Texte au repos du bouton subtle accent-blue-grey. |
-| `button.color.subtle.accent-blue-grey.background.hovered` | `--button-color-subtle-accent-blue-grey-background-hovered` | `#d1d9e6` | `#32415a` | Fond du bouton subtle accent-blue-grey au survol. Transparent au repos. |
-| `button.color.subtle.accent-blue-grey.background.pressed` | `--button-color-subtle-accent-blue-grey-background-pressed` | `#a8b9d1` | `#384b6c` | Fond du bouton subtle accent-blue-grey à l’appui. Transparent au repos. |
+| `button.color.subtle.accent-blue-grey.background.hovered` | `--button-color-subtle-accent-blue-grey-background-hovered` | `#d1d9e6` | `#2c374b` | Fond du bouton subtle accent-blue-grey au survol. Transparent au repos. |
+| `button.color.subtle.accent-blue-grey.background.pressed` | `--button-color-subtle-accent-blue-grey-background-pressed` | `#a8b9d1` | `#32415a` | Fond du bouton subtle accent-blue-grey à l’appui. Transparent au repos. |
 | `button.color.link.neutral.text.default` | `--button-color-link-neutral-text-default` | `#252a2c` | `#f7f8f8` | Texte au repos du bouton link neutral. |
 | `button.color.link.neutral.text.hovered` | `--button-color-link-neutral-text-hovered` | `#374043` | `#eaedee` | État survolé de button.color.link.neutral.text.default. |
 | `button.color.link.neutral.text.pressed` | `--button-color-link-neutral-text-pressed` | `#3f4a4d` | `#d8dedf` | État pressé de button.color.link.neutral.text.default. |
@@ -1256,9 +1326,9 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link.accent-teal.text.default` | `--button-color-link-accent-teal-text-default` | `#1e6080` | `#42b2d7` | Texte au repos du bouton link accent-teal. |
 | `button.color.link.accent-teal.text.hovered` | `--button-color-link-accent-teal-text-hovered` | `#215069` | `#79cee7` | État survolé de button.color.link.accent-teal.text.default. |
 | `button.color.link.accent-teal.text.pressed` | `--button-color-link-accent-teal-text-pressed` | `#1f435a` | `#afe3f2` | État pressé de button.color.link.accent-teal.text.default. |
-| `button.color.link.accent-turquoise.text.default` | `--button-color-link-accent-turquoise-text-default` | `#00918d` | `#00ffef` | Texte au repos du bouton link accent-turquoise. |
-| `button.color.link.accent-turquoise.text.hovered` | `--button-color-link-accent-turquoise-text-hovered` | `#007271` | `#3afff9` | État survolé de button.color.link.accent-turquoise.text.default. |
-| `button.color.link.accent-turquoise.text.pressed` | `--button-color-link-accent-turquoise-text-pressed` | `#045d5d` | `#81fffb` | État pressé de button.color.link.accent-turquoise.text.default. |
+| `button.color.link.accent-turquoise.text.default` | `--button-color-link-accent-turquoise-text-default` | `#007271` | `#00ffef` | Texte au repos du bouton link accent-turquoise. |
+| `button.color.link.accent-turquoise.text.hovered` | `--button-color-link-accent-turquoise-text-hovered` | `#045d5d` | `#3afff9` | État survolé de button.color.link.accent-turquoise.text.default. |
+| `button.color.link.accent-turquoise.text.pressed` | `--button-color-link-accent-turquoise-text-pressed` | `#00373a` | `#81fffb` | État pressé de button.color.link.accent-turquoise.text.default. |
 | `button.color.link.accent-magenta.text.default` | `--button-color-link-accent-magenta-text-default` | `#aa2c6f` | `#e581c1` | Texte au repos du bouton link accent-magenta. |
 | `button.color.link.accent-magenta.text.hovered` | `--button-color-link-accent-magenta-text-hovered` | `#8d275d` | `#efb2da` | État survolé de button.color.link.accent-magenta.text.default. |
 | `button.color.link.accent-magenta.text.pressed` | `--button-color-link-accent-magenta-text-pressed` | `#762550` | `#f6d4eb` | État pressé de button.color.link.accent-magenta.text.default. |
@@ -1301,9 +1371,9 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link-subtle.accent-teal.text.default` | `--button-color-link-subtle-accent-teal-text-default` | `#1e6080` | `#42b2d7` | Texte au repos du bouton link-subtle accent-teal. |
 | `button.color.link-subtle.accent-teal.text.hovered` | `--button-color-link-subtle-accent-teal-text-hovered` | `#215069` | `#79cee7` | État survolé de button.color.link-subtle.accent-teal.text.default. |
 | `button.color.link-subtle.accent-teal.text.pressed` | `--button-color-link-subtle-accent-teal-text-pressed` | `#1f435a` | `#afe3f2` | État pressé de button.color.link-subtle.accent-teal.text.default. |
-| `button.color.link-subtle.accent-turquoise.text.default` | `--button-color-link-subtle-accent-turquoise-text-default` | `#00918d` | `#00ffef` | Texte au repos du bouton link-subtle accent-turquoise. |
-| `button.color.link-subtle.accent-turquoise.text.hovered` | `--button-color-link-subtle-accent-turquoise-text-hovered` | `#007271` | `#3afff9` | État survolé de button.color.link-subtle.accent-turquoise.text.default. |
-| `button.color.link-subtle.accent-turquoise.text.pressed` | `--button-color-link-subtle-accent-turquoise-text-pressed` | `#045d5d` | `#81fffb` | État pressé de button.color.link-subtle.accent-turquoise.text.default. |
+| `button.color.link-subtle.accent-turquoise.text.default` | `--button-color-link-subtle-accent-turquoise-text-default` | `#007271` | `#00ffef` | Texte au repos du bouton link-subtle accent-turquoise. |
+| `button.color.link-subtle.accent-turquoise.text.hovered` | `--button-color-link-subtle-accent-turquoise-text-hovered` | `#045d5d` | `#3afff9` | État survolé de button.color.link-subtle.accent-turquoise.text.default. |
+| `button.color.link-subtle.accent-turquoise.text.pressed` | `--button-color-link-subtle-accent-turquoise-text-pressed` | `#00373a` | `#81fffb` | État pressé de button.color.link-subtle.accent-turquoise.text.default. |
 | `button.color.link-subtle.accent-magenta.text.default` | `--button-color-link-subtle-accent-magenta-text-default` | `#aa2c6f` | `#e581c1` | Texte au repos du bouton link-subtle accent-magenta. |
 | `button.color.link-subtle.accent-magenta.text.hovered` | `--button-color-link-subtle-accent-magenta-text-hovered` | `#8d275d` | `#efb2da` | État survolé de button.color.link-subtle.accent-magenta.text.default. |
 | `button.color.link-subtle.accent-magenta.text.pressed` | `--button-color-link-subtle-accent-magenta-text-pressed` | `#762550` | `#f6d4eb` | État pressé de button.color.link-subtle.accent-magenta.text.default. |
@@ -1383,16 +1453,16 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.bold.accent.purple.background.pressed` | `--card-color-bold-accent-purple-background-pressed` | `#453d72` | `#9897e2` | État pressé de card.color.bold.accent.purple.background.default. |
 | `card.color.bold.accent.purple.icon` | `--card-color-bold-accent-purple-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent purple, dans les deux thèmes. |
 | `card.color.bold.accent.purple.text` | `--card-color-bold-accent-purple-text` | `#ffffff` | = | Texte posé sur la carte bold accent purple, dans les deux thèmes. |
-| `card.color.bold.accent.teal.background.default` | `--card-color-bold-accent-teal-background-default` | `#1c759e` | `#1f92bb` | Fond de la carte bold accent teal au repos. Texte en card.color.bold.accent.teal.text. |
-| `card.color.bold.accent.teal.background.hovered` | `--card-color-bold-accent-teal-background-hovered` | `#1e6080` | `#42b2d7` | État survolé de card.color.bold.accent.teal.background.default. |
-| `card.color.bold.accent.teal.background.pressed` | `--card-color-bold-accent-teal-background-pressed` | `#215069` | `#79cee7` | État pressé de card.color.bold.accent.teal.background.default. |
+| `card.color.bold.accent.teal.background.default` | `--card-color-bold-accent-teal-background-default` | `#1c759e` | = | Fond de la carte bold accent teal au repos. Texte en card.color.bold.accent.teal.text. |
+| `card.color.bold.accent.teal.background.hovered` | `--card-color-bold-accent-teal-background-hovered` | `#1e6080` | `#1f92bb` | État survolé de card.color.bold.accent.teal.background.default. |
+| `card.color.bold.accent.teal.background.pressed` | `--card-color-bold-accent-teal-background-pressed` | `#215069` | `#42b2d7` | État pressé de card.color.bold.accent.teal.background.default. |
 | `card.color.bold.accent.teal.icon` | `--card-color-bold-accent-teal-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent teal, dans les deux thèmes. |
 | `card.color.bold.accent.teal.text` | `--card-color-bold-accent-teal-text` | `#ffffff` | = | Texte posé sur la carte bold accent teal, dans les deux thèmes. |
 | `card.color.bold.accent.turquoise.background.default` | `--card-color-bold-accent-turquoise-background-default` | `#00b7b1` | = | Fond de la carte bold accent turquoise au repos. Texte en card.color.bold.accent.turquoise.text. |
-| `card.color.bold.accent.turquoise.background.hovered` | `--card-color-bold-accent-turquoise-background-hovered` | `#00918d` | `#00e2d5` | État survolé de card.color.bold.accent.turquoise.background.default. |
-| `card.color.bold.accent.turquoise.background.pressed` | `--card-color-bold-accent-turquoise-background-pressed` | `#007271` | `#00ffef` | État pressé de card.color.bold.accent.turquoise.background.default. |
-| `card.color.bold.accent.turquoise.icon` | `--card-color-bold-accent-turquoise-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
-| `card.color.bold.accent.turquoise.text` | `--card-color-bold-accent-turquoise-text` | `#ffffff` | = | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
+| `card.color.bold.accent.turquoise.background.hovered` | `--card-color-bold-accent-turquoise-background-hovered` | `#00e2d5` | = | État survolé de card.color.bold.accent.turquoise.background.default. |
+| `card.color.bold.accent.turquoise.background.pressed` | `--card-color-bold-accent-turquoise-background-pressed` | `#00ffef` | = | État pressé de card.color.bold.accent.turquoise.background.default. |
+| `card.color.bold.accent.turquoise.icon` | `--card-color-bold-accent-turquoise-icon` | `#252a2c` | = | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
+| `card.color.bold.accent.turquoise.text` | `--card-color-bold-accent-turquoise-text` | `#252a2c` | = | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
 | `card.color.bold.accent.magenta.background.default` | `--card-color-bold-accent-magenta-background-default` | `#c63c8a` | = | Fond de la carte bold accent magenta au repos. Texte en card.color.bold.accent.magenta.text. |
 | `card.color.bold.accent.magenta.background.hovered` | `--card-color-bold-accent-magenta-background-hovered` | `#aa2c6f` | `#da62ac` | État survolé de card.color.bold.accent.magenta.background.default. |
 | `card.color.bold.accent.magenta.background.pressed` | `--card-color-bold-accent-magenta-background-pressed` | `#8d275d` | `#e581c1` | État pressé de card.color.bold.accent.magenta.background.default. |
@@ -1429,33 +1499,33 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.subtle.brand.background.default` | `--card-color-subtle-brand-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle brand au repos. |
 | `card.color.subtle.brand.background.hovered` | `--card-color-subtle-brand-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.color.subtle.brand.background.default. |
 | `card.color.subtle.brand.background.pressed` | `--card-color-subtle-brand-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.color.subtle.brand.background.default. |
-| `card.color.subtle.success.background.default` | `--card-color-subtle-success-background-default` | `#d0fbe2` | `#245041` | Fond de la carte subtle success au repos. |
-| `card.color.subtle.success.background.hovered` | `--card-color-subtle-success-background-hovered` | `#a4f6ca` | `#036240` | État survolé de card.color.subtle.success.background.default. |
-| `card.color.subtle.success.background.pressed` | `--card-color-subtle-success-background-pressed` | `#6aebae` | `#00784d` | État pressé de card.color.subtle.success.background.default. |
-| `card.color.subtle.warning.background.default` | `--card-color-subtle-warning-background-default` | `#fff6d4` | `#7e4210` | Fond de la carte subtle warning au repos. |
-| `card.color.subtle.warning.background.hovered` | `--card-color-subtle-warning-background-hovered` | `#ffe8a9` | `#9c4f10` | État survolé de card.color.subtle.warning.background.default. |
-| `card.color.subtle.warning.background.pressed` | `--card-color-subtle-warning-background-pressed` | `#ffd672` | `#c56509` | État pressé de card.color.subtle.warning.background.default. |
-| `card.color.subtle.critical.background.default` | `--card-color-subtle-critical-background-default` | `#ffe1e1` | `#821a1a` | Fond de la carte subtle critical au repos. |
-| `card.color.subtle.critical.background.hovered` | `--card-color-subtle-critical-background-hovered` | `#ffc8c8` | `#9d1717` | État survolé de card.color.subtle.critical.background.default. |
-| `card.color.subtle.critical.background.pressed` | `--card-color-subtle-critical-background-pressed` | `#ffa2a2` | `#be1717` | État pressé de card.color.subtle.critical.background.default. |
-| `card.color.subtle.information.background.default` | `--card-color-subtle-information-background-default` | `#ddf1ff` | `#034477` | Fond de la carte subtle information au repos. |
-| `card.color.subtle.information.background.hovered` | `--card-color-subtle-information-background-hovered` | `#b4e3ff` | `#005391` | État survolé de card.color.subtle.information.background.default. |
-| `card.color.subtle.information.background.pressed` | `--card-color-subtle-information-background-pressed` | `#71cdff` | `#0060b0` | État pressé de card.color.subtle.information.background.default. |
-| `card.color.subtle.accent.purple.background.default` | `--card-color-subtle-accent-purple-background-default` | `#e6e8f9` | `#453d72` | Fond de la carte subtle accent purple au repos. |
-| `card.color.subtle.accent.purple.background.hovered` | `--card-color-subtle-accent-purple-background-hovered` | `#d1d4f4` | `#51458e` | État survolé de card.color.subtle.accent.purple.background.default. |
-| `card.color.subtle.accent.purple.background.pressed` | `--card-color-subtle-accent-purple-background-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de card.color.subtle.accent.purple.background.default. |
-| `card.color.subtle.accent.teal.background.default` | `--card-color-subtle-accent-teal-background-default` | `#d5f1f8` | `#1f435a` | Fond de la carte subtle accent teal au repos. |
-| `card.color.subtle.accent.teal.background.hovered` | `--card-color-subtle-accent-teal-background-hovered` | `#afe3f2` | `#215069` | État survolé de card.color.subtle.accent.teal.background.default. |
-| `card.color.subtle.accent.teal.background.pressed` | `--card-color-subtle-accent-teal-background-pressed` | `#79cee7` | `#1e6080` | État pressé de card.color.subtle.accent.teal.background.default. |
-| `card.color.subtle.accent.turquoise.background.default` | `--card-color-subtle-accent-turquoise-background-default` | `#c0fffc` | `#045d5d` | Fond de la carte subtle accent turquoise au repos. |
-| `card.color.subtle.accent.turquoise.background.hovered` | `--card-color-subtle-accent-turquoise-background-hovered` | `#81fffb` | `#007271` | État survolé de card.color.subtle.accent.turquoise.background.default. |
-| `card.color.subtle.accent.turquoise.background.pressed` | `--card-color-subtle-accent-turquoise-background-pressed` | `#3afff9` | `#00918d` | État pressé de card.color.subtle.accent.turquoise.background.default. |
-| `card.color.subtle.accent.magenta.background.default` | `--card-color-subtle-accent-magenta-background-default` | `#f9eaf5` | `#762550` | Fond de la carte subtle accent magenta au repos. |
-| `card.color.subtle.accent.magenta.background.hovered` | `--card-color-subtle-accent-magenta-background-hovered` | `#f6d4eb` | `#8d275d` | État survolé de card.color.subtle.accent.magenta.background.default. |
-| `card.color.subtle.accent.magenta.background.pressed` | `--card-color-subtle-accent-magenta-background-pressed` | `#efb2da` | `#aa2c6f` | État pressé de card.color.subtle.accent.magenta.background.default. |
-| `card.color.subtle.accent.blue-grey.background.default` | `--card-color-subtle-accent-blue-grey-background-default` | `#eaedf4` | `#2c374b` | Fond de la carte subtle accent blue-grey au repos. |
-| `card.color.subtle.accent.blue-grey.background.hovered` | `--card-color-subtle-accent-blue-grey-background-hovered` | `#d1d9e6` | `#32415a` | État survolé de card.color.subtle.accent.blue-grey.background.default. |
-| `card.color.subtle.accent.blue-grey.background.pressed` | `--card-color-subtle-accent-blue-grey-background-pressed` | `#a8b9d1` | `#384b6c` | État pressé de card.color.subtle.accent.blue-grey.background.default. |
+| `card.color.subtle.success.background.default` | `--card-color-subtle-success-background-default` | `#d0fbe2` | `#0e2d24` | Fond de la carte subtle success au repos. |
+| `card.color.subtle.success.background.hovered` | `--card-color-subtle-success-background-hovered` | `#a4f6ca` | `#245041` | État survolé de card.color.subtle.success.background.default. |
+| `card.color.subtle.success.background.pressed` | `--card-color-subtle-success-background-pressed` | `#6aebae` | `#036240` | État pressé de card.color.subtle.success.background.default. |
+| `card.color.subtle.warning.background.default` | `--card-color-subtle-warning-background-default` | `#fff6d4` | `#441f06` | Fond de la carte subtle warning au repos. |
+| `card.color.subtle.warning.background.hovered` | `--card-color-subtle-warning-background-hovered` | `#ffe8a9` | `#7e4210` | État survolé de card.color.subtle.warning.background.default. |
+| `card.color.subtle.warning.background.pressed` | `--card-color-subtle-warning-background-pressed` | `#ffd672` | `#9c4f10` | État pressé de card.color.subtle.warning.background.default. |
+| `card.color.subtle.critical.background.default` | `--card-color-subtle-critical-background-default` | `#ffe1e1` | `#2e1717` | Fond de la carte subtle critical au repos. |
+| `card.color.subtle.critical.background.hovered` | `--card-color-subtle-critical-background-hovered` | `#ffc8c8` | `#821a1a` | État survolé de card.color.subtle.critical.background.default. |
+| `card.color.subtle.critical.background.pressed` | `--card-color-subtle-critical-background-pressed` | `#ffa2a2` | `#9d1717` | État pressé de card.color.subtle.critical.background.default. |
+| `card.color.subtle.information.background.default` | `--card-color-subtle-information-background-default` | `#ddf1ff` | `#023059` | Fond de la carte subtle information au repos. |
+| `card.color.subtle.information.background.hovered` | `--card-color-subtle-information-background-hovered` | `#b4e3ff` | `#034477` | État survolé de card.color.subtle.information.background.default. |
+| `card.color.subtle.information.background.pressed` | `--card-color-subtle-information-background-pressed` | `#71cdff` | `#005391` | État pressé de card.color.subtle.information.background.default. |
+| `card.color.subtle.accent.purple.background.default` | `--card-color-subtle-accent-purple-background-default` | `#e6e8f9` | `#292442` | Fond de la carte subtle accent purple au repos. |
+| `card.color.subtle.accent.purple.background.hovered` | `--card-color-subtle-accent-purple-background-hovered` | `#d1d4f4` | `#453d72` | État survolé de card.color.subtle.accent.purple.background.default. |
+| `card.color.subtle.accent.purple.background.pressed` | `--card-color-subtle-accent-purple-background-pressed` | `#b5b8ec` | `#51458e` | État pressé de card.color.subtle.accent.purple.background.default. |
+| `card.color.subtle.accent.teal.background.default` | `--card-color-subtle-accent-teal-background-default` | `#d5f1f8` | `#0f2b3d` | Fond de la carte subtle accent teal au repos. |
+| `card.color.subtle.accent.teal.background.hovered` | `--card-color-subtle-accent-teal-background-hovered` | `#afe3f2` | `#1f435a` | État survolé de card.color.subtle.accent.teal.background.default. |
+| `card.color.subtle.accent.teal.background.pressed` | `--card-color-subtle-accent-teal-background-pressed` | `#79cee7` | `#215069` | État pressé de card.color.subtle.accent.teal.background.default. |
+| `card.color.subtle.accent.turquoise.background.default` | `--card-color-subtle-accent-turquoise-background-default` | `#c0fffc` | `#00373a` | Fond de la carte subtle accent turquoise au repos. |
+| `card.color.subtle.accent.turquoise.background.hovered` | `--card-color-subtle-accent-turquoise-background-hovered` | `#81fffb` | `#045d5d` | État survolé de card.color.subtle.accent.turquoise.background.default. |
+| `card.color.subtle.accent.turquoise.background.pressed` | `--card-color-subtle-accent-turquoise-background-pressed` | `#3afff9` | `#007271` | État pressé de card.color.subtle.accent.turquoise.background.default. |
+| `card.color.subtle.accent.magenta.background.default` | `--card-color-subtle-accent-magenta-background-default` | `#f9eaf5` | `#47102d` | Fond de la carte subtle accent magenta au repos. |
+| `card.color.subtle.accent.magenta.background.hovered` | `--card-color-subtle-accent-magenta-background-hovered` | `#f6d4eb` | `#762550` | État survolé de card.color.subtle.accent.magenta.background.default. |
+| `card.color.subtle.accent.magenta.background.pressed` | `--card-color-subtle-accent-magenta-background-pressed` | `#efb2da` | `#8d275d` | État pressé de card.color.subtle.accent.magenta.background.default. |
+| `card.color.subtle.accent.blue-grey.background.default` | `--card-color-subtle-accent-blue-grey-background-default` | `#eaedf4` | `#1e2533` | Fond de la carte subtle accent blue-grey au repos. |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `--card-color-subtle-accent-blue-grey-background-hovered` | `#d1d9e6` | `#2c374b` | État survolé de card.color.subtle.accent.blue-grey.background.default. |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `--card-color-subtle-accent-blue-grey-background-pressed` | `#a8b9d1` | `#32415a` | État pressé de card.color.subtle.accent.blue-grey.background.default. |
 | `card.drag-handle.color.icon` | `--card-drag-handle-color-icon` | `#6f8488` | = | Icône de la poignée de glissement d’une carte. |
 | `card.drag-handle.size.icon` | `--card-drag-handle-size-icon` | `16px` | = | Taille de l’icône de la poignée de glissement d’une carte. |
 | `card.duration.transition` | `--card-duration-transition` | `100ms` | = | Durée des transitions de couleur et d’ombre d’une carte actionnable. |
@@ -2552,7 +2622,7 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (797 paires, 254 sous le seuil)
+## Contrastes (819 paires, 207 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
@@ -2675,15 +2745,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.selected.bold.default` | `icon.inverted` | 3 | 6,76 | 7,92 |
 | `background.selected.bold.hovered` | `icon.inverted` | 3 | 8,34 | 8,95 |
 | `background.selected.bold.pressed` | `icon.inverted` | 3 | 11,24 | 9,90 |
-| `background.success.subtlest.default` | `text.success.bold.default` | 4,5 | 4,90 | 4,93 |
-| `background.success.subtlest.hovered` | `text.success.bold.default` | 4,5 | 4,38 ✗ | 4,01 ✗ |
-| `background.success.subtlest.pressed` | `text.success.bold.default` | 4,5 | 3,72 ✗ | 2,99 ✗ |
-| `background.success.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,85 | 8,59 |
-| `background.success.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 11,49 | 6,99 |
-| `background.success.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 9,75 | 5,20 |
-| `background.success.subtlest.default` | `icon.success` | 3 | 4,90 | 4,93 |
-| `background.success.subtlest.hovered` | `icon.success` | 3 | 4,38 | 4,01 |
-| `background.success.subtlest.pressed` | `icon.success` | 3 | 3,72 | 2,99 ✗ |
+| `background.success.subtlest.default` | `text.success.bold.default` | 4,5 | 4,90 | 7,98 |
+| `background.success.subtlest.hovered` | `text.success.bold.default` | 4,5 | 4,38 ✗ | 4,93 |
+| `background.success.subtlest.pressed` | `text.success.bold.default` | 4,5 | 3,72 ✗ | 4,01 ✗ |
+| `background.success.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,85 | 13,90 |
+| `background.success.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 11,49 | 8,59 |
+| `background.success.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 9,75 | 6,99 |
+| `background.success.subtlest.default` | `icon.success` | 3 | 4,90 | 7,98 |
+| `background.success.subtlest.hovered` | `icon.success` | 3 | 4,38 | 4,93 |
+| `background.success.subtlest.pressed` | `icon.success` | 3 | 3,72 | 4,01 |
 | `background.success.subtle.default` | `text.success.boldest.default` | 4,5 | 5,88 | 4,99 |
 | `background.success.subtle.hovered` | `text.success.boldest.default` | 4,5 | 4,99 | 3,72 ✗ |
 | `background.success.subtle.pressed` | `text.success.boldest.default` | 4,5 | 4,01 ✗ | 2,41 ✗ |
@@ -2702,15 +2772,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.success.boldest.default` | `icon.inverted` | 3 | 6,99 | 8,40 |
 | `background.success.boldest.hovered` | `icon.inverted` | 3 | 8,59 | 9,40 |
 | `background.success.boldest.pressed` | `icon.inverted` | 3 | 13,90 | 10,12 |
-| `background.warning.subtlest.default` | `text.warning.bold.default` | 4,5 | 3,70 ✗ | 4,57 |
-| `background.warning.subtlest.hovered` | `text.warning.bold.default` | 4,5 | 3,31 ✗ | 3,45 ✗ |
-| `background.warning.subtlest.pressed` | `text.warning.bold.default` | 4,5 | 2,88 ✗ | 2,33 ✗ |
-| `background.warning.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,40 | 7,38 |
-| `background.warning.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,01 | 5,58 |
-| `background.warning.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
-| `background.warning.subtlest.default` | `icon.warning` | 3 | 5,48 | 5,65 |
-| `background.warning.subtlest.hovered` | `icon.warning` | 3 | 4,91 | 4,27 |
-| `background.warning.subtlest.pressed` | `icon.warning` | 3 | 4,27 | 2,88 ✗ |
+| `background.warning.subtlest.default` | `text.warning.bold.default` | 4,5 | 3,70 ✗ | 8,46 |
+| `background.warning.subtlest.hovered` | `text.warning.bold.default` | 4,5 | 3,31 ✗ | 4,57 |
+| `background.warning.subtlest.pressed` | `text.warning.bold.default` | 4,5 | 2,88 ✗ | 3,45 ✗ |
+| `background.warning.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,40 | 13,66 |
+| `background.warning.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,01 | 7,38 |
+| `background.warning.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 10,45 | 5,58 |
+| `background.warning.subtlest.default` | `icon.warning` | 3 | 5,48 | 10,46 |
+| `background.warning.subtlest.hovered` | `icon.warning` | 3 | 4,91 | 5,65 |
+| `background.warning.subtlest.pressed` | `icon.warning` | 3 | 4,27 | 4,27 |
 | `background.warning.subtle.default` | `text.warning.boldest.default` | 4,5 | 4,91 | 4,27 ✗ |
 | `background.warning.subtle.hovered` | `text.warning.boldest.default` | 4,5 | 4,27 ✗ | 2,88 ✗ |
 | `background.warning.subtle.pressed` | `text.warning.boldest.default` | 4,5 | 3,45 ✗ | 1,78 ✗ |
@@ -2729,15 +2799,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.warning.boldest.default` | `icon.inverted` | 3 | 5,58 | 8,79 |
 | `background.warning.boldest.hovered` | `icon.inverted` | 3 | 7,38 | 9,81 |
 | `background.warning.boldest.pressed` | `icon.inverted` | 3 | 13,66 | 10,26 |
-| `background.critical.subtlest.default` | `text.critical.bold.default` | 4,5 | 5,15 | 3,57 ✗ |
-| `background.critical.subtlest.hovered` | `text.critical.bold.default` | 4,5 | 4,32 ✗ | 2,94 ✗ |
-| `background.critical.subtlest.pressed` | `text.critical.bold.default` | 4,5 | 3,29 ✗ | 2,27 ✗ |
-| `background.critical.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 11,83 | 9,35 |
-| `background.critical.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 9,92 | 7,68 |
-| `background.critical.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,57 | 5,94 |
-| `background.critical.subtlest.default` | `icon.critical` | 3 | 3,85 | 5,18 |
-| `background.critical.subtlest.hovered` | `icon.critical` | 3 | 3,23 | 4,26 |
-| `background.critical.subtlest.pressed` | `icon.critical` | 3 | 2,46 ✗ | 3,29 |
+| `background.critical.subtlest.default` | `text.critical.bold.default` | 4,5 | 5,15 | 6,03 |
+| `background.critical.subtlest.hovered` | `text.critical.bold.default` | 4,5 | 4,32 ✗ | 3,57 ✗ |
+| `background.critical.subtlest.pressed` | `text.critical.bold.default` | 4,5 | 3,29 ✗ | 2,94 ✗ |
+| `background.critical.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 11,83 | 15,78 |
+| `background.critical.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 9,92 | 9,35 |
+| `background.critical.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,57 | 7,68 |
+| `background.critical.subtlest.default` | `icon.critical` | 3 | 3,85 | 8,75 |
+| `background.critical.subtlest.hovered` | `icon.critical` | 3 | 3,23 | 5,18 |
+| `background.critical.subtlest.pressed` | `icon.critical` | 3 | 2,46 ✗ | 4,26 |
 | `background.critical.subtle.default` | `text.critical.boldest.default` | 4,5 | 5,59 | 5,59 |
 | `background.critical.subtle.hovered` | `text.critical.boldest.default` | 4,5 | 4,26 ✗ | 4,32 ✗ |
 | `background.critical.subtle.pressed` | `text.critical.boldest.default` | 4,5 | 2,94 ✗ | 3,23 ✗ |
@@ -2756,15 +2826,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.critical.boldest.default` | `icon.inverted` | 3 | 7,68 | 7,26 |
 | `background.critical.boldest.hovered` | `icon.inverted` | 3 | 9,35 | 8,65 |
 | `background.critical.boldest.pressed` | `icon.inverted` | 3 | 15,78 | 9,71 |
-| `background.information.subtlest.default` | `text.information.bold.default` | 4,5 | 5,48 | 4,36 ✗ |
-| `background.information.subtlest.hovered` | `text.information.bold.default` | 4,5 | 4,66 | 3,45 ✗ |
-| `background.information.subtlest.pressed` | `text.information.bold.default` | 4,5 | 3,60 ✗ | 2,77 ✗ |
-| `background.information.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,52 | 9,41 |
-| `background.information.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,63 | 7,46 |
-| `background.information.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,21 | 5,98 |
-| `background.information.subtlest.default` | `icon.information` | 3 | 3,95 | 5,66 |
-| `background.information.subtlest.hovered` | `icon.information` | 3 | 3,35 | 4,49 |
-| `background.information.subtlest.pressed` | `icon.information` | 3 | 2,59 ✗ | 3,60 |
+| `background.information.subtlest.default` | `text.information.bold.default` | 4,5 | 5,48 | 5,82 |
+| `background.information.subtlest.hovered` | `text.information.bold.default` | 4,5 | 4,66 | 4,36 ✗ |
+| `background.information.subtlest.pressed` | `text.information.bold.default` | 4,5 | 3,60 ✗ | 3,45 ✗ |
+| `background.information.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,52 | 12,57 |
+| `background.information.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,63 | 9,41 |
+| `background.information.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,21 | 7,46 |
+| `background.information.subtlest.default` | `icon.information` | 3 | 3,95 | 7,57 |
+| `background.information.subtlest.hovered` | `icon.information` | 3 | 3,35 | 5,66 |
+| `background.information.subtlest.pressed` | `icon.information` | 3 | 2,59 ✗ | 4,49 |
 | `background.information.subtle.default` | `text.information.boldest.default` | 4,5 | 5,81 | 4,49 ✗ |
 | `background.information.subtle.hovered` | `text.information.boldest.default` | 4,5 | 4,49 ✗ | 3,60 ✗ |
 | `background.information.subtle.pressed` | `text.information.boldest.default` | 4,5 | 3,45 ✗ | 2,59 ✗ |
@@ -2783,15 +2853,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.information.boldest.default` | `icon.inverted` | 3 | 7,46 | 7,78 |
 | `background.information.boldest.hovered` | `icon.inverted` | 3 | 9,41 | 9,16 |
 | `background.information.boldest.pressed` | `icon.inverted` | 3 | 12,57 | 9,88 |
-| `background.accent.purple.subtlest.default` | `text.accent.purple.bold.default` | 4,5 | 5,43 | 3,63 ✗ |
-| `background.accent.purple.subtlest.hovered` | `text.accent.purple.bold.default` | 4,5 | 4,54 | 3,03 ✗ |
-| `background.accent.purple.subtlest.pressed` | `text.accent.purple.bold.default` | 4,5 | 3,47 ✗ | 2,47 ✗ |
-| `background.accent.purple.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 11,95 | 9,12 |
-| `background.accent.purple.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 9,98 | 7,62 |
-| `background.accent.purple.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,63 | 6,21 |
-| `background.accent.purple.subtlest.default` | `icon.accent.purple` | 3 | 4,27 | 5,10 |
-| `background.accent.purple.subtlest.hovered` | `icon.accent.purple` | 3 | 3,57 | 4,26 |
-| `background.accent.purple.subtlest.pressed` | `icon.accent.purple` | 3 | 2,73 ✗ | 3,47 |
+| `background.accent.purple.subtlest.default` | `text.accent.purple.bold.default` | 4,5 | 5,43 | 5,51 |
+| `background.accent.purple.subtlest.hovered` | `text.accent.purple.bold.default` | 4,5 | 4,54 | 3,63 ✗ |
+| `background.accent.purple.subtlest.pressed` | `text.accent.purple.bold.default` | 4,5 | 3,47 ✗ | 3,03 ✗ |
+| `background.accent.purple.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 11,95 | 13,85 |
+| `background.accent.purple.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 9,98 | 9,12 |
+| `background.accent.purple.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,63 | 7,62 |
+| `background.accent.purple.subtlest.default` | `icon.accent.purple` | 3 | 4,27 | 7,74 |
+| `background.accent.purple.subtlest.hovered` | `icon.accent.purple` | 3 | 3,57 | 5,10 |
+| `background.accent.purple.subtlest.pressed` | `icon.accent.purple` | 3 | 2,73 ✗ | 4,26 |
 | `background.accent.purple.subtle.default` | `text.accent.purple.boldest.default` | 4,5 | 5,57 | 4,26 ✗ |
 | `background.accent.purple.subtle.hovered` | `text.accent.purple.boldest.default` | 4,5 | 4,26 ✗ | 3,47 ✗ |
 | `background.accent.purple.subtle.pressed` | `text.accent.purple.boldest.default` | 4,5 | 3,03 ✗ | 2,73 ✗ |
@@ -2810,69 +2880,69 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.purple.boldest.default` | `icon.inverted` | 3 | 7,62 | 7,30 |
 | `background.accent.purple.boldest.hovered` | `icon.inverted` | 3 | 9,12 | 8,74 |
 | `background.accent.purple.boldest.pressed` | `icon.inverted` | 3 | 13,85 | 9,47 |
-| `background.accent.teal.subtlest.default` | `text.accent.teal.bold.default` | 4,5 | 5,84 | 4,27 ✗ |
-| `background.accent.teal.subtlest.hovered` | `text.accent.teal.bold.default` | 4,5 | 4,96 | 3,55 ✗ |
-| `background.accent.teal.subtlest.pressed` | `text.accent.teal.bold.default` | 4,5 | 3,88 ✗ | 2,82 ✗ |
-| `background.accent.teal.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,29 | 9,83 |
-| `background.accent.teal.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,44 | 8,17 |
-| `background.accent.teal.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,16 | 6,49 |
-| `background.accent.teal.subtlest.default` | `icon.accent.teal` | 3 | 4,35 | 5,87 |
-| `background.accent.teal.subtlest.hovered` | `icon.accent.teal` | 3 | 3,69 | 4,88 |
-| `background.accent.teal.subtlest.pressed` | `icon.accent.teal` | 3 | 2,89 ✗ | 3,88 |
+| `background.accent.teal.subtlest.default` | `text.accent.teal.bold.default` | 4,5 | 5,84 | 5,99 |
+| `background.accent.teal.subtlest.hovered` | `text.accent.teal.bold.default` | 4,5 | 4,96 | 4,27 ✗ |
+| `background.accent.teal.subtlest.pressed` | `text.accent.teal.bold.default` | 4,5 | 3,88 ✗ | 3,55 ✗ |
+| `background.accent.teal.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,29 | 13,77 |
+| `background.accent.teal.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,44 | 9,83 |
+| `background.accent.teal.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,16 | 8,17 |
+| `background.accent.teal.subtlest.default` | `icon.accent.teal` | 3 | 4,35 | 8,23 |
+| `background.accent.teal.subtlest.hovered` | `icon.accent.teal` | 3 | 3,69 | 5,87 |
+| `background.accent.teal.subtlest.pressed` | `icon.accent.teal` | 3 | 2,89 ✗ | 4,88 |
 | `background.accent.teal.subtle.default` | `text.accent.teal.boldest.default` | 4,5 | 6,25 | 4,88 |
 | `background.accent.teal.subtle.hovered` | `text.accent.teal.boldest.default` | 4,5 | 4,88 | 3,88 ✗ |
 | `background.accent.teal.subtle.pressed` | `text.accent.teal.boldest.default` | 4,5 | 3,55 ✗ | 2,89 ✗ |
 | `background.accent.teal.subtle.default` | `icon.accent.teal` | 3 | 3,69 | 4,88 |
 | `background.accent.teal.subtle.hovered` | `icon.accent.teal` | 3 | 2,89 ✗ | 3,88 |
 | `background.accent.teal.subtle.pressed` | `icon.accent.teal` | 3 | 2,10 ✗ | 2,89 ✗ |
-| `background.accent.teal.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,14 | 3,57 ✗ |
-| `background.accent.teal.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,91 | 2,45 ✗ |
-| `background.accent.teal.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,69 | 1,78 ✗ |
-| `background.accent.teal.bold.default` | `icon.on-dark-surface` | 3 | 5,14 | 3,57 |
-| `background.accent.teal.bold.hovered` | `icon.on-dark-surface` | 3 | 6,91 | 2,45 ✗ |
-| `background.accent.teal.bold.pressed` | `icon.on-dark-surface` | 3 | 8,69 | 1,78 ✗ |
+| `background.accent.teal.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,14 | 5,14 |
+| `background.accent.teal.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,91 | 3,57 ✗ |
+| `background.accent.teal.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,69 | 2,45 ✗ |
+| `background.accent.teal.bold.default` | `icon.on-dark-surface` | 3 | 5,14 | 5,14 |
+| `background.accent.teal.bold.hovered` | `icon.on-dark-surface` | 3 | 6,91 | 3,57 |
+| `background.accent.teal.bold.pressed` | `icon.on-dark-surface` | 3 | 8,69 | 2,45 ✗ |
 | `background.accent.teal.boldest.default` | `text.inverted.boldest.default` | 4,5 | 8,69 | 10,44 |
 | `background.accent.teal.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 10,45 | 12,29 |
 | `background.accent.teal.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,65 | 13,64 |
 | `background.accent.teal.boldest.default` | `icon.inverted` | 3 | 8,17 | 7,63 |
 | `background.accent.teal.boldest.hovered` | `icon.inverted` | 3 | 9,83 | 8,99 |
 | `background.accent.teal.boldest.pressed` | `icon.inverted` | 3 | 13,77 | 9,98 |
-| `background.accent.turquoise.subtlest.default` | `text.accent.turquoise.bold.default` | 4,5 | 3,49 ✗ | 6,06 |
-| `background.accent.turquoise.subtlest.hovered` | `text.accent.turquoise.bold.default` | 4,5 | 3,24 ✗ | 4,54 |
-| `background.accent.turquoise.subtlest.pressed` | `text.accent.turquoise.bold.default` | 4,5 | 3,10 ✗ | 3,05 ✗ |
-| `background.accent.turquoise.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,10 | 7,23 |
-| `background.accent.turquoise.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,19 | 5,41 |
-| `background.accent.turquoise.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
-| `background.accent.turquoise.subtlest.default` | `icon.accent.turquoise` | 3 | 3,49 | 6,18 |
-| `background.accent.turquoise.subtlest.hovered` | `icon.accent.turquoise` | 3 | 3,24 | 4,62 |
-| `background.accent.turquoise.subtlest.pressed` | `icon.accent.turquoise` | 3 | 3,10 | 3,10 |
-| `background.accent.turquoise.subtle.default` | `text.accent.turquoise.boldest.default` | 4,5 | 4,84 | 4,62 |
-| `background.accent.turquoise.subtle.hovered` | `text.accent.turquoise.boldest.default` | 4,5 | 4,62 | 3,10 ✗ |
-| `background.accent.turquoise.subtle.pressed` | `text.accent.turquoise.boldest.default` | 4,5 | 4,54 | 2,00 ✗ |
+| `background.accent.turquoise.subtlest.default` | `text.accent.turquoise.bold.default` | 4,5 | 5,20 | 10,30 |
+| `background.accent.turquoise.subtlest.hovered` | `text.accent.turquoise.bold.default` | 4,5 | 4,84 | 6,06 |
+| `background.accent.turquoise.subtlest.pressed` | `text.accent.turquoise.bold.default` | 4,5 | 4,62 | 4,54 |
+| `background.accent.turquoise.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,10 | 12,28 |
+| `background.accent.turquoise.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,19 | 7,23 |
+| `background.accent.turquoise.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 11,65 | 5,41 |
+| `background.accent.turquoise.subtlest.default` | `icon.accent.turquoise` | 3 | 3,49 | 10,48 |
+| `background.accent.turquoise.subtlest.hovered` | `icon.accent.turquoise` | 3 | 3,24 | 6,18 |
+| `background.accent.turquoise.subtlest.pressed` | `icon.accent.turquoise` | 3 | 3,10 | 4,62 |
+| `background.accent.turquoise.subtle.default` | `text.accent.turquoise.boldest.default` | 4,5 | 6,46 | 4,62 |
+| `background.accent.turquoise.subtle.hovered` | `text.accent.turquoise.boldest.default` | 4,5 | 6,18 | 3,10 ✗ |
+| `background.accent.turquoise.subtle.pressed` | `text.accent.turquoise.boldest.default` | 4,5 | 6,06 | 2,00 ✗ |
 | `background.accent.turquoise.subtle.default` | `icon.accent.turquoise` | 3 | 3,24 | 4,62 |
 | `background.accent.turquoise.subtle.hovered` | `icon.accent.turquoise` | 3 | 3,10 | 3,10 |
 | `background.accent.turquoise.subtle.pressed` | `icon.accent.turquoise` | 3 | 3,05 | 2,00 ✗ |
-| `background.accent.turquoise.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 2,50 ✗ | 2,50 ✗ |
-| `background.accent.turquoise.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 3,86 ✗ | 1,64 ✗ |
-| `background.accent.turquoise.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,76 | 1,27 ✗ |
-| `background.accent.turquoise.bold.default` | `icon.on-dark-surface` | 3 | 2,50 ✗ | 2,50 ✗ |
-| `background.accent.turquoise.bold.hovered` | `icon.on-dark-surface` | 3 | 3,86 | 1,64 ✗ |
-| `background.accent.turquoise.bold.pressed` | `icon.on-dark-surface` | 3 | 5,76 | 1,27 ✗ |
+| `background.accent.turquoise.bold.default` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 5,81 | 5,81 |
+| `background.accent.turquoise.bold.hovered` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 8,88 | 8,88 |
+| `background.accent.turquoise.bold.pressed` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 11,44 | 11,44 |
+| `background.accent.turquoise.bold.default` | `icon.on-light-surface` | 3 | 5,81 | 5,81 |
+| `background.accent.turquoise.bold.hovered` | `icon.on-light-surface` | 3 | 8,88 | 8,88 |
+| `background.accent.turquoise.bold.pressed` | `icon.on-light-surface` | 3 | 11,44 | 11,44 |
 | `background.accent.turquoise.boldest.default` | `text.inverted.boldest.default` | 4,5 | 5,76 | 12,19 |
 | `background.accent.turquoise.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 7,70 | 13,10 |
 | `background.accent.turquoise.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 13,06 | 14,05 |
 | `background.accent.turquoise.boldest.default` | `icon.inverted` | 3 | 5,41 | 8,92 |
 | `background.accent.turquoise.boldest.hovered` | `icon.inverted` | 3 | 7,23 | 9,59 |
 | `background.accent.turquoise.boldest.pressed` | `icon.inverted` | 3 | 12,28 | 10,28 |
-| `background.accent.magenta.subtlest.default` | `text.accent.magenta.bold.default` | 4,5 | 5,49 | 3,83 ✗ |
-| `background.accent.magenta.subtlest.hovered` | `text.accent.magenta.bold.default` | 4,5 | 4,71 | 3,19 ✗ |
-| `background.accent.magenta.subtlest.pressed` | `text.accent.magenta.bold.default` | 4,5 | 3,65 ✗ | 2,50 ✗ |
-| `background.accent.magenta.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,53 | 9,18 |
-| `background.accent.magenta.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,74 | 7,65 |
-| `background.accent.magenta.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,33 | 5,98 |
-| `background.accent.magenta.subtlest.default` | `icon.accent.magenta` | 3 | 4,10 | 5,60 |
-| `background.accent.magenta.subtlest.hovered` | `icon.accent.magenta` | 3 | 3,52 | 4,67 |
-| `background.accent.magenta.subtlest.pressed` | `icon.accent.magenta` | 3 | 2,73 ✗ | 3,65 |
+| `background.accent.magenta.subtlest.default` | `text.accent.magenta.bold.default` | 4,5 | 5,49 | 5,97 |
+| `background.accent.magenta.subtlest.hovered` | `text.accent.magenta.bold.default` | 4,5 | 4,71 | 3,83 ✗ |
+| `background.accent.magenta.subtlest.pressed` | `text.accent.magenta.bold.default` | 4,5 | 3,65 ✗ | 3,19 ✗ |
+| `background.accent.magenta.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,53 | 14,30 |
+| `background.accent.magenta.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,74 | 9,18 |
+| `background.accent.magenta.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,33 | 7,65 |
+| `background.accent.magenta.subtlest.default` | `icon.accent.magenta` | 3 | 4,10 | 8,73 |
+| `background.accent.magenta.subtlest.hovered` | `icon.accent.magenta` | 3 | 3,52 | 5,60 |
+| `background.accent.magenta.subtlest.pressed` | `icon.accent.magenta` | 3 | 2,73 ✗ | 4,67 |
 | `background.accent.magenta.subtle.default` | `text.accent.magenta.boldest.default` | 4,5 | 6,02 | 4,67 |
 | `background.accent.magenta.subtle.hovered` | `text.accent.magenta.boldest.default` | 4,5 | 4,67 | 3,65 ✗ |
 | `background.accent.magenta.subtle.pressed` | `text.accent.magenta.boldest.default` | 4,5 | 3,19 ✗ | 2,73 ✗ |
@@ -2891,15 +2961,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.magenta.boldest.default` | `icon.inverted` | 3 | 7,65 | 7,86 |
 | `background.accent.magenta.boldest.hovered` | `icon.inverted` | 3 | 9,18 | 9,16 |
 | `background.accent.magenta.boldest.pressed` | `icon.inverted` | 3 | 14,30 | 9,78 |
-| `background.accent.blue-grey.subtlest.default` | `text.accent.blue-grey.bold.default` | 4,5 | 7,49 | 3,80 ✗ |
-| `background.accent.blue-grey.subtlest.hovered` | `text.accent.blue-grey.bold.default` | 4,5 | 6,18 | 3,27 ✗ |
-| `background.accent.blue-grey.subtlest.pressed` | `text.accent.blue-grey.bold.default` | 4,5 | 4,40 ✗ | 2,79 ✗ |
-| `background.accent.blue-grey.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,39 | 11,25 |
-| `background.accent.blue-grey.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,22 | 9,68 |
-| `background.accent.blue-grey.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,28 | 8,25 |
-| `background.accent.blue-grey.subtlest.default` | `icon.accent.blue-grey` | 3 | 4,02 | 6,00 |
-| `background.accent.blue-grey.subtlest.hovered` | `icon.accent.blue-grey` | 3 | 3,31 | 5,16 |
-| `background.accent.blue-grey.subtlest.pressed` | `icon.accent.blue-grey` | 3 | 2,36 ✗ | 4,40 |
+| `background.accent.blue-grey.subtlest.default` | `text.accent.blue-grey.bold.default` | 4,5 | 7,49 | 4,88 |
+| `background.accent.blue-grey.subtlest.hovered` | `text.accent.blue-grey.bold.default` | 4,5 | 6,18 | 3,80 ✗ |
+| `background.accent.blue-grey.subtlest.pressed` | `text.accent.blue-grey.bold.default` | 4,5 | 4,40 ✗ | 3,27 ✗ |
+| `background.accent.blue-grey.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,39 | 14,43 |
+| `background.accent.blue-grey.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,22 | 11,25 |
+| `background.accent.blue-grey.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,28 | 9,68 |
+| `background.accent.blue-grey.subtlest.default` | `icon.accent.blue-grey` | 3 | 4,02 | 7,70 |
+| `background.accent.blue-grey.subtlest.hovered` | `icon.accent.blue-grey` | 3 | 3,31 | 6,00 |
+| `background.accent.blue-grey.subtlest.pressed` | `icon.accent.blue-grey` | 3 | 2,36 ✗ | 5,16 |
 | `background.accent.blue-grey.subtle.default` | `text.accent.blue-grey.boldest.default` | 4,5 | 7,25 | 5,16 |
 | `background.accent.blue-grey.subtle.hovered` | `text.accent.blue-grey.boldest.default` | 4,5 | 5,16 | 4,40 ✗ |
 | `background.accent.blue-grey.subtle.pressed` | `text.accent.blue-grey.boldest.default` | 4,5 | 3,27 ✗ | 3,34 ✗ |
@@ -3059,38 +3129,60 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `avatar.color.comete.background.default` | `avatar.color.comete.icon` | 3 | 6,06 | 6,62 |
 | `avatar.color.comete.background.hovered` | `avatar.color.comete.icon` | 3 | 5,36 | 5,36 |
 | `avatar.color.comete.background.pressed` | `avatar.color.comete.icon` | 3 | 4,42 | 3,98 |
-| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.text` | 4,5 | 6,67 | 5,10 |
-| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.text` | 4,5 | 5,57 | 4,26 ✗ |
-| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.text` | 4,5 | 4,26 ✗ | 3,47 ✗ |
-| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.icon` | 3 | 4,27 | 5,10 |
-| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.icon` | 3 | 3,57 | 4,26 |
-| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.icon` | 3 | 2,73 ✗ | 3,47 |
-| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.text` | 4,5 | 7,35 | 5,87 |
-| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.text` | 4,5 | 6,25 | 4,88 |
-| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.text` | 4,5 | 4,88 | 3,88 ✗ |
-| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.icon` | 3 | 4,35 | 5,87 |
-| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.icon` | 3 | 3,69 | 4,88 |
-| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.icon` | 3 | 2,89 ✗ | 3,88 |
-| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.text` | 4,5 | 5,20 | 6,18 |
-| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.text` | 4,5 | 4,84 | 4,62 |
-| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.text` | 4,5 | 4,62 | 3,10 ✗ |
-| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.icon` | 3 | 3,49 | 6,18 |
-| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.icon` | 3 | 3,24 | 4,62 |
-| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.icon` | 3 | 3,10 | 3,10 |
-| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.text` | 4,5 | 7,02 | 5,60 |
-| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.text` | 4,5 | 6,02 | 4,67 |
-| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.text` | 4,5 | 4,67 | 3,65 ✗ |
-| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.icon` | 3 | 4,10 | 5,60 |
-| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.icon` | 3 | 3,52 | 4,67 |
-| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.icon` | 3 | 2,73 ✗ | 3,65 |
-| `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.text` | 4,5 | 8,79 | 6,00 |
-| `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.text` | 4,5 | 7,25 | 5,16 |
-| `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.text` | 4,5 | 5,16 | 4,40 ✗ |
-| `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.icon` | 3 | 4,02 | 6,00 |
-| `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.icon` | 3 | 3,31 | 5,16 |
-| `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.icon` | 3 | 2,36 ✗ | 4,40 |
+| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.text` | 4,5 | 6,67 | 7,74 |
+| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.text` | 4,5 | 5,57 | 5,10 |
+| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.text` | 4,5 | 4,26 ✗ | 4,26 ✗ |
+| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.icon` | 3 | 4,27 | 7,74 |
+| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.icon` | 3 | 3,57 | 5,10 |
+| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.icon` | 3 | 2,73 ✗ | 4,26 |
+| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.text` | 4,5 | 7,35 | 8,23 |
+| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.text` | 4,5 | 6,25 | 5,87 |
+| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.text` | 4,5 | 4,88 | 4,88 |
+| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.icon` | 3 | 4,35 | 8,23 |
+| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.icon` | 3 | 3,69 | 5,87 |
+| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.icon` | 3 | 2,89 ✗ | 4,88 |
+| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.text` | 4,5 | 6,94 | 10,48 |
+| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.text` | 4,5 | 6,46 | 6,18 |
+| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.text` | 4,5 | 6,18 | 4,62 |
+| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.icon` | 3 | 3,49 | 10,48 |
+| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.icon` | 3 | 3,24 | 6,18 |
+| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.icon` | 3 | 3,10 | 4,62 |
+| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.text` | 4,5 | 7,02 | 8,73 |
+| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.text` | 4,5 | 6,02 | 5,60 |
+| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.text` | 4,5 | 4,67 | 4,67 |
+| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.icon` | 3 | 4,10 | 8,73 |
+| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.icon` | 3 | 3,52 | 5,60 |
+| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.icon` | 3 | 2,73 ✗ | 4,67 |
+| `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.text` | 4,5 | 8,79 | 7,70 |
+| `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.text` | 4,5 | 7,25 | 6,00 |
+| `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.text` | 4,5 | 5,16 | 5,16 |
+| `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.icon` | 3 | 4,02 | 7,70 |
+| `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.icon` | 3 | 3,31 | 6,00 |
+| `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.icon` | 3 | 2,36 ✗ | 5,16 |
 | `avatar.color.selected.background` | `avatar.color.selected.text` | 4,5 | 6,06 | 8,92 |
 | `avatar.color.selected.background` | `avatar.color.selected.icon` | 3 | 3,39 | 7,35 |
+| `badge.color.high.accent.purple.background` | `badge.color.high.accent.purple.text` | 4,5 | 5,19 | 5,19 |
+| `badge.color.high.accent.teal.background` | `badge.color.high.accent.teal.text` | 4,5 | 5,14 | 5,14 |
+| `badge.color.high.accent.turquoise.background` | `badge.color.high.accent.turquoise.text` | 4,5 | 5,81 | 5,81 |
+| `badge.color.high.accent.magenta.background` | `badge.color.high.accent.magenta.text` | 4,5 | 4,76 | 4,76 |
+| `badge.color.high.accent.blue-grey.background` | `badge.color.high.accent.blue-grey.text` | 4,5 | 6,66 | 6,66 |
+| `badge.color.high.critical.background` | `badge.color.high.critical.text` | 4,5 | 4,73 | 4,73 |
+| `badge.color.high.information.background` | `badge.color.high.information.text` | 4,5 | 4,58 | 4,58 |
+| `badge.color.high.information-inverted.background` | `badge.color.high.information-inverted.text` | 4,5 | 6,36 | 6,32 |
+| `badge.color.high.neutral.background` | `badge.color.high.neutral.text` | 4,5 | 7,42 | 5,58 |
+| `badge.color.high.success.background` | `badge.color.high.success.text` | 4,5 | 5,54 | 5,54 |
+| `badge.color.high.warning.background` | `badge.color.high.warning.text` | 4,5 | 8,44 | 8,44 |
+| `badge.color.medium.accent.purple.background` | `badge.color.medium.accent.purple.text` | 4,5 | 5,43 | 5,51 |
+| `badge.color.medium.accent.teal.background` | `badge.color.medium.accent.teal.text` | 4,5 | 5,84 | 5,99 |
+| `badge.color.medium.accent.turquoise.background` | `badge.color.medium.accent.turquoise.text` | 4,5 | 5,20 | 10,30 |
+| `badge.color.medium.accent.magenta.background` | `badge.color.medium.accent.magenta.text` | 4,5 | 5,49 | 5,97 |
+| `badge.color.medium.accent.blue-grey.background` | `badge.color.medium.accent.blue-grey.text` | 4,5 | 7,49 | 4,88 |
+| `badge.color.medium.critical.background` | `badge.color.medium.critical.text` | 4,5 | 5,15 | 6,03 |
+| `badge.color.medium.information.background` | `badge.color.medium.information.text` | 4,5 | 5,48 | 5,82 |
+| `badge.color.medium.information-inverted.background` | `badge.color.medium.information-inverted.text` | 4,5 | 7,19 | 10,83 |
+| `badge.color.medium.neutral.background` | `badge.color.medium.neutral.text` | 4,5 | 12,34 | 8,59 |
+| `badge.color.medium.success.background` | `badge.color.medium.success.text` | 4,5 | 4,90 | 7,98 |
+| `badge.color.medium.warning.background` | `badge.color.medium.warning.text` | 4,5 | 13,40 | 13,66 |
 | `banner.color.warning.background` | `banner.color.warning.text` | 4,5 | 8,44 | 8,44 |
 | `banner.color.warning.background` | `banner.color.warning.icon` | 3 | 8,44 | 8,44 |
 | `banner.color.critical.background` | `banner.color.critical.text` | 4,5 | 4,73 | 4,73 |
@@ -3137,12 +3229,12 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `button.color.contained.accent-purple.background.default` | `button.color.contained.accent-purple.text.default` | 4,5 | 5,19 | 5,19 |
 | `button.color.contained.accent-purple.background.hovered` | `button.color.contained.accent-purple.text.default` | 4,5 | 6,60 | 3,97 ✗ |
 | `button.color.contained.accent-purple.background.pressed` | `button.color.contained.accent-purple.text.default` | 4,5 | 9,71 | 2,67 ✗ |
-| `button.color.contained.accent-teal.background.default` | `button.color.contained.accent-teal.text.default` | 4,5 | 5,14 | 3,57 ✗ |
-| `button.color.contained.accent-teal.background.hovered` | `button.color.contained.accent-teal.text.default` | 4,5 | 6,91 | 2,45 ✗ |
-| `button.color.contained.accent-teal.background.pressed` | `button.color.contained.accent-teal.text.default` | 4,5 | 8,69 | 1,78 ✗ |
-| `button.color.contained.accent-turquoise.background.default` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 2,50 ✗ | 2,50 ✗ |
-| `button.color.contained.accent-turquoise.background.hovered` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 3,86 ✗ | 1,64 ✗ |
-| `button.color.contained.accent-turquoise.background.pressed` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 5,76 | 1,27 ✗ |
+| `button.color.contained.accent-teal.background.default` | `button.color.contained.accent-teal.text.default` | 4,5 | 5,14 | 5,14 |
+| `button.color.contained.accent-teal.background.hovered` | `button.color.contained.accent-teal.text.default` | 4,5 | 6,91 | 3,57 ✗ |
+| `button.color.contained.accent-teal.background.pressed` | `button.color.contained.accent-teal.text.default` | 4,5 | 8,69 | 2,45 ✗ |
+| `button.color.contained.accent-turquoise.background.default` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 5,81 | 5,81 |
+| `button.color.contained.accent-turquoise.background.hovered` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 8,88 | 8,88 |
+| `button.color.contained.accent-turquoise.background.pressed` | `button.color.contained.accent-turquoise.text.default` | 4,5 | 11,44 | 11,44 |
 | `button.color.contained.accent-magenta.background.default` | `button.color.contained.accent-magenta.text.default` | 4,5 | 4,76 | 4,76 |
 | `button.color.contained.accent-magenta.background.hovered` | `button.color.contained.accent-magenta.text.default` | 4,5 | 6,37 | 3,32 ✗ |
 | `button.color.contained.accent-magenta.background.pressed` | `button.color.contained.accent-magenta.text.default` | 4,5 | 8,14 | 2,55 ✗ |
@@ -3200,18 +3292,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.accent.purple.background.default` | `card.color.bold.accent.purple.icon` | 3 | 5,19 | 5,19 |
 | `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.icon` | 3 | 6,60 | 3,97 |
 | `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.icon` | 3 | 9,71 | 2,67 ✗ |
-| `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.text` | 4,5 | 5,14 | 3,57 ✗ |
-| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.text` | 4,5 | 6,91 | 2,45 ✗ |
-| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.text` | 4,5 | 8,69 | 1,78 ✗ |
-| `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.icon` | 3 | 5,14 | 3,57 |
-| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.icon` | 3 | 6,91 | 2,45 ✗ |
-| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.icon` | 3 | 8,69 | 1,78 ✗ |
-| `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.text` | 4,5 | 2,50 ✗ | 2,50 ✗ |
-| `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.text` | 4,5 | 3,86 ✗ | 1,64 ✗ |
-| `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.text` | 4,5 | 5,76 | 1,27 ✗ |
-| `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.icon` | 3 | 2,50 ✗ | 2,50 ✗ |
-| `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.icon` | 3 | 3,86 | 1,64 ✗ |
-| `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.icon` | 3 | 5,76 | 1,27 ✗ |
+| `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.text` | 4,5 | 5,14 | 5,14 |
+| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.text` | 4,5 | 6,91 | 3,57 ✗ |
+| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.text` | 4,5 | 8,69 | 2,45 ✗ |
+| `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.icon` | 3 | 5,14 | 5,14 |
+| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.icon` | 3 | 6,91 | 3,57 |
+| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.icon` | 3 | 8,69 | 2,45 ✗ |
+| `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.text` | 4,5 | 5,81 | 5,81 |
+| `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.text` | 4,5 | 8,88 | 8,88 |
+| `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.text` | 4,5 | 11,44 | 11,44 |
+| `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.icon` | 3 | 5,81 | 5,81 |
+| `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.icon` | 3 | 8,88 | 8,88 |
+| `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.icon` | 3 | 11,44 | 11,44 |
 | `card.color.bold.accent.magenta.background.default` | `card.color.bold.accent.magenta.text` | 4,5 | 4,76 | 4,76 |
 | `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.text` | 4,5 | 6,37 | 3,32 ✗ |
 | `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.text` | 4,5 | 8,14 | 2,55 ✗ |
@@ -3260,87 +3352,87 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.subtle.brand.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
 | `card.color.subtle.brand.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
 | `card.color.subtle.brand.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
-| `card.color.subtle.success.background.default` | `text.neutral.boldest.default` | 4,5 | 12,85 | 8,59 |
-| `card.color.subtle.success.background.hovered` | `text.neutral.boldest.default` | 4,5 | 11,49 | 6,99 |
-| `card.color.subtle.success.background.pressed` | `text.neutral.boldest.default` | 4,5 | 9,75 | 5,20 |
-| `card.color.subtle.success.background.default` | `text.neutral.subtle.default` | 4,5 | 6,56 | 4,95 |
-| `card.color.subtle.success.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,87 | 4,03 ✗ |
-| `card.color.subtle.success.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,98 | 3,00 ✗ |
-| `card.color.subtle.success.background.default` | `icon.neutral.bold` | 3 | 6,56 | 7,76 |
-| `card.color.subtle.success.background.hovered` | `icon.neutral.bold` | 3 | 5,87 | 6,32 |
-| `card.color.subtle.success.background.pressed` | `icon.neutral.bold` | 3 | 4,98 | 4,70 |
-| `card.color.subtle.warning.background.default` | `text.neutral.boldest.default` | 4,5 | 13,40 | 7,38 |
-| `card.color.subtle.warning.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,01 | 5,58 |
-| `card.color.subtle.warning.background.pressed` | `text.neutral.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
-| `card.color.subtle.warning.background.default` | `text.neutral.subtle.default` | 4,5 | 6,85 | 4,26 ✗ |
-| `card.color.subtle.warning.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,14 | 3,22 ✗ |
-| `card.color.subtle.warning.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,34 | 2,17 ✗ |
-| `card.color.subtle.warning.background.default` | `icon.neutral.bold` | 3 | 6,85 | 6,67 |
-| `card.color.subtle.warning.background.hovered` | `icon.neutral.bold` | 3 | 6,14 | 5,04 |
-| `card.color.subtle.warning.background.pressed` | `icon.neutral.bold` | 3 | 5,34 | 3,41 |
-| `card.color.subtle.critical.background.default` | `text.neutral.boldest.default` | 4,5 | 11,83 | 9,35 |
-| `card.color.subtle.critical.background.hovered` | `text.neutral.boldest.default` | 4,5 | 9,92 | 7,68 |
-| `card.color.subtle.critical.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,57 | 5,94 |
-| `card.color.subtle.critical.background.default` | `text.neutral.subtle.default` | 4,5 | 6,05 | 5,39 |
-| `card.color.subtle.critical.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,07 | 4,43 ✗ |
-| `card.color.subtle.critical.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,87 ✗ | 3,43 ✗ |
-| `card.color.subtle.critical.background.default` | `icon.neutral.bold` | 3 | 6,05 | 8,45 |
-| `card.color.subtle.critical.background.hovered` | `icon.neutral.bold` | 3 | 5,07 | 6,95 |
-| `card.color.subtle.critical.background.pressed` | `icon.neutral.bold` | 3 | 3,87 | 5,37 |
-| `card.color.subtle.information.background.default` | `text.neutral.boldest.default` | 4,5 | 12,52 | 9,41 |
-| `card.color.subtle.information.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,63 | 7,46 |
-| `card.color.subtle.information.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,21 | 5,98 |
-| `card.color.subtle.information.background.default` | `text.neutral.subtle.default` | 4,5 | 6,40 | 5,43 |
-| `card.color.subtle.information.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,43 | 4,30 ✗ |
-| `card.color.subtle.information.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,20 ✗ | 3,45 ✗ |
-| `card.color.subtle.information.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,51 |
-| `card.color.subtle.information.background.hovered` | `icon.neutral.bold` | 3 | 5,43 | 6,74 |
-| `card.color.subtle.information.background.pressed` | `icon.neutral.bold` | 3 | 4,20 | 5,41 |
-| `card.color.subtle.accent.purple.background.default` | `text.neutral.boldest.default` | 4,5 | 11,95 | 9,12 |
-| `card.color.subtle.accent.purple.background.hovered` | `text.neutral.boldest.default` | 4,5 | 9,98 | 7,62 |
-| `card.color.subtle.accent.purple.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,63 | 6,21 |
-| `card.color.subtle.accent.purple.background.default` | `text.neutral.subtle.default` | 4,5 | 6,10 | 5,26 |
-| `card.color.subtle.accent.purple.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,10 | 4,39 ✗ |
-| `card.color.subtle.accent.purple.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,90 ✗ | 3,58 ✗ |
-| `card.color.subtle.accent.purple.background.default` | `icon.neutral.bold` | 3 | 6,10 | 8,25 |
-| `card.color.subtle.accent.purple.background.hovered` | `icon.neutral.bold` | 3 | 5,10 | 6,89 |
-| `card.color.subtle.accent.purple.background.pressed` | `icon.neutral.bold` | 3 | 3,90 | 5,61 |
-| `card.color.subtle.accent.teal.background.default` | `text.neutral.boldest.default` | 4,5 | 12,29 | 9,83 |
-| `card.color.subtle.accent.teal.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,44 | 8,17 |
-| `card.color.subtle.accent.teal.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,16 | 6,49 |
-| `card.color.subtle.accent.teal.background.default` | `text.neutral.subtle.default` | 4,5 | 6,28 | 5,67 |
-| `card.color.subtle.accent.teal.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,33 | 4,71 |
-| `card.color.subtle.accent.teal.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,17 ✗ | 3,75 ✗ |
-| `card.color.subtle.accent.teal.background.default` | `icon.neutral.bold` | 3 | 6,28 | 8,88 |
-| `card.color.subtle.accent.teal.background.hovered` | `icon.neutral.bold` | 3 | 5,33 | 7,39 |
-| `card.color.subtle.accent.teal.background.pressed` | `icon.neutral.bold` | 3 | 4,17 | 5,87 |
-| `card.color.subtle.accent.turquoise.background.default` | `text.neutral.boldest.default` | 4,5 | 13,10 | 7,23 |
-| `card.color.subtle.accent.turquoise.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,19 | 5,41 |
-| `card.color.subtle.accent.turquoise.background.pressed` | `text.neutral.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
-| `card.color.subtle.accent.turquoise.background.default` | `text.neutral.subtle.default` | 4,5 | 6,70 | 4,17 ✗ |
-| `card.color.subtle.accent.turquoise.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,23 | 3,12 ✗ |
-| `card.color.subtle.accent.turquoise.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,95 | 2,10 ✗ |
-| `card.color.subtle.accent.turquoise.background.default` | `icon.neutral.bold` | 3 | 6,70 | 6,54 |
-| `card.color.subtle.accent.turquoise.background.hovered` | `icon.neutral.bold` | 3 | 6,23 | 4,90 |
-| `card.color.subtle.accent.turquoise.background.pressed` | `icon.neutral.bold` | 3 | 5,95 | 3,28 |
-| `card.color.subtle.accent.magenta.background.default` | `text.neutral.boldest.default` | 4,5 | 12,53 | 9,18 |
-| `card.color.subtle.accent.magenta.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,74 | 7,65 |
-| `card.color.subtle.accent.magenta.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,33 | 5,98 |
-| `card.color.subtle.accent.magenta.background.default` | `text.neutral.subtle.default` | 4,5 | 6,40 | 5,30 |
-| `card.color.subtle.accent.magenta.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,49 | 4,41 ✗ |
-| `card.color.subtle.accent.magenta.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,26 ✗ | 3,45 ✗ |
-| `card.color.subtle.accent.magenta.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,30 |
-| `card.color.subtle.accent.magenta.background.hovered` | `icon.neutral.bold` | 3 | 5,49 | 6,92 |
-| `card.color.subtle.accent.magenta.background.pressed` | `icon.neutral.bold` | 3 | 4,26 | 5,41 |
-| `card.color.subtle.accent.blue-grey.background.default` | `text.neutral.boldest.default` | 4,5 | 12,39 | 11,25 |
-| `card.color.subtle.accent.blue-grey.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,22 | 9,68 |
-| `card.color.subtle.accent.blue-grey.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,28 | 8,25 |
-| `card.color.subtle.accent.blue-grey.background.default` | `text.neutral.subtle.default` | 4,5 | 6,33 | 6,49 |
-| `card.color.subtle.accent.blue-grey.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,22 | 5,58 |
-| `card.color.subtle.accent.blue-grey.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,72 ✗ | 4,76 |
-| `card.color.subtle.accent.blue-grey.background.default` | `icon.neutral.bold` | 3 | 6,33 | 10,17 |
-| `card.color.subtle.accent.blue-grey.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
-| `card.color.subtle.accent.blue-grey.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
+| `card.color.subtle.success.background.default` | `text.neutral.boldest.default` | 4,5 | 12,85 | 13,90 |
+| `card.color.subtle.success.background.hovered` | `text.neutral.boldest.default` | 4,5 | 11,49 | 8,59 |
+| `card.color.subtle.success.background.pressed` | `text.neutral.boldest.default` | 4,5 | 9,75 | 6,99 |
+| `card.color.subtle.success.background.default` | `text.neutral.subtle.default` | 4,5 | 6,56 | 8,02 |
+| `card.color.subtle.success.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,87 | 4,95 |
+| `card.color.subtle.success.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,98 | 4,03 ✗ |
+| `card.color.subtle.success.background.default` | `icon.neutral.bold` | 3 | 6,56 | 12,57 |
+| `card.color.subtle.success.background.hovered` | `icon.neutral.bold` | 3 | 5,87 | 7,76 |
+| `card.color.subtle.success.background.pressed` | `icon.neutral.bold` | 3 | 4,98 | 6,32 |
+| `card.color.subtle.warning.background.default` | `text.neutral.boldest.default` | 4,5 | 13,40 | 13,66 |
+| `card.color.subtle.warning.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,01 | 7,38 |
+| `card.color.subtle.warning.background.pressed` | `text.neutral.boldest.default` | 4,5 | 10,45 | 5,58 |
+| `card.color.subtle.warning.background.default` | `text.neutral.subtle.default` | 4,5 | 6,85 | 7,89 |
+| `card.color.subtle.warning.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,14 | 4,26 ✗ |
+| `card.color.subtle.warning.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,34 | 3,22 ✗ |
+| `card.color.subtle.warning.background.default` | `icon.neutral.bold` | 3 | 6,85 | 12,36 |
+| `card.color.subtle.warning.background.hovered` | `icon.neutral.bold` | 3 | 6,14 | 6,67 |
+| `card.color.subtle.warning.background.pressed` | `icon.neutral.bold` | 3 | 5,34 | 5,04 |
+| `card.color.subtle.critical.background.default` | `text.neutral.boldest.default` | 4,5 | 11,83 | 15,78 |
+| `card.color.subtle.critical.background.hovered` | `text.neutral.boldest.default` | 4,5 | 9,92 | 9,35 |
+| `card.color.subtle.critical.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,57 | 7,68 |
+| `card.color.subtle.critical.background.default` | `text.neutral.subtle.default` | 4,5 | 6,05 | 9,10 |
+| `card.color.subtle.critical.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,07 | 5,39 |
+| `card.color.subtle.critical.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,87 ✗ | 4,43 ✗ |
+| `card.color.subtle.critical.background.default` | `icon.neutral.bold` | 3 | 6,05 | 14,26 |
+| `card.color.subtle.critical.background.hovered` | `icon.neutral.bold` | 3 | 5,07 | 8,45 |
+| `card.color.subtle.critical.background.pressed` | `icon.neutral.bold` | 3 | 3,87 | 6,95 |
+| `card.color.subtle.information.background.default` | `text.neutral.boldest.default` | 4,5 | 12,52 | 12,57 |
+| `card.color.subtle.information.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,63 | 9,41 |
+| `card.color.subtle.information.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,21 | 7,46 |
+| `card.color.subtle.information.background.default` | `text.neutral.subtle.default` | 4,5 | 6,40 | 7,26 |
+| `card.color.subtle.information.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,43 | 5,43 |
+| `card.color.subtle.information.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,20 ✗ | 4,30 ✗ |
+| `card.color.subtle.information.background.default` | `icon.neutral.bold` | 3 | 6,40 | 11,37 |
+| `card.color.subtle.information.background.hovered` | `icon.neutral.bold` | 3 | 5,43 | 8,51 |
+| `card.color.subtle.information.background.pressed` | `icon.neutral.bold` | 3 | 4,20 | 6,74 |
+| `card.color.subtle.accent.purple.background.default` | `text.neutral.boldest.default` | 4,5 | 11,95 | 13,85 |
+| `card.color.subtle.accent.purple.background.hovered` | `text.neutral.boldest.default` | 4,5 | 9,98 | 9,12 |
+| `card.color.subtle.accent.purple.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,63 | 7,62 |
+| `card.color.subtle.accent.purple.background.default` | `text.neutral.subtle.default` | 4,5 | 6,10 | 7,99 |
+| `card.color.subtle.accent.purple.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,10 | 5,26 |
+| `card.color.subtle.accent.purple.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,90 ✗ | 4,39 ✗ |
+| `card.color.subtle.accent.purple.background.default` | `icon.neutral.bold` | 3 | 6,10 | 12,52 |
+| `card.color.subtle.accent.purple.background.hovered` | `icon.neutral.bold` | 3 | 5,10 | 8,25 |
+| `card.color.subtle.accent.purple.background.pressed` | `icon.neutral.bold` | 3 | 3,90 | 6,89 |
+| `card.color.subtle.accent.teal.background.default` | `text.neutral.boldest.default` | 4,5 | 12,29 | 13,77 |
+| `card.color.subtle.accent.teal.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,44 | 9,83 |
+| `card.color.subtle.accent.teal.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,16 | 8,17 |
+| `card.color.subtle.accent.teal.background.default` | `text.neutral.subtle.default` | 4,5 | 6,28 | 7,95 |
+| `card.color.subtle.accent.teal.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,33 | 5,67 |
+| `card.color.subtle.accent.teal.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,17 ✗ | 4,71 |
+| `card.color.subtle.accent.teal.background.default` | `icon.neutral.bold` | 3 | 6,28 | 12,45 |
+| `card.color.subtle.accent.teal.background.hovered` | `icon.neutral.bold` | 3 | 5,33 | 8,88 |
+| `card.color.subtle.accent.teal.background.pressed` | `icon.neutral.bold` | 3 | 4,17 | 7,39 |
+| `card.color.subtle.accent.turquoise.background.default` | `text.neutral.boldest.default` | 4,5 | 13,10 | 12,28 |
+| `card.color.subtle.accent.turquoise.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,19 | 7,23 |
+| `card.color.subtle.accent.turquoise.background.pressed` | `text.neutral.boldest.default` | 4,5 | 11,65 | 5,41 |
+| `card.color.subtle.accent.turquoise.background.default` | `text.neutral.subtle.default` | 4,5 | 6,70 | 7,09 |
+| `card.color.subtle.accent.turquoise.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,23 | 4,17 ✗ |
+| `card.color.subtle.accent.turquoise.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,95 | 3,12 ✗ |
+| `card.color.subtle.accent.turquoise.background.default` | `icon.neutral.bold` | 3 | 6,70 | 11,10 |
+| `card.color.subtle.accent.turquoise.background.hovered` | `icon.neutral.bold` | 3 | 6,23 | 6,54 |
+| `card.color.subtle.accent.turquoise.background.pressed` | `icon.neutral.bold` | 3 | 5,95 | 4,90 |
+| `card.color.subtle.accent.magenta.background.default` | `text.neutral.boldest.default` | 4,5 | 12,53 | 14,30 |
+| `card.color.subtle.accent.magenta.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,74 | 9,18 |
+| `card.color.subtle.accent.magenta.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,33 | 7,65 |
+| `card.color.subtle.accent.magenta.background.default` | `text.neutral.subtle.default` | 4,5 | 6,40 | 8,25 |
+| `card.color.subtle.accent.magenta.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,49 | 5,30 |
+| `card.color.subtle.accent.magenta.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,26 ✗ | 4,41 ✗ |
+| `card.color.subtle.accent.magenta.background.default` | `icon.neutral.bold` | 3 | 6,40 | 12,93 |
+| `card.color.subtle.accent.magenta.background.hovered` | `icon.neutral.bold` | 3 | 5,49 | 8,30 |
+| `card.color.subtle.accent.magenta.background.pressed` | `icon.neutral.bold` | 3 | 4,26 | 6,92 |
+| `card.color.subtle.accent.blue-grey.background.default` | `text.neutral.boldest.default` | 4,5 | 12,39 | 14,43 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,22 | 11,25 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,28 | 9,68 |
+| `card.color.subtle.accent.blue-grey.background.default` | `text.neutral.subtle.default` | 4,5 | 6,33 | 8,33 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,22 | 6,49 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,72 ✗ | 5,58 |
+| `card.color.subtle.accent.blue-grey.background.default` | `icon.neutral.bold` | 3 | 6,33 | 13,05 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 10,17 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 8,75 |
 | `page-bar.color.compact.background` | `page-bar.color.title` | 4,5 | 14,52 | 12,22 |
 | `page-bar.color.compact.background` | `page-bar.color.subtitle` | 4,5 | 7,42 | 7,05 |
 | `quick-actions-menu.item.color.background.default` | `quick-actions-menu.item.color.text` | 4,5 | 13,65 | 9,98 |

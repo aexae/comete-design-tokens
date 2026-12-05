@@ -1416,15 +1416,15 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.600}",
-            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$description": "Fond de l’accent turquoise plein, pour une catégorie qui doit ressortir, sans sens de statut. Exemples : Badge et Tag bold. Texte en text.on-light-surface.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.on-dark-surface.neutral.boldest.default"
+                    "text.on-light-surface.neutral.boldest.default"
                   ],
                   "icon": [
-                    "icon.on-dark-surface"
+                    "icon.on-light-surface"
                   ]
                 }
               }
@@ -1432,12 +1432,12 @@
           },
           "hovered": {
             "$type": "color",
-            "$value": "{turquoise.700}",
+            "$value": "{turquoise.500}",
             "$description": "État survolé de background.accent.turquoise.bold.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{turquoise.800}",
+            "$value": "{turquoise.400}",
             "$description": "État pressé de background.accent.turquoise.bold.default."
           }
         },
@@ -3352,29 +3352,29 @@
         "bold": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.700}",
+            "$value": "{turquoise.800}",
             "$description": "Texte de l’accent turquoise, catégoriel, sans sens de statut. Exemples : Tag turquoise, libellé d’une catégorie."
           },
           "hovered": {
             "$type": "color",
-            "$value": "{turquoise.800}",
+            "$value": "{turquoise.900}",
             "$description": "État survolé de text.accent.turquoise.bold.default."
           },
           "pressed": {
             "$type": "color",
-            "$value": "{turquoise.900}",
+            "$value": "{turquoise.950}",
             "$description": "État pressé de text.accent.turquoise.bold.default."
           }
         },
         "boldest": {
           "default": {
             "$type": "color",
-            "$value": "{turquoise.800}",
+            "$value": "{turquoise.900}",
             "$description": "Texte de l’accent turquoise le plus contrasté. Exemples : initiales de l’Avatar turquoise, titre d’un encart turquoise."
           },
           "hovered": {
             "$type": "color",
-            "$value": "{turquoise.900}",
+            "$value": "{turquoise.950}",
             "$description": "État survolé de text.accent.turquoise.boldest.default."
           },
           "pressed": {

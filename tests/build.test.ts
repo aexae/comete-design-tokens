@@ -3,7 +3,7 @@
  * Nécessite que `pnpm build` ait été exécuté au préalable.
  */
 import { describe, it, expect } from "vitest";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
 const CSS_OUTPUT = join(process.cwd(), "build/css/comete-tokens.css");
@@ -36,6 +36,15 @@ describe("build output — structure CSS", () => {
 
   it("should contain at least one CSS custom property", () => {
     expect(readOutput()).toMatch(/--[a-z]/);
+  });
+
+  it("should emit every component family of tokens/component", () => {
+    // Un dossier oublié dans COMPONENTS (build.ts) disparaît du CSS sans autre erreur.
+    const css = readOutput();
+    const missing = readdirSync(join(process.cwd(), "tokens/component")).filter(
+      (family) => !css.includes(`--${family}-`)
+    );
+    expect(missing).toEqual([]);
   });
 
   it("should include the AUTO-GENERATED header comment", () => {

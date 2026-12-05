@@ -12,7 +12,7 @@
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.neutral.bold"
@@ -36,12 +36,12 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.800}",
-          "$description": "Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.default.boldest.default.",
+          "$description": "Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.neutral.bold"
@@ -65,15 +65,15 @@
         "default": {
           "$type": "color",
           "$value": "{cool-grey.600}",
-          "$description": "Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.inverted.boldest.default, icône en icon.inverted.",
+          "$description": "Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.on-dark-surface.neutral.boldest.default, icône en icon.on-dark-surface.",
           "$extensions": {
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
-                  "text.inverted.boldest.default"
+                  "text.on-dark-surface.neutral.boldest.default"
                 ],
                 "icon": [
-                  "icon.inverted"
+                  "icon.on-dark-surface"
                 ]
               }
             }
@@ -170,7 +170,7 @@
                 "pairs": {
                   "text": [
                     "text.comete.primary.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.comete.primary"
@@ -200,7 +200,7 @@
                 "pairs": {
                   "text": [
                     "text.comete.primary.boldest.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.comete.primary"
@@ -290,7 +290,7 @@
                 "pairs": {
                   "text": [
                     "text.comete.secondary.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.comete.secondary"
@@ -319,7 +319,7 @@
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.comete.secondary"
@@ -462,7 +462,7 @@
               "pairs": {
                 "text": [
                   "text.brand.bold.default",
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.brand"
@@ -492,7 +492,7 @@
               "pairs": {
                 "text": [
                   "text.brand.boldest.default",
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.brand"
@@ -638,13 +638,13 @@
         "default": {
           "$type": "color",
           "$value": "{green.900}",
-          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default.",
+          "$description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
                   "text.success.bold.default",
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.success"
@@ -758,13 +758,13 @@
         "default": {
           "$type": "color",
           "$value": "{orange.900}",
-          "$description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default.",
+          "$description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
                   "text.warning.bold.default",
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.warning"
@@ -878,13 +878,13 @@
         "default": {
           "$type": "color",
           "$value": "{red.900}",
-          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default.",
+          "$description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
                   "text.critical.bold.default",
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.critical"
@@ -998,13 +998,13 @@
         "default": {
           "$type": "color",
           "$value": "{blue.900}",
-          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default.",
+          "$description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default.",
           "$extensions": {
             "fr.aexae.comete": {
               "pairs": {
                 "text": [
                   "text.information.bold.default",
-                  "text.default.boldest.default"
+                  "text.neutral.boldest.default"
                 ],
                 "icon": [
                   "icon.information"
@@ -1119,13 +1119,13 @@
           "default": {
             "$type": "color",
             "$value": "{purple.900}",
-            "$description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default.",
+            "$description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
                     "text.accent.purple.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.accent.purple"
@@ -1238,13 +1238,13 @@
           "default": {
             "$type": "color",
             "$value": "{teal.900}",
-            "$description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default.",
+            "$description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
                     "text.accent.teal.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.accent.teal"
@@ -1357,13 +1357,13 @@
           "default": {
             "$type": "color",
             "$value": "{turquoise.900}",
-            "$description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default.",
+            "$description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
                     "text.accent.turquoise.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.accent.turquoise"
@@ -1476,13 +1476,13 @@
           "default": {
             "$type": "color",
             "$value": "{magenta.900}",
-            "$description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default.",
+            "$description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
                     "text.accent.magenta.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.accent.magenta"
@@ -1595,13 +1595,13 @@
           "default": {
             "$type": "color",
             "$value": "{blue-grey.900}",
-            "$description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default.",
+            "$description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
                     "text.accent.blue-grey.bold.default",
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.accent.blue-grey"
@@ -1723,12 +1723,12 @@
       "default": {
         "$type": "color",
         "$value": "{cool-grey.950}",
-        "$description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default.",
+        "$description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.neutral.boldest.default.",
         "$extensions": {
           "fr.aexae.comete": {
             "pairs": {
               "text": [
-                "text.default.boldest.default"
+                "text.neutral.boldest.default"
               ],
               "icon": [
                 "icon.neutral.subtle"
@@ -1745,12 +1745,12 @@
           "default": {
             "$type": "color",
             "$value": "{blue.950}",
-            "$description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default.",
+            "$description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.cycle.night"
@@ -1774,15 +1774,15 @@
           "default": {
             "$type": "color",
             "$value": "{blue.400}",
-            "$description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default.",
+            "$description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.inverted.boldest.default, icône en icon.inverted.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.on-dark-surface.neutral.boldest.default"
+                    "text.inverted.boldest.default"
                   ],
                   "icon": [
-                    "icon.on-dark-surface"
+                    "icon.inverted"
                   ]
                 }
               }
@@ -1805,12 +1805,12 @@
           "default": {
             "$type": "color",
             "$value": "{orange.900}",
-            "$description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default.",
+            "$description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.neutral.boldest.default.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.default.boldest.default"
+                    "text.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.cycle.day"
@@ -1834,12 +1834,12 @@
           "default": {
             "$type": "color",
             "$value": "{orange.400}",
-            "$description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default.",
+            "$description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.on-light-surface.neutral.boldest.default, icône en icon.on-light-surface.",
             "$extensions": {
               "fr.aexae.comete": {
                 "pairs": {
                   "text": [
-                    "text.default.boldest.default"
+                    "text.on-light-surface.neutral.boldest.default"
                   ],
                   "icon": [
                     "icon.on-light-surface"
@@ -1909,9 +1909,9 @@
         "fr.aexae.comete": {
           "pairs": {
             "text": [
-              "text.default.boldest.default",
-              "text.default.subtle.default",
-              "text.default.subtlest.default",
+              "text.neutral.boldest.default",
+              "text.neutral.subtle.default",
+              "text.neutral.subtlest.default",
               "text.success.bold.default",
               "text.warning.bold.default",
               "text.critical.bold.default",
@@ -1983,9 +1983,9 @@
           "fr.aexae.comete": {
             "pairs": {
               "text": [
-                "text.default.boldest.default",
-                "text.default.subtle.default",
-                "text.default.subtlest.default",
+                "text.neutral.boldest.default",
+                "text.neutral.subtle.default",
+                "text.neutral.subtlest.default",
                 "text.success.bold.default",
                 "text.warning.bold.default",
                 "text.critical.bold.default",
@@ -2019,9 +2019,9 @@
           "fr.aexae.comete": {
             "pairs": {
               "text": [
-                "text.default.boldest.default",
-                "text.default.subtle.default",
-                "text.default.subtlest.default",
+                "text.neutral.boldest.default",
+                "text.neutral.subtle.default",
+                "text.neutral.subtlest.default",
                 "text.success.bold.default",
                 "text.warning.bold.default",
                 "text.critical.bold.default",
@@ -2065,9 +2065,9 @@
           "fr.aexae.comete": {
             "pairs": {
               "text": [
-                "text.default.boldest.default",
-                "text.default.subtle.default",
-                "text.default.subtlest.default",
+                "text.neutral.boldest.default",
+                "text.neutral.subtle.default",
+                "text.neutral.subtlest.default",
                 "text.success.bold.default",
                 "text.warning.bold.default",
                 "text.critical.bold.default",
@@ -2168,63 +2168,57 @@
   },
   "text": {
     "$description": "Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, boldest) et des états. Les familles on-dark-surface et on-light-surface restent fixes quel que soit le thème.",
-    "default": {
+    "neutral": {
       "$description": "Textes neutres de l’interface, du tertiaire (subtlest) au principal (boldest).",
-      "default": {
-        "$type": "color",
-        "$value": "{text.default.boldest.default}",
-        "$deprecated": "Remplacé par `text.default.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.boldest.default."
-      },
       "subtlest": {
         "default": {
           "$type": "color",
-          "$value": "{cool-grey.500}",
+          "$value": "{cool-grey.400}",
           "$description": "Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé."
         },
         "hovered": {
           "$type": "color",
-          "$value": "{cool-grey.400}",
-          "$description": "État survolé de text.default.subtlest.default."
+          "$value": "{cool-grey.300}",
+          "$description": "État survolé de text.neutral.subtlest.default."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{cool-grey.300}",
-          "$description": "État pressé de text.default.subtlest.default."
+          "$value": "{cool-grey.200}",
+          "$description": "État pressé de text.neutral.subtlest.default."
         }
       },
       "subtle": {
         "default": {
           "$type": "color",
           "$value": "{cool-grey.300}",
-          "$description": "Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.default.boldest.default)."
+          "$description": "Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.neutral.boldest.default)."
         },
         "hovered": {
           "$type": "color",
           "$value": "{cool-grey.200}",
-          "$description": "État survolé de text.default.subtle.default."
+          "$description": "État survolé de text.neutral.subtle.default."
         },
         "pressed": {
           "$type": "color",
           "$value": "{cool-grey.100}",
-          "$description": "État pressé de text.default.subtle.default."
+          "$description": "État pressé de text.neutral.subtle.default."
         }
       },
       "bold": {
         "default": {
           "$type": "color",
           "$value": "{cool-grey.100}",
-          "$description": "Texte appuyé, un cran sous le texte principal, pour une hiérarchie fine. Pour le texte courant, utiliser text.default.boldest.default."
+          "$description": "Texte appuyé, un cran sous le texte principal, pour une hiérarchie fine. Pour le texte courant, utiliser text.neutral.boldest.default."
         },
         "hovered": {
           "$type": "color",
           "$value": "{cool-grey.200}",
-          "$description": "État survolé de text.default.bold.default."
+          "$description": "État survolé de text.neutral.bold.default."
         },
         "pressed": {
           "$type": "color",
           "$value": "{cool-grey.300}",
-          "$description": "État pressé de text.default.bold.default."
+          "$description": "État pressé de text.neutral.bold.default."
         }
       },
       "boldest": {
@@ -2236,65 +2230,154 @@
         "hovered": {
           "$type": "color",
           "$value": "{cool-grey.100}",
-          "$description": "État survolé de text.default.boldest.default."
+          "$description": "État survolé de text.neutral.boldest.default."
         },
         "pressed": {
           "$type": "color",
           "$value": "{cool-grey.200}",
-          "$description": "État pressé de text.default.boldest.default."
+          "$description": "État pressé de text.neutral.boldest.default."
         }
+      }
+    },
+    "default": {
+      "$description": "Alias de text.neutral gardés le temps de la migration. Utiliser text.neutral.",
+      "default": {
+        "$type": "color",
+        "$value": "{text.neutral.boldest.default}",
+        "$deprecated": "Remplacé par `text.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.boldest.default."
       },
       "hovered": {
         "$type": "color",
-        "$value": "{text.default.boldest.hovered}",
-        "$deprecated": "Remplacé par `text.default.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.boldest.hovered."
+        "$value": "{text.neutral.boldest.hovered}",
+        "$deprecated": "Remplacé par `text.neutral.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.boldest.hovered."
       },
       "pressed": {
         "$type": "color",
-        "$value": "{text.default.boldest.pressed}",
-        "$deprecated": "Remplacé par `text.default.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.boldest.pressed."
+        "$value": "{text.neutral.boldest.pressed}",
+        "$deprecated": "Remplacé par `text.neutral.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.boldest.pressed."
+      },
+      "subtlest": {
+        "default": {
+          "$type": "color",
+          "$value": "{text.neutral.subtlest.default}",
+          "$deprecated": "Remplacé par `text.neutral.subtlest.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.subtlest.default."
+        },
+        "hovered": {
+          "$type": "color",
+          "$value": "{text.neutral.subtlest.hovered}",
+          "$deprecated": "Remplacé par `text.neutral.subtlest.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.subtlest.hovered."
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{text.neutral.subtlest.pressed}",
+          "$deprecated": "Remplacé par `text.neutral.subtlest.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.subtlest.pressed."
+        }
+      },
+      "subtle": {
+        "default": {
+          "$type": "color",
+          "$value": "{text.neutral.subtle.default}",
+          "$deprecated": "Remplacé par `text.neutral.subtle.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.subtle.default."
+        },
+        "hovered": {
+          "$type": "color",
+          "$value": "{text.neutral.subtle.hovered}",
+          "$deprecated": "Remplacé par `text.neutral.subtle.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.subtle.hovered."
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{text.neutral.subtle.pressed}",
+          "$deprecated": "Remplacé par `text.neutral.subtle.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.subtle.pressed."
+        }
+      },
+      "bold": {
+        "default": {
+          "$type": "color",
+          "$value": "{text.neutral.bold.default}",
+          "$deprecated": "Remplacé par `text.neutral.bold.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.bold.default."
+        },
+        "hovered": {
+          "$type": "color",
+          "$value": "{text.neutral.bold.hovered}",
+          "$deprecated": "Remplacé par `text.neutral.bold.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.bold.hovered."
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{text.neutral.bold.pressed}",
+          "$deprecated": "Remplacé par `text.neutral.bold.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.bold.pressed."
+        }
+      },
+      "boldest": {
+        "default": {
+          "$type": "color",
+          "$value": "{text.neutral.boldest.default}",
+          "$deprecated": "Remplacé par `text.neutral.boldest.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.boldest.default."
+        },
+        "hovered": {
+          "$type": "color",
+          "$value": "{text.neutral.boldest.hovered}",
+          "$deprecated": "Remplacé par `text.neutral.boldest.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.boldest.hovered."
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{text.neutral.boldest.pressed}",
+          "$deprecated": "Remplacé par `text.neutral.boldest.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+          "$description": "DEPRECATED : utiliser text.neutral.boldest.pressed."
+        }
       }
     },
     "subtlest": {
       "default": {
         "$type": "color",
-        "$value": "{text.default.subtlest.default}",
-        "$deprecated": "Remplacé par `text.default.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.subtlest.default."
+        "$value": "{text.neutral.subtlest.default}",
+        "$deprecated": "Remplacé par `text.neutral.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.subtlest.default."
       },
       "hovered": {
         "$type": "color",
-        "$value": "{text.default.subtlest.hovered}",
-        "$deprecated": "Remplacé par `text.default.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.subtlest.hovered."
+        "$value": "{text.neutral.subtlest.hovered}",
+        "$deprecated": "Remplacé par `text.neutral.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.subtlest.hovered."
       },
       "pressed": {
         "$type": "color",
-        "$value": "{text.default.subtlest.pressed}",
-        "$deprecated": "Remplacé par `text.default.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.subtlest.pressed."
+        "$value": "{text.neutral.subtlest.pressed}",
+        "$deprecated": "Remplacé par `text.neutral.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.subtlest.pressed."
       }
     },
     "subtle": {
       "default": {
         "$type": "color",
-        "$value": "{text.default.subtle.default}",
-        "$deprecated": "Remplacé par `text.default.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.subtle.default."
+        "$value": "{text.neutral.subtle.default}",
+        "$deprecated": "Remplacé par `text.neutral.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.subtle.default."
       },
       "hovered": {
         "$type": "color",
-        "$value": "{text.default.subtle.hovered}",
-        "$deprecated": "Remplacé par `text.default.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.subtle.hovered."
+        "$value": "{text.neutral.subtle.hovered}",
+        "$deprecated": "Remplacé par `text.neutral.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.subtle.hovered."
       },
       "pressed": {
         "$type": "color",
-        "$value": "{text.default.subtle.pressed}",
-        "$deprecated": "Remplacé par `text.default.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-        "$description": "DEPRECATED : utiliser text.default.subtle.pressed."
+        "$value": "{text.neutral.subtle.pressed}",
+        "$deprecated": "Remplacé par `text.neutral.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser text.neutral.subtle.pressed."
       }
     },
     "inverted": {
@@ -3586,7 +3669,7 @@
           "default": {
             "$type": "color",
             "$value": "{cool-grey.950}",
-            "$description": "Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.default.boldest.default."
+            "$description": "Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.neutral.boldest.default."
           },
           "hovered": {
             "$type": "color",
@@ -5985,12 +6068,12 @@
       "subtle": {
         "$type": "color",
         "$value": "{cool-grey.400}",
-        "$description": "Icône secondaire, aux côtés de text.default.subtle.default. Exemples : chevron de Select, icône de champ et de List, poignée de ScrollArea."
+        "$description": "Icône secondaire, aux côtés de text.neutral.subtle.default. Exemples : chevron de Select, icône de champ et de List, poignée de ScrollArea."
       },
       "bold": {
         "$type": "color",
         "$value": "{cool-grey.100}",
-        "$description": "Icône principale, aux côtés de text.default.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator."
+        "$description": "Icône principale, aux côtés de text.neutral.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator."
       },
       "boldest": {
         "$type": "color",

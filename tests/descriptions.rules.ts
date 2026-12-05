@@ -94,7 +94,7 @@ const normalize = (text: string): string =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
-/** Noms de tokens cités en notation à points (`text.default.boldest.default`, `button.color.link.*`). */
+/** Noms de tokens cités en notation à points (`text.neutral.boldest.default`, `button.color.link.*`). */
 function tokenReferences(text: string, roots: Set<string>): string[] {
   const out: string[] = [];
   for (const match of text.matchAll(/\b([a-z][\w-]*)((?:\.[\w-]+)+)(\.\*)?/gi)) {
@@ -154,7 +154,7 @@ export function findViolations(tokens: DescribedToken[]): string[] {
     if (token.deprecated && !prefixed) add("deprecated-prefix");
     if (!token.deprecated && /^DEPRECATED/i.test(text)) add("prefix-not-deprecated");
     if (token.deprecated && prefixed) {
-      // « utiliser text.default.subtle.default » ou une famille « button.color.link.* ».
+      // « utiliser text.neutral.subtle.default » ou une famille « button.color.link.* ».
       const match = /\butiliser ([\w.-]+[\w-])(\.\*)?/i.exec(text);
       const target = match?.[1];
       if (target?.includes(".")) {

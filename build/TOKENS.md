@@ -1,4 +1,4 @@
-# Tokens Comète 0.76.0
+# Tokens Comète 0.77.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -32,10 +32,10 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.neutral.subtlest.default` | `--background-neutral-subtlest-default` | `#f7f8f8` | `#374043` | Fond neutre le plus discret, pour un bloc qui se détache à peine de la surface. Exemples : Card et IconTile neutres, Bleed, ligne de Table. Pour un contrôle au repos, utiliser background.neutral.subtle.default. |
 | `background.neutral.subtlest.hovered` | `--background-neutral-subtlest-hovered` | `#eaedee` | `#3f4a4d` | État survolé de background.neutral.subtlest.default. |
 | `background.neutral.subtlest.pressed` | `--background-neutral-subtlest-pressed` | `#d8dedf` | `#49585b` | État pressé de background.neutral.subtlest.default. |
-| `background.neutral.subtle.default` | `--background-neutral-subtle-default` | `#eaedee` | `#3f4a4d` | Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.default.boldest.default. |
+| `background.neutral.subtle.default` | `--background-neutral-subtle-default` | `#eaedee` | `#3f4a4d` | Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.neutral.boldest.default. |
 | `background.neutral.subtle.hovered` | `--background-neutral-subtle-hovered` | `#d8dedf` | `#49585b` | État survolé de background.neutral.subtle.default. |
 | `background.neutral.subtle.pressed` | `--background-neutral-subtle-pressed` | `#b5c1c4` | `#596b70` | État pressé de background.neutral.subtle.default. |
-| `background.neutral.bold.default` | `--background-neutral-bold-default` | `#49585b` | `#596b70` | Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.inverted.boldest.default, icône en icon.inverted. |
+| `background.neutral.bold.default` | `--background-neutral-bold-default` | `#49585b` | `#596b70` | Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.on-dark-surface.neutral.boldest.default, icône en icon.on-dark-surface. |
 | `background.neutral.bold.hovered` | `--background-neutral-bold-hovered` | `#3f4a4d` | `#6f8488` | État survolé de background.neutral.bold.default. |
 | `background.neutral.bold.pressed` | `--background-neutral-bold-pressed` | `#374043` | `#8d9fa3` | État pressé de background.neutral.bold.default. |
 | `background.neutral.boldest.default` | `--background-neutral-boldest-default` | `#3f4a4d` | `#d8dedf` | Fond neutre le plus contrasté pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.neutral.bold.default. |
@@ -86,7 +86,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.selected.bold.default` | `--background-selected-bold-default` | `#2354aa` | `#c1e3fc` | Fond plein d’un contrôle sélectionné ou activé. Exemples : option active du ToggleButtonGroup, Switch activé, étape courante du ProgressIndicator. Texte en text.inverted.boldest.default. |
 | `background.selected.bold.hovered` | `--background-selected-bold-hovered` | `#224986` | `#dceefd` | État survolé de background.selected.bold.default. |
 | `background.selected.bold.pressed` | `--background-selected-bold-pressed` | `#1e3661` | `#f0f8fe` | État pressé de background.selected.bold.default. |
-| `background.success.subtlest.default` | `--background-success-subtlest-default` | `#d0fbe2` | `#245041` | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default. |
+| `background.success.subtlest.default` | `--background-success-subtlest-default` | `#d0fbe2` | `#245041` | Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default. |
 | `background.success.subtlest.hovered` | `--background-success-subtlest-hovered` | `#a4f6ca` | `#036240` | État survolé de background.success.subtlest.default. |
 | `background.success.subtlest.pressed` | `--background-success-subtlest-pressed` | `#6aebae` | `#00784d` | État pressé de background.success.subtlest.default. |
 | `background.success.subtle.default` | `--background-success-subtle-default` | `#a4f6ca` | `#036240` | Fond succès léger, un cran au-dessus de background.success.subtlest.default, pour un marquage plus visible. Texte en text.success.boldest.default. |
@@ -98,7 +98,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.success.boldest.default` | `--background-success-boldest-default` | `#036240` | `#a4f6ca` | Fond succès le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.success.bold.default. |
 | `background.success.boldest.hovered` | `--background-success-boldest-hovered` | `#245041` | `#d0fbe2` | État survolé de background.success.boldest.default. |
 | `background.success.boldest.pressed` | `--background-success-boldest-pressed` | `#0e2d24` | `#ebfef4` | État pressé de background.success.boldest.default. |
-| `background.warning.subtlest.default` | `--background-warning-subtlest-default` | `#fff6d4` | `#7e4210` | Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default. |
+| `background.warning.subtlest.default` | `--background-warning-subtlest-default` | `#fff6d4` | `#7e4210` | Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default. |
 | `background.warning.subtlest.hovered` | `--background-warning-subtlest-hovered` | `#ffe8a9` | `#9c4f10` | État survolé de background.warning.subtlest.default. |
 | `background.warning.subtlest.pressed` | `--background-warning-subtlest-pressed` | `#ffd672` | `#c56509` | État pressé de background.warning.subtlest.default. |
 | `background.warning.subtle.default` | `--background-warning-subtle-default` | `#ffe8a9` | `#9c4f10` | Fond avertissement léger, un cran au-dessus de background.warning.subtlest.default, pour un marquage plus visible. Texte en text.warning.boldest.default. |
@@ -110,7 +110,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.warning.boldest.default` | `--background-warning-boldest-default` | `#9c4f10` | `#ffe8a9` | Fond avertissement le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.warning.bold.default. |
 | `background.warning.boldest.hovered` | `--background-warning-boldest-hovered` | `#7e4210` | `#fff6d4` | État survolé de background.warning.boldest.default. |
 | `background.warning.boldest.pressed` | `--background-warning-boldest-pressed` | `#441f06` | `#fffbed` | État pressé de background.warning.boldest.default. |
-| `background.critical.subtlest.default` | `--background-critical-subtlest-default` | `#ffe1e1` | `#821a1a` | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default. |
+| `background.critical.subtlest.default` | `--background-critical-subtlest-default` | `#ffe1e1` | `#821a1a` | Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default. |
 | `background.critical.subtlest.hovered` | `--background-critical-subtlest-hovered` | `#ffc8c8` | `#9d1717` | État survolé de background.critical.subtlest.default. |
 | `background.critical.subtlest.pressed` | `--background-critical-subtlest-pressed` | `#ffa2a2` | `#be1717` | État pressé de background.critical.subtlest.default. |
 | `background.critical.subtle.default` | `--background-critical-subtle-default` | `#ffc8c8` | `#9d1717` | Fond critique léger, un cran au-dessus de background.critical.subtlest.default, pour un marquage plus visible. Texte en text.critical.boldest.default. |
@@ -122,7 +122,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.critical.boldest.default` | `--background-critical-boldest-default` | `#9d1717` | `#ffc8c8` | Fond critique le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.critical.bold.default. |
 | `background.critical.boldest.hovered` | `--background-critical-boldest-hovered` | `#821a1a` | `#ffe1e1` | État survolé de background.critical.boldest.default. |
 | `background.critical.boldest.pressed` | `--background-critical-boldest-pressed` | `#2e1717` | `#fef2f2` | État pressé de background.critical.boldest.default. |
-| `background.information.subtlest.default` | `--background-information-subtlest-default` | `#ddf1ff` | `#034477` | Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default. |
+| `background.information.subtlest.default` | `--background-information-subtlest-default` | `#ddf1ff` | `#034477` | Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default. |
 | `background.information.subtlest.hovered` | `--background-information-subtlest-hovered` | `#b4e3ff` | `#005391` | État survolé de background.information.subtlest.default. |
 | `background.information.subtlest.pressed` | `--background-information-subtlest-pressed` | `#71cdff` | `#0060b0` | État pressé de background.information.subtlest.default. |
 | `background.information.subtle.default` | `--background-information-subtle-default` | `#b4e3ff` | `#005391` | Fond information léger, un cran au-dessus de background.information.subtlest.default, pour un marquage plus visible. Texte en text.information.boldest.default. |
@@ -134,7 +134,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.information.boldest.default` | `--background-information-boldest-default` | `#005391` | `#b4e3ff` | Fond information le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.information.bold.default. |
 | `background.information.boldest.hovered` | `--background-information-boldest-hovered` | `#034477` | `#ddf1ff` | État survolé de background.information.boldest.default. |
 | `background.information.boldest.pressed` | `--background-information-boldest-pressed` | `#023059` | `#eff8ff` | État pressé de background.information.boldest.default. |
-| `background.accent.purple.subtlest.default` | `--background-accent-purple-subtlest-default` | `#e6e8f9` | `#453d72` | Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default. |
+| `background.accent.purple.subtlest.default` | `--background-accent-purple-subtlest-default` | `#e6e8f9` | `#453d72` | Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default. |
 | `background.accent.purple.subtlest.hovered` | `--background-accent-purple-subtlest-hovered` | `#d1d4f4` | `#51458e` | État survolé de background.accent.purple.subtlest.default. |
 | `background.accent.purple.subtlest.pressed` | `--background-accent-purple-subtlest-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de background.accent.purple.subtlest.default. |
 | `background.accent.purple.subtle.default` | `--background-accent-purple-subtle-default` | `#d1d4f4` | `#51458e` | Fond de l’accent purple léger, un cran au-dessus de background.accent.purple.subtlest.default, pour un marquage plus visible. Texte en text.accent.purple.boldest.default. |
@@ -146,7 +146,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.purple.boldest.default` | `--background-accent-purple-boldest-default` | `#51458e` | `#d1d4f4` | Fond de l’accent purple le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.purple.bold.default. |
 | `background.accent.purple.boldest.hovered` | `--background-accent-purple-boldest-hovered` | `#453d72` | `#e6e8f9` | État survolé de background.accent.purple.boldest.default. |
 | `background.accent.purple.boldest.pressed` | `--background-accent-purple-boldest-pressed` | `#292442` | `#f3f0ff` | État pressé de background.accent.purple.boldest.default. |
-| `background.accent.teal.subtlest.default` | `--background-accent-teal-subtlest-default` | `#d5f1f8` | `#1f435a` | Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default. |
+| `background.accent.teal.subtlest.default` | `--background-accent-teal-subtlest-default` | `#d5f1f8` | `#1f435a` | Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default. |
 | `background.accent.teal.subtlest.hovered` | `--background-accent-teal-subtlest-hovered` | `#afe3f2` | `#215069` | État survolé de background.accent.teal.subtlest.default. |
 | `background.accent.teal.subtlest.pressed` | `--background-accent-teal-subtlest-pressed` | `#79cee7` | `#1e6080` | État pressé de background.accent.teal.subtlest.default. |
 | `background.accent.teal.subtle.default` | `--background-accent-teal-subtle-default` | `#afe3f2` | `#215069` | Fond de l’accent teal léger, un cran au-dessus de background.accent.teal.subtlest.default, pour un marquage plus visible. Texte en text.accent.teal.boldest.default. |
@@ -158,7 +158,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.teal.boldest.default` | `--background-accent-teal-boldest-default` | `#215069` | `#afe3f2` | Fond de l’accent teal le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.teal.bold.default. |
 | `background.accent.teal.boldest.hovered` | `--background-accent-teal-boldest-hovered` | `#1f435a` | `#d5f1f8` | État survolé de background.accent.teal.boldest.default. |
 | `background.accent.teal.boldest.pressed` | `--background-accent-teal-boldest-pressed` | `#0f2b3d` | `#eefafd` | État pressé de background.accent.teal.boldest.default. |
-| `background.accent.turquoise.subtlest.default` | `--background-accent-turquoise-subtlest-default` | `#c0fffc` | `#045d5d` | Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default. |
+| `background.accent.turquoise.subtlest.default` | `--background-accent-turquoise-subtlest-default` | `#c0fffc` | `#045d5d` | Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default. |
 | `background.accent.turquoise.subtlest.hovered` | `--background-accent-turquoise-subtlest-hovered` | `#81fffb` | `#007271` | État survolé de background.accent.turquoise.subtlest.default. |
 | `background.accent.turquoise.subtlest.pressed` | `--background-accent-turquoise-subtlest-pressed` | `#3afff9` | `#00918d` | État pressé de background.accent.turquoise.subtlest.default. |
 | `background.accent.turquoise.subtle.default` | `--background-accent-turquoise-subtle-default` | `#81fffb` | `#007271` | Fond de l’accent turquoise léger, un cran au-dessus de background.accent.turquoise.subtlest.default, pour un marquage plus visible. Texte en text.accent.turquoise.boldest.default. |
@@ -170,7 +170,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.turquoise.boldest.default` | `--background-accent-turquoise-boldest-default` | `#007271` | `#81fffb` | Fond de l’accent turquoise le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.turquoise.bold.default. |
 | `background.accent.turquoise.boldest.hovered` | `--background-accent-turquoise-boldest-hovered` | `#045d5d` | `#c0fffc` | État survolé de background.accent.turquoise.boldest.default. |
 | `background.accent.turquoise.boldest.pressed` | `--background-accent-turquoise-boldest-pressed` | `#00373a` | `#edfffd` | État pressé de background.accent.turquoise.boldest.default. |
-| `background.accent.magenta.subtlest.default` | `--background-accent-magenta-subtlest-default` | `#f9eaf5` | `#762550` | Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default. |
+| `background.accent.magenta.subtlest.default` | `--background-accent-magenta-subtlest-default` | `#f9eaf5` | `#762550` | Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default. |
 | `background.accent.magenta.subtlest.hovered` | `--background-accent-magenta-subtlest-hovered` | `#f6d4eb` | `#8d275d` | État survolé de background.accent.magenta.subtlest.default. |
 | `background.accent.magenta.subtlest.pressed` | `--background-accent-magenta-subtlest-pressed` | `#efb2da` | `#aa2c6f` | État pressé de background.accent.magenta.subtlest.default. |
 | `background.accent.magenta.subtle.default` | `--background-accent-magenta-subtle-default` | `#f6d4eb` | `#8d275d` | Fond de l’accent magenta léger, un cran au-dessus de background.accent.magenta.subtlest.default, pour un marquage plus visible. Texte en text.accent.magenta.boldest.default. |
@@ -182,7 +182,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.magenta.boldest.default` | `--background-accent-magenta-boldest-default` | `#8d275d` | `#f6d4eb` | Fond de l’accent magenta le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.magenta.bold.default. |
 | `background.accent.magenta.boldest.hovered` | `--background-accent-magenta-boldest-hovered` | `#762550` | `#f9eaf5` | État survolé de background.accent.magenta.boldest.default. |
 | `background.accent.magenta.boldest.pressed` | `--background-accent-magenta-boldest-pressed` | `#47102d` | `#fcf3f9` | État pressé de background.accent.magenta.boldest.default. |
-| `background.accent.blue-grey.subtlest.default` | `--background-accent-blue-grey-subtlest-default` | `#eaedf4` | `#2c374b` | Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default. |
+| `background.accent.blue-grey.subtlest.default` | `--background-accent-blue-grey-subtlest-default` | `#eaedf4` | `#2c374b` | Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default. |
 | `background.accent.blue-grey.subtlest.hovered` | `--background-accent-blue-grey-subtlest-hovered` | `#d1d9e6` | `#32415a` | État survolé de background.accent.blue-grey.subtlest.default. |
 | `background.accent.blue-grey.subtlest.pressed` | `--background-accent-blue-grey-subtlest-pressed` | `#a8b9d1` | `#384b6c` | État pressé de background.accent.blue-grey.subtlest.default. |
 | `background.accent.blue-grey.subtle.default` | `--background-accent-blue-grey-subtle-default` | `#d1d9e6` | `#32415a` | Fond de l’accent blue-grey léger, un cran au-dessus de background.accent.blue-grey.subtlest.default, pour un marquage plus visible. Texte en text.accent.blue-grey.boldest.default. |
@@ -194,17 +194,17 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.accent.blue-grey.boldest.default` | `--background-accent-blue-grey-boldest-default` | `#32415a` | `#d1d9e6` | Fond de l’accent blue-grey le plus contrasté, qui suit le thème, pour un bloc d’emphase. Exemples : carte bold, bandeau. Texte en text.inverted.boldest.default. Pour un contrôle, utiliser background.accent.blue-grey.bold.default. |
 | `background.accent.blue-grey.boldest.hovered` | `--background-accent-blue-grey-boldest-hovered` | `#2c374b` | `#eaedf4` | État survolé de background.accent.blue-grey.boldest.default. |
 | `background.accent.blue-grey.boldest.pressed` | `--background-accent-blue-grey-boldest-pressed` | `#1e2533` | `#f5f7fa` | État pressé de background.accent.blue-grey.boldest.default. |
-| `background.field.default` | `--background-field-default` | `#ffffff` | `#252a2c` | Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default. |
-| `background.cycle.night.subtle.default` | `--background-cycle-night-subtle-default` | `#eff8ff` | `#023059` | Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default. |
+| `background.field.default` | `--background-field-default` | `#ffffff` | `#252a2c` | Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.neutral.boldest.default. |
+| `background.cycle.night.subtle.default` | `--background-cycle-night-subtle-default` | `#eff8ff` | `#023059` | Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.neutral.boldest.default. |
 | `background.cycle.night.subtle.hovered` | `--background-cycle-night-subtle-hovered` | `#ddf1ff` | `#034477` | État survolé de background.cycle.night.subtle.default. |
 | `background.cycle.night.subtle.pressed` | `--background-cycle-night-subtle-pressed` | `#b4e3ff` | `#005391` | État pressé de background.cycle.night.subtle.default. |
-| `background.cycle.night.bold.default` | `--background-cycle-night-bold-default` | `#0060b0` | `#26b5ff` | Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default. |
+| `background.cycle.night.bold.default` | `--background-cycle-night-bold-default` | `#0060b0` | `#26b5ff` | Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.inverted.boldest.default, icône en icon.inverted. |
 | `background.cycle.night.bold.hovered` | `--background-cycle-night-bold-hovered` | `#005391` | `#71cdff` | État survolé de background.cycle.night.bold.default. |
 | `background.cycle.night.bold.pressed` | `--background-cycle-night-bold-pressed` | `#034477` | `#b4e3ff` | État pressé de background.cycle.night.bold.default. |
-| `background.cycle.day.subtle.default` | `--background-cycle-day-subtle-default` | `#fffbed` | `#7e4210` | Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default. |
+| `background.cycle.day.subtle.default` | `--background-cycle-day-subtle-default` | `#fffbed` | `#7e4210` | Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.neutral.boldest.default. |
 | `background.cycle.day.subtle.hovered` | `--background-cycle-day-subtle-hovered` | `#fff6d4` | `#9c4f10` | État survolé de background.cycle.day.subtle.default. |
 | `background.cycle.day.subtle.pressed` | `--background-cycle-day-subtle-pressed` | `#ffe8a9` | `#c56509` | État pressé de background.cycle.day.subtle.default. |
-| `background.cycle.day.bold.default` | `--background-cycle-day-bold-default` | `#feb939` | = | Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default. |
+| `background.cycle.day.bold.default` | `--background-cycle-day-bold-default` | `#feb939` | = | Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.on-light-surface.neutral.boldest.default, icône en icon.on-light-surface. |
 | `background.cycle.day.bold.hovered` | `--background-cycle-day-bold-hovered` | `#fca013` | `#ffd672` | État survolé de background.cycle.day.bold.default. |
 | `background.cycle.day.bold.pressed` | `--background-cycle-day-bold-pressed` | `#f68909` | `#ffe8a9` | État pressé de background.cycle.day.bold.default. |
 | `background.focused.default` | `--background-focused-default` | `#429aef` | `#66b8f4` | Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. |
@@ -240,7 +240,8 @@ Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche 
 
 Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, boldest) et des états. Les familles on-dark-surface et on-light-surface restent fixes quel que soit le thème.
 
-- `text.default` : Textes neutres de l’interface, du tertiaire (subtlest) au principal (boldest).
+- `text.neutral` : Textes neutres de l’interface, du tertiaire (subtlest) au principal (boldest).
+- `text.default` : Alias de text.neutral gardés le temps de la migration. Utiliser text.neutral.
 - `text.inverted` : Textes sur surface.inverted et sur les fonds qui s’inversent avec le thème.
 - `text.comete` : Textes Comète. primary pour les liens et actions textuelles, secondary pour l’identité Comète.
 - `text.brand` : Textes de la charte du client, miroir des textes Comète, surchargés par BrandProvider.
@@ -256,18 +257,18 @@ Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, 
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `text.default.subtlest.default` | `--text-default-subtlest-default` | `#596b70` | `#6f8488` | Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. |
-| `text.default.subtlest.hovered` | `--text-default-subtlest-hovered` | `#49585b` | `#8d9fa3` | État survolé de text.default.subtlest.default. |
-| `text.default.subtlest.pressed` | `--text-default-subtlest-pressed` | `#3f4a4d` | `#b5c1c4` | État pressé de text.default.subtlest.default. |
-| `text.default.subtle.default` | `--text-default-subtle-default` | `#49585b` | `#b5c1c4` | Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.default.boldest.default). |
-| `text.default.subtle.hovered` | `--text-default-subtle-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de text.default.subtle.default. |
-| `text.default.subtle.pressed` | `--text-default-subtle-pressed` | `#374043` | `#eaedee` | État pressé de text.default.subtle.default. |
-| `text.default.bold.default` | `--text-default-bold-default` | `#374043` | `#eaedee` | Texte appuyé, un cran sous le texte principal, pour une hiérarchie fine. Pour le texte courant, utiliser text.default.boldest.default. |
-| `text.default.bold.hovered` | `--text-default-bold-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de text.default.bold.default. |
-| `text.default.bold.pressed` | `--text-default-bold-pressed` | `#49585b` | `#b5c1c4` | État pressé de text.default.bold.default. |
-| `text.default.boldest.default` | `--text-default-boldest-default` | `#252a2c` | `#f7f8f8` | Texte principal : corps, titres, libellés, valeurs. Exemples : Heading, Text, libellé de champ, cellule de Table. Sur un fond bold, utiliser text.inverted.boldest.default. |
-| `text.default.boldest.hovered` | `--text-default-boldest-hovered` | `#374043` | `#eaedee` | État survolé de text.default.boldest.default. |
-| `text.default.boldest.pressed` | `--text-default-boldest-pressed` | `#3f4a4d` | `#d8dedf` | État pressé de text.default.boldest.default. |
+| `text.neutral.subtlest.default` | `--text-neutral-subtlest-default` | `#596b70` | `#8d9fa3` | Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé. |
+| `text.neutral.subtlest.hovered` | `--text-neutral-subtlest-hovered` | `#49585b` | `#b5c1c4` | État survolé de text.neutral.subtlest.default. |
+| `text.neutral.subtlest.pressed` | `--text-neutral-subtlest-pressed` | `#3f4a4d` | `#d8dedf` | État pressé de text.neutral.subtlest.default. |
+| `text.neutral.subtle.default` | `--text-neutral-subtle-default` | `#49585b` | `#b5c1c4` | Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.neutral.boldest.default). |
+| `text.neutral.subtle.hovered` | `--text-neutral-subtle-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de text.neutral.subtle.default. |
+| `text.neutral.subtle.pressed` | `--text-neutral-subtle-pressed` | `#374043` | `#eaedee` | État pressé de text.neutral.subtle.default. |
+| `text.neutral.bold.default` | `--text-neutral-bold-default` | `#374043` | `#eaedee` | Texte appuyé, un cran sous le texte principal, pour une hiérarchie fine. Pour le texte courant, utiliser text.neutral.boldest.default. |
+| `text.neutral.bold.hovered` | `--text-neutral-bold-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de text.neutral.bold.default. |
+| `text.neutral.bold.pressed` | `--text-neutral-bold-pressed` | `#49585b` | `#b5c1c4` | État pressé de text.neutral.bold.default. |
+| `text.neutral.boldest.default` | `--text-neutral-boldest-default` | `#252a2c` | `#f7f8f8` | Texte principal : corps, titres, libellés, valeurs. Exemples : Heading, Text, libellé de champ, cellule de Table. Sur un fond bold, utiliser text.inverted.boldest.default. |
+| `text.neutral.boldest.hovered` | `--text-neutral-boldest-hovered` | `#374043` | `#eaedee` | État survolé de text.neutral.boldest.default. |
+| `text.neutral.boldest.pressed` | `--text-neutral-boldest-pressed` | `#3f4a4d` | `#d8dedf` | État pressé de text.neutral.boldest.default. |
 | `text.inverted.subtlest.default` | `--text-inverted-subtlest-default` | `#6f8488` | = | Texte tertiaire sur surface.inverted et sur les fonds qui s’inversent avec le thème. Pas pour un texte essentiel. |
 | `text.inverted.subtlest.hovered` | `--text-inverted-subtlest-hovered` | `#8d9fa3` | `#596b70` | État survolé de text.inverted.subtlest.default. |
 | `text.inverted.subtlest.pressed` | `--text-inverted-subtlest-pressed` | `#b5c1c4` | `#49585b` | État pressé de text.inverted.subtlest.default. |
@@ -425,7 +426,7 @@ Couleurs de texte. Pour chaque famille, quatre niveaux (subtlest, subtle, bold, 
 | `text.on-light-surface.neutral.bold.default` | `--text-on-light-surface-neutral-bold-default` | `#374043` | = | Texte appuyé foncé fixe sur une surface claire fixe, un cran sous text.on-light-surface.neutral.boldest.default. |
 | `text.on-light-surface.neutral.bold.hovered` | `--text-on-light-surface-neutral-bold-hovered` | `#3f4a4d` | = | État survolé de text.on-light-surface.neutral.bold.default. |
 | `text.on-light-surface.neutral.bold.pressed` | `--text-on-light-surface-neutral-bold-pressed` | `#49585b` | = | État pressé de text.on-light-surface.neutral.bold.default. |
-| `text.on-light-surface.neutral.boldest.default` | `--text-on-light-surface-neutral-boldest-default` | `#252a2c` | = | Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.default.boldest.default. |
+| `text.on-light-surface.neutral.boldest.default` | `--text-on-light-surface-neutral-boldest-default` | `#252a2c` | = | Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.neutral.boldest.default. |
 | `text.on-light-surface.neutral.boldest.hovered` | `--text-on-light-surface-neutral-boldest-hovered` | `#374043` | = | État survolé de text.on-light-surface.neutral.boldest.default. |
 | `text.on-light-surface.neutral.boldest.pressed` | `--text-on-light-surface-neutral-boldest-pressed` | `#3f4a4d` | = | État pressé de text.on-light-surface.neutral.boldest.default. |
 | `text.on-light-surface.comete.primary.subtlest.default` | `--text-on-light-surface-comete-primary-subtlest-default` | `#429aef` | = | Texte Comète fixe tertiaire sur une surface claire fixe, identique dans les deux thèmes. |
@@ -773,7 +774,7 @@ Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et
 | `border.accent.magenta.bold` | `--border-accent-magenta-bold` | `#da62ac` | = | Bordure de l’accent magenta appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default). |
 | `border.accent.blue-grey.subtle` | `--border-accent-blue-grey-subtle` | `#d1d9e6` | `#32415a` | Bordure de l’accent blue-grey discrète, pour un conteneur teinté. Exemple : encart sur background.accent.blue-grey.subtlest.default. Décorative : ne porte pas seule une information. |
 | `border.accent.blue-grey.bold` | `--border-accent-blue-grey-bold` | `#58759f` | = | Bordure de l’accent blue-grey appuyée, pour un contrôle ou un conteneur qui doit ressortir. Pas pour l’anneau de focus (utiliser border.focused.default). |
-| `border.focused.default` | `--border-focused-default` | `#429aef` | `#66b8f4` | Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. |
+| `border.focused.default` | `--border-focused-default` | `#2c7ee4` | `#66b8f4` | Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted. |
 | `border.focused.inverted` | `--border-focused-inverted` | `#dceefd` | `#224986` | Anneau de focus clavier sur un fond bold ou inversé. Exemple : Button contained. Sur la page, utiliser border.focused.default. |
 | `border.on-dark-surface` | `--border-on-dark-surface` | `#ffffff` | = | Bordure blanche fixe sur une surface sombre fixe, identique dans les deux thèmes. Exemples : surface.comete, fond bold coloré. |
 | `border.on-dark-surface.comete.primary` | `--border-on-dark-surface-comete-primary` | `#dceefd` | = | Bordure comete fixe sur une surface sombre fixe, dans les deux thèmes. |
@@ -820,22 +821,22 @@ Couleurs d’icône, pendants des familles de texte. Une icône de statut s’ac
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
 | `icon.neutral.subtlest` | `--icon-neutral-subtlest` | `#6f8488` | = | Icône tertiaire et décorative. Exemples : icône d’un champ vide, icône des sélecteurs de date, item de BottomNav au repos. Ne porte pas seule une information. |
-| `icon.neutral.subtle` | `--icon-neutral-subtle` | `#596b70` | `#8d9fa3` | Icône secondaire, aux côtés de text.default.subtle.default. Exemples : chevron de Select, icône de champ et de List, poignée de ScrollArea. |
-| `icon.neutral.bold` | `--icon-neutral-bold` | `#49585b` | `#eaedee` | Icône principale, aux côtés de text.default.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator. |
+| `icon.neutral.subtle` | `--icon-neutral-subtle` | `#596b70` | `#8d9fa3` | Icône secondaire, aux côtés de text.neutral.subtle.default. Exemples : chevron de Select, icône de champ et de List, poignée de ScrollArea. |
+| `icon.neutral.bold` | `--icon-neutral-bold` | `#49585b` | `#eaedee` | Icône principale, aux côtés de text.neutral.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator. |
 | `icon.neutral.boldest` | `--icon-neutral-boldest` | `#252a2c` | `#f7f8f8` | Icône neutre la plus contrastée, qui suit le thème. Exemple : glyphe du pouce du Switch warning ou critical au repos. |
 | `icon.inverted` | `--icon-inverted` | `#f7f8f8` | `#374043` | Icône sur un fond qui s’inverse avec le thème, aux côtés de text.inverted.boldest.default. Exemples : Spinner inverted, Card bold. Sur une surface sombre fixe, utiliser icon.on-dark-surface. |
 | `icon.comete.primary` | `--icon-comete-primary` | `#2354aa` | `#c1e3fc` | Icône aux couleurs Comète, pour une iconographie d’identité. Exemples : IconTile et Avatar comete. Pour la charte du client, utiliser icon.brand. |
 | `icon.comete.secondary` | `--icon-comete-secondary` | `#f8bf01` | = | Icône d’accent Comète aux couleurs secondaires de la marque, pour un pictogramme de décoration. Ne porte pas seule une information. |
 | `icon.brand` | `--icon-brand` | `#2354aa` | `#c1e3fc` | Miroir de icon.comete.primary pour la charte du client (BrandProvider). |
 | `icon.selected` | `--icon-selected` | `#2c7ee4` | `#97d2f9` | Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected. |
-| `icon.success` | `--icon-success` | `#009b60` | `#2fd88e` | Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. |
+| `icon.success` | `--icon-success` | `#00784d` | `#2fd88e` | Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.warning` | `--icon-warning` | `#9c4f10` | `#ffd672` | Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.critical` | `--icon-critical` | `#e12121` | `#ffa2a2` | Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.information` | `--icon-information` | `#0076d8` | `#71cdff` | Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé. |
-| `icon.accent.purple` | `--icon-accent-purple` | `#8270db` | `#b5b8ec` | Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. |
-| `icon.accent.teal` | `--icon-accent-teal` | `#1f92bb` | `#79cee7` | Icône de l’accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal. |
-| `icon.accent.turquoise` | `--icon-accent-turquoise` | `#00b7b1` | `#3afff9` | Icône de l’accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise. |
-| `icon.accent.magenta` | `--icon-accent-magenta` | `#da62ac` | `#efb2da` | Icône de l’accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta. |
+| `icon.accent.purple` | `--icon-accent-purple` | `#6e5dc6` | `#b5b8ec` | Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. |
+| `icon.accent.teal` | `--icon-accent-teal` | `#1c759e` | `#79cee7` | Icône de l’accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal. |
+| `icon.accent.turquoise` | `--icon-accent-turquoise` | `#00918d` | `#3afff9` | Icône de l’accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise. |
+| `icon.accent.magenta` | `--icon-accent-magenta` | `#c63c8a` | `#efb2da` | Icône de l’accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta. |
 | `icon.accent.blue-grey` | `--icon-accent-blue-grey` | `#58759f` | `#a8b9d1` | Icône de l’accent blue-grey, catégorielle, sans sens de statut. Exemples : Avatar et IconTile blue-grey. |
 | `icon.on-light-surface` | `--icon-on-light-surface` | `#252a2c` | = | Icône foncée fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag et Button warning. Pendant de text.on-light-surface.neutral.boldest.default. |
 | `icon.on-light-surface.comete.primary` | `--icon-on-light-surface-comete-primary` | `#2354aa` | = | Icône Comète fixe sur une surface claire fixe, identique dans les deux thèmes. Pendant de text.on-light-surface.comete.primary.bold.default. |
@@ -861,7 +862,7 @@ Couleurs d’icône, pendants des familles de texte. Une icône de statut s’ac
 | `icon.on-dark-surface.accent.turquoise` | `--icon-on-dark-surface-accent-turquoise` | `#3afff9` | = | Icône de l’accent turquoise fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.turquoise.bold.default. |
 | `icon.on-dark-surface.accent.magenta` | `--icon-on-dark-surface-accent-magenta` | `#efb2da` | = | Icône de l’accent magenta fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.magenta.bold.default. |
 | `icon.on-dark-surface.accent.blue-grey` | `--icon-on-dark-surface-accent-blue-grey` | `#a8b9d1` | = | Icône de l’accent blue-grey fixe sur une surface sombre fixe, identique dans les deux thèmes. Pendant de text.on-dark-surface.accent.blue-grey.bold.default. |
-| `icon.cycle.day` | `--icon-cycle-day` | `#f68909` | `#feb939` | Icône d’une vacation de jour dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé. |
+| `icon.cycle.day` | `--icon-cycle-day` | `#c56509` | `#feb939` | Icône d’une vacation de jour dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.cycle.night` | `--icon-cycle-night` | `#0076d8` | `#26b5ff` | Icône d’une vacation de nuit dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 
 ### logo
@@ -893,7 +894,7 @@ Tokens de l’AutosaveIndicator : libellé et icône par état d’enregistremen
 | `autosave-indicator.color.default.text` | `--autosave-indicator-color-default-text` | `#252a2c` | `#f7f8f8` | Libellé de l’état default |
 | `autosave-indicator.color.default.icon` | `--autosave-indicator-color-default-icon` | `#49585b` | `#eaedee` | Icône ou spinner de l’état default |
 | `autosave-indicator.color.success.text` | `--autosave-indicator-color-success-text` | `#00784d` | `#2fd88e` | Libellé de l’état success |
-| `autosave-indicator.color.success.icon` | `--autosave-indicator-color-success-icon` | `#009b60` | `#2fd88e` | Icône ou spinner de l’état success |
+| `autosave-indicator.color.success.icon` | `--autosave-indicator-color-success-icon` | `#00784d` | `#2fd88e` | Icône ou spinner de l’état success |
 | `autosave-indicator.color.critical.text` | `--autosave-indicator-color-critical-text` | `#be1717` | `#fc6d6d` | Libellé de l’état critical |
 | `autosave-indicator.color.critical.icon` | `--autosave-indicator-color-critical-icon` | `#e12121` | `#ffa2a2` | Icône ou spinner de l’état critical |
 | `autosave-indicator.spacing.gap` | `--autosave-indicator-spacing-gap` | `2px` | = | Espace entre l’icône et le libellé |
@@ -939,22 +940,22 @@ Tokens de l’Avatar : tailles, couleurs par variante, sélection, opacité dés
 | `avatar.color.accent-purple.background.hovered` | `--avatar-color-accent-purple-background-hovered` | `#d1d4f4` | `#51458e` | État survolé de avatar.color.accent-purple.background.default. |
 | `avatar.color.accent-purple.background.pressed` | `--avatar-color-accent-purple-background-pressed` | `#b5b8ec` | `#5e4db2` | État pressé de avatar.color.accent-purple.background.default. |
 | `avatar.color.accent-purple.text` | `--avatar-color-accent-purple-text` | `#51458e` | `#b5b8ec` | Initiales de l’avatar accent-purple |
-| `avatar.color.accent-purple.icon` | `--avatar-color-accent-purple-icon` | `#8270db` | `#b5b8ec` | Icône de l’avatar accent-purple |
+| `avatar.color.accent-purple.icon` | `--avatar-color-accent-purple-icon` | `#6e5dc6` | `#b5b8ec` | Icône de l’avatar accent-purple |
 | `avatar.color.accent-teal.background.default` | `--avatar-color-accent-teal-background-default` | `#d5f1f8` | `#1f435a` | Fond de l’avatar accent-teal. Texte en avatar.color.accent-teal.text, icône en avatar.color.accent-teal.icon. |
 | `avatar.color.accent-teal.background.hovered` | `--avatar-color-accent-teal-background-hovered` | `#afe3f2` | `#215069` | État survolé de avatar.color.accent-teal.background.default. |
 | `avatar.color.accent-teal.background.pressed` | `--avatar-color-accent-teal-background-pressed` | `#79cee7` | `#1e6080` | État pressé de avatar.color.accent-teal.background.default. |
 | `avatar.color.accent-teal.text` | `--avatar-color-accent-teal-text` | `#215069` | `#79cee7` | Initiales de l’avatar accent-teal |
-| `avatar.color.accent-teal.icon` | `--avatar-color-accent-teal-icon` | `#1f92bb` | `#79cee7` | Icône de l’avatar accent-teal |
+| `avatar.color.accent-teal.icon` | `--avatar-color-accent-teal-icon` | `#1c759e` | `#79cee7` | Icône de l’avatar accent-teal |
 | `avatar.color.accent-turquoise.background.default` | `--avatar-color-accent-turquoise-background-default` | `#c0fffc` | `#045d5d` | Fond de l’avatar accent-turquoise. Texte en avatar.color.accent-turquoise.text, icône en avatar.color.accent-turquoise.icon. |
 | `avatar.color.accent-turquoise.background.hovered` | `--avatar-color-accent-turquoise-background-hovered` | `#81fffb` | `#007271` | État survolé de avatar.color.accent-turquoise.background.default. |
 | `avatar.color.accent-turquoise.background.pressed` | `--avatar-color-accent-turquoise-background-pressed` | `#3afff9` | `#00918d` | État pressé de avatar.color.accent-turquoise.background.default. |
 | `avatar.color.accent-turquoise.text` | `--avatar-color-accent-turquoise-text` | `#007271` | `#3afff9` | Initiales de l’avatar accent-turquoise |
-| `avatar.color.accent-turquoise.icon` | `--avatar-color-accent-turquoise-icon` | `#00b7b1` | `#3afff9` | Icône de l’avatar accent-turquoise |
+| `avatar.color.accent-turquoise.icon` | `--avatar-color-accent-turquoise-icon` | `#00918d` | `#3afff9` | Icône de l’avatar accent-turquoise |
 | `avatar.color.accent-magenta.background.default` | `--avatar-color-accent-magenta-background-default` | `#f9eaf5` | `#762550` | Fond de l’avatar accent-magenta. Texte en avatar.color.accent-magenta.text, icône en avatar.color.accent-magenta.icon. |
 | `avatar.color.accent-magenta.background.hovered` | `--avatar-color-accent-magenta-background-hovered` | `#f6d4eb` | `#8d275d` | État survolé de avatar.color.accent-magenta.background.default. |
 | `avatar.color.accent-magenta.background.pressed` | `--avatar-color-accent-magenta-background-pressed` | `#efb2da` | `#aa2c6f` | État pressé de avatar.color.accent-magenta.background.default. |
 | `avatar.color.accent-magenta.text` | `--avatar-color-accent-magenta-text` | `#8d275d` | `#efb2da` | Initiales de l’avatar accent-magenta |
-| `avatar.color.accent-magenta.icon` | `--avatar-color-accent-magenta-icon` | `#da62ac` | `#efb2da` | Icône de l’avatar accent-magenta |
+| `avatar.color.accent-magenta.icon` | `--avatar-color-accent-magenta-icon` | `#c63c8a` | `#efb2da` | Icône de l’avatar accent-magenta |
 | `avatar.color.accent-blue-grey.background.default` | `--avatar-color-accent-blue-grey-background-default` | `#eaedf4` | `#2c374b` | Fond de l’avatar accent-blue-grey. Texte en avatar.color.accent-blue-grey.text, icône en avatar.color.accent-blue-grey.icon. |
 | `avatar.color.accent-blue-grey.background.hovered` | `--avatar-color-accent-blue-grey-background-hovered` | `#d1d9e6` | `#32415a` | État survolé de avatar.color.accent-blue-grey.background.default. |
 | `avatar.color.accent-blue-grey.background.pressed` | `--avatar-color-accent-blue-grey-background-pressed` | `#a8b9d1` | `#384b6c` | État pressé de avatar.color.accent-blue-grey.background.default. |
@@ -1028,7 +1029,7 @@ Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action 
 | `bottom-nav.color.item.icon.selected` | `--bottom-nav-color-item-icon-selected` | `#2c7ee4` | `#97d2f9` | Icône d’un item sélectionné, et croix de fermeture d’un item ouvert |
 | `bottom-nav.color.item.background.selected` | `--bottom-nav-color-item-background-selected` | `#dceefd` | `#1e3661` | Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus |
 | `bottom-nav.color.action.background` | `--bottom-nav-color-action-background` | `#2467d1` | = | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
-| `bottom-nav.color.action.icon` | `--bottom-nav-color-action-icon` | `#f7f8f8` | `#374043` | Icône du bouton d’action central |
+| `bottom-nav.color.action.icon` | `--bottom-nav-color-action-icon` | `#ffffff` | = | Icône du bouton d’action central |
 | `bottom-nav.color.action.cradle` | `--bottom-nav-color-action-cradle` | `#ffffff` | `#303134` | Anneau (cradle) autour de la moitié haute du bouton d’action |
 | `bottom-nav.size.item.icon` | `--bottom-nav-size-item-icon` | `24px` | = | Icône d’un item |
 | `bottom-nav.size.action.container` | `--bottom-nav-size-action-container` | `56px` | = | Diamètre du bouton d’action central |
@@ -1066,7 +1067,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.contained.subtle.background.default` | `--button-color-contained-subtle-background-default` | `#eaedee` | `#3f4a4d` | Fond au repos du bouton contained subtle. Même fond que contained neutral, seul le texte diffère. |
 | `button.color.contained.subtle.background.hovered` | `--button-color-contained-subtle-background-hovered` | `#d8dedf` | `#49585b` | État survolé de button.color.contained.subtle.background.default. |
 | `button.color.contained.subtle.background.pressed` | `--button-color-contained-subtle-background-pressed` | `#b5c1c4` | `#596b70` | État pressé de button.color.contained.subtle.background.default. |
-| `button.color.contained.subtlest.text.default` | `--button-color-contained-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton contained subtlest. |
+| `button.color.contained.subtlest.text.default` | `--button-color-contained-subtlest-text-default` | `#596b70` | `#8d9fa3` | Texte au repos du bouton contained subtlest. |
 | `button.color.contained.subtlest.background.default` | `--button-color-contained-subtlest-background-default` | `#eaedee` | `#3f4a4d` | Fond au repos du bouton contained subtlest. Même fond que contained neutral, seul le texte diffère. |
 | `button.color.contained.subtlest.background.hovered` | `--button-color-contained-subtlest-background-hovered` | `#d8dedf` | `#49585b` | État survolé de button.color.contained.subtlest.background.default. |
 | `button.color.contained.subtlest.background.pressed` | `--button-color-contained-subtlest-background-pressed` | `#b5c1c4` | `#596b70` | État pressé de button.color.contained.subtlest.background.default. |
@@ -1126,7 +1127,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.outlined.subtle.border.default` | `--button-color-outlined-subtle-border-default` | `#b5c1c4` | `#6f8488` | Bordure au repos du bouton outlined subtle. |
 | `button.color.outlined.subtle.background.hovered` | `--button-color-outlined-subtle-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton outlined subtle au survol. Transparent au repos. |
 | `button.color.outlined.subtle.background.pressed` | `--button-color-outlined-subtle-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton outlined subtle à l’appui. Transparent au repos. |
-| `button.color.outlined.subtlest.text.default` | `--button-color-outlined-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton outlined subtlest. |
+| `button.color.outlined.subtlest.text.default` | `--button-color-outlined-subtlest-text-default` | `#596b70` | `#8d9fa3` | Texte au repos du bouton outlined subtlest. |
 | `button.color.outlined.subtlest.border.default` | `--button-color-outlined-subtlest-border-default` | `#eaedee` | `#3f4a4d` | Bordure au repos du bouton outlined subtlest. |
 | `button.color.outlined.subtlest.background.hovered` | `--button-color-outlined-subtlest-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton outlined subtlest au survol. Transparent au repos. |
 | `button.color.outlined.subtlest.background.pressed` | `--button-color-outlined-subtlest-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton outlined subtlest à l’appui. Transparent au repos. |
@@ -1183,7 +1184,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.subtle.subtle.text.default` | `--button-color-subtle-subtle-text-default` | `#49585b` | `#b5c1c4` | Texte au repos du bouton subtle subtle. |
 | `button.color.subtle.subtle.background.hovered` | `--button-color-subtle-subtle-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton subtle subtle au survol. Transparent au repos. |
 | `button.color.subtle.subtle.background.pressed` | `--button-color-subtle-subtle-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton subtle subtle à l’appui. Transparent au repos. |
-| `button.color.subtle.subtlest.text.default` | `--button-color-subtle-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton subtle subtlest. |
+| `button.color.subtle.subtlest.text.default` | `--button-color-subtle-subtlest-text-default` | `#596b70` | `#8d9fa3` | Texte au repos du bouton subtle subtlest. |
 | `button.color.subtle.subtlest.background.hovered` | `--button-color-subtle-subtlest-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton subtle subtlest au survol. Transparent au repos. |
 | `button.color.subtle.subtlest.background.pressed` | `--button-color-subtle-subtlest-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton subtle subtlest à l’appui. Transparent au repos. |
 | `button.color.subtle.comete.text.default` | `--button-color-subtle-comete-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton subtle comete. |
@@ -1243,9 +1244,9 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link.subtle.text.default` | `--button-color-link-subtle-text-default` | `#49585b` | `#b5c1c4` | Texte au repos du bouton link subtle. |
 | `button.color.link.subtle.text.hovered` | `--button-color-link-subtle-text-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de button.color.link.subtle.text.default. |
 | `button.color.link.subtle.text.pressed` | `--button-color-link-subtle-text-pressed` | `#374043` | `#eaedee` | État pressé de button.color.link.subtle.text.default. |
-| `button.color.link.subtlest.text.default` | `--button-color-link-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton link subtlest. |
-| `button.color.link.subtlest.text.hovered` | `--button-color-link-subtlest-text-hovered` | `#49585b` | `#8d9fa3` | État survolé de button.color.link.subtlest.text.default. |
-| `button.color.link.subtlest.text.pressed` | `--button-color-link-subtlest-text-pressed` | `#3f4a4d` | `#b5c1c4` | État pressé de button.color.link.subtlest.text.default. |
+| `button.color.link.subtlest.text.default` | `--button-color-link-subtlest-text-default` | `#596b70` | `#8d9fa3` | Texte au repos du bouton link subtlest. |
+| `button.color.link.subtlest.text.hovered` | `--button-color-link-subtlest-text-hovered` | `#49585b` | `#b5c1c4` | État survolé de button.color.link.subtlest.text.default. |
+| `button.color.link.subtlest.text.pressed` | `--button-color-link-subtlest-text-pressed` | `#3f4a4d` | `#d8dedf` | État pressé de button.color.link.subtlest.text.default. |
 | `button.color.link.brand.text.default` | `--button-color-link-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton link brand. |
 | `button.color.link.brand.text.hovered` | `--button-color-link-brand-text-hovered` | `#2354aa` | `#97d2f9` | État survolé de button.color.link.brand.text.default. |
 | `button.color.link.brand.text.pressed` | `--button-color-link-brand-text-pressed` | `#224986` | `#c1e3fc` | État pressé de button.color.link.brand.text.default. |
@@ -1288,9 +1289,9 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link-subtle.subtle.text.default` | `--button-color-link-subtle-subtle-text-default` | `#49585b` | `#b5c1c4` | Texte au repos du bouton link-subtle subtle. |
 | `button.color.link-subtle.subtle.text.hovered` | `--button-color-link-subtle-subtle-text-hovered` | `#3f4a4d` | `#d8dedf` | État survolé de button.color.link-subtle.subtle.text.default. |
 | `button.color.link-subtle.subtle.text.pressed` | `--button-color-link-subtle-subtle-text-pressed` | `#374043` | `#eaedee` | État pressé de button.color.link-subtle.subtle.text.default. |
-| `button.color.link-subtle.subtlest.text.default` | `--button-color-link-subtle-subtlest-text-default` | `#596b70` | `#6f8488` | Texte au repos du bouton link-subtle subtlest. |
-| `button.color.link-subtle.subtlest.text.hovered` | `--button-color-link-subtle-subtlest-text-hovered` | `#49585b` | `#8d9fa3` | État survolé de button.color.link-subtle.subtlest.text.default. |
-| `button.color.link-subtle.subtlest.text.pressed` | `--button-color-link-subtle-subtlest-text-pressed` | `#3f4a4d` | `#b5c1c4` | État pressé de button.color.link-subtle.subtlest.text.default. |
+| `button.color.link-subtle.subtlest.text.default` | `--button-color-link-subtle-subtlest-text-default` | `#596b70` | `#8d9fa3` | Texte au repos du bouton link-subtle subtlest. |
+| `button.color.link-subtle.subtlest.text.hovered` | `--button-color-link-subtle-subtlest-text-hovered` | `#49585b` | `#b5c1c4` | État survolé de button.color.link-subtle.subtlest.text.default. |
+| `button.color.link-subtle.subtlest.text.pressed` | `--button-color-link-subtle-subtlest-text-pressed` | `#3f4a4d` | `#d8dedf` | État pressé de button.color.link-subtle.subtlest.text.default. |
 | `button.color.link-subtle.brand.text.default` | `--button-color-link-subtle-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton link-subtle brand. |
 | `button.color.link-subtle.brand.text.hovered` | `--button-color-link-subtle-brand-text-hovered` | `#2354aa` | `#97d2f9` | État survolé de button.color.link-subtle.brand.text.default. |
 | `button.color.link-subtle.brand.text.pressed` | `--button-color-link-subtle-brand-text-pressed` | `#224986` | `#c1e3fc` | État pressé de button.color.link-subtle.brand.text.default. |
@@ -1313,7 +1314,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.selected.background.hovered` | `--button-color-selected-background-hovered` | `#c1e3fc` | `#224986` | État survolé de button.color.selected.background.default. |
 | `button.color.selected.background.pressed` | `--button-color-selected-background-pressed` | `#97d2f9` | `#2354aa` | État pressé de button.color.selected.background.default. |
 | `button.color.selected.text.default` | `--button-color-selected-text-default` | `#2354aa` | `#c1e3fc` | Texte d’un bouton sélectionné (toggle), sur button.color.selected.background.default. |
-| `button.color.focus.border` | `--button-color-focus-border` | `#429aef` | `#66b8f4` | Anneau de focus clavier du bouton. Sur fond bold ou inversé, utiliser button.color.focus.border-inverted. |
+| `button.color.focus.border` | `--button-color-focus-border` | `#2c7ee4` | `#66b8f4` | Anneau de focus clavier du bouton. Sur fond bold ou inversé, utiliser button.color.focus.border-inverted. |
 | `button.color.focus.border-inverted` | `--button-color-focus-border-inverted` | `#dceefd` | `#224986` | Anneau de focus du Button inverted, lisible sur surface.inverted. |
 | `button.size.compact.height` | `--button-size-compact-height` | `24px` | = | Hauteur du bouton en densité compact. |
 | `button.size.compact.icon` | `--button-size-compact-icon` | `16px` | = | Taille de l’icône du bouton en densité compact. |
@@ -2551,30 +2552,30 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (797 paires, 298 sous le seuil)
+## Contrastes (797 paires, 254 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
 | Fond | Posé dessus | Seuil | Clair | Sombre |
 |---|---|---|---|---|
-| `background.neutral.subtlest.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
-| `background.neutral.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
-| `background.neutral.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `background.neutral.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,65 | 9,98 |
+| `background.neutral.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `background.neutral.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 10,67 | 6,97 |
 | `background.neutral.subtlest.default` | `icon.neutral.bold` | 3 | 6,97 | 9,03 |
 | `background.neutral.subtlest.hovered` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
 | `background.neutral.subtlest.pressed` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
-| `background.neutral.subtle.default` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
-| `background.neutral.subtle.hovered` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
-| `background.neutral.subtle.pressed` | `text.default.boldest.default` | 4,5 | 7,88 | 5,25 |
+| `background.neutral.subtle.default` | `text.neutral.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `background.neutral.subtle.hovered` | `text.neutral.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `background.neutral.subtle.pressed` | `text.neutral.boldest.default` | 4,5 | 7,88 | 5,25 |
 | `background.neutral.subtle.default` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
 | `background.neutral.subtle.hovered` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
 | `background.neutral.subtle.pressed` | `icon.neutral.bold` | 3 | 4,02 | 4,74 |
-| `background.neutral.bold.default` | `text.inverted.boldest.default` | 4,5 | 7,42 | 2,60 ✗ |
-| `background.neutral.bold.hovered` | `text.inverted.boldest.default` | 4,5 | 9,14 | 3,69 ✗ |
-| `background.neutral.bold.pressed` | `text.inverted.boldest.default` | 4,5 | 10,62 | 5,27 |
-| `background.neutral.bold.default` | `icon.inverted` | 3 | 6,97 | 1,90 ✗ |
-| `background.neutral.bold.hovered` | `icon.inverted` | 3 | 8,59 | 2,70 ✗ |
-| `background.neutral.bold.pressed` | `icon.inverted` | 3 | 9,98 | 3,85 |
+| `background.neutral.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,42 | 5,58 |
+| `background.neutral.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 9,14 | 3,94 ✗ |
+| `background.neutral.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 10,62 | 2,76 ✗ |
+| `background.neutral.bold.default` | `icon.on-dark-surface` | 3 | 7,42 | 5,58 |
+| `background.neutral.bold.hovered` | `icon.on-dark-surface` | 3 | 9,14 | 3,94 |
+| `background.neutral.bold.pressed` | `icon.on-dark-surface` | 3 | 10,62 | 2,76 ✗ |
 | `background.neutral.boldest.default` | `text.inverted.boldest.default` | 4,5 | 9,14 | 10,67 |
 | `background.neutral.boldest.hovered` | `text.inverted.boldest.default` | 4,5 | 10,62 | 12,34 |
 | `background.neutral.boldest.pressed` | `text.inverted.boldest.default` | 4,5 | 14,52 | 13,65 |
@@ -2584,18 +2585,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.comete.primary.subtlest.default` | `text.comete.primary.bold.default` | 4,5 | 4,49 ✗ | 4,11 ✗ |
 | `background.comete.primary.subtlest.hovered` | `text.comete.primary.bold.default` | 4,5 | 3,98 ✗ | 3,33 ✗ |
 | `background.comete.primary.subtlest.pressed` | `text.comete.primary.bold.default` | 4,5 | 3,28 ✗ | 2,47 ✗ |
-| `background.comete.primary.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
-| `background.comete.primary.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `background.comete.primary.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.comete.primary.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `background.comete.primary.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.comete.primary.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,92 | 5,01 |
 | `background.comete.primary.subtlest.default` | `icon.comete.primary` | 3 | 6,06 | 6,62 |
 | `background.comete.primary.subtlest.hovered` | `icon.comete.primary` | 3 | 5,36 | 5,36 |
 | `background.comete.primary.subtlest.pressed` | `icon.comete.primary` | 3 | 4,42 | 3,98 |
 | `background.comete.primary.subtle.default` | `text.comete.primary.boldest.default` | 4,5 | 5,36 | 4,42 ✗ |
 | `background.comete.primary.subtle.hovered` | `text.comete.primary.boldest.default` | 4,5 | 4,42 ✗ | 3,28 ✗ |
 | `background.comete.primary.subtle.pressed` | `text.comete.primary.boldest.default` | 4,5 | 3,33 ✗ | 2,48 ✗ |
-| `background.comete.primary.subtle.default` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `background.comete.primary.subtle.hovered` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
-| `background.comete.primary.subtle.pressed` | `text.default.boldest.default` | 4,5 | 6,73 | 3,79 ✗ |
+| `background.comete.primary.subtle.default` | `text.neutral.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.comete.primary.subtle.hovered` | `text.neutral.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.comete.primary.subtle.pressed` | `text.neutral.boldest.default` | 4,5 | 6,73 | 3,79 ✗ |
 | `background.comete.primary.subtle.default` | `icon.comete.primary` | 3 | 5,36 | 5,36 |
 | `background.comete.primary.subtle.hovered` | `icon.comete.primary` | 3 | 4,42 | 3,98 |
 | `background.comete.primary.subtle.pressed` | `icon.comete.primary` | 3 | 3,33 | 3,00 |
@@ -2614,15 +2615,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.comete.secondary.subtlest.default` | `text.comete.secondary.bold.default` | 4,5 | 5,80 | 11,82 |
 | `background.comete.secondary.subtlest.hovered` | `text.comete.secondary.bold.default` | 4,5 | 5,62 | 6,67 |
 | `background.comete.secondary.subtlest.pressed` | `text.comete.secondary.bold.default` | 4,5 | 5,42 | 5,04 |
-| `background.comete.secondary.subtlest.default` | `text.default.boldest.default` | 4,5 | 14,26 | 13,02 |
-| `background.comete.secondary.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 13,82 | 7,34 |
-| `background.comete.secondary.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 13,32 | 5,55 |
+| `background.comete.secondary.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 14,26 | 13,02 |
+| `background.comete.secondary.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 13,82 | 7,34 |
+| `background.comete.secondary.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 13,32 | 5,55 |
 | `background.comete.secondary.subtlest.default` | `icon.comete.secondary` | 3 | 1,66 ✗ | 8,21 |
 | `background.comete.secondary.subtlest.hovered` | `icon.comete.secondary` | 3 | 1,61 ✗ | 4,63 |
 | `background.comete.secondary.subtlest.pressed` | `icon.comete.secondary` | 3 | 1,55 ✗ | 3,50 |
-| `background.comete.secondary.subtle.default` | `text.default.boldest.default` | 4,5 | 13,82 | 7,34 |
-| `background.comete.secondary.subtle.hovered` | `text.default.boldest.default` | 4,5 | 13,32 | 5,55 |
-| `background.comete.secondary.subtle.pressed` | `text.default.boldest.default` | 4,5 | 12,39 | 3,75 ✗ |
+| `background.comete.secondary.subtle.default` | `text.neutral.boldest.default` | 4,5 | 13,82 | 7,34 |
+| `background.comete.secondary.subtle.hovered` | `text.neutral.boldest.default` | 4,5 | 13,32 | 5,55 |
+| `background.comete.secondary.subtle.pressed` | `text.neutral.boldest.default` | 4,5 | 12,39 | 3,75 ✗ |
 | `background.comete.secondary.subtle.default` | `icon.comete.secondary` | 3 | 1,61 ✗ | 4,63 |
 | `background.comete.secondary.subtle.hovered` | `icon.comete.secondary` | 3 | 1,55 ✗ | 3,50 |
 | `background.comete.secondary.subtle.pressed` | `icon.comete.secondary` | 3 | 1,44 ✗ | 2,37 ✗ |
@@ -2635,18 +2636,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.brand.subtlest.default` | `text.brand.bold.default` | 4,5 | 4,49 ✗ | 4,11 ✗ |
 | `background.brand.subtlest.hovered` | `text.brand.bold.default` | 4,5 | 3,98 ✗ | 3,33 ✗ |
 | `background.brand.subtlest.pressed` | `text.brand.bold.default` | 4,5 | 3,28 ✗ | 2,47 ✗ |
-| `background.brand.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
-| `background.brand.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `background.brand.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.brand.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `background.brand.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.brand.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,92 | 5,01 |
 | `background.brand.subtlest.default` | `icon.brand` | 3 | 6,06 | 6,62 |
 | `background.brand.subtlest.hovered` | `icon.brand` | 3 | 5,36 | 5,36 |
 | `background.brand.subtlest.pressed` | `icon.brand` | 3 | 4,42 | 3,98 |
 | `background.brand.subtle.default` | `text.brand.boldest.default` | 4,5 | 5,36 | 5,36 |
 | `background.brand.subtle.hovered` | `text.brand.boldest.default` | 4,5 | 4,42 ✗ | 3,98 ✗ |
 | `background.brand.subtle.pressed` | `text.brand.boldest.default` | 4,5 | 3,33 ✗ | 3,00 ✗ |
-| `background.brand.subtle.default` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `background.brand.subtle.hovered` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
-| `background.brand.subtle.pressed` | `text.default.boldest.default` | 4,5 | 6,73 | 3,79 ✗ |
+| `background.brand.subtle.default` | `text.neutral.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `background.brand.subtle.hovered` | `text.neutral.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `background.brand.subtle.pressed` | `text.neutral.boldest.default` | 4,5 | 6,73 | 3,79 ✗ |
 | `background.brand.subtle.default` | `icon.brand` | 3 | 5,36 | 5,36 |
 | `background.brand.subtle.hovered` | `icon.brand` | 3 | 4,42 | 3,98 |
 | `background.brand.subtle.pressed` | `icon.brand` | 3 | 3,33 | 3,00 |
@@ -2677,18 +2678,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.success.subtlest.default` | `text.success.bold.default` | 4,5 | 4,90 | 4,93 |
 | `background.success.subtlest.hovered` | `text.success.bold.default` | 4,5 | 4,38 ✗ | 4,01 ✗ |
 | `background.success.subtlest.pressed` | `text.success.bold.default` | 4,5 | 3,72 ✗ | 2,99 ✗ |
-| `background.success.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,85 | 8,59 |
-| `background.success.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 11,49 | 6,99 |
-| `background.success.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 9,75 | 5,20 |
-| `background.success.subtlest.default` | `icon.success` | 3 | 3,17 | 4,93 |
-| `background.success.subtlest.hovered` | `icon.success` | 3 | 2,84 ✗ | 4,01 |
-| `background.success.subtlest.pressed` | `icon.success` | 3 | 2,41 ✗ | 2,99 ✗ |
+| `background.success.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,85 | 8,59 |
+| `background.success.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 11,49 | 6,99 |
+| `background.success.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 9,75 | 5,20 |
+| `background.success.subtlest.default` | `icon.success` | 3 | 4,90 | 4,93 |
+| `background.success.subtlest.hovered` | `icon.success` | 3 | 4,38 | 4,01 |
+| `background.success.subtlest.pressed` | `icon.success` | 3 | 3,72 | 2,99 ✗ |
 | `background.success.subtle.default` | `text.success.boldest.default` | 4,5 | 5,88 | 4,99 |
 | `background.success.subtle.hovered` | `text.success.boldest.default` | 4,5 | 4,99 | 3,72 ✗ |
 | `background.success.subtle.pressed` | `text.success.boldest.default` | 4,5 | 4,01 ✗ | 2,41 ✗ |
-| `background.success.subtle.default` | `icon.success` | 3 | 2,84 ✗ | 4,01 |
-| `background.success.subtle.hovered` | `icon.success` | 3 | 2,41 ✗ | 2,99 ✗ |
-| `background.success.subtle.pressed` | `icon.success` | 3 | 1,93 ✗ | 1,93 ✗ |
+| `background.success.subtle.default` | `icon.success` | 3 | 4,38 | 4,01 |
+| `background.success.subtle.hovered` | `icon.success` | 3 | 3,72 | 2,99 ✗ |
+| `background.success.subtle.pressed` | `icon.success` | 3 | 2,99 ✗ | 1,93 ✗ |
 | `background.success.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,54 | 5,54 |
 | `background.success.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,43 | 3,59 ✗ |
 | `background.success.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 9,14 | 2,41 ✗ |
@@ -2704,9 +2705,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.warning.subtlest.default` | `text.warning.bold.default` | 4,5 | 3,70 ✗ | 4,57 |
 | `background.warning.subtlest.hovered` | `text.warning.bold.default` | 4,5 | 3,31 ✗ | 3,45 ✗ |
 | `background.warning.subtlest.pressed` | `text.warning.bold.default` | 4,5 | 2,88 ✗ | 2,33 ✗ |
-| `background.warning.subtlest.default` | `text.default.boldest.default` | 4,5 | 13,40 | 7,38 |
-| `background.warning.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 12,01 | 5,58 |
-| `background.warning.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
+| `background.warning.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,40 | 7,38 |
+| `background.warning.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,01 | 5,58 |
+| `background.warning.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
 | `background.warning.subtlest.default` | `icon.warning` | 3 | 5,48 | 5,65 |
 | `background.warning.subtlest.hovered` | `icon.warning` | 3 | 4,91 | 4,27 |
 | `background.warning.subtlest.pressed` | `icon.warning` | 3 | 4,27 | 2,88 ✗ |
@@ -2731,9 +2732,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.critical.subtlest.default` | `text.critical.bold.default` | 4,5 | 5,15 | 3,57 ✗ |
 | `background.critical.subtlest.hovered` | `text.critical.bold.default` | 4,5 | 4,32 ✗ | 2,94 ✗ |
 | `background.critical.subtlest.pressed` | `text.critical.bold.default` | 4,5 | 3,29 ✗ | 2,27 ✗ |
-| `background.critical.subtlest.default` | `text.default.boldest.default` | 4,5 | 11,83 | 9,35 |
-| `background.critical.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 9,92 | 7,68 |
-| `background.critical.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 7,57 | 5,94 |
+| `background.critical.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 11,83 | 9,35 |
+| `background.critical.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 9,92 | 7,68 |
+| `background.critical.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,57 | 5,94 |
 | `background.critical.subtlest.default` | `icon.critical` | 3 | 3,85 | 5,18 |
 | `background.critical.subtlest.hovered` | `icon.critical` | 3 | 3,23 | 4,26 |
 | `background.critical.subtlest.pressed` | `icon.critical` | 3 | 2,46 ✗ | 3,29 |
@@ -2758,9 +2759,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.information.subtlest.default` | `text.information.bold.default` | 4,5 | 5,48 | 4,36 ✗ |
 | `background.information.subtlest.hovered` | `text.information.bold.default` | 4,5 | 4,66 | 3,45 ✗ |
 | `background.information.subtlest.pressed` | `text.information.bold.default` | 4,5 | 3,60 ✗ | 2,77 ✗ |
-| `background.information.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
-| `background.information.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
-| `background.information.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,21 | 5,98 |
+| `background.information.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `background.information.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `background.information.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,21 | 5,98 |
 | `background.information.subtlest.default` | `icon.information` | 3 | 3,95 | 5,66 |
 | `background.information.subtlest.hovered` | `icon.information` | 3 | 3,35 | 4,49 |
 | `background.information.subtlest.pressed` | `icon.information` | 3 | 2,59 ✗ | 3,60 |
@@ -2785,18 +2786,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.purple.subtlest.default` | `text.accent.purple.bold.default` | 4,5 | 5,43 | 3,63 ✗ |
 | `background.accent.purple.subtlest.hovered` | `text.accent.purple.bold.default` | 4,5 | 4,54 | 3,03 ✗ |
 | `background.accent.purple.subtlest.pressed` | `text.accent.purple.bold.default` | 4,5 | 3,47 ✗ | 2,47 ✗ |
-| `background.accent.purple.subtlest.default` | `text.default.boldest.default` | 4,5 | 11,95 | 9,12 |
-| `background.accent.purple.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 9,98 | 7,62 |
-| `background.accent.purple.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 7,63 | 6,21 |
-| `background.accent.purple.subtlest.default` | `icon.accent.purple` | 3 | 3,27 | 5,10 |
-| `background.accent.purple.subtlest.hovered` | `icon.accent.purple` | 3 | 2,73 ✗ | 4,26 |
-| `background.accent.purple.subtlest.pressed` | `icon.accent.purple` | 3 | 2,09 ✗ | 3,47 |
+| `background.accent.purple.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 11,95 | 9,12 |
+| `background.accent.purple.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 9,98 | 7,62 |
+| `background.accent.purple.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,63 | 6,21 |
+| `background.accent.purple.subtlest.default` | `icon.accent.purple` | 3 | 4,27 | 5,10 |
+| `background.accent.purple.subtlest.hovered` | `icon.accent.purple` | 3 | 3,57 | 4,26 |
+| `background.accent.purple.subtlest.pressed` | `icon.accent.purple` | 3 | 2,73 ✗ | 3,47 |
 | `background.accent.purple.subtle.default` | `text.accent.purple.boldest.default` | 4,5 | 5,57 | 4,26 ✗ |
 | `background.accent.purple.subtle.hovered` | `text.accent.purple.boldest.default` | 4,5 | 4,26 ✗ | 3,47 ✗ |
 | `background.accent.purple.subtle.pressed` | `text.accent.purple.boldest.default` | 4,5 | 3,03 ✗ | 2,73 ✗ |
-| `background.accent.purple.subtle.default` | `icon.accent.purple` | 3 | 2,73 ✗ | 4,26 |
-| `background.accent.purple.subtle.hovered` | `icon.accent.purple` | 3 | 2,09 ✗ | 3,47 |
-| `background.accent.purple.subtle.pressed` | `icon.accent.purple` | 3 | 1,49 ✗ | 2,73 ✗ |
+| `background.accent.purple.subtle.default` | `icon.accent.purple` | 3 | 3,57 | 4,26 |
+| `background.accent.purple.subtle.hovered` | `icon.accent.purple` | 3 | 2,73 ✗ | 3,47 |
+| `background.accent.purple.subtle.pressed` | `icon.accent.purple` | 3 | 1,94 ✗ | 2,73 ✗ |
 | `background.accent.purple.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,19 | 5,19 |
 | `background.accent.purple.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,60 | 3,97 ✗ |
 | `background.accent.purple.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 9,71 | 2,67 ✗ |
@@ -2812,18 +2813,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.teal.subtlest.default` | `text.accent.teal.bold.default` | 4,5 | 5,84 | 4,27 ✗ |
 | `background.accent.teal.subtlest.hovered` | `text.accent.teal.bold.default` | 4,5 | 4,96 | 3,55 ✗ |
 | `background.accent.teal.subtlest.pressed` | `text.accent.teal.bold.default` | 4,5 | 3,88 ✗ | 2,82 ✗ |
-| `background.accent.teal.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,29 | 9,83 |
-| `background.accent.teal.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,44 | 8,17 |
-| `background.accent.teal.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,16 | 6,49 |
-| `background.accent.teal.subtlest.default` | `icon.accent.teal` | 3 | 3,02 | 5,87 |
-| `background.accent.teal.subtlest.hovered` | `icon.accent.teal` | 3 | 2,56 ✗ | 4,88 |
-| `background.accent.teal.subtlest.pressed` | `icon.accent.teal` | 3 | 2,00 ✗ | 3,88 |
+| `background.accent.teal.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,29 | 9,83 |
+| `background.accent.teal.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,44 | 8,17 |
+| `background.accent.teal.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,16 | 6,49 |
+| `background.accent.teal.subtlest.default` | `icon.accent.teal` | 3 | 4,35 | 5,87 |
+| `background.accent.teal.subtlest.hovered` | `icon.accent.teal` | 3 | 3,69 | 4,88 |
+| `background.accent.teal.subtlest.pressed` | `icon.accent.teal` | 3 | 2,89 ✗ | 3,88 |
 | `background.accent.teal.subtle.default` | `text.accent.teal.boldest.default` | 4,5 | 6,25 | 4,88 |
 | `background.accent.teal.subtle.hovered` | `text.accent.teal.boldest.default` | 4,5 | 4,88 | 3,88 ✗ |
 | `background.accent.teal.subtle.pressed` | `text.accent.teal.boldest.default` | 4,5 | 3,55 ✗ | 2,89 ✗ |
-| `background.accent.teal.subtle.default` | `icon.accent.teal` | 3 | 2,56 ✗ | 4,88 |
-| `background.accent.teal.subtle.hovered` | `icon.accent.teal` | 3 | 2,00 ✗ | 3,88 |
-| `background.accent.teal.subtle.pressed` | `icon.accent.teal` | 3 | 1,46 ✗ | 2,89 ✗ |
+| `background.accent.teal.subtle.default` | `icon.accent.teal` | 3 | 3,69 | 4,88 |
+| `background.accent.teal.subtle.hovered` | `icon.accent.teal` | 3 | 2,89 ✗ | 3,88 |
+| `background.accent.teal.subtle.pressed` | `icon.accent.teal` | 3 | 2,10 ✗ | 2,89 ✗ |
 | `background.accent.teal.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,14 | 3,57 ✗ |
 | `background.accent.teal.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,91 | 2,45 ✗ |
 | `background.accent.teal.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,69 | 1,78 ✗ |
@@ -2839,18 +2840,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.turquoise.subtlest.default` | `text.accent.turquoise.bold.default` | 4,5 | 3,49 ✗ | 6,06 |
 | `background.accent.turquoise.subtlest.hovered` | `text.accent.turquoise.bold.default` | 4,5 | 3,24 ✗ | 4,54 |
 | `background.accent.turquoise.subtlest.pressed` | `text.accent.turquoise.bold.default` | 4,5 | 3,10 ✗ | 3,05 ✗ |
-| `background.accent.turquoise.subtlest.default` | `text.default.boldest.default` | 4,5 | 13,10 | 7,23 |
-| `background.accent.turquoise.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 12,19 | 5,41 |
-| `background.accent.turquoise.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
-| `background.accent.turquoise.subtlest.default` | `icon.accent.turquoise` | 3 | 2,25 ✗ | 6,18 |
-| `background.accent.turquoise.subtlest.hovered` | `icon.accent.turquoise` | 3 | 2,10 ✗ | 4,62 |
-| `background.accent.turquoise.subtlest.pressed` | `icon.accent.turquoise` | 3 | 2,00 ✗ | 3,10 |
+| `background.accent.turquoise.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 13,10 | 7,23 |
+| `background.accent.turquoise.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 12,19 | 5,41 |
+| `background.accent.turquoise.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
+| `background.accent.turquoise.subtlest.default` | `icon.accent.turquoise` | 3 | 3,49 | 6,18 |
+| `background.accent.turquoise.subtlest.hovered` | `icon.accent.turquoise` | 3 | 3,24 | 4,62 |
+| `background.accent.turquoise.subtlest.pressed` | `icon.accent.turquoise` | 3 | 3,10 | 3,10 |
 | `background.accent.turquoise.subtle.default` | `text.accent.turquoise.boldest.default` | 4,5 | 4,84 | 4,62 |
 | `background.accent.turquoise.subtle.hovered` | `text.accent.turquoise.boldest.default` | 4,5 | 4,62 | 3,10 ✗ |
 | `background.accent.turquoise.subtle.pressed` | `text.accent.turquoise.boldest.default` | 4,5 | 4,54 | 2,00 ✗ |
-| `background.accent.turquoise.subtle.default` | `icon.accent.turquoise` | 3 | 2,10 ✗ | 4,62 |
-| `background.accent.turquoise.subtle.hovered` | `icon.accent.turquoise` | 3 | 2,00 ✗ | 3,10 |
-| `background.accent.turquoise.subtle.pressed` | `icon.accent.turquoise` | 3 | 1,97 ✗ | 2,00 ✗ |
+| `background.accent.turquoise.subtle.default` | `icon.accent.turquoise` | 3 | 3,24 | 4,62 |
+| `background.accent.turquoise.subtle.hovered` | `icon.accent.turquoise` | 3 | 3,10 | 3,10 |
+| `background.accent.turquoise.subtle.pressed` | `icon.accent.turquoise` | 3 | 3,05 | 2,00 ✗ |
 | `background.accent.turquoise.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 2,50 ✗ | 2,50 ✗ |
 | `background.accent.turquoise.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 3,86 ✗ | 1,64 ✗ |
 | `background.accent.turquoise.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 5,76 | 1,27 ✗ |
@@ -2866,18 +2867,18 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.magenta.subtlest.default` | `text.accent.magenta.bold.default` | 4,5 | 5,49 | 3,83 ✗ |
 | `background.accent.magenta.subtlest.hovered` | `text.accent.magenta.bold.default` | 4,5 | 4,71 | 3,19 ✗ |
 | `background.accent.magenta.subtlest.pressed` | `text.accent.magenta.bold.default` | 4,5 | 3,65 ✗ | 2,50 ✗ |
-| `background.accent.magenta.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,53 | 9,18 |
-| `background.accent.magenta.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,74 | 7,65 |
-| `background.accent.magenta.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 8,33 | 5,98 |
-| `background.accent.magenta.subtlest.default` | `icon.accent.magenta` | 3 | 2,86 ✗ | 5,60 |
-| `background.accent.magenta.subtlest.hovered` | `icon.accent.magenta` | 3 | 2,46 ✗ | 4,67 |
-| `background.accent.magenta.subtlest.pressed` | `icon.accent.magenta` | 3 | 1,91 ✗ | 3,65 |
+| `background.accent.magenta.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,53 | 9,18 |
+| `background.accent.magenta.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,74 | 7,65 |
+| `background.accent.magenta.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 8,33 | 5,98 |
+| `background.accent.magenta.subtlest.default` | `icon.accent.magenta` | 3 | 4,10 | 5,60 |
+| `background.accent.magenta.subtlest.hovered` | `icon.accent.magenta` | 3 | 3,52 | 4,67 |
+| `background.accent.magenta.subtlest.pressed` | `icon.accent.magenta` | 3 | 2,73 ✗ | 3,65 |
 | `background.accent.magenta.subtle.default` | `text.accent.magenta.boldest.default` | 4,5 | 6,02 | 4,67 |
 | `background.accent.magenta.subtle.hovered` | `text.accent.magenta.boldest.default` | 4,5 | 4,67 | 3,65 ✗ |
 | `background.accent.magenta.subtle.pressed` | `text.accent.magenta.boldest.default` | 4,5 | 3,19 ✗ | 2,73 ✗ |
-| `background.accent.magenta.subtle.default` | `icon.accent.magenta` | 3 | 2,46 ✗ | 4,67 |
-| `background.accent.magenta.subtle.hovered` | `icon.accent.magenta` | 3 | 1,91 ✗ | 3,65 |
-| `background.accent.magenta.subtle.pressed` | `icon.accent.magenta` | 3 | 1,30 ✗ | 2,73 ✗ |
+| `background.accent.magenta.subtle.default` | `icon.accent.magenta` | 3 | 3,52 | 4,67 |
+| `background.accent.magenta.subtle.hovered` | `icon.accent.magenta` | 3 | 2,73 ✗ | 3,65 |
+| `background.accent.magenta.subtle.pressed` | `icon.accent.magenta` | 3 | 1,87 ✗ | 2,73 ✗ |
 | `background.accent.magenta.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 4,76 | 4,76 |
 | `background.accent.magenta.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,37 | 3,32 ✗ |
 | `background.accent.magenta.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 8,14 | 2,55 ✗ |
@@ -2893,9 +2894,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.blue-grey.subtlest.default` | `text.accent.blue-grey.bold.default` | 4,5 | 7,49 | 3,80 ✗ |
 | `background.accent.blue-grey.subtlest.hovered` | `text.accent.blue-grey.bold.default` | 4,5 | 6,18 | 3,27 ✗ |
 | `background.accent.blue-grey.subtlest.pressed` | `text.accent.blue-grey.bold.default` | 4,5 | 4,40 ✗ | 2,79 ✗ |
-| `background.accent.blue-grey.subtlest.default` | `text.default.boldest.default` | 4,5 | 12,39 | 11,25 |
-| `background.accent.blue-grey.subtlest.hovered` | `text.default.boldest.default` | 4,5 | 10,22 | 9,68 |
-| `background.accent.blue-grey.subtlest.pressed` | `text.default.boldest.default` | 4,5 | 7,28 | 8,25 |
+| `background.accent.blue-grey.subtlest.default` | `text.neutral.boldest.default` | 4,5 | 12,39 | 11,25 |
+| `background.accent.blue-grey.subtlest.hovered` | `text.neutral.boldest.default` | 4,5 | 10,22 | 9,68 |
+| `background.accent.blue-grey.subtlest.pressed` | `text.neutral.boldest.default` | 4,5 | 7,28 | 8,25 |
 | `background.accent.blue-grey.subtlest.default` | `icon.accent.blue-grey` | 3 | 4,02 | 6,00 |
 | `background.accent.blue-grey.subtlest.hovered` | `icon.accent.blue-grey` | 3 | 3,31 | 5,16 |
 | `background.accent.blue-grey.subtlest.pressed` | `icon.accent.blue-grey` | 3 | 2,36 ✗ | 4,40 |
@@ -2917,35 +2918,35 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `background.accent.blue-grey.boldest.default` | `icon.inverted` | 3 | 9,68 | 7,48 |
 | `background.accent.blue-grey.boldest.hovered` | `icon.inverted` | 3 | 11,25 | 9,06 |
 | `background.accent.blue-grey.boldest.pressed` | `icon.inverted` | 3 | 14,43 | 9,90 |
-| `background.field.default` | `text.default.boldest.default` | 4,5 | 14,52 | 13,65 |
+| `background.field.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 13,65 |
 | `background.field.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,27 |
-| `background.cycle.night.subtle.default` | `text.default.boldest.default` | 4,5 | 13,51 | 12,57 |
-| `background.cycle.night.subtle.hovered` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
-| `background.cycle.night.subtle.pressed` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `background.cycle.night.subtle.default` | `text.neutral.boldest.default` | 4,5 | 13,51 | 12,57 |
+| `background.cycle.night.subtle.hovered` | `text.neutral.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `background.cycle.night.subtle.pressed` | `text.neutral.boldest.default` | 4,5 | 10,63 | 7,46 |
 | `background.cycle.night.subtle.default` | `icon.cycle.night` | 3 | 4,26 | 5,82 |
 | `background.cycle.night.subtle.hovered` | `icon.cycle.night` | 3 | 3,95 | 4,36 |
 | `background.cycle.night.subtle.pressed` | `icon.cycle.night` | 3 | 3,35 | 3,45 |
-| `background.cycle.night.bold.default` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 6,36 | 2,30 ✗ |
-| `background.cycle.night.bold.hovered` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 7,94 | 1,77 ✗ |
-| `background.cycle.night.bold.pressed` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 10,01 | 1,37 ✗ |
-| `background.cycle.night.bold.default` | `icon.on-dark-surface` | 3 | 6,36 | 2,30 ✗ |
-| `background.cycle.night.bold.hovered` | `icon.on-dark-surface` | 3 | 7,94 | 1,77 ✗ |
-| `background.cycle.night.bold.pressed` | `icon.on-dark-surface` | 3 | 10,01 | 1,37 ✗ |
-| `background.cycle.day.subtle.default` | `text.default.boldest.default` | 4,5 | 14,02 | 7,38 |
-| `background.cycle.day.subtle.hovered` | `text.default.boldest.default` | 4,5 | 13,40 | 5,58 |
-| `background.cycle.day.subtle.pressed` | `text.default.boldest.default` | 4,5 | 12,01 | 3,77 ✗ |
-| `background.cycle.day.subtle.default` | `icon.cycle.day` | 3 | 2,38 ✗ | 4,57 |
-| `background.cycle.day.subtle.hovered` | `icon.cycle.day` | 3 | 2,28 ✗ | 3,45 |
-| `background.cycle.day.subtle.pressed` | `icon.cycle.day` | 3 | 2,04 ✗ | 2,33 ✗ |
-| `background.cycle.day.bold.default` | `text.default.boldest.default` | 4,5 | 8,44 | 1,62 ✗ |
-| `background.cycle.day.bold.hovered` | `text.default.boldest.default` | 4,5 | 7,04 | 1,31 ✗ |
-| `background.cycle.day.bold.pressed` | `text.default.boldest.default` | 4,5 | 5,88 | 1,14 ✗ |
+| `background.cycle.night.bold.default` | `text.inverted.boldest.default` | 4,5 | 6,36 | 6,32 |
+| `background.cycle.night.bold.hovered` | `text.inverted.boldest.default` | 4,5 | 7,94 | 8,21 |
+| `background.cycle.night.bold.pressed` | `text.inverted.boldest.default` | 4,5 | 10,01 | 10,63 |
+| `background.cycle.night.bold.default` | `icon.inverted` | 3 | 5,98 | 4,62 |
+| `background.cycle.night.bold.hovered` | `icon.inverted` | 3 | 7,46 | 6,01 |
+| `background.cycle.night.bold.pressed` | `icon.inverted` | 3 | 9,41 | 7,78 |
+| `background.cycle.day.subtle.default` | `text.neutral.boldest.default` | 4,5 | 14,02 | 7,38 |
+| `background.cycle.day.subtle.hovered` | `text.neutral.boldest.default` | 4,5 | 13,40 | 5,58 |
+| `background.cycle.day.subtle.pressed` | `text.neutral.boldest.default` | 4,5 | 12,01 | 3,77 ✗ |
+| `background.cycle.day.subtle.default` | `icon.cycle.day` | 3 | 3,87 | 4,57 |
+| `background.cycle.day.subtle.hovered` | `icon.cycle.day` | 3 | 3,70 | 3,45 |
+| `background.cycle.day.subtle.pressed` | `icon.cycle.day` | 3 | 3,31 | 2,33 ✗ |
+| `background.cycle.day.bold.default` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 8,44 | 8,44 |
+| `background.cycle.day.bold.hovered` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 7,04 | 10,45 |
+| `background.cycle.day.bold.pressed` | `text.on-light-surface.neutral.boldest.default` | 4,5 | 5,88 | 12,01 |
 | `background.cycle.day.bold.default` | `icon.on-light-surface` | 3 | 8,44 | 8,44 |
 | `background.cycle.day.bold.hovered` | `icon.on-light-surface` | 3 | 7,04 | 10,45 |
 | `background.cycle.day.bold.pressed` | `icon.on-light-surface` | 3 | 5,88 | 12,01 |
-| `surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `surface.default` | `text.default.subtlest.default` | 4,5 | 5,58 | 3,30 ✗ |
+| `surface.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `surface.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `surface.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 4,72 |
 | `surface.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
 | `surface.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
 | `surface.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
@@ -2954,21 +2955,21 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
 | `surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
 | `surface.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
-| `surface.default` | `icon.success` | 3 | 3,59 | 7,02 |
+| `surface.default` | `icon.success` | 3 | 5,54 | 7,02 |
 | `surface.default` | `icon.warning` | 3 | 5,93 | 9,36 |
 | `surface.default` | `icon.critical` | 3 | 4,73 | 6,78 |
 | `surface.default` | `icon.information` | 3 | 4,58 | 7,36 |
 | `surface.default` | `background.scrollbar.default` | 3 | 3,94 | 4,72 |
 | `surface.default` | `background.scrollbar.hovered` | 3 | 5,58 | 7,05 |
-| `surface.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,02 |
+| `surface.default` | `border.focused.default` | 3 | 4,03 | 6,02 |
 | `surface.inverted` | `text.inverted.boldest.default` | 4,5 | 10,55 | 14,52 |
 | `surface.inverted` | `icon.inverted` | 3 | 9,92 | 10,62 |
 | `surface.inverted` | `border.focused.inverted` | 3 | 8,89 | 8,88 |
 | `surface.comete` | `text.on-dark-surface.neutral.boldest.default` | 4,5 | 11,96 | 11,96 |
 | `surface.comete` | `icon.on-dark-surface` | 3 | 11,96 | 11,96 |
-| `surface.sunken.default` | `text.default.boldest.default` | 4,5 | 13,20 | 15,82 |
-| `surface.sunken.default` | `text.default.subtle.default` | 4,5 | 6,75 | 9,13 |
-| `surface.sunken.default` | `text.default.subtlest.default` | 4,5 | 5,08 | 4,27 ✗ |
+| `surface.sunken.default` | `text.neutral.boldest.default` | 4,5 | 13,20 | 15,82 |
+| `surface.sunken.default` | `text.neutral.subtle.default` | 4,5 | 6,75 | 9,13 |
+| `surface.sunken.default` | `text.neutral.subtlest.default` | 4,5 | 5,08 | 6,11 |
 | `surface.sunken.default` | `text.success.bold.default` | 4,5 | 5,03 | 9,08 |
 | `surface.sunken.default` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 9,79 |
 | `surface.sunken.default` | `text.critical.bold.default` | 4,5 | 5,74 | 6,05 |
@@ -2977,20 +2978,20 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.sunken.default` | `text.selected.default` | 4,5 | 6,54 | 12,55 |
 | `surface.sunken.default` | `icon.neutral.bold` | 3 | 6,75 | 14,30 |
 | `surface.sunken.default` | `icon.neutral.subtle` | 3 | 5,08 | 6,11 |
-| `surface.sunken.default` | `icon.success` | 3 | 3,26 | 9,08 |
+| `surface.sunken.default` | `icon.success` | 3 | 5,03 | 9,08 |
 | `surface.sunken.default` | `icon.warning` | 3 | 5,39 | 12,11 |
 | `surface.sunken.default` | `icon.critical` | 3 | 4,30 | 8,77 |
 | `surface.sunken.default` | `icon.information` | 3 | 4,17 | 9,52 |
-| `surface.sunken.default` | `border.focused.default` | 3 | 2,69 ✗ | 7,80 |
-| `surface.raise.default` | `text.default.boldest.default` | 4,5 | 14,52 | 13,47 |
-| `surface.raise.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 10,22 |
-| `surface.raise.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 7,34 |
-| `surface.raise.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,78 |
-| `surface.raise.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,89 |
-| `surface.raise.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
-| `surface.raise.default` | `text.default.subtlest.default` | 4,5 | 5,58 | 3,64 ✗ |
-| `surface.raise.hovered` | `text.default.subtlest.default` | 4,5 | 5,26 | 2,76 ✗ |
-| `surface.raise.pressed` | `text.default.subtlest.default` | 4,5 | 5,08 | 1,98 ✗ |
+| `surface.sunken.default` | `border.focused.default` | 3 | 3,66 | 7,80 |
+| `surface.raise.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 13,47 |
+| `surface.raise.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 10,22 |
+| `surface.raise.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 7,34 |
+| `surface.raise.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 7,78 |
+| `surface.raise.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 5,89 |
+| `surface.raise.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
+| `surface.raise.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 5,20 |
+| `surface.raise.hovered` | `text.neutral.subtlest.default` | 4,5 | 5,26 | 3,94 ✗ |
+| `surface.raise.pressed` | `text.neutral.subtlest.default` | 4,5 | 5,08 | 2,83 ✗ |
 | `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,74 |
 | `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 5,87 |
 | `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 4,21 ✗ |
@@ -3015,9 +3016,9 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.raise.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,20 |
 | `surface.raise.hovered` | `icon.neutral.subtle` | 3 | 5,26 | 3,94 |
 | `surface.raise.pressed` | `icon.neutral.subtle` | 3 | 5,08 | 2,83 ✗ |
-| `surface.raise.default` | `icon.success` | 3 | 3,59 | 7,74 |
-| `surface.raise.hovered` | `icon.success` | 3 | 3,38 | 5,87 |
-| `surface.raise.pressed` | `icon.success` | 3 | 3,26 | 4,21 |
+| `surface.raise.default` | `icon.success` | 3 | 5,54 | 7,74 |
+| `surface.raise.hovered` | `icon.success` | 3 | 5,21 | 5,87 |
+| `surface.raise.pressed` | `icon.success` | 3 | 5,03 | 4,21 |
 | `surface.raise.default` | `icon.warning` | 3 | 5,93 | 10,32 |
 | `surface.raise.hovered` | `icon.warning` | 3 | 5,59 | 7,82 |
 | `surface.raise.pressed` | `icon.warning` | 3 | 5,39 | 5,62 |
@@ -3027,12 +3028,12 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.raise.default` | `icon.information` | 3 | 4,58 | 8,11 |
 | `surface.raise.hovered` | `icon.information` | 3 | 4,31 | 6,15 |
 | `surface.raise.pressed` | `icon.information` | 3 | 4,17 | 4,42 |
-| `surface.raise.default` | `border.focused.default` | 3 | 2,96 ✗ | 6,64 |
-| `surface.raise.hovered` | `border.focused.default` | 3 | 2,78 ✗ | 5,03 |
-| `surface.raise.pressed` | `border.focused.default` | 3 | 2,69 ✗ | 3,62 |
-| `surface.overlay.default` | `text.default.boldest.default` | 4,5 | 14,52 | 15,13 |
-| `surface.overlay.default` | `text.default.subtle.default` | 4,5 | 7,42 | 8,73 |
-| `surface.overlay.default` | `text.default.subtlest.default` | 4,5 | 5,58 | 4,09 ✗ |
+| `surface.raise.default` | `border.focused.default` | 3 | 4,03 | 6,64 |
+| `surface.raise.hovered` | `border.focused.default` | 3 | 3,79 | 5,03 |
+| `surface.raise.pressed` | `border.focused.default` | 3 | 3,66 | 3,62 |
+| `surface.overlay.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 15,13 |
+| `surface.overlay.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 8,73 |
+| `surface.overlay.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 5,84 |
 | `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 8,69 |
 | `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 9,36 |
 | `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 5,79 |
@@ -3041,11 +3042,11 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.overlay.default` | `text.selected.default` | 4,5 | 7,19 | 12,01 |
 | `surface.overlay.default` | `icon.neutral.bold` | 3 | 7,42 | 13,68 |
 | `surface.overlay.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,84 |
-| `surface.overlay.default` | `icon.success` | 3 | 3,59 | 8,69 |
+| `surface.overlay.default` | `icon.success` | 3 | 5,54 | 8,69 |
 | `surface.overlay.default` | `icon.warning` | 3 | 5,93 | 11,59 |
 | `surface.overlay.default` | `icon.critical` | 3 | 4,73 | 8,39 |
 | `surface.overlay.default` | `icon.information` | 3 | 4,58 | 9,11 |
-| `surface.overlay.default` | `border.focused.default` | 3 | 2,96 ✗ | 7,46 |
+| `surface.overlay.default` | `border.focused.default` | 3 | 4,03 | 7,46 |
 | `avatar.color.neutral.background.default` | `avatar.color.neutral.text` | 4,5 | 12,34 | 8,59 |
 | `avatar.color.neutral.background.hovered` | `avatar.color.neutral.text` | 4,5 | 10,67 | 6,97 |
 | `avatar.color.neutral.background.pressed` | `avatar.color.neutral.text` | 4,5 | 7,88 | 5,25 |
@@ -3061,27 +3062,27 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.text` | 4,5 | 6,67 | 5,10 |
 | `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.text` | 4,5 | 5,57 | 4,26 ✗ |
 | `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.text` | 4,5 | 4,26 ✗ | 3,47 ✗ |
-| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.icon` | 3 | 3,27 | 5,10 |
-| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.icon` | 3 | 2,73 ✗ | 4,26 |
-| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.icon` | 3 | 2,09 ✗ | 3,47 |
+| `avatar.color.accent-purple.background.default` | `avatar.color.accent-purple.icon` | 3 | 4,27 | 5,10 |
+| `avatar.color.accent-purple.background.hovered` | `avatar.color.accent-purple.icon` | 3 | 3,57 | 4,26 |
+| `avatar.color.accent-purple.background.pressed` | `avatar.color.accent-purple.icon` | 3 | 2,73 ✗ | 3,47 |
 | `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.text` | 4,5 | 7,35 | 5,87 |
 | `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.text` | 4,5 | 6,25 | 4,88 |
 | `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.text` | 4,5 | 4,88 | 3,88 ✗ |
-| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.icon` | 3 | 3,02 | 5,87 |
-| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.icon` | 3 | 2,56 ✗ | 4,88 |
-| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.icon` | 3 | 2,00 ✗ | 3,88 |
+| `avatar.color.accent-teal.background.default` | `avatar.color.accent-teal.icon` | 3 | 4,35 | 5,87 |
+| `avatar.color.accent-teal.background.hovered` | `avatar.color.accent-teal.icon` | 3 | 3,69 | 4,88 |
+| `avatar.color.accent-teal.background.pressed` | `avatar.color.accent-teal.icon` | 3 | 2,89 ✗ | 3,88 |
 | `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.text` | 4,5 | 5,20 | 6,18 |
 | `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.text` | 4,5 | 4,84 | 4,62 |
 | `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.text` | 4,5 | 4,62 | 3,10 ✗ |
-| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.icon` | 3 | 2,25 ✗ | 6,18 |
-| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.icon` | 3 | 2,10 ✗ | 4,62 |
-| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.icon` | 3 | 2,00 ✗ | 3,10 |
+| `avatar.color.accent-turquoise.background.default` | `avatar.color.accent-turquoise.icon` | 3 | 3,49 | 6,18 |
+| `avatar.color.accent-turquoise.background.hovered` | `avatar.color.accent-turquoise.icon` | 3 | 3,24 | 4,62 |
+| `avatar.color.accent-turquoise.background.pressed` | `avatar.color.accent-turquoise.icon` | 3 | 3,10 | 3,10 |
 | `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.text` | 4,5 | 7,02 | 5,60 |
 | `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.text` | 4,5 | 6,02 | 4,67 |
 | `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.text` | 4,5 | 4,67 | 3,65 ✗ |
-| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.icon` | 3 | 2,86 ✗ | 5,60 |
-| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.icon` | 3 | 2,46 ✗ | 4,67 |
-| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.icon` | 3 | 1,91 ✗ | 3,65 |
+| `avatar.color.accent-magenta.background.default` | `avatar.color.accent-magenta.icon` | 3 | 4,10 | 5,60 |
+| `avatar.color.accent-magenta.background.hovered` | `avatar.color.accent-magenta.icon` | 3 | 3,52 | 4,67 |
+| `avatar.color.accent-magenta.background.pressed` | `avatar.color.accent-magenta.icon` | 3 | 2,73 ✗ | 3,65 |
 | `avatar.color.accent-blue-grey.background.default` | `avatar.color.accent-blue-grey.text` | 4,5 | 8,79 | 6,00 |
 | `avatar.color.accent-blue-grey.background.hovered` | `avatar.color.accent-blue-grey.text` | 4,5 | 7,25 | 5,16 |
 | `avatar.color.accent-blue-grey.background.pressed` | `avatar.color.accent-blue-grey.text` | 4,5 | 5,16 | 4,40 ✗ |
@@ -3105,16 +3106,16 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 3,94 | 3,30 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.label.selected` | 4,5 | 6,06 | 8,92 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.icon.selected` | 3 | 3,39 | 7,35 |
-| `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,01 | 1,99 ✗ |
+| `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,34 | 5,34 |
 | `button.color.contained.neutral.background.default` | `button.color.contained.neutral.text.default` | 4,5 | 12,34 | 8,59 |
 | `button.color.contained.neutral.background.hovered` | `button.color.contained.neutral.text.default` | 4,5 | 10,67 | 6,97 |
 | `button.color.contained.neutral.background.pressed` | `button.color.contained.neutral.text.default` | 4,5 | 7,88 | 5,25 |
 | `button.color.contained.subtle.background.default` | `button.color.contained.subtle.text.default` | 4,5 | 6,31 | 4,96 |
 | `button.color.contained.subtle.background.hovered` | `button.color.contained.subtle.text.default` | 4,5 | 5,45 | 4,02 ✗ |
 | `button.color.contained.subtle.background.pressed` | `button.color.contained.subtle.text.default` | 4,5 | 4,02 ✗ | 3,03 ✗ |
-| `button.color.contained.subtlest.background.default` | `button.color.contained.subtlest.text.default` | 4,5 | 4,74 | 2,32 ✗ |
-| `button.color.contained.subtlest.background.hovered` | `button.color.contained.subtlest.text.default` | 4,5 | 4,10 ✗ | 1,88 ✗ |
-| `button.color.contained.subtlest.background.pressed` | `button.color.contained.subtlest.text.default` | 4,5 | 3,03 ✗ | 1,42 ✗ |
+| `button.color.contained.subtlest.background.default` | `button.color.contained.subtlest.text.default` | 4,5 | 4,74 | 3,32 ✗ |
+| `button.color.contained.subtlest.background.hovered` | `button.color.contained.subtlest.text.default` | 4,5 | 4,10 ✗ | 2,69 ✗ |
+| `button.color.contained.subtlest.background.pressed` | `button.color.contained.subtlest.text.default` | 4,5 | 3,03 ✗ | 2,03 ✗ |
 | `button.color.contained.comete.background.default` | `button.color.contained.comete.text.default` | 4,5 | 5,34 | 5,34 |
 | `button.color.contained.comete.background.hovered` | `button.color.contained.comete.text.default` | 4,5 | 7,19 | 4,03 ✗ |
 | `button.color.contained.comete.background.pressed` | `button.color.contained.comete.text.default` | 4,5 | 8,88 | 2,96 ✗ |
@@ -3223,120 +3224,120 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.icon` | 3 | 6,66 | 6,66 |
 | `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.icon` | 3 | 8,78 | 4,71 |
 | `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.icon` | 3 | 10,30 | 3,15 |
-| `card.color.raised.surface.default` | `text.default.boldest.default` | 4,5 | 14,52 | 13,47 |
-| `card.color.raised.surface.hovered` | `text.default.boldest.default` | 4,5 | 13,67 | 10,22 |
-| `card.color.raised.surface.pressed` | `text.default.boldest.default` | 4,5 | 13,20 | 7,34 |
-| `card.color.raised.surface.default` | `text.default.subtle.default` | 4,5 | 7,42 | 7,78 |
-| `card.color.raised.surface.hovered` | `text.default.subtle.default` | 4,5 | 6,99 | 5,89 |
-| `card.color.raised.surface.pressed` | `text.default.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
+| `card.color.raised.surface.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 13,47 |
+| `card.color.raised.surface.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 10,22 |
+| `card.color.raised.surface.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 7,34 |
+| `card.color.raised.surface.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 7,78 |
+| `card.color.raised.surface.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 5,89 |
+| `card.color.raised.surface.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
 | `card.color.raised.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 12,18 |
 | `card.color.raised.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 9,24 |
 | `card.color.raised.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 6,64 |
-| `card.color.subtle.neutral.background.default` | `text.default.boldest.default` | 4,5 | 13,65 | 9,98 |
-| `card.color.subtle.neutral.background.hovered` | `text.default.boldest.default` | 4,5 | 12,34 | 8,59 |
-| `card.color.subtle.neutral.background.pressed` | `text.default.boldest.default` | 4,5 | 10,67 | 6,97 |
-| `card.color.subtle.neutral.background.default` | `text.default.subtle.default` | 4,5 | 6,97 | 5,76 |
-| `card.color.subtle.neutral.background.hovered` | `text.default.subtle.default` | 4,5 | 6,31 | 4,96 |
-| `card.color.subtle.neutral.background.pressed` | `text.default.subtle.default` | 4,5 | 5,45 | 4,02 ✗ |
+| `card.color.subtle.neutral.background.default` | `text.neutral.boldest.default` | 4,5 | 13,65 | 9,98 |
+| `card.color.subtle.neutral.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,34 | 8,59 |
+| `card.color.subtle.neutral.background.pressed` | `text.neutral.boldest.default` | 4,5 | 10,67 | 6,97 |
+| `card.color.subtle.neutral.background.default` | `text.neutral.subtle.default` | 4,5 | 6,97 | 5,76 |
+| `card.color.subtle.neutral.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,31 | 4,96 |
+| `card.color.subtle.neutral.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,45 | 4,02 ✗ |
 | `card.color.subtle.neutral.background.default` | `icon.neutral.bold` | 3 | 6,97 | 9,03 |
 | `card.color.subtle.neutral.background.hovered` | `icon.neutral.bold` | 3 | 6,31 | 7,77 |
 | `card.color.subtle.neutral.background.pressed` | `icon.neutral.bold` | 3 | 5,45 | 6,31 |
-| `card.color.subtle.comete.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
-| `card.color.subtle.comete.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `card.color.subtle.comete.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
-| `card.color.subtle.comete.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
-| `card.color.subtle.comete.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
-| `card.color.subtle.comete.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
+| `card.color.subtle.comete.background.default` | `text.neutral.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `card.color.subtle.comete.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `card.color.subtle.comete.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `card.color.subtle.comete.background.default` | `text.neutral.subtle.default` | 4,5 | 6,25 | 4,82 |
+| `card.color.subtle.comete.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
+| `card.color.subtle.comete.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
 | `card.color.subtle.comete.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
 | `card.color.subtle.comete.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
 | `card.color.subtle.comete.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
-| `card.color.subtle.brand.background.default` | `text.default.boldest.default` | 4,5 | 12,23 | 8,34 |
-| `card.color.subtle.brand.background.hovered` | `text.default.boldest.default` | 4,5 | 10,83 | 6,76 |
-| `card.color.subtle.brand.background.pressed` | `text.default.boldest.default` | 4,5 | 8,92 | 5,01 |
-| `card.color.subtle.brand.background.default` | `text.default.subtle.default` | 4,5 | 6,25 | 4,82 |
-| `card.color.subtle.brand.background.hovered` | `text.default.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
-| `card.color.subtle.brand.background.pressed` | `text.default.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
+| `card.color.subtle.brand.background.default` | `text.neutral.boldest.default` | 4,5 | 12,23 | 8,34 |
+| `card.color.subtle.brand.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,83 | 6,76 |
+| `card.color.subtle.brand.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,92 | 5,01 |
+| `card.color.subtle.brand.background.default` | `text.neutral.subtle.default` | 4,5 | 6,25 | 4,82 |
+| `card.color.subtle.brand.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,53 | 3,90 ✗ |
+| `card.color.subtle.brand.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,56 | 2,89 ✗ |
 | `card.color.subtle.brand.background.default` | `icon.neutral.bold` | 3 | 6,25 | 7,55 |
 | `card.color.subtle.brand.background.hovered` | `icon.neutral.bold` | 3 | 5,53 | 6,11 |
 | `card.color.subtle.brand.background.pressed` | `icon.neutral.bold` | 3 | 4,56 | 4,53 |
-| `card.color.subtle.success.background.default` | `text.default.boldest.default` | 4,5 | 12,85 | 8,59 |
-| `card.color.subtle.success.background.hovered` | `text.default.boldest.default` | 4,5 | 11,49 | 6,99 |
-| `card.color.subtle.success.background.pressed` | `text.default.boldest.default` | 4,5 | 9,75 | 5,20 |
-| `card.color.subtle.success.background.default` | `text.default.subtle.default` | 4,5 | 6,56 | 4,95 |
-| `card.color.subtle.success.background.hovered` | `text.default.subtle.default` | 4,5 | 5,87 | 4,03 ✗ |
-| `card.color.subtle.success.background.pressed` | `text.default.subtle.default` | 4,5 | 4,98 | 3,00 ✗ |
+| `card.color.subtle.success.background.default` | `text.neutral.boldest.default` | 4,5 | 12,85 | 8,59 |
+| `card.color.subtle.success.background.hovered` | `text.neutral.boldest.default` | 4,5 | 11,49 | 6,99 |
+| `card.color.subtle.success.background.pressed` | `text.neutral.boldest.default` | 4,5 | 9,75 | 5,20 |
+| `card.color.subtle.success.background.default` | `text.neutral.subtle.default` | 4,5 | 6,56 | 4,95 |
+| `card.color.subtle.success.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,87 | 4,03 ✗ |
+| `card.color.subtle.success.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,98 | 3,00 ✗ |
 | `card.color.subtle.success.background.default` | `icon.neutral.bold` | 3 | 6,56 | 7,76 |
 | `card.color.subtle.success.background.hovered` | `icon.neutral.bold` | 3 | 5,87 | 6,32 |
 | `card.color.subtle.success.background.pressed` | `icon.neutral.bold` | 3 | 4,98 | 4,70 |
-| `card.color.subtle.warning.background.default` | `text.default.boldest.default` | 4,5 | 13,40 | 7,38 |
-| `card.color.subtle.warning.background.hovered` | `text.default.boldest.default` | 4,5 | 12,01 | 5,58 |
-| `card.color.subtle.warning.background.pressed` | `text.default.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
-| `card.color.subtle.warning.background.default` | `text.default.subtle.default` | 4,5 | 6,85 | 4,26 ✗ |
-| `card.color.subtle.warning.background.hovered` | `text.default.subtle.default` | 4,5 | 6,14 | 3,22 ✗ |
-| `card.color.subtle.warning.background.pressed` | `text.default.subtle.default` | 4,5 | 5,34 | 2,17 ✗ |
+| `card.color.subtle.warning.background.default` | `text.neutral.boldest.default` | 4,5 | 13,40 | 7,38 |
+| `card.color.subtle.warning.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,01 | 5,58 |
+| `card.color.subtle.warning.background.pressed` | `text.neutral.boldest.default` | 4,5 | 10,45 | 3,77 ✗ |
+| `card.color.subtle.warning.background.default` | `text.neutral.subtle.default` | 4,5 | 6,85 | 4,26 ✗ |
+| `card.color.subtle.warning.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,14 | 3,22 ✗ |
+| `card.color.subtle.warning.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,34 | 2,17 ✗ |
 | `card.color.subtle.warning.background.default` | `icon.neutral.bold` | 3 | 6,85 | 6,67 |
 | `card.color.subtle.warning.background.hovered` | `icon.neutral.bold` | 3 | 6,14 | 5,04 |
 | `card.color.subtle.warning.background.pressed` | `icon.neutral.bold` | 3 | 5,34 | 3,41 |
-| `card.color.subtle.critical.background.default` | `text.default.boldest.default` | 4,5 | 11,83 | 9,35 |
-| `card.color.subtle.critical.background.hovered` | `text.default.boldest.default` | 4,5 | 9,92 | 7,68 |
-| `card.color.subtle.critical.background.pressed` | `text.default.boldest.default` | 4,5 | 7,57 | 5,94 |
-| `card.color.subtle.critical.background.default` | `text.default.subtle.default` | 4,5 | 6,05 | 5,39 |
-| `card.color.subtle.critical.background.hovered` | `text.default.subtle.default` | 4,5 | 5,07 | 4,43 ✗ |
-| `card.color.subtle.critical.background.pressed` | `text.default.subtle.default` | 4,5 | 3,87 ✗ | 3,43 ✗ |
+| `card.color.subtle.critical.background.default` | `text.neutral.boldest.default` | 4,5 | 11,83 | 9,35 |
+| `card.color.subtle.critical.background.hovered` | `text.neutral.boldest.default` | 4,5 | 9,92 | 7,68 |
+| `card.color.subtle.critical.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,57 | 5,94 |
+| `card.color.subtle.critical.background.default` | `text.neutral.subtle.default` | 4,5 | 6,05 | 5,39 |
+| `card.color.subtle.critical.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,07 | 4,43 ✗ |
+| `card.color.subtle.critical.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,87 ✗ | 3,43 ✗ |
 | `card.color.subtle.critical.background.default` | `icon.neutral.bold` | 3 | 6,05 | 8,45 |
 | `card.color.subtle.critical.background.hovered` | `icon.neutral.bold` | 3 | 5,07 | 6,95 |
 | `card.color.subtle.critical.background.pressed` | `icon.neutral.bold` | 3 | 3,87 | 5,37 |
-| `card.color.subtle.information.background.default` | `text.default.boldest.default` | 4,5 | 12,52 | 9,41 |
-| `card.color.subtle.information.background.hovered` | `text.default.boldest.default` | 4,5 | 10,63 | 7,46 |
-| `card.color.subtle.information.background.pressed` | `text.default.boldest.default` | 4,5 | 8,21 | 5,98 |
-| `card.color.subtle.information.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,43 |
-| `card.color.subtle.information.background.hovered` | `text.default.subtle.default` | 4,5 | 5,43 | 4,30 ✗ |
-| `card.color.subtle.information.background.pressed` | `text.default.subtle.default` | 4,5 | 4,20 ✗ | 3,45 ✗ |
+| `card.color.subtle.information.background.default` | `text.neutral.boldest.default` | 4,5 | 12,52 | 9,41 |
+| `card.color.subtle.information.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,63 | 7,46 |
+| `card.color.subtle.information.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,21 | 5,98 |
+| `card.color.subtle.information.background.default` | `text.neutral.subtle.default` | 4,5 | 6,40 | 5,43 |
+| `card.color.subtle.information.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,43 | 4,30 ✗ |
+| `card.color.subtle.information.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,20 ✗ | 3,45 ✗ |
 | `card.color.subtle.information.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,51 |
 | `card.color.subtle.information.background.hovered` | `icon.neutral.bold` | 3 | 5,43 | 6,74 |
 | `card.color.subtle.information.background.pressed` | `icon.neutral.bold` | 3 | 4,20 | 5,41 |
-| `card.color.subtle.accent.purple.background.default` | `text.default.boldest.default` | 4,5 | 11,95 | 9,12 |
-| `card.color.subtle.accent.purple.background.hovered` | `text.default.boldest.default` | 4,5 | 9,98 | 7,62 |
-| `card.color.subtle.accent.purple.background.pressed` | `text.default.boldest.default` | 4,5 | 7,63 | 6,21 |
-| `card.color.subtle.accent.purple.background.default` | `text.default.subtle.default` | 4,5 | 6,10 | 5,26 |
-| `card.color.subtle.accent.purple.background.hovered` | `text.default.subtle.default` | 4,5 | 5,10 | 4,39 ✗ |
-| `card.color.subtle.accent.purple.background.pressed` | `text.default.subtle.default` | 4,5 | 3,90 ✗ | 3,58 ✗ |
+| `card.color.subtle.accent.purple.background.default` | `text.neutral.boldest.default` | 4,5 | 11,95 | 9,12 |
+| `card.color.subtle.accent.purple.background.hovered` | `text.neutral.boldest.default` | 4,5 | 9,98 | 7,62 |
+| `card.color.subtle.accent.purple.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,63 | 6,21 |
+| `card.color.subtle.accent.purple.background.default` | `text.neutral.subtle.default` | 4,5 | 6,10 | 5,26 |
+| `card.color.subtle.accent.purple.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,10 | 4,39 ✗ |
+| `card.color.subtle.accent.purple.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,90 ✗ | 3,58 ✗ |
 | `card.color.subtle.accent.purple.background.default` | `icon.neutral.bold` | 3 | 6,10 | 8,25 |
 | `card.color.subtle.accent.purple.background.hovered` | `icon.neutral.bold` | 3 | 5,10 | 6,89 |
 | `card.color.subtle.accent.purple.background.pressed` | `icon.neutral.bold` | 3 | 3,90 | 5,61 |
-| `card.color.subtle.accent.teal.background.default` | `text.default.boldest.default` | 4,5 | 12,29 | 9,83 |
-| `card.color.subtle.accent.teal.background.hovered` | `text.default.boldest.default` | 4,5 | 10,44 | 8,17 |
-| `card.color.subtle.accent.teal.background.pressed` | `text.default.boldest.default` | 4,5 | 8,16 | 6,49 |
-| `card.color.subtle.accent.teal.background.default` | `text.default.subtle.default` | 4,5 | 6,28 | 5,67 |
-| `card.color.subtle.accent.teal.background.hovered` | `text.default.subtle.default` | 4,5 | 5,33 | 4,71 |
-| `card.color.subtle.accent.teal.background.pressed` | `text.default.subtle.default` | 4,5 | 4,17 ✗ | 3,75 ✗ |
+| `card.color.subtle.accent.teal.background.default` | `text.neutral.boldest.default` | 4,5 | 12,29 | 9,83 |
+| `card.color.subtle.accent.teal.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,44 | 8,17 |
+| `card.color.subtle.accent.teal.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,16 | 6,49 |
+| `card.color.subtle.accent.teal.background.default` | `text.neutral.subtle.default` | 4,5 | 6,28 | 5,67 |
+| `card.color.subtle.accent.teal.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,33 | 4,71 |
+| `card.color.subtle.accent.teal.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,17 ✗ | 3,75 ✗ |
 | `card.color.subtle.accent.teal.background.default` | `icon.neutral.bold` | 3 | 6,28 | 8,88 |
 | `card.color.subtle.accent.teal.background.hovered` | `icon.neutral.bold` | 3 | 5,33 | 7,39 |
 | `card.color.subtle.accent.teal.background.pressed` | `icon.neutral.bold` | 3 | 4,17 | 5,87 |
-| `card.color.subtle.accent.turquoise.background.default` | `text.default.boldest.default` | 4,5 | 13,10 | 7,23 |
-| `card.color.subtle.accent.turquoise.background.hovered` | `text.default.boldest.default` | 4,5 | 12,19 | 5,41 |
-| `card.color.subtle.accent.turquoise.background.pressed` | `text.default.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
-| `card.color.subtle.accent.turquoise.background.default` | `text.default.subtle.default` | 4,5 | 6,70 | 4,17 ✗ |
-| `card.color.subtle.accent.turquoise.background.hovered` | `text.default.subtle.default` | 4,5 | 6,23 | 3,12 ✗ |
-| `card.color.subtle.accent.turquoise.background.pressed` | `text.default.subtle.default` | 4,5 | 5,95 | 2,10 ✗ |
+| `card.color.subtle.accent.turquoise.background.default` | `text.neutral.boldest.default` | 4,5 | 13,10 | 7,23 |
+| `card.color.subtle.accent.turquoise.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,19 | 5,41 |
+| `card.color.subtle.accent.turquoise.background.pressed` | `text.neutral.boldest.default` | 4,5 | 11,65 | 3,63 ✗ |
+| `card.color.subtle.accent.turquoise.background.default` | `text.neutral.subtle.default` | 4,5 | 6,70 | 4,17 ✗ |
+| `card.color.subtle.accent.turquoise.background.hovered` | `text.neutral.subtle.default` | 4,5 | 6,23 | 3,12 ✗ |
+| `card.color.subtle.accent.turquoise.background.pressed` | `text.neutral.subtle.default` | 4,5 | 5,95 | 2,10 ✗ |
 | `card.color.subtle.accent.turquoise.background.default` | `icon.neutral.bold` | 3 | 6,70 | 6,54 |
 | `card.color.subtle.accent.turquoise.background.hovered` | `icon.neutral.bold` | 3 | 6,23 | 4,90 |
 | `card.color.subtle.accent.turquoise.background.pressed` | `icon.neutral.bold` | 3 | 5,95 | 3,28 |
-| `card.color.subtle.accent.magenta.background.default` | `text.default.boldest.default` | 4,5 | 12,53 | 9,18 |
-| `card.color.subtle.accent.magenta.background.hovered` | `text.default.boldest.default` | 4,5 | 10,74 | 7,65 |
-| `card.color.subtle.accent.magenta.background.pressed` | `text.default.boldest.default` | 4,5 | 8,33 | 5,98 |
-| `card.color.subtle.accent.magenta.background.default` | `text.default.subtle.default` | 4,5 | 6,40 | 5,30 |
-| `card.color.subtle.accent.magenta.background.hovered` | `text.default.subtle.default` | 4,5 | 5,49 | 4,41 ✗ |
-| `card.color.subtle.accent.magenta.background.pressed` | `text.default.subtle.default` | 4,5 | 4,26 ✗ | 3,45 ✗ |
+| `card.color.subtle.accent.magenta.background.default` | `text.neutral.boldest.default` | 4,5 | 12,53 | 9,18 |
+| `card.color.subtle.accent.magenta.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,74 | 7,65 |
+| `card.color.subtle.accent.magenta.background.pressed` | `text.neutral.boldest.default` | 4,5 | 8,33 | 5,98 |
+| `card.color.subtle.accent.magenta.background.default` | `text.neutral.subtle.default` | 4,5 | 6,40 | 5,30 |
+| `card.color.subtle.accent.magenta.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,49 | 4,41 ✗ |
+| `card.color.subtle.accent.magenta.background.pressed` | `text.neutral.subtle.default` | 4,5 | 4,26 ✗ | 3,45 ✗ |
 | `card.color.subtle.accent.magenta.background.default` | `icon.neutral.bold` | 3 | 6,40 | 8,30 |
 | `card.color.subtle.accent.magenta.background.hovered` | `icon.neutral.bold` | 3 | 5,49 | 6,92 |
 | `card.color.subtle.accent.magenta.background.pressed` | `icon.neutral.bold` | 3 | 4,26 | 5,41 |
-| `card.color.subtle.accent.blue-grey.background.default` | `text.default.boldest.default` | 4,5 | 12,39 | 11,25 |
-| `card.color.subtle.accent.blue-grey.background.hovered` | `text.default.boldest.default` | 4,5 | 10,22 | 9,68 |
-| `card.color.subtle.accent.blue-grey.background.pressed` | `text.default.boldest.default` | 4,5 | 7,28 | 8,25 |
-| `card.color.subtle.accent.blue-grey.background.default` | `text.default.subtle.default` | 4,5 | 6,33 | 6,49 |
-| `card.color.subtle.accent.blue-grey.background.hovered` | `text.default.subtle.default` | 4,5 | 5,22 | 5,58 |
-| `card.color.subtle.accent.blue-grey.background.pressed` | `text.default.subtle.default` | 4,5 | 3,72 ✗ | 4,76 |
+| `card.color.subtle.accent.blue-grey.background.default` | `text.neutral.boldest.default` | 4,5 | 12,39 | 11,25 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `text.neutral.boldest.default` | 4,5 | 10,22 | 9,68 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `text.neutral.boldest.default` | 4,5 | 7,28 | 8,25 |
+| `card.color.subtle.accent.blue-grey.background.default` | `text.neutral.subtle.default` | 4,5 | 6,33 | 6,49 |
+| `card.color.subtle.accent.blue-grey.background.hovered` | `text.neutral.subtle.default` | 4,5 | 5,22 | 5,58 |
+| `card.color.subtle.accent.blue-grey.background.pressed` | `text.neutral.subtle.default` | 4,5 | 3,72 ✗ | 4,76 |
 | `card.color.subtle.accent.blue-grey.background.default` | `icon.neutral.bold` | 3 | 6,33 | 10,17 |
 | `card.color.subtle.accent.blue-grey.background.hovered` | `icon.neutral.bold` | 3 | 5,22 | 8,75 |
 | `card.color.subtle.accent.blue-grey.background.pressed` | `icon.neutral.bold` | 3 | 3,72 | 7,46 |
@@ -3355,7 +3356,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
 | `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 
-## Dépréciés (144)
+## Dépréciés (156)
 
 | Token | CSS | Raison et remplaçant |
 |---|---|---|
@@ -3381,15 +3382,27 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.overlay.accent.turquoise` | `--surface-overlay-accent-turquoise` | Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. |
 | `surface.overlay.accent.magenta` | `--surface-overlay-accent-magenta` | Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. |
 | `surface.overlay.accent.blue-grey` | `--surface-overlay-accent-blue-grey` | Sans remplaçant direct : une surface ne porte pas de sens. Poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. |
-| `text.default.default` | `--text-default-default` | Remplacé par `text.default.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.default.hovered` | `--text-default-hovered` | Remplacé par `text.default.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.default.pressed` | `--text-default-pressed` | Remplacé par `text.default.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.subtlest.default` | `--text-subtlest-default` | Remplacé par `text.default.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.subtlest.hovered` | `--text-subtlest-hovered` | Remplacé par `text.default.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.subtlest.pressed` | `--text-subtlest-pressed` | Remplacé par `text.default.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.subtle.default` | `--text-subtle-default` | Remplacé par `text.default.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.subtle.hovered` | `--text-subtle-hovered` | Remplacé par `text.default.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
-| `text.subtle.pressed` | `--text-subtle-pressed` | Remplacé par `text.default.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.default` | `--text-default-default` | Remplacé par `text.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.hovered` | `--text-default-hovered` | Remplacé par `text.neutral.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.pressed` | `--text-default-pressed` | Remplacé par `text.neutral.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.subtlest.default` | `--text-default-subtlest-default` | Remplacé par `text.neutral.subtlest.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.subtlest.hovered` | `--text-default-subtlest-hovered` | Remplacé par `text.neutral.subtlest.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.subtlest.pressed` | `--text-default-subtlest-pressed` | Remplacé par `text.neutral.subtlest.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.subtle.default` | `--text-default-subtle-default` | Remplacé par `text.neutral.subtle.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.subtle.hovered` | `--text-default-subtle-hovered` | Remplacé par `text.neutral.subtle.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.subtle.pressed` | `--text-default-subtle-pressed` | Remplacé par `text.neutral.subtle.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.bold.default` | `--text-default-bold-default` | Remplacé par `text.neutral.bold.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.bold.hovered` | `--text-default-bold-hovered` | Remplacé par `text.neutral.bold.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.bold.pressed` | `--text-default-bold-pressed` | Remplacé par `text.neutral.bold.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.boldest.default` | `--text-default-boldest-default` | Remplacé par `text.neutral.boldest.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.boldest.hovered` | `--text-default-boldest-hovered` | Remplacé par `text.neutral.boldest.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.default.boldest.pressed` | `--text-default-boldest-pressed` | Remplacé par `text.neutral.boldest.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré. |
+| `text.subtlest.default` | `--text-subtlest-default` | Remplacé par `text.neutral.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.subtlest.hovered` | `--text-subtlest-hovered` | Remplacé par `text.neutral.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.subtlest.pressed` | `--text-subtlest-pressed` | Remplacé par `text.neutral.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.subtle.default` | `--text-subtle-default` | Remplacé par `text.neutral.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.subtle.hovered` | `--text-subtle-hovered` | Remplacé par `text.neutral.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `text.subtle.pressed` | `--text-subtle-pressed` | Remplacé par `text.neutral.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.inverted.default` | `--text-inverted-default` | Remplacé par `text.inverted.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.inverted.hovered` | `--text-inverted-hovered` | Remplacé par `text.inverted.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `text.inverted.pressed` | `--text-inverted-pressed` | Remplacé par `text.inverted.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |

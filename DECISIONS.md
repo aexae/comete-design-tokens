@@ -2,6 +2,17 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-05 — `text.default` renommé en `text.neutral`, focus, neutral.bold, icônes d’accent, BottomNav (0.77.0)
+
+- **Renommage** (Axel, fait d’abord dans Figma) : la famille `text.default.*` devient `text.neutral.*`, comme les autres familles (`background.neutral`, `border.neutral`, `icon.neutral`). Les 12 anciens noms restent des alias dépréciés, clés Omnis `textDefault*` comprises, le temps que le DS, les apps et Comète SQL migrent.
+- **`text.neutral.subtlest` sombre** sur `cool-grey` 400, 300, 200 (Figma) : AA sur toutes les surfaces sombres (4,72 à 6,11).
+- **`border.focused.default` clair** sur `comete.blue.600` : 4,03 sur les surfaces, 3,66 sur `surface.sunken` (seuil 3 d’un indicateur de focus). Le sombre reste en 400.
+- **`background.neutral.bold`** : texte et icône blancs fixes (`text.on-dark-surface.neutral.boldest.default`, `icon.on-dark-surface`), 7,42 en clair et 5,58 en sombre. Raison : en sombre, `text.inverted` devient de l’encre sur un gris moyen (2,60). Survolé et pressé sombres s’éclaircissent et repassent sous le seuil avec le blanc, comme les autres fonds bold (assumé, voir 2026-12-02).
+- **Icônes d’accent en clair** un ou deux crans plus foncées pour 3:1 sur leurs fonds subtle et subtlest : `icon.success` green 700, `icon.accent.turquoise` 700, `magenta`, `teal`, `purple` 600, `icon.cycle.day` orange 700. `icon.comete.secondary` inchangé (jaune de marque, décoratif), en attente d’arbitrage.
+- **BottomNav** : icône d’action en `icon.on-dark-surface` (blanc fixe, 5,34 dans les deux thèmes), le fond étant le bleu Comète fixe.
+- **Cycle** : `cycle.night.bold` prescrit `text.inverted.boldest.default` et `icon.inverted` (6,36 et 6,32), `cycle.day.bold` prescrit `text.on-light-surface.neutral.boldest.default` (8,44).
+- **Effet** : la liste de référence des contrastes passe de 298 à 254 paires.
+
 ## 2026-12-05 — `text.default.subtlest` plus foncé en clair, `text.warning.bold` assumé (0.75.0)
 
 - **Décision** (Axel) : `text.default.subtlest` passe en clair sur `cool-grey` 600, 700, 800 (repos, survol, pressé), comme dans Figma. Le sombre reste en 500, 400, 300.

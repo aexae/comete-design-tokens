@@ -47,13 +47,13 @@
     },
     {
       "usage": "Texte courant",
-      "token": "text.default.boldest.default",
+      "token": "text.neutral.boldest.default",
       "on": "surface.default",
       "role": "text"
     },
     {
       "usage": "Texte secondaire, mentions",
-      "token": "text.default.subtle.default",
+      "token": "text.neutral.subtle.default",
       "on": "surface.default",
       "role": "text"
     },
@@ -79,7 +79,7 @@
     },
     {
       "usage": "Texte dans l’encadré de contact",
-      "token": "text.default.boldest.default",
+      "token": "text.neutral.boldest.default",
       "on": "background.comete.primary.subtlest.default",
       "role": "text"
     },
@@ -109,7 +109,7 @@
     },
     {
       "usage": "Texte de l’encadré d’avertissement",
-      "token": "text.default.boldest.default",
+      "token": "text.neutral.boldest.default",
       "on": "background.warning.subtlest.default",
       "role": "text"
     },
@@ -119,11 +119,6 @@
     }
   ],
   "forbidden": [
-    {
-      "token": "text.default.subtlest.default",
-      "on": "surface.default",
-      "why": "texte tertiaire"
-    },
     {
       "token": "text.warning.bold.default",
       "on": "background.warning.subtlest.default",

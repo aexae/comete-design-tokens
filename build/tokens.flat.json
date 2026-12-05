@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.76.0",
- "count": 1945,
+ "version": "0.77.0",
+ "count": 1957,
  "groups": [
   {
    "path": "background",
@@ -142,9 +142,15 @@
    "since": "0.14.0"
   },
   {
-   "path": "text.default",
+   "path": "text.neutral",
    "tier": "theme",
    "description": "Textes neutres de l’interface, du tertiaire (subtlest) au principal (boldest).",
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.default",
+   "tier": "theme",
+   "description": "Alias de text.neutral gardés le temps de la migration. Utiliser text.neutral.",
    "since": "0.20.0"
   },
   {
@@ -5369,7 +5375,7 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -5409,11 +5415,11 @@
    "light": "#eaedee",
    "dark": "#3f4a4d",
    "alias": "cool-grey.100",
-   "description": "Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.default.boldest.default.",
+   "description": "Fond des contrôles et étiquettes neutres au repos. Exemples : Tag et Badge neutres, rail du Switch, piste de ProgressBar, Button contained neutral. Texte en text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -5453,14 +5459,14 @@
    "light": "#49585b",
    "dark": "#596b70",
    "alias": "cool-grey.700",
-   "description": "Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.inverted.boldest.default, icône en icon.inverted.",
+   "description": "Fond neutre plein pour un élément qui doit ressortir. Exemples : Badge et Tag bold, case cochée neutre, puce de Radio. Texte en text.on-dark-surface.neutral.boldest.default, icône en icon.on-dark-surface.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.inverted.boldest.default"
+     "text.on-dark-surface.neutral.boldest.default"
     ],
     "icon": [
-     "icon.inverted"
+     "icon.on-dark-surface"
     ]
    },
    "since": "0.14.0"
@@ -5618,7 +5624,7 @@
    "pairs": {
     "text": [
      "text.comete.primary.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.comete.primary"
@@ -5663,7 +5669,7 @@
    "pairs": {
     "text": [
      "text.comete.primary.boldest.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.comete.primary"
@@ -5796,7 +5802,7 @@
    "pairs": {
     "text": [
      "text.comete.secondary.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.comete.secondary"
@@ -5840,7 +5846,7 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.comete.secondary"
@@ -6073,7 +6079,7 @@
    "pairs": {
     "text": [
      "text.brand.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.brand"
@@ -6118,7 +6124,7 @@
    "pairs": {
     "text": [
      "text.brand.boldest.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.brand"
@@ -6334,12 +6340,12 @@
    "light": "#d0fbe2",
    "dark": "#245041",
    "alias": "green.100",
-   "description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.default.boldest.default.",
+   "description": "Fond succès le plus léger, pour signaler une réussite ou un statut validé sans s’imposer. Exemples : Tag, IconTile et Card subtle success. Texte en text.success.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.success.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.success"
@@ -6511,12 +6517,12 @@
    "light": "#fff6d4",
    "dark": "#7e4210",
    "alias": "orange.100",
-   "description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.default.boldest.default.",
+   "description": "Fond avertissement le plus léger, pour signaler un point d’attention non bloquant sans s’imposer. Exemples : Tag, IconTile et Card subtle warning. Texte en text.warning.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.warning.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.warning"
@@ -6688,12 +6694,12 @@
    "light": "#ffe1e1",
    "dark": "#821a1a",
    "alias": "red.100",
-   "description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.default.boldest.default.",
+   "description": "Fond critique le plus léger, pour signaler une erreur, un danger ou une action destructrice sans s’imposer. Exemples : Tag, IconTile et Card subtle critical. Texte en text.critical.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.critical.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.critical"
@@ -6865,12 +6871,12 @@
    "light": "#ddf1ff",
    "dark": "#034477",
    "alias": "blue.100",
-   "description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.default.boldest.default.",
+   "description": "Fond information le plus léger, pour signaler une information neutre ou une aide sans s’imposer. Exemples : Tag, IconTile et Card subtle information. Texte en text.information.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.information.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.information"
@@ -7042,12 +7048,12 @@
    "light": "#e6e8f9",
    "dark": "#453d72",
    "alias": "purple.100",
-   "description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.default.boldest.default.",
+   "description": "Fond de l’accent purple le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar purple. Texte en text.accent.purple.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.accent.purple.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.accent.purple"
@@ -7219,12 +7225,12 @@
    "light": "#d5f1f8",
    "dark": "#1f435a",
    "alias": "teal.100",
-   "description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.default.boldest.default.",
+   "description": "Fond de l’accent teal le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar teal. Texte en text.accent.teal.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.accent.teal.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.accent.teal"
@@ -7396,12 +7402,12 @@
    "light": "#c0fffc",
    "dark": "#045d5d",
    "alias": "turquoise.100",
-   "description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.default.boldest.default.",
+   "description": "Fond de l’accent turquoise le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar turquoise. Texte en text.accent.turquoise.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.accent.turquoise.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.accent.turquoise"
@@ -7573,12 +7579,12 @@
    "light": "#f9eaf5",
    "dark": "#762550",
    "alias": "magenta.100",
-   "description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.default.boldest.default.",
+   "description": "Fond de l’accent magenta le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar magenta. Texte en text.accent.magenta.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.accent.magenta.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.accent.magenta"
@@ -7750,12 +7756,12 @@
    "light": "#eaedf4",
    "dark": "#2c374b",
    "alias": "blue-grey.100",
-   "description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.default.boldest.default.",
+   "description": "Fond de l’accent blue-grey le plus léger, pour marquer une catégorie sans s’imposer, sans sens de statut. Exemples : Tag, IconTile et Avatar blue-grey. Texte en text.accent.blue-grey.bold.default ou text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
      "text.accent.blue-grey.bold.default",
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.accent.blue-grey"
@@ -7939,11 +7945,11 @@
    "light": "#ffffff",
    "dark": "#252a2c",
    "alias": "white.100",
-   "description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.default.boldest.default.",
+   "description": "Remplissage des champs et contrôles de saisie posés sur une surface. Exemples : champ de l’InputContainer, case non cochée, pouce du Switch. Texte en text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.neutral.subtle"
@@ -7959,11 +7965,11 @@
    "light": "#eff8ff",
    "dark": "#023059",
    "alias": "blue.50",
-   "description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.default.boldest.default.",
+   "description": "Fond léger d’une vacation de nuit dans un planning. Exemples : cellule et légende de vacation de nuit. Texte en text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.cycle.night"
@@ -8003,14 +8009,14 @@
    "light": "#0060b0",
    "dark": "#26b5ff",
    "alias": "blue.700",
-   "description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.on-dark-surface.neutral.boldest.default.",
+   "description": "Fond plein d’une vacation de nuit, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de nuit. Texte en text.inverted.boldest.default, icône en icon.inverted.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.on-dark-surface.neutral.boldest.default"
+     "text.inverted.boldest.default"
     ],
     "icon": [
-     "icon.on-dark-surface"
+     "icon.inverted"
     ]
    },
    "since": "0.14.0"
@@ -8047,11 +8053,11 @@
    "light": "#fffbed",
    "dark": "#7e4210",
    "alias": "orange.50",
-   "description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.default.boldest.default.",
+   "description": "Fond léger d’une vacation de jour dans un planning. Exemples : cellule et légende de vacation de jour. Texte en text.neutral.boldest.default.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.neutral.boldest.default"
     ],
     "icon": [
      "icon.cycle.day"
@@ -8091,11 +8097,11 @@
    "light": "#feb939",
    "dark": "#feb939",
    "alias": "orange.400",
-   "description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.default.boldest.default.",
+   "description": "Fond plein d’une vacation de jour, pour un repère qui doit ressortir du planning. Exemple : pastille de vacation de jour. Texte en text.on-light-surface.neutral.boldest.default, icône en icon.on-light-surface.",
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default"
+     "text.on-light-surface.neutral.boldest.default"
     ],
     "icon": [
      "icon.on-light-surface"
@@ -8199,9 +8205,9 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default",
-     "text.default.subtlest.default",
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default",
+     "text.neutral.subtlest.default",
      "text.success.bold.default",
      "text.warning.bold.default",
      "text.critical.bold.default",
@@ -8280,9 +8286,9 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default",
-     "text.default.subtlest.default",
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default",
+     "text.neutral.subtlest.default",
      "text.success.bold.default",
      "text.warning.bold.default",
      "text.critical.bold.default",
@@ -8316,9 +8322,9 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default",
-     "text.default.subtlest.default",
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default",
+     "text.neutral.subtlest.default",
      "text.success.bold.default",
      "text.warning.bold.default",
      "text.critical.bold.default",
@@ -8376,9 +8382,9 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default",
-     "text.default.subtlest.default",
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default",
+     "text.neutral.subtlest.default",
      "text.success.bold.default",
      "text.warning.bold.default",
      "text.critical.bold.default",
@@ -8545,128 +8551,116 @@
    "since": "0.34.0"
   },
   {
-   "path": "text.default.default",
-   "css": "--text-default-default",
-   "tier": "theme",
-   "type": "color",
-   "light": "#252a2c",
-   "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
-   "description": "DEPRECATED : utiliser text.default.boldest.default.",
-   "deprecated": "Remplacé par `text.default.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
-   "since": "0.20.0"
-  },
-  {
-   "path": "text.default.subtlest.default",
-   "css": "--text-default-subtlest-default",
+   "path": "text.neutral.subtlest.default",
+   "css": "--text-neutral-subtlest-default",
    "tier": "theme",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
+   "dark": "#8d9fa3",
    "alias": "cool-grey.600",
    "description": "Texte tertiaire. Exemples : placeholder, horodatage, aide sous un champ, jour hors du mois. Pas pour un texte essentiel ni pour un texte désactivé.",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
   },
   {
-   "path": "text.default.subtlest.hovered",
-   "css": "--text-default-subtlest-hovered",
-   "tier": "theme",
-   "type": "color",
-   "light": "#49585b",
-   "dark": "#8d9fa3",
-   "alias": "cool-grey.700",
-   "description": "État survolé de text.default.subtlest.default.",
-   "deprecated": null,
-   "since": "0.52.0"
-  },
-  {
-   "path": "text.default.subtlest.pressed",
-   "css": "--text-default-subtlest-pressed",
-   "tier": "theme",
-   "type": "color",
-   "light": "#3f4a4d",
-   "dark": "#b5c1c4",
-   "alias": "cool-grey.800",
-   "description": "État pressé de text.default.subtlest.default.",
-   "deprecated": null,
-   "since": "0.52.0"
-  },
-  {
-   "path": "text.default.subtle.default",
-   "css": "--text-default-subtle-default",
+   "path": "text.neutral.subtlest.hovered",
+   "css": "--text-neutral-subtlest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
    "alias": "cool-grey.700",
-   "description": "Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.default.boldest.default).",
+   "description": "État survolé de text.neutral.subtlest.default.",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
   },
   {
-   "path": "text.default.subtle.hovered",
-   "css": "--text-default-subtle-hovered",
+   "path": "text.neutral.subtlest.pressed",
+   "css": "--text-neutral-subtlest-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
    "alias": "cool-grey.800",
-   "description": "État survolé de text.default.subtle.default.",
+   "description": "État pressé de text.neutral.subtlest.default.",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
   },
   {
-   "path": "text.default.subtle.pressed",
-   "css": "--text-default-subtle-pressed",
-   "tier": "theme",
-   "type": "color",
-   "light": "#374043",
-   "dark": "#eaedee",
-   "alias": "cool-grey.900",
-   "description": "État pressé de text.default.subtle.default.",
-   "deprecated": null,
-   "since": "0.52.0"
-  },
-  {
-   "path": "text.default.bold.default",
-   "css": "--text-default-bold-default",
-   "tier": "theme",
-   "type": "color",
-   "light": "#374043",
-   "dark": "#eaedee",
-   "alias": "cool-grey.900",
-   "description": "Texte appuyé, un cran sous le texte principal, pour une hiérarchie fine. Pour le texte courant, utiliser text.default.boldest.default.",
-   "deprecated": null,
-   "since": "0.52.0"
-  },
-  {
-   "path": "text.default.bold.hovered",
-   "css": "--text-default-bold-hovered",
-   "tier": "theme",
-   "type": "color",
-   "light": "#3f4a4d",
-   "dark": "#d8dedf",
-   "alias": "cool-grey.800",
-   "description": "État survolé de text.default.bold.default.",
-   "deprecated": null,
-   "since": "0.52.0"
-  },
-  {
-   "path": "text.default.bold.pressed",
-   "css": "--text-default-bold-pressed",
+   "path": "text.neutral.subtle.default",
+   "css": "--text-neutral-subtle-default",
    "tier": "theme",
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
    "alias": "cool-grey.700",
-   "description": "État pressé de text.default.bold.default.",
+   "description": "Texte secondaire. Exemples : description, aide de champ, en-tête de colonne, fil d’Ariane, libellé de navigation au repos. Pas pour l’information essentielle (utiliser text.neutral.boldest.default).",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
   },
   {
-   "path": "text.default.boldest.default",
-   "css": "--text-default-boldest-default",
+   "path": "text.neutral.subtle.hovered",
+   "css": "--text-neutral-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#d8dedf",
+   "alias": "cool-grey.800",
+   "description": "État survolé de text.neutral.subtle.default.",
+   "deprecated": null,
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.neutral.subtle.pressed",
+   "css": "--text-neutral-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#374043",
+   "dark": "#eaedee",
+   "alias": "cool-grey.900",
+   "description": "État pressé de text.neutral.subtle.default.",
+   "deprecated": null,
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.neutral.bold.default",
+   "css": "--text-neutral-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#374043",
+   "dark": "#eaedee",
+   "alias": "cool-grey.900",
+   "description": "Texte appuyé, un cran sous le texte principal, pour une hiérarchie fine. Pour le texte courant, utiliser text.neutral.boldest.default.",
+   "deprecated": null,
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.neutral.bold.hovered",
+   "css": "--text-neutral-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#d8dedf",
+   "alias": "cool-grey.800",
+   "description": "État survolé de text.neutral.bold.default.",
+   "deprecated": null,
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.neutral.bold.pressed",
+   "css": "--text-neutral-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "cool-grey.700",
+   "description": "État pressé de text.neutral.bold.default.",
+   "deprecated": null,
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.neutral.boldest.default",
+   "css": "--text-neutral-boldest-default",
    "tier": "theme",
    "type": "color",
    "light": "#252a2c",
@@ -8674,31 +8668,43 @@
    "alias": "cool-grey.950",
    "description": "Texte principal : corps, titres, libellés, valeurs. Exemples : Heading, Text, libellé de champ, cellule de Table. Sur un fond bold, utiliser text.inverted.boldest.default.",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
   },
   {
-   "path": "text.default.boldest.hovered",
-   "css": "--text-default-boldest-hovered",
+   "path": "text.neutral.boldest.hovered",
+   "css": "--text-neutral-boldest-hovered",
    "tier": "theme",
    "type": "color",
    "light": "#374043",
    "dark": "#eaedee",
    "alias": "cool-grey.900",
-   "description": "État survolé de text.default.boldest.default.",
+   "description": "État survolé de text.neutral.boldest.default.",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
   },
   {
-   "path": "text.default.boldest.pressed",
-   "css": "--text-default-boldest-pressed",
+   "path": "text.neutral.boldest.pressed",
+   "css": "--text-neutral-boldest-pressed",
    "tier": "theme",
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
    "alias": "cool-grey.800",
-   "description": "État pressé de text.default.boldest.default.",
+   "description": "État pressé de text.neutral.boldest.default.",
    "deprecated": null,
-   "since": "0.52.0"
+   "since": "0.77.0"
+  },
+  {
+   "path": "text.default.default",
+   "css": "--text-default-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#f7f8f8",
+   "alias": "text.neutral.boldest.default",
+   "description": "DEPRECATED : utiliser text.neutral.boldest.default.",
+   "deprecated": "Remplacé par `text.neutral.boldest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.20.0"
   },
   {
    "path": "text.default.hovered",
@@ -8707,9 +8713,9 @@
    "type": "color",
    "light": "#374043",
    "dark": "#eaedee",
-   "alias": "text.default.boldest.hovered",
-   "description": "DEPRECATED : utiliser text.default.boldest.hovered.",
-   "deprecated": "Remplacé par `text.default.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "alias": "text.neutral.boldest.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.boldest.hovered.",
+   "deprecated": "Remplacé par `text.neutral.boldest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -8719,10 +8725,154 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.boldest.pressed",
-   "description": "DEPRECATED : utiliser text.default.boldest.pressed.",
-   "deprecated": "Remplacé par `text.default.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "alias": "text.neutral.boldest.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.boldest.pressed.",
+   "deprecated": "Remplacé par `text.neutral.boldest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
+  },
+  {
+   "path": "text.default.subtlest.default",
+   "css": "--text-default-subtlest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#596b70",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
+   "description": "DEPRECATED : utiliser text.neutral.subtlest.default.",
+   "deprecated": "Remplacé par `text.neutral.subtlest.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.subtlest.hovered",
+   "css": "--text-default-subtlest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtlest.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.subtlest.hovered.",
+   "deprecated": "Remplacé par `text.neutral.subtlest.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.subtlest.pressed",
+   "css": "--text-default-subtlest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.subtlest.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.subtlest.pressed.",
+   "deprecated": "Remplacé par `text.neutral.subtlest.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.subtle.default",
+   "css": "--text-default-subtle-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtle.default",
+   "description": "DEPRECATED : utiliser text.neutral.subtle.default.",
+   "deprecated": "Remplacé par `text.neutral.subtle.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.subtle.hovered",
+   "css": "--text-default-subtle-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.subtle.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.subtle.hovered.",
+   "deprecated": "Remplacé par `text.neutral.subtle.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.subtle.pressed",
+   "css": "--text-default-subtle-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#374043",
+   "dark": "#eaedee",
+   "alias": "text.neutral.subtle.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.subtle.pressed.",
+   "deprecated": "Remplacé par `text.neutral.subtle.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.bold.default",
+   "css": "--text-default-bold-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#374043",
+   "dark": "#eaedee",
+   "alias": "text.neutral.bold.default",
+   "description": "DEPRECATED : utiliser text.neutral.bold.default.",
+   "deprecated": "Remplacé par `text.neutral.bold.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.bold.hovered",
+   "css": "--text-default-bold-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.bold.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.bold.hovered.",
+   "deprecated": "Remplacé par `text.neutral.bold.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.bold.pressed",
+   "css": "--text-default-bold-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.bold.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.bold.pressed.",
+   "deprecated": "Remplacé par `text.neutral.bold.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.boldest.default",
+   "css": "--text-default-boldest-default",
+   "tier": "theme",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#f7f8f8",
+   "alias": "text.neutral.boldest.default",
+   "description": "DEPRECATED : utiliser text.neutral.boldest.default.",
+   "deprecated": "Remplacé par `text.neutral.boldest.default` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.boldest.hovered",
+   "css": "--text-default-boldest-hovered",
+   "tier": "theme",
+   "type": "color",
+   "light": "#374043",
+   "dark": "#eaedee",
+   "alias": "text.neutral.boldest.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.boldest.hovered.",
+   "deprecated": "Remplacé par `text.neutral.boldest.hovered` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
+  },
+  {
+   "path": "text.default.boldest.pressed",
+   "css": "--text-default-boldest-pressed",
+   "tier": "theme",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.boldest.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.boldest.pressed.",
+   "deprecated": "Remplacé par `text.neutral.boldest.pressed` (renommage de la famille, tokens 0.77.0). Supprimé quand le DS et les apps auront migré.",
+   "since": "0.52.0"
   },
   {
    "path": "text.subtlest.default",
@@ -8730,10 +8880,10 @@
    "tier": "theme",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
-   "alias": "text.default.subtlest.default",
-   "description": "DEPRECATED : utiliser text.default.subtlest.default.",
-   "deprecated": "Remplacé par `text.default.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
+   "description": "DEPRECATED : utiliser text.neutral.subtlest.default.",
+   "deprecated": "Remplacé par `text.neutral.subtlest.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -8742,10 +8892,10 @@
    "tier": "theme",
    "type": "color",
    "light": "#49585b",
-   "dark": "#8d9fa3",
-   "alias": "text.default.subtlest.hovered",
-   "description": "DEPRECATED : utiliser text.default.subtlest.hovered.",
-   "deprecated": "Remplacé par `text.default.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtlest.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.subtlest.hovered.",
+   "deprecated": "Remplacé par `text.neutral.subtlest.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -8754,10 +8904,10 @@
    "tier": "theme",
    "type": "color",
    "light": "#3f4a4d",
-   "dark": "#b5c1c4",
-   "alias": "text.default.subtlest.pressed",
-   "description": "DEPRECATED : utiliser text.default.subtlest.pressed.",
-   "deprecated": "Remplacé par `text.default.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.subtlest.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.subtlest.pressed.",
+   "deprecated": "Remplacé par `text.neutral.subtlest.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -8767,9 +8917,9 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
-   "description": "DEPRECATED : utiliser text.default.subtle.default.",
-   "deprecated": "Remplacé par `text.default.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "alias": "text.neutral.subtle.default",
+   "description": "DEPRECATED : utiliser text.neutral.subtle.default.",
+   "deprecated": "Remplacé par `text.neutral.subtle.default` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -8779,9 +8929,9 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.subtle.hovered",
-   "description": "DEPRECATED : utiliser text.default.subtle.hovered.",
-   "deprecated": "Remplacé par `text.default.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "alias": "text.neutral.subtle.hovered",
+   "description": "DEPRECATED : utiliser text.neutral.subtle.hovered.",
+   "deprecated": "Remplacé par `text.neutral.subtle.hovered` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -8791,9 +8941,9 @@
    "type": "color",
    "light": "#374043",
    "dark": "#eaedee",
-   "alias": "text.default.subtle.pressed",
-   "description": "DEPRECATED : utiliser text.default.subtle.pressed.",
-   "deprecated": "Remplacé par `text.default.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
+   "alias": "text.neutral.subtle.pressed",
+   "description": "DEPRECATED : utiliser text.neutral.subtle.pressed.",
+   "deprecated": "Remplacé par `text.neutral.subtle.pressed` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.20.0"
   },
   {
@@ -11372,7 +11522,7 @@
    "light": "#252a2c",
    "dark": "#252a2c",
    "alias": "cool-grey.950",
-   "description": "Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.default.boldest.default.",
+   "description": "Texte foncé fixe sur une surface claire fixe, identique dans les deux thèmes. Exemples : Banner, Tag, Badge et Button warning. Pour un fond qui suit le thème, utiliser text.neutral.boldest.default.",
    "deprecated": null,
    "since": "0.52.0"
   },
@@ -15737,7 +15887,7 @@
    "css": "--border-focused",
    "tier": "theme",
    "type": "color",
-   "light": "#429aef",
+   "light": "#2c7ee4",
    "dark": "#66b8f4",
    "alias": "border.focused.default",
    "description": "DEPRECATED : utiliser border.focused.default.",
@@ -15749,9 +15899,9 @@
    "css": "--border-focused-default",
    "tier": "theme",
    "type": "color",
-   "light": "#429aef",
+   "light": "#2c7ee4",
    "dark": "#66b8f4",
-   "alias": "comete.blue.500",
+   "alias": "comete.blue.600",
    "description": "Anneau de focus clavier des éléments interactifs. Exemples : FocusRing, champ, Tag, cellule de Table. Pas pour une sélection ou un survol seul. Sur fond bold ou inversé, utiliser border.focused.inverted.",
    "deprecated": null,
    "since": "0.52.0"
@@ -16172,7 +16322,7 @@
    "light": "#596b70",
    "dark": "#8d9fa3",
    "alias": "cool-grey.600",
-   "description": "Icône secondaire, aux côtés de text.default.subtle.default. Exemples : chevron de Select, icône de champ et de List, poignée de ScrollArea.",
+   "description": "Icône secondaire, aux côtés de text.neutral.subtle.default. Exemples : chevron de Select, icône de champ et de List, poignée de ScrollArea.",
    "deprecated": null,
    "since": "0.52.0"
   },
@@ -16184,7 +16334,7 @@
    "light": "#49585b",
    "dark": "#eaedee",
    "alias": "cool-grey.700",
-   "description": "Icône principale, aux côtés de text.default.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator.",
+   "description": "Icône principale, aux côtés de text.neutral.boldest.default. Exemples : chevron d’Accordion, Avatar neutre, Spinner, AutosaveIndicator.",
    "deprecated": null,
    "since": "0.52.0"
   },
@@ -16373,9 +16523,9 @@
    "css": "--icon-success",
    "tier": "theme",
    "type": "color",
-   "light": "#009b60",
+   "light": "#00784d",
    "dark": "#2fd88e",
-   "alias": "green.600",
+   "alias": "green.700",
    "description": "Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé.",
    "deprecated": null,
    "since": "0.14.0"
@@ -16421,9 +16571,9 @@
    "css": "--icon-accent-purple",
    "tier": "theme",
    "type": "color",
-   "light": "#8270db",
+   "light": "#6e5dc6",
    "dark": "#b5b8ec",
-   "alias": "purple.500",
+   "alias": "purple.600",
    "description": "Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple.",
    "deprecated": null,
    "since": "0.14.0"
@@ -16433,9 +16583,9 @@
    "css": "--icon-accent-teal",
    "tier": "theme",
    "type": "color",
-   "light": "#1f92bb",
+   "light": "#1c759e",
    "dark": "#79cee7",
-   "alias": "teal.500",
+   "alias": "teal.600",
    "description": "Icône de l’accent teal, catégorielle, sans sens de statut. Exemples : Avatar et IconTile teal.",
    "deprecated": null,
    "since": "0.14.0"
@@ -16445,9 +16595,9 @@
    "css": "--icon-accent-turquoise",
    "tier": "theme",
    "type": "color",
-   "light": "#00b7b1",
+   "light": "#00918d",
    "dark": "#3afff9",
-   "alias": "turquoise.600",
+   "alias": "turquoise.700",
    "description": "Icône de l’accent turquoise, catégorielle, sans sens de statut. Exemples : Avatar et IconTile turquoise.",
    "deprecated": null,
    "since": "0.14.0"
@@ -16457,9 +16607,9 @@
    "css": "--icon-accent-magenta",
    "tier": "theme",
    "type": "color",
-   "light": "#da62ac",
+   "light": "#c63c8a",
    "dark": "#efb2da",
-   "alias": "magenta.500",
+   "alias": "magenta.600",
    "description": "Icône de l’accent magenta, catégorielle, sans sens de statut. Exemples : Avatar et IconTile magenta.",
    "deprecated": null,
    "since": "0.14.0"
@@ -16505,7 +16655,7 @@
    "css": "--icon-day",
    "tier": "theme",
    "type": "color",
-   "light": "#f68909",
+   "light": "#c56509",
    "dark": "#feb939",
    "alias": "icon.cycle.day",
    "description": "DEPRECATED : utiliser icon.cycle.day.",
@@ -16829,9 +16979,9 @@
    "css": "--icon-cycle-day",
    "tier": "theme",
    "type": "color",
-   "light": "#f68909",
+   "light": "#c56509",
    "dark": "#feb939",
-   "alias": "orange.600",
+   "alias": "orange.700",
    "description": "Icône d’une vacation de jour dans un planning. Exemples : pictogramme de cellule, légende. Ne porte pas seule l’information : l’accompagner d’un libellé.",
    "deprecated": null,
    "since": "0.63.0"
@@ -16951,7 +17101,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Libellé de l’état default",
    "deprecated": null,
    "since": "0.24.0"
@@ -16985,7 +17135,7 @@
    "css": "--autosave-indicator-color-success-icon",
    "tier": "component",
    "type": "color",
-   "light": "#009b60",
+   "light": "#00784d",
    "dark": "#2fd88e",
    "alias": "icon.success",
    "description": "Icône ou spinner de l’état success",
@@ -17247,7 +17397,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Initiales de l’avatar neutral",
    "deprecated": null,
    "since": "0.24.0"
@@ -17393,7 +17543,7 @@
    "css": "--avatar-color-accent-purple-icon",
    "tier": "component",
    "type": "color",
-   "light": "#8270db",
+   "light": "#6e5dc6",
    "dark": "#b5b8ec",
    "alias": "icon.accent.purple",
    "description": "Icône de l’avatar accent-purple",
@@ -17461,7 +17611,7 @@
    "css": "--avatar-color-accent-teal-icon",
    "tier": "component",
    "type": "color",
-   "light": "#1f92bb",
+   "light": "#1c759e",
    "dark": "#79cee7",
    "alias": "icon.accent.teal",
    "description": "Icône de l’avatar accent-teal",
@@ -17529,7 +17679,7 @@
    "css": "--avatar-color-accent-turquoise-icon",
    "tier": "component",
    "type": "color",
-   "light": "#00b7b1",
+   "light": "#00918d",
    "dark": "#3afff9",
    "alias": "icon.accent.turquoise",
    "description": "Icône de l’avatar accent-turquoise",
@@ -17597,7 +17747,7 @@
    "css": "--avatar-color-accent-magenta-icon",
    "tier": "component",
    "type": "color",
-   "light": "#da62ac",
+   "light": "#c63c8a",
    "dark": "#efb2da",
    "alias": "icon.accent.magenta",
    "description": "Icône de l’avatar accent-magenta",
@@ -18228,7 +18378,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Libellé d’un item au repos",
    "deprecated": null,
    "since": "0.31.0"
@@ -18311,9 +18461,9 @@
    "css": "--bottom-nav-color-action-icon",
    "tier": "component",
    "type": "color",
-   "light": "#f7f8f8",
-   "dark": "#374043",
-   "alias": "icon.inverted",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "icon.on-dark-surface",
    "description": "Icône du bouton d’action central",
    "deprecated": null,
    "since": "0.31.0"
@@ -18541,7 +18691,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Texte au repos du bouton contained neutral.",
    "deprecated": null,
    "since": "0.24.0"
@@ -18642,7 +18792,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Texte au repos du bouton contained subtle.",
    "deprecated": null,
    "since": "0.24.0"
@@ -18694,8 +18844,8 @@
    "tier": "component",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
-   "alias": "text.default.subtlest.default",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
    "description": "Texte au repos du bouton contained subtlest.",
    "deprecated": null,
    "since": "0.24.0"
@@ -19331,7 +19481,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Texte au repos du bouton outlined neutral.",
    "deprecated": null,
    "since": "0.24.0"
@@ -19427,7 +19577,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Texte au repos du bouton outlined subtle.",
    "deprecated": null,
    "since": "0.24.0"
@@ -19474,8 +19624,8 @@
    "tier": "component",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
-   "alias": "text.default.subtlest.default",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
    "description": "Texte au repos du bouton outlined subtlest.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20051,7 +20201,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Texte au repos du bouton subtle neutral.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20123,7 +20273,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Texte au repos du bouton subtle subtle.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20158,8 +20308,8 @@
    "tier": "component",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
-   "alias": "text.default.subtlest.default",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
    "description": "Texte au repos du bouton subtle subtlest.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20591,7 +20741,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Texte au repos du bouton link neutral.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20603,7 +20753,7 @@
    "type": "color",
    "light": "#374043",
    "dark": "#eaedee",
-   "alias": "text.default.boldest.hovered",
+   "alias": "text.neutral.boldest.hovered",
    "description": "État survolé de button.color.link.neutral.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20615,7 +20765,7 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.boldest.pressed",
+   "alias": "text.neutral.boldest.pressed",
    "description": "État pressé de button.color.link.neutral.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20843,7 +20993,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Texte au repos du bouton link subtle.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20855,7 +21005,7 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.subtle.hovered",
+   "alias": "text.neutral.subtle.hovered",
    "description": "État survolé de button.color.link.subtle.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20867,7 +21017,7 @@
    "type": "color",
    "light": "#374043",
    "dark": "#eaedee",
-   "alias": "text.default.subtle.pressed",
+   "alias": "text.neutral.subtle.pressed",
    "description": "État pressé de button.color.link.subtle.text.default.",
    "deprecated": null,
    "since": "0.35.0"
@@ -20878,8 +21028,8 @@
    "tier": "component",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
-   "alias": "text.default.subtlest.default",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
    "description": "Texte au repos du bouton link subtlest.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20890,8 +21040,8 @@
    "tier": "component",
    "type": "color",
    "light": "#49585b",
-   "dark": "#8d9fa3",
-   "alias": "text.default.subtlest.hovered",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtlest.hovered",
    "description": "État survolé de button.color.link.subtlest.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -20902,8 +21052,8 @@
    "tier": "component",
    "type": "color",
    "light": "#3f4a4d",
-   "dark": "#b5c1c4",
-   "alias": "text.default.subtlest.pressed",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.subtlest.pressed",
    "description": "État pressé de button.color.link.subtlest.text.default.",
    "deprecated": null,
    "since": "0.35.0"
@@ -21131,7 +21281,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Texte au repos du bouton link-subtle neutral.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21143,7 +21293,7 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.subtle.hovered",
+   "alias": "text.neutral.subtle.hovered",
    "description": "État survolé de button.color.link-subtle.neutral.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21155,7 +21305,7 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.boldest.pressed",
+   "alias": "text.neutral.boldest.pressed",
    "description": "État pressé de button.color.link-subtle.neutral.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21383,7 +21533,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Texte au repos du bouton link-subtle subtle.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21395,7 +21545,7 @@
    "type": "color",
    "light": "#3f4a4d",
    "dark": "#d8dedf",
-   "alias": "text.default.subtle.hovered",
+   "alias": "text.neutral.subtle.hovered",
    "description": "État survolé de button.color.link-subtle.subtle.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21407,7 +21557,7 @@
    "type": "color",
    "light": "#374043",
    "dark": "#eaedee",
-   "alias": "text.default.subtle.pressed",
+   "alias": "text.neutral.subtle.pressed",
    "description": "État pressé de button.color.link-subtle.subtle.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21418,8 +21568,8 @@
    "tier": "component",
    "type": "color",
    "light": "#596b70",
-   "dark": "#6f8488",
-   "alias": "text.default.subtlest.default",
+   "dark": "#8d9fa3",
+   "alias": "text.neutral.subtlest.default",
    "description": "Texte au repos du bouton link-subtle subtlest.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21430,8 +21580,8 @@
    "tier": "component",
    "type": "color",
    "light": "#49585b",
-   "dark": "#8d9fa3",
-   "alias": "text.default.subtlest.hovered",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtlest.hovered",
    "description": "État survolé de button.color.link-subtle.subtlest.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21442,8 +21592,8 @@
    "tier": "component",
    "type": "color",
    "light": "#3f4a4d",
-   "dark": "#b5c1c4",
-   "alias": "text.default.subtlest.pressed",
+   "dark": "#d8dedf",
+   "alias": "text.neutral.subtlest.pressed",
    "description": "État pressé de button.color.link-subtle.subtlest.text.default.",
    "deprecated": null,
    "since": "0.24.0"
@@ -21722,7 +21872,7 @@
    "css": "--button-color-focus-border",
    "tier": "component",
    "type": "color",
-   "light": "#429aef",
+   "light": "#2c7ee4",
    "dark": "#66b8f4",
    "alias": "border.focused.default",
    "description": "Anneau de focus clavier du bouton. Sur fond bold ou inversé, utiliser button.color.focus.border-inverted.",
@@ -22977,8 +23127,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23022,8 +23172,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23067,8 +23217,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23112,8 +23262,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23157,8 +23307,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23202,8 +23352,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23247,8 +23397,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23292,8 +23442,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23337,8 +23487,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23382,8 +23532,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23427,8 +23577,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23472,8 +23622,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23517,8 +23667,8 @@
    "deprecated": null,
    "pairs": {
     "text": [
-     "text.default.boldest.default",
-     "text.default.subtle.default"
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
     ],
     "icon": [
      "icon.neutral.bold"
@@ -23845,7 +23995,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Titre de la barre de page",
    "deprecated": null,
    "since": "0.31.0"
@@ -23857,7 +24007,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Sous-titre de la barre de page, sous le titre. Exemples : site actif, entité.",
    "deprecated": null,
    "since": "0.74.0"
@@ -24228,7 +24378,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Libellé d’un item",
    "deprecated": null,
    "since": "0.48.0"
@@ -24358,7 +24508,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Nom de l’application dans l’en-tête",
    "deprecated": null,
    "since": "0.31.0"
@@ -24370,7 +24520,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Sous-titre de l’en-tête (module, client)",
    "deprecated": null,
    "since": "0.31.0"
@@ -24406,7 +24556,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Libellé d’un item non sélectionné",
    "deprecated": null,
    "since": "0.31.0"
@@ -24471,7 +24621,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Titre de section (capitales)",
    "deprecated": null,
    "since": "0.31.0"
@@ -24507,7 +24657,7 @@
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
-   "alias": "text.default.boldest.default",
+   "alias": "text.neutral.boldest.default",
    "description": "Titre de l’état vide",
    "deprecated": null,
    "since": "0.31.0"
@@ -24519,7 +24669,7 @@
    "type": "color",
    "light": "#49585b",
    "dark": "#b5c1c4",
-   "alias": "text.default.subtle.default",
+   "alias": "text.neutral.subtle.default",
    "description": "Description de l’état vide",
    "deprecated": null,
    "since": "0.31.0"
@@ -25044,7 +25194,7 @@
  "contrast": [
   {
    "background": "background.neutral.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.65,
@@ -25052,7 +25202,7 @@
   },
   {
    "background": "background.neutral.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.34,
@@ -25060,7 +25210,7 @@
   },
   {
    "background": "background.neutral.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.67,
@@ -25092,7 +25242,7 @@
   },
   {
    "background": "background.neutral.subtle.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.34,
@@ -25100,7 +25250,7 @@
   },
   {
    "background": "background.neutral.subtle.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.67,
@@ -25108,7 +25258,7 @@
   },
   {
    "background": "background.neutral.subtle.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.88,
@@ -25140,51 +25290,51 @@
   },
   {
    "background": "background.neutral.bold.default",
-   "with": "text.inverted.boldest.default",
+   "with": "text.on-dark-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.42,
-   "dark": 2.6
+   "dark": 5.58
   },
   {
    "background": "background.neutral.bold.hovered",
-   "with": "text.inverted.boldest.default",
+   "with": "text.on-dark-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.14,
-   "dark": 3.69
+   "dark": 3.94
   },
   {
    "background": "background.neutral.bold.pressed",
-   "with": "text.inverted.boldest.default",
+   "with": "text.on-dark-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.62,
-   "dark": 5.27
+   "dark": 2.76
   },
   {
    "background": "background.neutral.bold.default",
-   "with": "icon.inverted",
+   "with": "icon.on-dark-surface",
    "role": "icon",
    "min": 3,
-   "light": 6.97,
-   "dark": 1.9
+   "light": 7.42,
+   "dark": 5.58
   },
   {
    "background": "background.neutral.bold.hovered",
-   "with": "icon.inverted",
+   "with": "icon.on-dark-surface",
    "role": "icon",
    "min": 3,
-   "light": 8.59,
-   "dark": 2.7
+   "light": 9.14,
+   "dark": 3.94
   },
   {
    "background": "background.neutral.bold.pressed",
-   "with": "icon.inverted",
+   "with": "icon.on-dark-surface",
    "role": "icon",
    "min": 3,
-   "light": 9.98,
-   "dark": 3.85
+   "light": 10.62,
+   "dark": 2.76
   },
   {
    "background": "background.neutral.boldest.default",
@@ -25260,7 +25410,7 @@
   },
   {
    "background": "background.comete.primary.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.23,
@@ -25268,7 +25418,7 @@
   },
   {
    "background": "background.comete.primary.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.83,
@@ -25276,7 +25426,7 @@
   },
   {
    "background": "background.comete.primary.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.92,
@@ -25332,7 +25482,7 @@
   },
   {
    "background": "background.comete.primary.subtle.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.83,
@@ -25340,7 +25490,7 @@
   },
   {
    "background": "background.comete.primary.subtle.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.92,
@@ -25348,7 +25498,7 @@
   },
   {
    "background": "background.comete.primary.subtle.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 6.73,
@@ -25500,7 +25650,7 @@
   },
   {
    "background": "background.comete.secondary.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.26,
@@ -25508,7 +25658,7 @@
   },
   {
    "background": "background.comete.secondary.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.82,
@@ -25516,7 +25666,7 @@
   },
   {
    "background": "background.comete.secondary.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.32,
@@ -25548,7 +25698,7 @@
   },
   {
    "background": "background.comete.secondary.subtle.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.82,
@@ -25556,7 +25706,7 @@
   },
   {
    "background": "background.comete.secondary.subtle.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.32,
@@ -25564,7 +25714,7 @@
   },
   {
    "background": "background.comete.secondary.subtle.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.39,
@@ -25668,7 +25818,7 @@
   },
   {
    "background": "background.brand.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.23,
@@ -25676,7 +25826,7 @@
   },
   {
    "background": "background.brand.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.83,
@@ -25684,7 +25834,7 @@
   },
   {
    "background": "background.brand.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.92,
@@ -25740,7 +25890,7 @@
   },
   {
    "background": "background.brand.subtle.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.83,
@@ -25748,7 +25898,7 @@
   },
   {
    "background": "background.brand.subtle.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.92,
@@ -25756,7 +25906,7 @@
   },
   {
    "background": "background.brand.subtle.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 6.73,
@@ -26004,7 +26154,7 @@
   },
   {
    "background": "background.success.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.85,
@@ -26012,7 +26162,7 @@
   },
   {
    "background": "background.success.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.49,
@@ -26020,7 +26170,7 @@
   },
   {
    "background": "background.success.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.75,
@@ -26031,7 +26181,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.17,
+   "light": 4.9,
    "dark": 4.93
   },
   {
@@ -26039,7 +26189,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 2.84,
+   "light": 4.38,
    "dark": 4.01
   },
   {
@@ -26047,7 +26197,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 2.41,
+   "light": 3.72,
    "dark": 2.99
   },
   {
@@ -26079,7 +26229,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 2.84,
+   "light": 4.38,
    "dark": 4.01
   },
   {
@@ -26087,7 +26237,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 2.41,
+   "light": 3.72,
    "dark": 2.99
   },
   {
@@ -26095,7 +26245,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 1.93,
+   "light": 2.99,
    "dark": 1.93
   },
   {
@@ -26220,7 +26370,7 @@
   },
   {
    "background": "background.warning.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.4,
@@ -26228,7 +26378,7 @@
   },
   {
    "background": "background.warning.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.01,
@@ -26236,7 +26386,7 @@
   },
   {
    "background": "background.warning.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.45,
@@ -26436,7 +26586,7 @@
   },
   {
    "background": "background.critical.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.83,
@@ -26444,7 +26594,7 @@
   },
   {
    "background": "background.critical.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.92,
@@ -26452,7 +26602,7 @@
   },
   {
    "background": "background.critical.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.57,
@@ -26652,7 +26802,7 @@
   },
   {
    "background": "background.information.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.52,
@@ -26660,7 +26810,7 @@
   },
   {
    "background": "background.information.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.63,
@@ -26668,7 +26818,7 @@
   },
   {
    "background": "background.information.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.21,
@@ -26868,7 +27018,7 @@
   },
   {
    "background": "background.accent.purple.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.95,
@@ -26876,7 +27026,7 @@
   },
   {
    "background": "background.accent.purple.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.98,
@@ -26884,7 +27034,7 @@
   },
   {
    "background": "background.accent.purple.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.63,
@@ -26895,7 +27045,7 @@
    "with": "icon.accent.purple",
    "role": "icon",
    "min": 3,
-   "light": 3.27,
+   "light": 4.27,
    "dark": 5.1
   },
   {
@@ -26903,7 +27053,7 @@
    "with": "icon.accent.purple",
    "role": "icon",
    "min": 3,
-   "light": 2.73,
+   "light": 3.57,
    "dark": 4.26
   },
   {
@@ -26911,7 +27061,7 @@
    "with": "icon.accent.purple",
    "role": "icon",
    "min": 3,
-   "light": 2.09,
+   "light": 2.73,
    "dark": 3.47
   },
   {
@@ -26943,7 +27093,7 @@
    "with": "icon.accent.purple",
    "role": "icon",
    "min": 3,
-   "light": 2.73,
+   "light": 3.57,
    "dark": 4.26
   },
   {
@@ -26951,7 +27101,7 @@
    "with": "icon.accent.purple",
    "role": "icon",
    "min": 3,
-   "light": 2.09,
+   "light": 2.73,
    "dark": 3.47
   },
   {
@@ -26959,7 +27109,7 @@
    "with": "icon.accent.purple",
    "role": "icon",
    "min": 3,
-   "light": 1.49,
+   "light": 1.94,
    "dark": 2.73
   },
   {
@@ -27084,7 +27234,7 @@
   },
   {
    "background": "background.accent.teal.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.29,
@@ -27092,7 +27242,7 @@
   },
   {
    "background": "background.accent.teal.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.44,
@@ -27100,7 +27250,7 @@
   },
   {
    "background": "background.accent.teal.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.16,
@@ -27111,7 +27261,7 @@
    "with": "icon.accent.teal",
    "role": "icon",
    "min": 3,
-   "light": 3.02,
+   "light": 4.35,
    "dark": 5.87
   },
   {
@@ -27119,7 +27269,7 @@
    "with": "icon.accent.teal",
    "role": "icon",
    "min": 3,
-   "light": 2.56,
+   "light": 3.69,
    "dark": 4.88
   },
   {
@@ -27127,7 +27277,7 @@
    "with": "icon.accent.teal",
    "role": "icon",
    "min": 3,
-   "light": 2,
+   "light": 2.89,
    "dark": 3.88
   },
   {
@@ -27159,7 +27309,7 @@
    "with": "icon.accent.teal",
    "role": "icon",
    "min": 3,
-   "light": 2.56,
+   "light": 3.69,
    "dark": 4.88
   },
   {
@@ -27167,7 +27317,7 @@
    "with": "icon.accent.teal",
    "role": "icon",
    "min": 3,
-   "light": 2,
+   "light": 2.89,
    "dark": 3.88
   },
   {
@@ -27175,7 +27325,7 @@
    "with": "icon.accent.teal",
    "role": "icon",
    "min": 3,
-   "light": 1.46,
+   "light": 2.1,
    "dark": 2.89
   },
   {
@@ -27300,7 +27450,7 @@
   },
   {
    "background": "background.accent.turquoise.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.1,
@@ -27308,7 +27458,7 @@
   },
   {
    "background": "background.accent.turquoise.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.19,
@@ -27316,7 +27466,7 @@
   },
   {
    "background": "background.accent.turquoise.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.65,
@@ -27327,7 +27477,7 @@
    "with": "icon.accent.turquoise",
    "role": "icon",
    "min": 3,
-   "light": 2.25,
+   "light": 3.49,
    "dark": 6.18
   },
   {
@@ -27335,7 +27485,7 @@
    "with": "icon.accent.turquoise",
    "role": "icon",
    "min": 3,
-   "light": 2.1,
+   "light": 3.24,
    "dark": 4.62
   },
   {
@@ -27343,7 +27493,7 @@
    "with": "icon.accent.turquoise",
    "role": "icon",
    "min": 3,
-   "light": 2,
+   "light": 3.1,
    "dark": 3.1
   },
   {
@@ -27375,7 +27525,7 @@
    "with": "icon.accent.turquoise",
    "role": "icon",
    "min": 3,
-   "light": 2.1,
+   "light": 3.24,
    "dark": 4.62
   },
   {
@@ -27383,7 +27533,7 @@
    "with": "icon.accent.turquoise",
    "role": "icon",
    "min": 3,
-   "light": 2,
+   "light": 3.1,
    "dark": 3.1
   },
   {
@@ -27391,7 +27541,7 @@
    "with": "icon.accent.turquoise",
    "role": "icon",
    "min": 3,
-   "light": 1.97,
+   "light": 3.05,
    "dark": 2
   },
   {
@@ -27516,7 +27666,7 @@
   },
   {
    "background": "background.accent.magenta.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.53,
@@ -27524,7 +27674,7 @@
   },
   {
    "background": "background.accent.magenta.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.74,
@@ -27532,7 +27682,7 @@
   },
   {
    "background": "background.accent.magenta.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.33,
@@ -27543,7 +27693,7 @@
    "with": "icon.accent.magenta",
    "role": "icon",
    "min": 3,
-   "light": 2.86,
+   "light": 4.1,
    "dark": 5.6
   },
   {
@@ -27551,7 +27701,7 @@
    "with": "icon.accent.magenta",
    "role": "icon",
    "min": 3,
-   "light": 2.46,
+   "light": 3.52,
    "dark": 4.67
   },
   {
@@ -27559,7 +27709,7 @@
    "with": "icon.accent.magenta",
    "role": "icon",
    "min": 3,
-   "light": 1.91,
+   "light": 2.73,
    "dark": 3.65
   },
   {
@@ -27591,7 +27741,7 @@
    "with": "icon.accent.magenta",
    "role": "icon",
    "min": 3,
-   "light": 2.46,
+   "light": 3.52,
    "dark": 4.67
   },
   {
@@ -27599,7 +27749,7 @@
    "with": "icon.accent.magenta",
    "role": "icon",
    "min": 3,
-   "light": 1.91,
+   "light": 2.73,
    "dark": 3.65
   },
   {
@@ -27607,7 +27757,7 @@
    "with": "icon.accent.magenta",
    "role": "icon",
    "min": 3,
-   "light": 1.3,
+   "light": 1.87,
    "dark": 2.73
   },
   {
@@ -27732,7 +27882,7 @@
   },
   {
    "background": "background.accent.blue-grey.subtlest.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.39,
@@ -27740,7 +27890,7 @@
   },
   {
    "background": "background.accent.blue-grey.subtlest.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.22,
@@ -27748,7 +27898,7 @@
   },
   {
    "background": "background.accent.blue-grey.subtlest.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.28,
@@ -27924,7 +28074,7 @@
   },
   {
    "background": "background.field.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.52,
@@ -27940,7 +28090,7 @@
   },
   {
    "background": "background.cycle.night.subtle.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.51,
@@ -27948,7 +28098,7 @@
   },
   {
    "background": "background.cycle.night.subtle.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.52,
@@ -27956,7 +28106,7 @@
   },
   {
    "background": "background.cycle.night.subtle.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.63,
@@ -27988,55 +28138,55 @@
   },
   {
    "background": "background.cycle.night.bold.default",
-   "with": "text.on-dark-surface.neutral.boldest.default",
+   "with": "text.inverted.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 6.36,
-   "dark": 2.3
+   "dark": 6.32
   },
   {
    "background": "background.cycle.night.bold.hovered",
-   "with": "text.on-dark-surface.neutral.boldest.default",
+   "with": "text.inverted.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.94,
-   "dark": 1.77
+   "dark": 8.21
   },
   {
    "background": "background.cycle.night.bold.pressed",
-   "with": "text.on-dark-surface.neutral.boldest.default",
+   "with": "text.inverted.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.01,
-   "dark": 1.37
+   "dark": 10.63
   },
   {
    "background": "background.cycle.night.bold.default",
-   "with": "icon.on-dark-surface",
+   "with": "icon.inverted",
    "role": "icon",
    "min": 3,
-   "light": 6.36,
-   "dark": 2.3
+   "light": 5.98,
+   "dark": 4.62
   },
   {
    "background": "background.cycle.night.bold.hovered",
-   "with": "icon.on-dark-surface",
+   "with": "icon.inverted",
    "role": "icon",
    "min": 3,
-   "light": 7.94,
-   "dark": 1.77
+   "light": 7.46,
+   "dark": 6.01
   },
   {
    "background": "background.cycle.night.bold.pressed",
-   "with": "icon.on-dark-surface",
+   "with": "icon.inverted",
    "role": "icon",
    "min": 3,
-   "light": 10.01,
-   "dark": 1.37
+   "light": 9.41,
+   "dark": 7.78
   },
   {
    "background": "background.cycle.day.subtle.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.02,
@@ -28044,7 +28194,7 @@
   },
   {
    "background": "background.cycle.day.subtle.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.4,
@@ -28052,7 +28202,7 @@
   },
   {
    "background": "background.cycle.day.subtle.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.01,
@@ -28063,7 +28213,7 @@
    "with": "icon.cycle.day",
    "role": "icon",
    "min": 3,
-   "light": 2.38,
+   "light": 3.87,
    "dark": 4.57
   },
   {
@@ -28071,7 +28221,7 @@
    "with": "icon.cycle.day",
    "role": "icon",
    "min": 3,
-   "light": 2.28,
+   "light": 3.7,
    "dark": 3.45
   },
   {
@@ -28079,32 +28229,32 @@
    "with": "icon.cycle.day",
    "role": "icon",
    "min": 3,
-   "light": 2.04,
+   "light": 3.31,
    "dark": 2.33
   },
   {
    "background": "background.cycle.day.bold.default",
-   "with": "text.default.boldest.default",
+   "with": "text.on-light-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.44,
-   "dark": 1.62
+   "dark": 8.44
   },
   {
    "background": "background.cycle.day.bold.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.on-light-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.04,
-   "dark": 1.31
+   "dark": 10.45
   },
   {
    "background": "background.cycle.day.bold.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.on-light-surface.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.88,
-   "dark": 1.14
+   "dark": 12.01
   },
   {
    "background": "background.cycle.day.bold.default",
@@ -28132,7 +28282,7 @@
   },
   {
    "background": "surface.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.52,
@@ -28140,7 +28290,7 @@
   },
   {
    "background": "surface.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 7.42,
@@ -28148,11 +28298,11 @@
   },
   {
    "background": "surface.default",
-   "with": "text.default.subtlest.default",
+   "with": "text.neutral.subtlest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.58,
-   "dark": 3.3
+   "dark": 4.72
   },
   {
    "background": "surface.default",
@@ -28223,7 +28373,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.59,
+   "light": 5.54,
    "dark": 7.02
   },
   {
@@ -28271,7 +28421,7 @@
    "with": "border.focused.default",
    "role": "border",
    "min": 3,
-   "light": 2.96,
+   "light": 4.03,
    "dark": 6.02
   },
   {
@@ -28316,7 +28466,7 @@
   },
   {
    "background": "surface.sunken.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.2,
@@ -28324,7 +28474,7 @@
   },
   {
    "background": "surface.sunken.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.75,
@@ -28332,11 +28482,11 @@
   },
   {
    "background": "surface.sunken.default",
-   "with": "text.default.subtlest.default",
+   "with": "text.neutral.subtlest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.08,
-   "dark": 4.27
+   "dark": 6.11
   },
   {
    "background": "surface.sunken.default",
@@ -28407,7 +28557,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.26,
+   "light": 5.03,
    "dark": 9.08
   },
   {
@@ -28439,12 +28589,12 @@
    "with": "border.focused.default",
    "role": "border",
    "min": 3,
-   "light": 2.69,
+   "light": 3.66,
    "dark": 7.8
   },
   {
    "background": "surface.raise.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.52,
@@ -28452,7 +28602,7 @@
   },
   {
    "background": "surface.raise.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.67,
@@ -28460,7 +28610,7 @@
   },
   {
    "background": "surface.raise.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.2,
@@ -28468,7 +28618,7 @@
   },
   {
    "background": "surface.raise.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 7.42,
@@ -28476,7 +28626,7 @@
   },
   {
    "background": "surface.raise.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.99,
@@ -28484,7 +28634,7 @@
   },
   {
    "background": "surface.raise.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.75,
@@ -28492,27 +28642,27 @@
   },
   {
    "background": "surface.raise.default",
-   "with": "text.default.subtlest.default",
+   "with": "text.neutral.subtlest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.58,
-   "dark": 3.64
+   "dark": 5.2
   },
   {
    "background": "surface.raise.hovered",
-   "with": "text.default.subtlest.default",
+   "with": "text.neutral.subtlest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.26,
-   "dark": 2.76
+   "dark": 3.94
   },
   {
    "background": "surface.raise.pressed",
-   "with": "text.default.subtlest.default",
+   "with": "text.neutral.subtlest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.08,
-   "dark": 1.98
+   "dark": 2.83
   },
   {
    "background": "surface.raise.default",
@@ -28711,7 +28861,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.59,
+   "light": 5.54,
    "dark": 7.74
   },
   {
@@ -28719,7 +28869,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.38,
+   "light": 5.21,
    "dark": 5.87
   },
   {
@@ -28727,7 +28877,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.26,
+   "light": 5.03,
    "dark": 4.21
   },
   {
@@ -28807,7 +28957,7 @@
    "with": "border.focused.default",
    "role": "border",
    "min": 3,
-   "light": 2.96,
+   "light": 4.03,
    "dark": 6.64
   },
   {
@@ -28815,7 +28965,7 @@
    "with": "border.focused.default",
    "role": "border",
    "min": 3,
-   "light": 2.78,
+   "light": 3.79,
    "dark": 5.03
   },
   {
@@ -28823,12 +28973,12 @@
    "with": "border.focused.default",
    "role": "border",
    "min": 3,
-   "light": 2.69,
+   "light": 3.66,
    "dark": 3.62
   },
   {
    "background": "surface.overlay.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.52,
@@ -28836,7 +28986,7 @@
   },
   {
    "background": "surface.overlay.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 7.42,
@@ -28844,11 +28994,11 @@
   },
   {
    "background": "surface.overlay.default",
-   "with": "text.default.subtlest.default",
+   "with": "text.neutral.subtlest.default",
    "role": "text",
    "min": 4.5,
    "light": 5.58,
-   "dark": 4.09
+   "dark": 5.84
   },
   {
    "background": "surface.overlay.default",
@@ -28919,7 +29069,7 @@
    "with": "icon.success",
    "role": "icon",
    "min": 3,
-   "light": 3.59,
+   "light": 5.54,
    "dark": 8.69
   },
   {
@@ -28951,7 +29101,7 @@
    "with": "border.focused.default",
    "role": "border",
    "min": 3,
-   "light": 2.96,
+   "light": 4.03,
    "dark": 7.46
   },
   {
@@ -29079,7 +29229,7 @@
    "with": "avatar.color.accent-purple.icon",
    "role": "icon",
    "min": 3,
-   "light": 3.27,
+   "light": 4.27,
    "dark": 5.1
   },
   {
@@ -29087,7 +29237,7 @@
    "with": "avatar.color.accent-purple.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.73,
+   "light": 3.57,
    "dark": 4.26
   },
   {
@@ -29095,7 +29245,7 @@
    "with": "avatar.color.accent-purple.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.09,
+   "light": 2.73,
    "dark": 3.47
   },
   {
@@ -29127,7 +29277,7 @@
    "with": "avatar.color.accent-teal.icon",
    "role": "icon",
    "min": 3,
-   "light": 3.02,
+   "light": 4.35,
    "dark": 5.87
   },
   {
@@ -29135,7 +29285,7 @@
    "with": "avatar.color.accent-teal.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.56,
+   "light": 3.69,
    "dark": 4.88
   },
   {
@@ -29143,7 +29293,7 @@
    "with": "avatar.color.accent-teal.icon",
    "role": "icon",
    "min": 3,
-   "light": 2,
+   "light": 2.89,
    "dark": 3.88
   },
   {
@@ -29175,7 +29325,7 @@
    "with": "avatar.color.accent-turquoise.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.25,
+   "light": 3.49,
    "dark": 6.18
   },
   {
@@ -29183,7 +29333,7 @@
    "with": "avatar.color.accent-turquoise.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.1,
+   "light": 3.24,
    "dark": 4.62
   },
   {
@@ -29191,7 +29341,7 @@
    "with": "avatar.color.accent-turquoise.icon",
    "role": "icon",
    "min": 3,
-   "light": 2,
+   "light": 3.1,
    "dark": 3.1
   },
   {
@@ -29223,7 +29373,7 @@
    "with": "avatar.color.accent-magenta.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.86,
+   "light": 4.1,
    "dark": 5.6
   },
   {
@@ -29231,7 +29381,7 @@
    "with": "avatar.color.accent-magenta.icon",
    "role": "icon",
    "min": 3,
-   "light": 2.46,
+   "light": 3.52,
    "dark": 4.67
   },
   {
@@ -29239,7 +29389,7 @@
    "with": "avatar.color.accent-magenta.icon",
    "role": "icon",
    "min": 3,
-   "light": 1.91,
+   "light": 2.73,
    "dark": 3.65
   },
   {
@@ -29431,8 +29581,8 @@
    "with": "bottom-nav.color.action.icon",
    "role": "icon",
    "min": 3,
-   "light": 5.01,
-   "dark": 1.99
+   "light": 5.34,
+   "dark": 5.34
   },
   {
    "background": "button.color.contained.neutral.background.default",
@@ -29488,7 +29638,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.74,
-   "dark": 2.32
+   "dark": 3.32
   },
   {
    "background": "button.color.contained.subtlest.background.hovered",
@@ -29496,7 +29646,7 @@
    "role": "text",
    "min": 4.5,
    "light": 4.1,
-   "dark": 1.88
+   "dark": 2.69
   },
   {
    "background": "button.color.contained.subtlest.background.pressed",
@@ -29504,7 +29654,7 @@
    "role": "text",
    "min": 4.5,
    "light": 3.03,
-   "dark": 1.42
+   "dark": 2.03
   },
   {
    "background": "button.color.contained.comete.background.default",
@@ -30372,7 +30522,7 @@
   },
   {
    "background": "card.color.raised.surface.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 14.52,
@@ -30380,7 +30530,7 @@
   },
   {
    "background": "card.color.raised.surface.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.67,
@@ -30388,7 +30538,7 @@
   },
   {
    "background": "card.color.raised.surface.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.2,
@@ -30396,7 +30546,7 @@
   },
   {
    "background": "card.color.raised.surface.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 7.42,
@@ -30404,7 +30554,7 @@
   },
   {
    "background": "card.color.raised.surface.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.99,
@@ -30412,7 +30562,7 @@
   },
   {
    "background": "card.color.raised.surface.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.75,
@@ -30444,7 +30594,7 @@
   },
   {
    "background": "card.color.subtle.neutral.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.65,
@@ -30452,7 +30602,7 @@
   },
   {
    "background": "card.color.subtle.neutral.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.34,
@@ -30460,7 +30610,7 @@
   },
   {
    "background": "card.color.subtle.neutral.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.67,
@@ -30468,7 +30618,7 @@
   },
   {
    "background": "card.color.subtle.neutral.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.97,
@@ -30476,7 +30626,7 @@
   },
   {
    "background": "card.color.subtle.neutral.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.31,
@@ -30484,7 +30634,7 @@
   },
   {
    "background": "card.color.subtle.neutral.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.45,
@@ -30516,7 +30666,7 @@
   },
   {
    "background": "card.color.subtle.comete.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.23,
@@ -30524,7 +30674,7 @@
   },
   {
    "background": "card.color.subtle.comete.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.83,
@@ -30532,7 +30682,7 @@
   },
   {
    "background": "card.color.subtle.comete.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.92,
@@ -30540,7 +30690,7 @@
   },
   {
    "background": "card.color.subtle.comete.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.25,
@@ -30548,7 +30698,7 @@
   },
   {
    "background": "card.color.subtle.comete.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.53,
@@ -30556,7 +30706,7 @@
   },
   {
    "background": "card.color.subtle.comete.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.56,
@@ -30588,7 +30738,7 @@
   },
   {
    "background": "card.color.subtle.brand.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.23,
@@ -30596,7 +30746,7 @@
   },
   {
    "background": "card.color.subtle.brand.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.83,
@@ -30604,7 +30754,7 @@
   },
   {
    "background": "card.color.subtle.brand.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.92,
@@ -30612,7 +30762,7 @@
   },
   {
    "background": "card.color.subtle.brand.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.25,
@@ -30620,7 +30770,7 @@
   },
   {
    "background": "card.color.subtle.brand.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.53,
@@ -30628,7 +30778,7 @@
   },
   {
    "background": "card.color.subtle.brand.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.56,
@@ -30660,7 +30810,7 @@
   },
   {
    "background": "card.color.subtle.success.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.85,
@@ -30668,7 +30818,7 @@
   },
   {
    "background": "card.color.subtle.success.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.49,
@@ -30676,7 +30826,7 @@
   },
   {
    "background": "card.color.subtle.success.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.75,
@@ -30684,7 +30834,7 @@
   },
   {
    "background": "card.color.subtle.success.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.56,
@@ -30692,7 +30842,7 @@
   },
   {
    "background": "card.color.subtle.success.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.87,
@@ -30700,7 +30850,7 @@
   },
   {
    "background": "card.color.subtle.success.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.98,
@@ -30732,7 +30882,7 @@
   },
   {
    "background": "card.color.subtle.warning.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.4,
@@ -30740,7 +30890,7 @@
   },
   {
    "background": "card.color.subtle.warning.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.01,
@@ -30748,7 +30898,7 @@
   },
   {
    "background": "card.color.subtle.warning.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.45,
@@ -30756,7 +30906,7 @@
   },
   {
    "background": "card.color.subtle.warning.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.85,
@@ -30764,7 +30914,7 @@
   },
   {
    "background": "card.color.subtle.warning.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.14,
@@ -30772,7 +30922,7 @@
   },
   {
    "background": "card.color.subtle.warning.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.34,
@@ -30804,7 +30954,7 @@
   },
   {
    "background": "card.color.subtle.critical.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.83,
@@ -30812,7 +30962,7 @@
   },
   {
    "background": "card.color.subtle.critical.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.92,
@@ -30820,7 +30970,7 @@
   },
   {
    "background": "card.color.subtle.critical.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.57,
@@ -30828,7 +30978,7 @@
   },
   {
    "background": "card.color.subtle.critical.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.05,
@@ -30836,7 +30986,7 @@
   },
   {
    "background": "card.color.subtle.critical.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.07,
@@ -30844,7 +30994,7 @@
   },
   {
    "background": "card.color.subtle.critical.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 3.87,
@@ -30876,7 +31026,7 @@
   },
   {
    "background": "card.color.subtle.information.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.52,
@@ -30884,7 +31034,7 @@
   },
   {
    "background": "card.color.subtle.information.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.63,
@@ -30892,7 +31042,7 @@
   },
   {
    "background": "card.color.subtle.information.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.21,
@@ -30900,7 +31050,7 @@
   },
   {
    "background": "card.color.subtle.information.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.4,
@@ -30908,7 +31058,7 @@
   },
   {
    "background": "card.color.subtle.information.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.43,
@@ -30916,7 +31066,7 @@
   },
   {
    "background": "card.color.subtle.information.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.2,
@@ -30948,7 +31098,7 @@
   },
   {
    "background": "card.color.subtle.accent.purple.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.95,
@@ -30956,7 +31106,7 @@
   },
   {
    "background": "card.color.subtle.accent.purple.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 9.98,
@@ -30964,7 +31114,7 @@
   },
   {
    "background": "card.color.subtle.accent.purple.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.63,
@@ -30972,7 +31122,7 @@
   },
   {
    "background": "card.color.subtle.accent.purple.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.1,
@@ -30980,7 +31130,7 @@
   },
   {
    "background": "card.color.subtle.accent.purple.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.1,
@@ -30988,7 +31138,7 @@
   },
   {
    "background": "card.color.subtle.accent.purple.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 3.9,
@@ -31020,7 +31170,7 @@
   },
   {
    "background": "card.color.subtle.accent.teal.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.29,
@@ -31028,7 +31178,7 @@
   },
   {
    "background": "card.color.subtle.accent.teal.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.44,
@@ -31036,7 +31186,7 @@
   },
   {
    "background": "card.color.subtle.accent.teal.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.16,
@@ -31044,7 +31194,7 @@
   },
   {
    "background": "card.color.subtle.accent.teal.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.28,
@@ -31052,7 +31202,7 @@
   },
   {
    "background": "card.color.subtle.accent.teal.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.33,
@@ -31060,7 +31210,7 @@
   },
   {
    "background": "card.color.subtle.accent.teal.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.17,
@@ -31092,7 +31242,7 @@
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 13.1,
@@ -31100,7 +31250,7 @@
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.19,
@@ -31108,7 +31258,7 @@
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 11.65,
@@ -31116,7 +31266,7 @@
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.7,
@@ -31124,7 +31274,7 @@
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.23,
@@ -31132,7 +31282,7 @@
   },
   {
    "background": "card.color.subtle.accent.turquoise.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.95,
@@ -31164,7 +31314,7 @@
   },
   {
    "background": "card.color.subtle.accent.magenta.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.53,
@@ -31172,7 +31322,7 @@
   },
   {
    "background": "card.color.subtle.accent.magenta.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.74,
@@ -31180,7 +31330,7 @@
   },
   {
    "background": "card.color.subtle.accent.magenta.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 8.33,
@@ -31188,7 +31338,7 @@
   },
   {
    "background": "card.color.subtle.accent.magenta.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.4,
@@ -31196,7 +31346,7 @@
   },
   {
    "background": "card.color.subtle.accent.magenta.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.49,
@@ -31204,7 +31354,7 @@
   },
   {
    "background": "card.color.subtle.accent.magenta.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 4.26,
@@ -31236,7 +31386,7 @@
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.default",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 12.39,
@@ -31244,7 +31394,7 @@
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.hovered",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 10.22,
@@ -31252,7 +31402,7 @@
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.pressed",
-   "with": "text.default.boldest.default",
+   "with": "text.neutral.boldest.default",
    "role": "text",
    "min": 4.5,
    "light": 7.28,
@@ -31260,7 +31410,7 @@
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.default",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 6.33,
@@ -31268,7 +31418,7 @@
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.hovered",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 5.22,
@@ -31276,7 +31426,7 @@
   },
   {
    "background": "card.color.subtle.accent.blue-grey.background.pressed",
-   "with": "text.default.subtle.default",
+   "with": "text.neutral.subtle.default",
    "role": "text",
    "min": 4.5,
    "light": 3.72,

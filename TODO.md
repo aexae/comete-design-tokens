@@ -37,12 +37,15 @@ Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour ch
 ## Contrastes sous le seuil, recompte du 2026-12-05 (0.74.0, détail dans TOKENS.md)
 
 - **67 paires au repos** (60 en 0.64.0), 368 en comptant les états survolé et pressé. Toutes figurent dans `tests/contrast.baseline.json`, aucune nouvelle régression.
-- **Mise à jour 0.77.0** : réglés `text.neutral.subtlest` sombre, `border.focused.default` clair, `neutral.bold` (blanc fixe), `cycle.night` et `cycle.day` (descriptions), icônes d’accent sur fonds subtle en clair, action de la BottomNav. Restent : `icon.comete.secondary` sur ses fonds subtle (1,61, jaune de marque décoratif, à arbitrer), états survolé et pressé sombres des fonds bold sous texte blanc (assumés), Button contained subtlest et subtle (usage à décider).
+- **Mise à jour 0.77.0** : réglés `text.neutral.subtlest` sombre, `border.focused.default` clair, `neutral.bold` (blanc fixe), `cycle.night` et `cycle.day` (descriptions), icônes d’accent sur fonds subtle en clair, action de la BottomNav. Restent : états survolé et pressé sombres des fonds bold sous texte blanc (assumés), Button contained subtlest et subtle (usage à décider).
 - **Migration `text.default` → `text.neutral`** : 12 alias dépréciés à supprimer quand le DS, les apps et Comète SQL (clés Omnis `textDefault*`) auront migré.
 - **Mise à jour 0.75.0** : `text.default.subtlest` clair en 600 (AA partout en clair). Reste le sombre (500 : 3,30 sur la page). `text.warning.bold` clair assumé (DECISIONS).
 - **Surfaces sombres** : les valeurs de Figma reportées en 0.71.0 ont fait disparaître la plupart des 23 paires annoncées. Il reste `text.default.subtlest.default` sous 4,5 sur toutes les surfaces sombres (3,30 sur `surface.default`, 3,64 sur `raise`, 4,09 sur `overlay`, 4,27 sur `sunken`), et en clair (3,58 à 3,94). `text.critical.bold` sur la page sombre passe désormais.
 - **Toujours ouverts** : la description de `background.cycle.day.bold` prescrit toujours `text.default.boldest.default` (1,62 en sombre). `neutral.bold` sombre avec texte ou icône inversés (2,60 et 1,90). `cycle.night.bold` sombre (2,30). `border.focused.default` en clair sur les surfaces (2,69 à 2,96). `text.warning.bold` en clair (3,64 à 4,01). Icônes de famille sur fonds subtle en clair (1,61 à 2,86). Action de la BottomNav sombre (1,99). `button.color.contained.subtlest` (2,32 et 3,35).
-- **Assumés** (DECISIONS) : turquoise (2,50), teal sombre (3,57), Button contained et Card bold comete et brand.
+- **Assumés** (DECISIONS) : Button contained et Card bold comete et brand. ~~Turquoise (2,50), teal sombre (3,57)~~ : corrigés en 0.78.0.
+- **Mise à jour 0.78.0** : liste de référence de 254 à 207 paires. Réglés : texte de famille sur les fonds subtlest sombres (fonds en 950), `accent.turquoise.bold` (encre fixe), `accent.teal.bold` sombre (600), texte turquoise clair. Restent sur les familles : états survolés des subtlest sombres (900, même niveau que l'ancien repos), `text.warning.bold` clair (assumé).
+- **Fonds subtlest sombres en 950** : presque confondus avec `surface.default` sombre (1,00 à 1,29). Une pilule medium sans texte (Badge, Tag) ne se détache que par son libellé. À surveiller dans Figma (Tag, SectionMessage, Avatar).
+- **Garde de paires sur le Badge low** : la pastille sans texte (`badge.color.low.*.icon`) n'a pas de paire déclarée, son contraste avec la surface (3:1) n'est pas vérifié par le test. Mesuré au 2026-12-05 : 3,86 à 11,05.
 
 ## Contrastes sous le seuil à l’état par défaut (0.64.0, 60 paires, historique)
 

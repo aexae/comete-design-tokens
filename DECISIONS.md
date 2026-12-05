@@ -2,6 +2,21 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-05 — `icon.comete.secondary` gardé tel quel
+
+- **Décision** (Axel, « on laisse icon.comete.secondary tel quel ») : le jaune de marque reste en `comete.yellow.500` en clair, à 1,61:1 sur `background.comete.secondary.subtle`. Raison : icône décorative, qui ne porte pas seule une information, donc hors du seuil de 3:1. La paire reste dans la liste de référence des contrastes.
+
+## 2026-12-05 : famille `badge`, contrastes des fonds subtlest sombres, turquoise et teal (0.78.0)
+
+Contexte : audit du Badge avant sa migration vers les tokens de composant. Arbitrages d’Axel : la liste de couleurs du code fait foi et le Badge suit les paires déclarées par ses fonds, comme `neutral.bold` en 0.77.0 (« on respecte la logique qu’on vient d’intégrer ailleurs, et les paires »), et les contrastes sont corrigés à la source (« on corrige tout bien propre »). Annule les contrastes assumés du 2026-11-27 pour turquoise (2,50) et teal sombre (3,57).
+
+- **Fonds subtlest sombres** de information, critical, success, warning et des 5 accents en 950/900/800 (au lieu de 900/800/700). Le texte de famille (`text.<rôle>.bold`, 400) passe AA : 4,88 (blue-grey) à 10,30. Éclaircir le texte en 300 aurait rendu `bold` identique à `boldest` en sombre.
+- **`accent.turquoise.bold`** : texte et icône en encre fixe (`text.on-light-surface.neutral.boldest.default`, `icon.on-light-surface`), 5,81 dans les deux thèmes, comme warning. Couleur trop lumineuse pour du blanc (2,50 partout). Survolé et pressé clairs s’éclaircissent (500, 400) pour garder l’encre lisible. `button.color.contained.accent-turquoise.text.default` et `card.color.bold.accent.turquoise.{text,icon}` suivent.
+- **`accent.teal.bold` sombre** en 600/500/400 (au lieu de 500/400/300) : texte blanc à 5,14.
+- **`text.accent.turquoise` clair** : `bold` en 800/900/950 (5,20 sur subtlest, 5,76 sur la page) et `boldest` en 900/950/950. La palette n’a pas de cran au-delà de 950, d’où `boldest` pressé égal au survolé.
+- **Famille `badge`** (63 tokens, conforme à la règle de nommage, enfant `cutout`) : `badge.color.{high,medium,low}.<couleur>`, couleurs du code (`neutral`, `information`, `information-inverted`, `critical`, `success`, `warning`, `accent.{purple,teal,turquoise,magenta,blue-grey}`). high sur `bold` avec le texte de sa paire, medium sur `subtlest` avec `text.<rôle>.bold` (neutral sur `neutral.subtle`, warning en `text.neutral.boldest`, paire déclarée). low (pastille) sur `icon.<rôle>`, au lieu du fond bold : 3:1 sur la surface dans les deux thèmes, ce que les fonds bold ne tenaient pas en sombre (2,33 à 2,84). `information-inverted` sur `background.field` (texte `text.information.bold` en high, `text.selected` en medium). Découpe : `badge.cutout.border-width` (2 px, comme le code) et `badge.cutout.color.surface` (`surface.default`, redéfini par les conteneurs sur une autre surface). Dimensions, rayon, marge et `badge.opacity.disabled`.
+- **Garde** : `tests/build.test.ts` vérifie que chaque dossier de `tokens/component` sort dans le CSS. `badge` n’y était pas, faute d’entrée dans `COMPONENTS` (`build.ts`).
+
 ## 2026-12-05 — `text.default` renommé en `text.neutral`, focus, neutral.bold, icônes d’accent, BottomNav (0.77.0)
 
 - **Renommage** (Axel, fait d’abord dans Figma) : la famille `text.default.*` devient `text.neutral.*`, comme les autres familles (`background.neutral`, `border.neutral`, `icon.neutral`). Les 12 anciens noms restent des alias dépréciés, clés Omnis `textDefault*` comprises, le temps que le DS, les apps et Comète SQL migrent.

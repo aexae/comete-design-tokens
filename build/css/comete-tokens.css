@@ -3846,8 +3846,7 @@
   --drawer-footer-spacing-padding-top: var(--space200); /** Marge au-dessus des actions du pied du drawer, entre le contenu et les boutons. */
   --drawer-handle-color-background: var(--background-neutral-bold-default); /** Poignée de glissement d’un drawer bottom, qui se tire vers le bas pour le fermer. */
   --drawer-header-spacing-padding-y: var(--space200); /** Marge verticale de l’en-tête du drawer, autour du titre, du bouton retour et du bouton fermer. */
-  --drawer-radius-bottom: var(--radius200); /** Coins hauts d’un drawer bottom, les coins collés au bas de l’écran restant droits. Aucun coin en taille full ni sous tablet. */
-  --drawer-radius-side: var(--radius150); /** Coins côté contenu d’un drawer left ou right en mode overlay, les coins collés au bord de l’écran restant droits. Aucun coin en mode inline, en taille full ni sous tablet. */
+  --drawer-radius-bottom: var(--radius200); /** Coins hauts d’un drawer bottom, les coins collés au bas de l’écran restant droits. Les drawers left et right n’ont aucun coin. Aucun coin en taille full ni sous tablet. */
   --drawer-spacing-gap: var(--space100); /** Écart entre les éléments de l’en-tête et entre les boutons du pied du drawer. */
   --drawer-spacing-padding-x: var(--space300); /** Marge horizontale de l’en-tête, du contenu et du pied du drawer. */
   --drawer-stack-spacing-inset: var(--space125); /** Retrait d’un drawer recouvert sur ses bords libres, par niveau d’empilement, pour qu’il dépasse derrière le drawer du dessus. */

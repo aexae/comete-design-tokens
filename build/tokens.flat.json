@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.80.0",
- "count": 2048,
+ "version": "0.81.0",
+ "count": 2047,
  "groups": [
   {
    "path": "background",
@@ -24934,19 +24934,7 @@
    "light": "16px",
    "dark": "16px",
    "alias": "Radius200",
-   "description": "Coins hauts d’un drawer bottom, les coins collés au bas de l’écran restant droits. Aucun coin en taille full ni sous tablet.",
-   "deprecated": null,
-   "since": "0.80.0"
-  },
-  {
-   "path": "drawer.radius.side",
-   "css": "--drawer-radius-side",
-   "tier": "component",
-   "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Radius150",
-   "description": "Coins côté contenu d’un drawer left ou right en mode overlay, les coins collés au bord de l’écran restant droits. Aucun coin en mode inline, en taille full ni sous tablet.",
+   "description": "Coins hauts d’un drawer bottom, les coins collés au bas de l’écran restant droits. Les drawers left et right n’ont aucun coin. Aucun coin en taille full ni sous tablet.",
    "deprecated": null,
    "since": "0.80.0"
   },

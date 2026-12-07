@@ -2,6 +2,10 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-07 — `drawer.radius.side` retiré (0.81.0)
+
+- **Décision** (Axel, « je ne vois aucun radius en horizontal et c’est mieux, on reste à 0 ») : les drawers left et right n’ont aucun coin arrondi. `drawer.radius.side` est retiré sans dépréciation (publié la veille, seul le DS l’utilisait). `drawer.radius.bottom` garde ses 16 px.
+
 ## 2026-12-06 — `drawer.radius` scindé en `side` et `bottom` (0.80.0)
 
 - **Décision** (Axel) : 12 px (`Radius150`) sur les drawers left et right, 16 px (`Radius200`) gardés sur le drawer bottom. `drawer.radius` devient `drawer.radius.side` et `drawer.radius.bottom`.

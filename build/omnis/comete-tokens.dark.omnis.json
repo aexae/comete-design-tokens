@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.83.0",
+ "version": "0.84.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -546,7 +546,7 @@
   "backgroundCycleDayBoldHovered": 7526143,
   "backgroundCycleDayBoldPressed": 11135231,
   "backgroundFocusedDefault": 16037990,
-  "backgroundScrollShadowDefault": 2039069,
+  "backgroundScrollShadowDefault": 723209,
   "backgroundScrollbarDefault": 10723213,
   "backgroundScrollbarHovered": 12894645,
   "backgroundSkeletonDefault": 3223343,
@@ -1443,32 +1443,32 @@
   "blanketDefault": 7694684,
   "blanketHovered": 5984842,
   "blanketPressed": 4077619,
+  "bottomNavColorActionBackground": 13723428,
+  "bottomNavColorActionCradle": 2039069,
+  "bottomNavColorActionIcon": 16777215,
   "bottomNavColorBackground": 2039069,
-  "bottomNavColorItemLabelDefault": 12894645,
-  "bottomNavColorItemLabelSelected": 16573377,
+  "bottomNavColorItemBackgroundSelected": 6370846,
   "bottomNavColorItemIconDefault": 10723213,
   "bottomNavColorItemIconSelected": 16372375,
-  "bottomNavColorItemBackgroundSelected": 6370846,
-  "bottomNavColorActionBackground": 13723428,
-  "bottomNavColorActionIcon": 16777215,
-  "bottomNavColorActionCradle": 2039069,
-  "bottomNavSizeItemIcon": 24,
-  "bottomNavSizeActionContainer": 56,
-  "bottomNavSizeActionIcon": 28,
-  "bottomNavSizeActionOffset": 14,
-  "bottomNavSizeActionCradleRing": 6,
-  "bottomNavSpacingPaddingTop": 4,
-  "bottomNavSpacingPaddingX": 12,
-  "bottomNavSpacingPaddingBottom": 24,
-  "bottomNavSpacingItemPaddingY": 8,
-  "bottomNavSpacingItemContentPaddingY": 8,
-  "bottomNavSpacingItemGap": 2,
-  "bottomNavSpacingItemBadgeOffsetTop": 6,
-  "bottomNavSpacingItemBadgeOffsetStart": 12,
+  "bottomNavColorItemLabelDefault": 12894645,
+  "bottomNavColorItemLabelSelected": 16573377,
+  "bottomNavOpacityDisabled": 0.38,
+  "bottomNavRadiusAction": 1024,
   "bottomNavRadiusItem": 12,
   "bottomNavRadiusItemSelected": 1024,
-  "bottomNavRadiusAction": 1024,
-  "bottomNavOpacityDisabled": 0.38,
+  "bottomNavSizeActionContainer": 56,
+  "bottomNavSizeActionCradleRing": 6,
+  "bottomNavSizeActionIcon": 28,
+  "bottomNavSizeActionOffset": 14,
+  "bottomNavSizeItemIcon": 24,
+  "bottomNavSpacingItemBadgeOffsetStart": 12,
+  "bottomNavSpacingItemBadgeOffsetTop": 6,
+  "bottomNavSpacingItemContentPaddingY": 8,
+  "bottomNavSpacingItemGap": 2,
+  "bottomNavSpacingItemPaddingY": 8,
+  "bottomNavSpacingPaddingBottom": 24,
+  "bottomNavSpacingPaddingTop": 4,
+  "bottomNavSpacingPaddingX": 12,
   "buttonColorContainedNeutralTextDefault": 16316663,
   "buttonColorContainedNeutralBackgroundDefault": 5065279,
   "buttonColorContainedNeutralBackgroundHovered": 5986377,
@@ -1922,10 +1922,16 @@
   "pageSizeContentMaxWidthNarrow": 720,
   "pageSizeContentMaxWidthWide": 1200,
   "pageSpacingBodyPaddingTop": 8,
-  "pageSpacingGutterMobile": 12,
+  "pageSpacingGutterMobile": 16,
   "pageSpacingGutterLaptop": 24,
   "pageSpacingSkeletonGap": 24,
   "pageSpacingStatePaddingY": 48,
+  "popoverBorderWidth": 1,
+  "popoverColorBorderInner": 4407101,
+  "popoverColorBorderOuter": 854795,
+  "popoverColorSurface": 3420464,
+  "popoverRadius": 12,
+  "popoverSizeMinWidth": 240,
   "quickActionsMenuColorBlanket": 7694684,
   "quickActionsMenuListSpacingPadding": 16,
   "quickActionsMenuListSpacingPaddingBottom": 128,
@@ -9356,17 +9362,27 @@
    "tier": "component"
   },
   {
+   "name": "bottomNavColorActionBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavColorActionCradle",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavColorActionIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "bottomNavColorBackground",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "bottomNavColorItemLabelDefault",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavColorItemLabelSelected",
+   "name": "bottomNavColorItemBackgroundSelected",
    "type": "color",
    "tier": "component"
   },
@@ -9381,87 +9397,22 @@
    "tier": "component"
   },
   {
-   "name": "bottomNavColorItemBackgroundSelected",
+   "name": "bottomNavColorItemLabelDefault",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "bottomNavColorActionBackground",
+   "name": "bottomNavColorItemLabelSelected",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "bottomNavColorActionIcon",
-   "type": "color",
+   "name": "bottomNavOpacityDisabled",
+   "type": "number",
    "tier": "component"
   },
   {
-   "name": "bottomNavColorActionCradle",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSizeItemIcon",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSizeActionContainer",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSizeActionIcon",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSizeActionOffset",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSizeActionCradleRing",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingPaddingTop",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingPaddingX",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingPaddingBottom",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingItemPaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingItemContentPaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingItemGap",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingItemBadgeOffsetTop",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "bottomNavSpacingItemBadgeOffsetStart",
+   "name": "bottomNavRadiusAction",
    "type": "dimension",
    "tier": "component"
   },
@@ -9476,13 +9427,68 @@
    "tier": "component"
   },
   {
-   "name": "bottomNavRadiusAction",
+   "name": "bottomNavSizeActionContainer",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "bottomNavOpacityDisabled",
-   "type": "number",
+   "name": "bottomNavSizeActionCradleRing",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSizeActionIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSizeActionOffset",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSizeItemIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingItemBadgeOffsetStart",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingItemBadgeOffsetTop",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingItemContentPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingItemGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingItemPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingPaddingBottom",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingPaddingTop",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "bottomNavSpacingPaddingX",
+   "type": "dimension",
    "tier": "component"
   },
   {
@@ -11767,6 +11773,36 @@
   },
   {
    "name": "pageSpacingStatePaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "popoverBorderWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "popoverColorBorderInner",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "popoverColorBorderOuter",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "popoverColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "popoverRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "popoverSizeMinWidth",
    "type": "dimension",
    "tier": "component"
   },

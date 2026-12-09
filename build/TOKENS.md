@@ -1,4 +1,4 @@
-# Tokens Comète 0.83.0
+# Tokens Comète 0.84.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -208,7 +208,7 @@ Fonds d’éléments qui portent un sens : rôle, statut, sélection, accent. Ni
 | `background.cycle.day.bold.hovered` | `--background-cycle-day-bold-hovered` | `#fca013` | `#ffd672` | État survolé de background.cycle.day.bold.default. |
 | `background.cycle.day.bold.pressed` | `--background-cycle-day-bold-pressed` | `#f68909` | `#ffe8a9` | État pressé de background.cycle.day.bold.default. |
 | `background.focused.default` | `--background-focused-default` | `#429aef` | `#66b8f4` | Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. |
-| `background.scroll-shadow.default` | `--background-scroll-shadow-default` | `#d8dedf` | `#1d1d1f` | Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. |
+| `background.scroll-shadow.default` | `--background-scroll-shadow-default` | `#d8dedf` | `#09090b` | Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. |
 | `background.scrollbar.default` | `--background-scrollbar-default` | `#6f8488` | `#8d9fa3` | Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. |
 | `background.scrollbar.hovered` | `--background-scrollbar-hovered` | `#596b70` | `#b5c1c4` | État survolé de background.scrollbar.default. |
 | `background.skeleton.default` | `--background-skeleton-default` | `rgba(9, 9, 11, 0.08)` | `rgba(255, 255, 255, 0.08)` | Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. |
@@ -884,7 +884,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (728)
+## Composants (735)
 
 ### autosave-indicator
 
@@ -1093,32 +1093,32 @@ Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action 
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
+| `bottom-nav.color.action.background` | `--bottom-nav-color-action-background` | `#2467d1` | = | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
+| `bottom-nav.color.action.cradle` | `--bottom-nav-color-action-cradle` | `#ffffff` | `#1d1d1f` | Anneau (cradle) autour de la moitié haute du bouton d’action |
+| `bottom-nav.color.action.icon` | `--bottom-nav-color-action-icon` | `#ffffff` | = | Icône du bouton d’action central |
 | `bottom-nav.color.background` | `--bottom-nav-color-background` | `#ffffff` | `#1d1d1f` | Fond de la barre |
-| `bottom-nav.color.item.label.default` | `--bottom-nav-color-item-label-default` | `#49585b` | `#b5c1c4` | Libellé d’un item au repos |
-| `bottom-nav.color.item.label.selected` | `--bottom-nav-color-item-label-selected` | `#2354aa` | `#c1e3fc` | Libellé d’un item sélectionné ou ouvert |
+| `bottom-nav.color.item.background.selected` | `--bottom-nav-color-item-background-selected` | `#dceefd` | `#1e3661` | Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus |
 | `bottom-nav.color.item.icon.default` | `--bottom-nav-color-item-icon-default` | `#596b70` | `#8d9fa3` | Icône d’un item au repos |
 | `bottom-nav.color.item.icon.selected` | `--bottom-nav-color-item-icon-selected` | `#2c7ee4` | `#97d2f9` | Icône d’un item sélectionné, et croix de fermeture d’un item ouvert |
-| `bottom-nav.color.item.background.selected` | `--bottom-nav-color-item-background-selected` | `#dceefd` | `#1e3661` | Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus |
-| `bottom-nav.color.action.background` | `--bottom-nav-color-action-background` | `#2467d1` | = | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
-| `bottom-nav.color.action.icon` | `--bottom-nav-color-action-icon` | `#ffffff` | = | Icône du bouton d’action central |
-| `bottom-nav.color.action.cradle` | `--bottom-nav-color-action-cradle` | `#ffffff` | `#1d1d1f` | Anneau (cradle) autour de la moitié haute du bouton d’action |
-| `bottom-nav.size.item.icon` | `--bottom-nav-size-item-icon` | `24px` | = | Icône d’un item |
-| `bottom-nav.size.action.container` | `--bottom-nav-size-action-container` | `56px` | = | Diamètre du bouton d’action central |
-| `bottom-nav.size.action.icon` | `--bottom-nav-size-action-icon` | `28px` | = | Icône du bouton d’action central |
-| `bottom-nav.size.action.offset` | `--bottom-nav-size-action-offset` | `14px` | = | Dépassement du bouton d’action au-dessus du bord haut de la barre |
-| `bottom-nav.size.action.cradle-ring` | `--bottom-nav-size-action-cradle-ring` | `6px` | = | Épaisseur de l’anneau autour du bouton d’action. Le cradle mesure container + 2 × cradle-ring |
-| `bottom-nav.spacing.padding-top` | `--bottom-nav-spacing-padding-top` | `4px` | = | Marge intérieure haute de la barre |
-| `bottom-nav.spacing.padding-x` | `--bottom-nav-spacing-padding-x` | `12px` | = | Marges intérieures gauche et droite de la barre |
-| `bottom-nav.spacing.padding-bottom` | `--bottom-nav-spacing-padding-bottom` | `24px` | = | Marge intérieure basse de la barre, réserve la zone du home indicator iOS |
-| `bottom-nav.spacing.item.padding-y` | `--bottom-nav-spacing-item-padding-y` | `8px` | = | Marge verticale de la cellule d’un item |
-| `bottom-nav.spacing.item.content-padding-y` | `--bottom-nav-spacing-item-content-padding-y` | `8px` | = | Marge verticale de la pastille (icône et libellé) d’un item |
-| `bottom-nav.spacing.item.gap` | `--bottom-nav-spacing-item-gap` | `2px` | = | Espace entre l’icône et le libellé |
-| `bottom-nav.spacing.item.badge-offset-top` | `--bottom-nav-spacing-item-badge-offset-top` | `6px` | = | Remontée du badge au-dessus de l’icône (appliqué en négatif) |
-| `bottom-nav.spacing.item.badge-offset-start` | `--bottom-nav-spacing-item-badge-offset-start` | `12px` | = | Décalage du badge depuis le bord gauche de l’icône |
+| `bottom-nav.color.item.label.default` | `--bottom-nav-color-item-label-default` | `#49585b` | `#b5c1c4` | Libellé d’un item au repos |
+| `bottom-nav.color.item.label.selected` | `--bottom-nav-color-item-label-selected` | `#2354aa` | `#c1e3fc` | Libellé d’un item sélectionné ou ouvert |
+| `bottom-nav.opacity.disabled` | `--bottom-nav-opacity-disabled` | `0.38` | = | Opacité d’un item désactivé |
+| `bottom-nav.radius.action` | `--bottom-nav-radius-action` | `1024px` | = | Bouton d’action central et son anneau |
 | `bottom-nav.radius.item` | `--bottom-nav-radius-item` | `12px` | = | Coins de la cellule d’un item (visibles au focus) |
 | `bottom-nav.radius.item-selected` | `--bottom-nav-radius-item-selected` | `1024px` | = | Pastille d’un item sélectionné ou ouvert |
-| `bottom-nav.radius.action` | `--bottom-nav-radius-action` | `1024px` | = | Bouton d’action central et son anneau |
-| `bottom-nav.opacity.disabled` | `--bottom-nav-opacity-disabled` | `0.38` | = | Opacité d’un item désactivé |
+| `bottom-nav.size.action.container` | `--bottom-nav-size-action-container` | `56px` | = | Diamètre du bouton d’action central |
+| `bottom-nav.size.action.cradle-ring` | `--bottom-nav-size-action-cradle-ring` | `6px` | = | Épaisseur de l’anneau autour du bouton d’action. Le cradle mesure container + 2 × cradle-ring |
+| `bottom-nav.size.action.icon` | `--bottom-nav-size-action-icon` | `28px` | = | Icône du bouton d’action central |
+| `bottom-nav.size.action.offset` | `--bottom-nav-size-action-offset` | `14px` | = | Dépassement du bouton d’action au-dessus du bord haut de la barre |
+| `bottom-nav.size.item.icon` | `--bottom-nav-size-item-icon` | `24px` | = | Icône d’un item |
+| `bottom-nav.spacing.item.badge-offset-start` | `--bottom-nav-spacing-item-badge-offset-start` | `12px` | = | Décalage du badge depuis le bord gauche de l’icône |
+| `bottom-nav.spacing.item.badge-offset-top` | `--bottom-nav-spacing-item-badge-offset-top` | `6px` | = | Remontée du badge au-dessus de l’icône (appliqué en négatif) |
+| `bottom-nav.spacing.item.content-padding-y` | `--bottom-nav-spacing-item-content-padding-y` | `8px` | = | Marge verticale de la pastille (icône et libellé) d’un item |
+| `bottom-nav.spacing.item.gap` | `--bottom-nav-spacing-item-gap` | `2px` | = | Espace entre l’icône et le libellé |
+| `bottom-nav.spacing.item.padding-y` | `--bottom-nav-spacing-item-padding-y` | `8px` | = | Marge verticale de la cellule d’un item |
+| `bottom-nav.spacing.padding-bottom` | `--bottom-nav-spacing-padding-bottom` | `24px` | = | Marge intérieure basse de la barre, réserve la zone du home indicator iOS |
+| `bottom-nav.spacing.padding-top` | `--bottom-nav-spacing-padding-top` | `4px` | = | Marge intérieure haute de la barre |
+| `bottom-nav.spacing.padding-x` | `--bottom-nav-spacing-padding-x` | `12px` | = | Marges intérieures gauche et droite de la barre |
 
 ### button
 
@@ -1633,10 +1633,24 @@ Tokens de la Page : gouttières, largeur maximale du contenu, retraits du corps,
 | `page.size.content-max-width.narrow` | `--page-size-content-max-width-narrow` | `720px` | = | Largeur maximale du contenu de la Page en contentWidth narrow. Exemples : formulaire, réglages, fiche de lecture. |
 | `page.size.content-max-width.wide` | `--page-size-content-max-width-wide` | `1200px` | = | Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. |
 | `page.spacing.body.padding-top` | `--page-spacing-body-padding-top` | `8px` | = | Retrait haut du Body, sous la toolbar. Pas de retrait bas |
-| `page.spacing.gutter.mobile` | `--page-spacing-gutter-mobile` | `12px` | = | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body |
+| `page.spacing.gutter.mobile` | `--page-spacing-gutter-mobile` | `16px` | = | Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body |
 | `page.spacing.gutter.laptop` | `--page-spacing-gutter-laptop` | `24px` | = | Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body |
 | `page.spacing.skeleton.gap` | `--page-spacing-skeleton-gap` | `24px` | = | Espace entre les blocs du squelette de chargement du Body |
 | `page.spacing.state.padding-y` | `--page-spacing-state-padding-y` | `48px` | = | Marge verticale de l’état vide ou erreur centré dans le Body |
+
+### popover
+
+Panneau flottant ancré à un déclencheur, qui peut contenir des éléments interactifs : détails, mini-formulaire, aide. Partagé par les panneaux des sélecteurs et par Spotlight.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `popover.border-width` | `--popover-border-width` | `1px` | = | Épaisseur de chacun des deux contours du popover : le contour extérieur, posé au-dehors, et le filet intérieur, posé au-dedans. |
+| `popover.color.border.inner` | `--popover-color-border-inner` | `#ffffff` | `#3d3f43` | Filet intérieur du popover, juste sous son contour extérieur, qui éclaire son bord sur un fond sombre. |
+| `popover.color.border.outer` | `--popover-color-border-outer` | `#eaedee` | `rgba(9, 9, 11, 0.9)` | Contour extérieur du popover, qui le détache de la page. |
+| `popover.color.surface` | `--popover-color-surface` | `#ffffff` | `#303134` | Surface du popover et des panneaux qui en reprennent le style (sélecteurs, Spotlight). |
+| `popover.elevation` | `--popover-elevation` | `0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f` | = | Ombre portée du popover, qui le place au-dessus de la page. |
+| `popover.radius` | `--popover-radius` | `12px` | = | Arrondi du popover, à la jonction de ses deux contours. Le contour extérieur, posé au-dehors, et le filet intérieur, posé au-dedans, en partagent le centre : ils restent concentriques. |
+| `popover.size.min-width` | `--popover-size-min-width` | `240px` | = | Largeur minimale du popover, pour qu’un contenu court ne donne pas un panneau étriqué. |
 
 ### quick-actions-menu
 
@@ -3228,12 +3242,12 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `banner.color.success.background` | `banner.color.success.icon` | 3 | 5,54 | 5,54 |
 | `banner.color.information.background` | `banner.color.information.text` | 4,5 | 4,58 | 4,58 |
 | `banner.color.information.background` | `banner.color.information.icon` | 3 | 4,58 | 4,58 |
+| `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,34 | 5,34 |
 | `bottom-nav.color.background` | `bottom-nav.color.item.label.default` | 4,5 | 7,42 | 9,13 |
 | `bottom-nav.color.background` | `bottom-nav.color.item.label.selected` | 4,5 | 7,19 | 12,55 |
 | `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 5,58 | 6,11 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.label.selected` | 4,5 | 6,06 | 8,92 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.icon.selected` | 3 | 3,39 | 7,35 |
-| `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,34 | 5,34 |
 | `button.color.contained.neutral.background.default` | `button.color.contained.neutral.text.default` | 4,5 | 12,34 | 8,59 |
 | `button.color.contained.neutral.background.hovered` | `button.color.contained.neutral.text.default` | 4,5 | 10,67 | 6,97 |
 | `button.color.contained.neutral.background.pressed` | `button.color.contained.neutral.text.default` | 4,5 | 7,88 | 5,25 |

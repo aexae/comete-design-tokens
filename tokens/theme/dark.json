@@ -1873,7 +1873,7 @@
       "$description": "Ombre qui signale un contenu défilant masqué.",
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.100}",
+        "$value": "{black.100}",
         "$description": "Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog."
       }
     },

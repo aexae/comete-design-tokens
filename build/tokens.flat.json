@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.83.0",
- "count": 2049,
+ "version": "0.84.0",
+ "count": 2056,
  "groups": [
   {
    "path": "background",
@@ -662,6 +662,12 @@
    "tier": "component",
    "description": "Tokens de la PageToolbar : recherche, filtres et actions sous la barre de titre.",
    "since": "0.31.0"
+  },
+  {
+   "path": "popover",
+   "tier": "component",
+   "description": "Panneau flottant ancré à un déclencheur, qui peut contenir des éléments interactifs : détails, mini-formulaire, aide. Partagé par les panneaux des sélecteurs et par Spotlight.",
+   "since": "0.84.0"
   },
   {
    "path": "quick-actions-menu",
@@ -8163,7 +8169,7 @@
    "tier": "theme",
    "type": "color",
    "light": "#d8dedf",
-   "dark": "#1d1d1f",
+   "dark": "#09090b",
    "alias": "cool-grey.200",
    "description": "Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog.",
    "deprecated": null,
@@ -19253,6 +19259,47 @@
    "since": "0.52.0"
   },
   {
+   "path": "bottom-nav.color.action.background",
+   "css": "--bottom-nav-color-action-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#2467d1",
+   "alias": "background.comete.primary.bold.default",
+   "description": "Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client.",
+   "deprecated": null,
+   "pairs": {
+    "icon": [
+     "bottom-nav.color.action.icon"
+    ]
+   },
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.color.action.cradle",
+   "css": "--bottom-nav-color-action-cradle",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#1d1d1f",
+   "alias": "bottom-nav.color.background",
+   "description": "Anneau (cradle) autour de la moitié haute du bouton d’action",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.color.action.icon",
+   "css": "--bottom-nav-color-action-icon",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "icon.on-dark-surface",
+   "description": "Icône du bouton d’action central",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
    "path": "bottom-nav.color.background",
    "css": "--bottom-nav-color-background",
    "tier": "component",
@@ -19274,27 +19321,23 @@
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.color.item.label.default",
-   "css": "--bottom-nav-color-item-label-default",
+   "path": "bottom-nav.color.item.background.selected",
+   "css": "--bottom-nav-color-item-background-selected",
    "tier": "component",
    "type": "color",
-   "light": "#49585b",
-   "dark": "#b5c1c4",
-   "alias": "text.neutral.subtle.default",
-   "description": "Libellé d’un item au repos",
+   "light": "#dceefd",
+   "dark": "#1e3661",
+   "alias": "background.selected.subtle.default",
+   "description": "Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus",
    "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.color.item.label.selected",
-   "css": "--bottom-nav-color-item-label-selected",
-   "tier": "component",
-   "type": "color",
-   "light": "#2354aa",
-   "dark": "#c1e3fc",
-   "alias": "text.selected.default",
-   "description": "Libellé d’un item sélectionné ou ouvert",
-   "deprecated": null,
+   "pairs": {
+    "text": [
+     "bottom-nav.color.item.label.selected"
+    ],
+    "icon": [
+     "bottom-nav.color.item.icon.selected"
+    ]
+   },
    "since": "0.31.0"
   },
   {
@@ -19322,219 +19365,50 @@
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.color.item.background.selected",
-   "css": "--bottom-nav-color-item-background-selected",
+   "path": "bottom-nav.color.item.label.default",
+   "css": "--bottom-nav-color-item-label-default",
    "tier": "component",
    "type": "color",
-   "light": "#dceefd",
-   "dark": "#1e3661",
-   "alias": "background.selected.subtle.default",
-   "description": "Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtle.default",
+   "description": "Libellé d’un item au repos",
    "deprecated": null,
-   "pairs": {
-    "text": [
-     "bottom-nav.color.item.label.selected"
-    ],
-    "icon": [
-     "bottom-nav.color.item.icon.selected"
-    ]
-   },
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.color.action.background",
-   "css": "--bottom-nav-color-action-background",
+   "path": "bottom-nav.color.item.label.selected",
+   "css": "--bottom-nav-color-item-label-selected",
    "tier": "component",
    "type": "color",
-   "light": "#2467d1",
-   "dark": "#2467d1",
-   "alias": "background.comete.primary.bold.default",
-   "description": "Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client.",
+   "light": "#2354aa",
+   "dark": "#c1e3fc",
+   "alias": "text.selected.default",
+   "description": "Libellé d’un item sélectionné ou ouvert",
    "deprecated": null,
-   "pairs": {
-    "icon": [
-     "bottom-nav.color.action.icon"
-    ]
-   },
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.color.action.icon",
-   "css": "--bottom-nav-color-action-icon",
+   "path": "bottom-nav.opacity.disabled",
+   "css": "--bottom-nav-opacity-disabled",
    "tier": "component",
-   "type": "color",
-   "light": "#ffffff",
-   "dark": "#ffffff",
-   "alias": "icon.on-dark-surface",
-   "description": "Icône du bouton d’action central",
+   "type": "number",
+   "light": "0.38",
+   "dark": "0.38",
+   "alias": "opacity.disabled",
+   "description": "Opacité d’un item désactivé",
    "deprecated": null,
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.color.action.cradle",
-   "css": "--bottom-nav-color-action-cradle",
-   "tier": "component",
-   "type": "color",
-   "light": "#ffffff",
-   "dark": "#1d1d1f",
-   "alias": "bottom-nav.color.background",
-   "description": "Anneau (cradle) autour de la moitié haute du bouton d’action",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.size.item.icon",
-   "css": "--bottom-nav-size-item-icon",
+   "path": "bottom-nav.radius.action",
+   "css": "--bottom-nav-radius-action",
    "tier": "component",
    "type": "dimension",
-   "light": "24px",
-   "dark": "24px",
-   "alias": "Size300",
-   "description": "Icône d’un item",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.size.action.container",
-   "css": "--bottom-nav-size-action-container",
-   "tier": "component",
-   "type": "dimension",
-   "light": "56px",
-   "dark": "56px",
-   "alias": "Size700",
-   "description": "Diamètre du bouton d’action central",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.size.action.icon",
-   "css": "--bottom-nav-size-action-icon",
-   "tier": "component",
-   "type": "dimension",
-   "light": "28px",
-   "dark": "28px",
-   "alias": "Size350",
-   "description": "Icône du bouton d’action central",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.size.action.offset",
-   "css": "--bottom-nav-size-action-offset",
-   "tier": "component",
-   "type": "dimension",
-   "light": "14px",
-   "dark": "14px",
-   "alias": "Size175",
-   "description": "Dépassement du bouton d’action au-dessus du bord haut de la barre",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.size.action.cradle-ring",
-   "css": "--bottom-nav-size-action-cradle-ring",
-   "tier": "component",
-   "type": "dimension",
-   "light": "6px",
-   "dark": "6px",
-   "alias": "Size075",
-   "description": "Épaisseur de l’anneau autour du bouton d’action. Le cradle mesure container + 2 × cradle-ring",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.padding-top",
-   "css": "--bottom-nav-spacing-padding-top",
-   "tier": "component",
-   "type": "dimension",
-   "light": "4px",
-   "dark": "4px",
-   "alias": "Space050",
-   "description": "Marge intérieure haute de la barre",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.padding-x",
-   "css": "--bottom-nav-spacing-padding-x",
-   "tier": "component",
-   "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
-   "description": "Marges intérieures gauche et droite de la barre",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.padding-bottom",
-   "css": "--bottom-nav-spacing-padding-bottom",
-   "tier": "component",
-   "type": "dimension",
-   "light": "24px",
-   "dark": "24px",
-   "alias": "Space300",
-   "description": "Marge intérieure basse de la barre, réserve la zone du home indicator iOS",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.item.padding-y",
-   "css": "--bottom-nav-spacing-item-padding-y",
-   "tier": "component",
-   "type": "dimension",
-   "light": "8px",
-   "dark": "8px",
-   "alias": "Space100",
-   "description": "Marge verticale de la cellule d’un item",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.item.content-padding-y",
-   "css": "--bottom-nav-spacing-item-content-padding-y",
-   "tier": "component",
-   "type": "dimension",
-   "light": "8px",
-   "dark": "8px",
-   "alias": "Space100",
-   "description": "Marge verticale de la pastille (icône et libellé) d’un item",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.item.gap",
-   "css": "--bottom-nav-spacing-item-gap",
-   "tier": "component",
-   "type": "dimension",
-   "light": "2px",
-   "dark": "2px",
-   "alias": "Space025",
-   "description": "Espace entre l’icône et le libellé",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.item.badge-offset-top",
-   "css": "--bottom-nav-spacing-item-badge-offset-top",
-   "tier": "component",
-   "type": "dimension",
-   "light": "6px",
-   "dark": "6px",
-   "alias": "Space075",
-   "description": "Remontée du badge au-dessus de l’icône (appliqué en négatif)",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "bottom-nav.spacing.item.badge-offset-start",
-   "css": "--bottom-nav-spacing-item-badge-offset-start",
-   "tier": "component",
-   "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
-   "description": "Décalage du badge depuis le bord gauche de l’icône",
+   "light": "1024px",
+   "dark": "1024px",
+   "alias": "RadiusRound",
+   "description": "Bouton d’action central et son anneau",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -19563,26 +19437,158 @@
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.radius.action",
-   "css": "--bottom-nav-radius-action",
+   "path": "bottom-nav.size.action.container",
+   "css": "--bottom-nav-size-action-container",
    "tier": "component",
    "type": "dimension",
-   "light": "1024px",
-   "dark": "1024px",
-   "alias": "RadiusRound",
-   "description": "Bouton d’action central et son anneau",
+   "light": "56px",
+   "dark": "56px",
+   "alias": "Size700",
+   "description": "Diamètre du bouton d’action central",
    "deprecated": null,
    "since": "0.31.0"
   },
   {
-   "path": "bottom-nav.opacity.disabled",
-   "css": "--bottom-nav-opacity-disabled",
+   "path": "bottom-nav.size.action.cradle-ring",
+   "css": "--bottom-nav-size-action-cradle-ring",
    "tier": "component",
-   "type": "number",
-   "light": "0.38",
-   "dark": "0.38",
-   "alias": "opacity.disabled",
-   "description": "Opacité d’un item désactivé",
+   "type": "dimension",
+   "light": "6px",
+   "dark": "6px",
+   "alias": "Size075",
+   "description": "Épaisseur de l’anneau autour du bouton d’action. Le cradle mesure container + 2 × cradle-ring",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.size.action.icon",
+   "css": "--bottom-nav-size-action-icon",
+   "tier": "component",
+   "type": "dimension",
+   "light": "28px",
+   "dark": "28px",
+   "alias": "Size350",
+   "description": "Icône du bouton d’action central",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.size.action.offset",
+   "css": "--bottom-nav-size-action-offset",
+   "tier": "component",
+   "type": "dimension",
+   "light": "14px",
+   "dark": "14px",
+   "alias": "Size175",
+   "description": "Dépassement du bouton d’action au-dessus du bord haut de la barre",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.size.item.icon",
+   "css": "--bottom-nav-size-item-icon",
+   "tier": "component",
+   "type": "dimension",
+   "light": "24px",
+   "dark": "24px",
+   "alias": "Size300",
+   "description": "Icône d’un item",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.item.badge-offset-start",
+   "css": "--bottom-nav-spacing-item-badge-offset-start",
+   "tier": "component",
+   "type": "dimension",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Space150",
+   "description": "Décalage du badge depuis le bord gauche de l’icône",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.item.badge-offset-top",
+   "css": "--bottom-nav-spacing-item-badge-offset-top",
+   "tier": "component",
+   "type": "dimension",
+   "light": "6px",
+   "dark": "6px",
+   "alias": "Space075",
+   "description": "Remontée du badge au-dessus de l’icône (appliqué en négatif)",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.item.content-padding-y",
+   "css": "--bottom-nav-spacing-item-content-padding-y",
+   "tier": "component",
+   "type": "dimension",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
+   "description": "Marge verticale de la pastille (icône et libellé) d’un item",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.item.gap",
+   "css": "--bottom-nav-spacing-item-gap",
+   "tier": "component",
+   "type": "dimension",
+   "light": "2px",
+   "dark": "2px",
+   "alias": "Space025",
+   "description": "Espace entre l’icône et le libellé",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.item.padding-y",
+   "css": "--bottom-nav-spacing-item-padding-y",
+   "tier": "component",
+   "type": "dimension",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
+   "description": "Marge verticale de la cellule d’un item",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.padding-bottom",
+   "css": "--bottom-nav-spacing-padding-bottom",
+   "tier": "component",
+   "type": "dimension",
+   "light": "24px",
+   "dark": "24px",
+   "alias": "Space300",
+   "description": "Marge intérieure basse de la barre, réserve la zone du home indicator iOS",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.padding-top",
+   "css": "--bottom-nav-spacing-padding-top",
+   "tier": "component",
+   "type": "dimension",
+   "light": "4px",
+   "dark": "4px",
+   "alias": "Space050",
+   "description": "Marge intérieure haute de la barre",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "bottom-nav.spacing.padding-x",
+   "css": "--bottom-nav-spacing-padding-x",
+   "tier": "component",
+   "type": "dimension",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Space150",
+   "description": "Marges intérieures gauche et droite de la barre",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -25465,9 +25471,9 @@
    "css": "--page-spacing-gutter-mobile",
    "tier": "component",
    "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
+   "light": "16px",
+   "dark": "16px",
+   "alias": "Space200",
    "description": "Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body",
    "deprecated": null,
    "since": "0.31.0"
@@ -25507,6 +25513,90 @@
    "description": "Marge verticale de l’état vide ou erreur centré dans le Body",
    "deprecated": null,
    "since": "0.31.0"
+  },
+  {
+   "path": "popover.border-width",
+   "css": "--popover-border-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1px",
+   "dark": "1px",
+   "alias": "border-width.default",
+   "description": "Épaisseur de chacun des deux contours du popover : le contour extérieur, posé au-dehors, et le filet intérieur, posé au-dedans.",
+   "deprecated": null,
+   "since": "0.84.0"
+  },
+  {
+   "path": "popover.color.border.inner",
+   "css": "--popover-color-border-inner",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#3d3f43",
+   "alias": "border.surface.overlay-inner",
+   "description": "Filet intérieur du popover, juste sous son contour extérieur, qui éclaire son bord sur un fond sombre.",
+   "deprecated": null,
+   "since": "0.84.0"
+  },
+  {
+   "path": "popover.color.border.outer",
+   "css": "--popover-color-border-outer",
+   "tier": "component",
+   "type": "color",
+   "light": "#eaedee",
+   "dark": "rgba(9, 9, 11, 0.9)",
+   "alias": "border.surface.overlay-outer",
+   "description": "Contour extérieur du popover, qui le détache de la page.",
+   "deprecated": null,
+   "since": "0.84.0"
+  },
+  {
+   "path": "popover.color.surface",
+   "css": "--popover-color-surface",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#303134",
+   "alias": "surface.overlay.default",
+   "description": "Surface du popover et des panneaux qui en reprennent le style (sélecteurs, Spotlight).",
+   "deprecated": null,
+   "since": "0.84.0"
+  },
+  {
+   "path": "popover.elevation",
+   "css": "--popover-elevation",
+   "tier": "component",
+   "type": "shadow",
+   "light": "0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f",
+   "dark": "0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f",
+   "alias": "elevation.large",
+   "description": "Ombre portée du popover, qui le place au-dessus de la page.",
+   "deprecated": null,
+   "since": "0.84.0"
+  },
+  {
+   "path": "popover.radius",
+   "css": "--popover-radius",
+   "tier": "component",
+   "type": "dimension",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Radius150",
+   "description": "Arrondi du popover, à la jonction de ses deux contours. Le contour extérieur, posé au-dehors, et le filet intérieur, posé au-dedans, en partagent le centre : ils restent concentriques.",
+   "deprecated": null,
+   "since": "0.84.0"
+  },
+  {
+   "path": "popover.size.min-width",
+   "css": "--popover-size-min-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "240px",
+   "dark": "240px",
+   "alias": null,
+   "description": "Largeur minimale du popover, pour qu’un contenu court ne donne pas un panneau étriqué.",
+   "deprecated": null,
+   "since": "0.84.0"
   },
   {
    "path": "quick-actions-menu.color.blanket",
@@ -30939,6 +31029,14 @@
    "dark": 4.58
   },
   {
+   "background": "bottom-nav.color.action.background",
+   "with": "bottom-nav.color.action.icon",
+   "role": "icon",
+   "min": 3,
+   "light": 5.34,
+   "dark": 5.34
+  },
+  {
    "background": "bottom-nav.color.background",
    "with": "bottom-nav.color.item.label.default",
    "role": "text",
@@ -30977,14 +31075,6 @@
    "min": 3,
    "light": 3.39,
    "dark": 7.35
-  },
-  {
-   "background": "bottom-nav.color.action.background",
-   "with": "bottom-nav.color.action.icon",
-   "role": "icon",
-   "min": 3,
-   "light": 5.34,
-   "dark": 5.34
   },
   {
    "background": "button.color.contained.neutral.background.default",

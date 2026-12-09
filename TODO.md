@@ -10,7 +10,7 @@ Comparaison de chaque variable Figma (valeur résolue et premier alias, clair et
 
 - [x] **Surfaces sombres** (FAIT en 0.83.0) (Figma modifié après la 0.82.0) : `surface.raise.default` Figma `dark-grey/solid/200`, code `dark-grey.solid.300`. `surface.overlay.default` Figma `300`, code `200` (inversés). `surface.raise.hovered` Figma `dark-grey/solid/300`, code `grey.solid.900`. `surface.raise.pressed` Figma `dark-grey/solid/400`, code `grey.solid.800`. Suivent : `card.color.raised.surface.*`, `drawer.color.surface`.
 - [x] **`border.comete.primary.bold` et `border.brand.bold` en clair** (FAIT en 0.83.0, Axel) : Figma `comete/blue/700`, code `comete.blue.900` (déjà relevé, à confirmer). Suivent : Button outlined comete et brand, Card outlined.
-- [ ] **`page.spacing.gutter.mobile`** : Figma `space200` (16), code `space150` (12).
+- [x] **`page.spacing.gutter.mobile`** (FAIT en 0.84.0) : Figma `space200` (16), code `space150` (12).
 - [x] **`bottom-nav.color.item.icon.default`** (FAIT en 0.83.0) : Figma `icon/neutral/subtle`, code `icon.neutral.subtlest`.
 - [ ] **Dépréciés encore présents dans `semantics` avec syntaxe de code** : `background.disabled.default`, `border.disabled`, `text.disabled`, `icon.disabled`, `text.link.default`, `surface.overlay.{critical,success,information,warning,accent.*}`. À supprimer de Figma quand plus aucun nœud ne les lie.
 - [ ] **10 variables `DEPRECATED-*` de `semantics` sans syntaxe de code** (`border/success`, `skeleton/default`…) : même traitement.
@@ -38,9 +38,9 @@ Report fait en 0.82.0 (voir DECISIONS). Points relevés au passage, à arbitrer 
 
 - ~~**Hiérarchie sombre inversée entre raise et overlay**~~ : FAIT en 0.83.0 (Axel a corrigé Figma : raise 200, 300, 400, overlay 300). Note d’origine : `surface.raise.default` (`dark-grey.solid.300`, #303134) est plus clair que `surface.overlay.default` (`dark-grey.solid.200`, #26272a), alors que la description d’overlay le place au-dessus de raise. Une carte posée sur la page ressort plus qu’un Popover ou un Drawer.
 - ~~**`surface.raise.hovered` et `pressed` sombres sur la rampe `grey` du thème clair**~~ : FAIT en 0.83.0 (`dark-grey.solid.300` et `400`). Note d’origine (`grey.solid.900` et `800`), et non sur `dark-grey`. Inchangés dans Figma.
-- **Ombre de défilement invisible sur la page sombre** : `background.scroll-shadow.default` sombre vaut `dark-grey.solid.100`, désormais égal à `surface.default` sombre. L’ombre ne se voit plus sur une zone posée sur la page (elle reste visible sur raise et overlay).
+- ~~**Ombre de défilement invisible sur la page sombre**~~ : FAIT en 0.84.0 (`black.100`). Note d’origine : `background.scroll-shadow.default` sombre vaut `dark-grey.solid.100`, désormais égal à `surface.default` sombre. L’ombre ne se voit plus sur une zone posée sur la page (elle reste visible sur raise et overlay).
 - **Syntaxe de code Figma de `border/surface/overlay-inner`** : elle valait `var(--border-surface-overlay)` (copie de la variable d’origine). Corrigée dans Figma le 2026-12-09, avec les descriptions des deux variables.
-- **Popover Figma lié à une variable dépréciée** : son rayon (12 px) est lié à `DEPRECATED-popup/radius/inner`. À relier à `radius/150`.
+- ~~**Popover Figma lié à une variable dépréciée**~~ : FAIT le 2026-12-09 (variables `popover/*`). Note d’origine : son rayon (12 px) est lié à `DEPRECATED-popup/radius/inner`. À relier à `radius/150`.
 - **Double contour des calques incomplet dans Figma** : Popover, Select et TimePicker ont le contour extérieur et le filet intérieur, ModalDialog et Drawer le filet intérieur seul, Popup surtout le contour extérieur seul, DatePicker, Spotlight et Menu aucun des deux.
 - ~~**Écart Figma ↔ code hors gris, non reporté**~~ : FAIT en 0.83.0 (Axel : aligner sur Figma). Note d’origine : `border/comete/primary/bold` et `border/brand/bold` en clair pointent dans Figma sur `comete/blue/700`, dans le code sur `comete.blue.900`. À confirmer avant report.
 

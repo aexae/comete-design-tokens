@@ -1542,7 +1542,7 @@
   --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
   --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
   --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
-  --background-scroll-shadow-default: #1d1d1f; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
+  --background-scroll-shadow-default: #09090b; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
   --background-scrollbar-default: #8d9fa3; /** Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. */
   --background-scrollbar-hovered: #b5c1c4; /** État survolé de background.scrollbar.default. */
   --background-skeleton-default: rgba(255, 255, 255, 0.08); /** Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. */
@@ -2478,7 +2478,7 @@
     --background-cycle-day-bold-hovered: #ffd672; /** État survolé de background.cycle.day.bold.default. */
     --background-cycle-day-bold-pressed: #ffe8a9; /** État pressé de background.cycle.day.bold.default. */
     --background-focused-default: #66b8f4; /** Indicateur de focus clavier quand il ne peut pas être une bordure. Exemples : cellule de Table, item de List, puce de Radio. Pour un anneau de focus, utiliser border.focused.default. */
-    --background-scroll-shadow-default: #1d1d1f; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
+    --background-scroll-shadow-default: #09090b; /** Encre de l’ombre qui signale un contenu masqué au bord d’une zone défilante. Exemples : ombres de défilement de ScrollArea, corps de ModalDialog. */
     --background-scrollbar-default: #8d9fa3; /** Pouce d’un ascenseur stylé, lisible sur les surfaces du thème. Exemples : pouce de ScrollArea, ascenseur d’une zone défilante de Table ou de Menu. */
     --background-scrollbar-hovered: #b5c1c4; /** État survolé de background.scrollbar.default. */
     --background-skeleton-default: rgba(255, 255, 255, 0.08); /** Remplissage d’un emplacement en cours de chargement, posé sur une surface. Exemples : Skeleton, carte et ligne de Table en chargement. */
@@ -3237,6 +3237,7 @@
   --page-toolbar-size-search-max-width: 240px; /** Largeur maximale du champ de recherche. */
   --page-size-content-max-width-medium: 960px; /** Largeur maximale du contenu de la Page en contentWidth medium. Exemples : page de détail, assistant en plusieurs étapes. */
   --page-size-content-max-width-narrow: 720px; /** Largeur maximale du contenu de la Page en contentWidth narrow. Exemples : formulaire, réglages, fiche de lecture. */
+  --popover-size-min-width: 240px; /** Largeur minimale du popover, pour qu’un contenu court ne donne pas un panneau étriqué. */
   --side-nav-size-header-min-height: 72px; /** Hauteur minimale de l’en-tête. */
   --side-nav-size-width: 240px; /** Largeur du panneau déployé. */
   --avatar-group-border-width-xsmall: var(--size0125); /** Anneau de séparation des avatars xsmall empilés (couleur du conteneur, prop borderColor) */
@@ -3267,12 +3268,12 @@
   --badge-size-height: var(--size200); /** Hauteur du badge high et medium. */
   --badge-size-min-width: var(--size200); /** Largeur minimale du badge high et medium, pour qu’un seul caractère donne un cercle. */
   --banner-size-icon: var(--size300); /** Largeur et hauteur de l’icône du bandeau */
-  --bottom-nav-size-item-icon: var(--size300); /** Icône d’un item */
+  --bottom-nav-opacity-disabled: var(--opacity-disabled); /** Opacité d’un item désactivé */
   --bottom-nav-size-action-container: var(--size700); /** Diamètre du bouton d’action central */
+  --bottom-nav-size-action-cradle-ring: var(--size075); /** Épaisseur de l’anneau autour du bouton d’action. Le cradle mesure container + 2 × cradle-ring */
   --bottom-nav-size-action-icon: var(--size350); /** Icône du bouton d’action central */
   --bottom-nav-size-action-offset: var(--size175); /** Dépassement du bouton d’action au-dessus du bord haut de la barre */
-  --bottom-nav-size-action-cradle-ring: var(--size075); /** Épaisseur de l’anneau autour du bouton d’action. Le cradle mesure container + 2 × cradle-ring */
-  --bottom-nav-opacity-disabled: var(--opacity-disabled); /** Opacité d’un item désactivé */
+  --bottom-nav-size-item-icon: var(--size300); /** Icône d’un item */
   --button-opacity-disabled: var(--opacity-disabled); /** Opacité du bouton désactivé (couleur conservée, estompée) */
   --card-drag-handle-size-icon: var(--size200); /** Taille de l’icône de la poignée de glissement d’une carte. */
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
@@ -3430,25 +3431,25 @@
   --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
   --blanket-hovered: var(--surface-mask-hovered); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
   --blanket-pressed: var(--surface-mask-pressed); /** État pressé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
-  --bottom-nav-color-background: var(--surface-default); /** Fond de la barre */
-  --bottom-nav-color-item-label-default: var(--text-neutral-subtle-default); /** Libellé d’un item au repos */
-  --bottom-nav-color-item-label-selected: var(--text-selected-default); /** Libellé d’un item sélectionné ou ouvert */
-  --bottom-nav-color-item-icon-default: var(--icon-neutral-subtle); /** Icône d’un item au repos */
-  --bottom-nav-color-item-icon-selected: var(--icon-selected); /** Icône d’un item sélectionné, et croix de fermeture d’un item ouvert */
-  --bottom-nav-color-item-background-selected: var(--background-selected-subtle-default); /** Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus */
   --bottom-nav-color-action-background: var(--background-comete-primary-bold-default); /** Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. */
   --bottom-nav-color-action-icon: var(--icon-on-dark-surface); /** Icône du bouton d’action central */
-  --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre */
-  --bottom-nav-spacing-padding-x: var(--space150); /** Marges intérieures gauche et droite de la barre */
-  --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS */
-  --bottom-nav-spacing-item-padding-y: var(--space100); /** Marge verticale de la cellule d’un item */
-  --bottom-nav-spacing-item-content-padding-y: var(--space100); /** Marge verticale de la pastille (icône et libellé) d’un item */
-  --bottom-nav-spacing-item-gap: var(--space025); /** Espace entre l’icône et le libellé */
-  --bottom-nav-spacing-item-badge-offset-top: var(--space075); /** Remontée du badge au-dessus de l’icône (appliqué en négatif) */
-  --bottom-nav-spacing-item-badge-offset-start: var(--space150); /** Décalage du badge depuis le bord gauche de l’icône */
+  --bottom-nav-color-background: var(--surface-default); /** Fond de la barre */
+  --bottom-nav-color-item-background-selected: var(--background-selected-subtle-default); /** Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus */
+  --bottom-nav-color-item-icon-default: var(--icon-neutral-subtle); /** Icône d’un item au repos */
+  --bottom-nav-color-item-icon-selected: var(--icon-selected); /** Icône d’un item sélectionné, et croix de fermeture d’un item ouvert */
+  --bottom-nav-color-item-label-default: var(--text-neutral-subtle-default); /** Libellé d’un item au repos */
+  --bottom-nav-color-item-label-selected: var(--text-selected-default); /** Libellé d’un item sélectionné ou ouvert */
+  --bottom-nav-radius-action: var(--radius-round); /** Bouton d’action central et son anneau */
   --bottom-nav-radius-item: var(--radius150); /** Coins de la cellule d’un item (visibles au focus) */
   --bottom-nav-radius-item-selected: var(--radius-round); /** Pastille d’un item sélectionné ou ouvert */
-  --bottom-nav-radius-action: var(--radius-round); /** Bouton d’action central et son anneau */
+  --bottom-nav-spacing-item-badge-offset-start: var(--space150); /** Décalage du badge depuis le bord gauche de l’icône */
+  --bottom-nav-spacing-item-badge-offset-top: var(--space075); /** Remontée du badge au-dessus de l’icône (appliqué en négatif) */
+  --bottom-nav-spacing-item-content-padding-y: var(--space100); /** Marge verticale de la pastille (icône et libellé) d’un item */
+  --bottom-nav-spacing-item-gap: var(--space025); /** Espace entre l’icône et le libellé */
+  --bottom-nav-spacing-item-padding-y: var(--space100); /** Marge verticale de la cellule d’un item */
+  --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS */
+  --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre */
+  --bottom-nav-spacing-padding-x: var(--space150); /** Marges intérieures gauche et droite de la barre */
   --button-color-contained-neutral-text-default: var(--text-neutral-boldest-default); /** Texte au repos du bouton contained neutral. */
   --button-color-contained-neutral-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained neutral. Texte en button.color.contained.neutral.text.default. */
   --button-color-contained-neutral-background-hovered: var(--background-neutral-subtle-hovered); /** État survolé de button.color.contained.neutral.background.default. */
@@ -3879,10 +3880,14 @@
   --page-toolbar-spacing-padding-y: var(--space100); /** Retrait vertical de la toolbar */
   --page-toolbar-spacing-group-gap: var(--space100); /** Espace entre les éléments des zones filters, start et end */
   --page-spacing-body-padding-top: var(--space100); /** Retrait haut du Body, sous la toolbar. Pas de retrait bas */
-  --page-spacing-gutter-mobile: var(--space150); /** Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body */
+  --page-spacing-gutter-mobile: var(--space200); /** Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body */
   --page-spacing-gutter-laptop: var(--space300); /** Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body */
   --page-spacing-skeleton-gap: var(--space300); /** Espace entre les blocs du squelette de chargement du Body */
   --page-spacing-state-padding-y: var(--space600); /** Marge verticale de l’état vide ou erreur centré dans le Body */
+  --popover-border-width: var(--border-width-default); /** Épaisseur de chacun des deux contours du popover : le contour extérieur, posé au-dehors, et le filet intérieur, posé au-dedans. */
+  --popover-color-surface: var(--surface-overlay-default); /** Surface du popover et des panneaux qui en reprennent le style (sélecteurs, Spotlight). */
+  --popover-elevation: var(--elevation-large); /** Ombre portée du popover, qui le place au-dessus de la page. */
+  --popover-radius: var(--radius150); /** Arrondi du popover, à la jonction de ses deux contours. Le contour extérieur, posé au-dehors, et le filet intérieur, posé au-dedans, en partagent le centre : ils restent concentriques. */
   --quick-actions-menu-list-spacing-padding: var(--space200); /** Marge intérieure de la liste, en haut et sur les côtés */
   --quick-actions-menu-list-spacing-padding-bottom: var(--space1600); /** Place réservée en bas de la liste au bouton d’action et à la barre, hors zone de sécurité */
   --quick-actions-menu-list-spacing-gap: var(--space150); /** Écart entre deux items */
@@ -3950,5 +3955,7 @@
   --drawer-color-blanket: var(--blanket-default); /** Voile plein écran sous un drawer modal (mode overlay). Un seul voile pour toute une pile de drawers. */
   --drawer-color-border: var(--border-surface-overlay-inner); /** Contour du drawer, qui le détache de la page quand son ombre se voit peu. */
   --drawer-stack-color-blanket: var(--blanket-default); /** Voile qui assombrit un drawer recouvert par un autre drawer empilé, plus dense à chaque niveau. */
+  --popover-color-border-inner: var(--border-surface-overlay-inner); /** Filet intérieur du popover, juste sous son contour extérieur, qui éclaire son bord sur un fond sombre. */
+  --popover-color-border-outer: var(--border-surface-overlay-outer); /** Contour extérieur du popover, qui le détache de la page. */
   --quick-actions-menu-color-blanket: var(--blanket-default); /** Voile plein écran sous les items */
 }

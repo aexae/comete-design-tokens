@@ -796,3 +796,12 @@ Contexte : Axel a corrigé dans Figma la hiérarchie sombre et les états de rai
 - Non reporté : `page.spacing.gutter.mobile` (Figma 16, code 12), qui n’est pas une couleur.
 - Contrastes : 8 paires sorties de la liste de référence (207 → 199), aucune ajoutée.
 
+## 2026-12-09 : tokens de composant Popover, ombre de défilement sombre, gouttière mobile (0.84.0)
+
+Contexte : Axel demande de traiter le Popover (tokens de composant, arrondis concentriques), de garder l’ombre de défilement fonctionnelle en sombre et de reporter la gouttière mobile de Figma.
+
+- Nouvelle famille `popover` (création demandée par Axel) : `border-width`, `color.border.outer`, `color.border.inner`, `color.surface`, `elevation`, `radius` (`Radius150`), `size.min-width` (240px, comme le code). Les panneaux des sélecteurs et Spotlight en reprennent le style.
+- Arrondis concentriques sans second conteneur : le filet intérieur est la bordure de la boîte, le contour extérieur une ombre pleine de même épaisseur posée au-dehors. Les deux partagent le centre de `popover.radius`, le navigateur calcule seul les arrondis (rayon plus ou moins l’épaisseur). Aucun contenu ne peut recouvrir le filet, contrairement à une ombre interne. Même géométrie dans Figma : cadre au contour extérieur (`OUTSIDE`) et enfant au filet intérieur (`INSIDE`), liés à la même variable de rayon.
+- `background.scroll-shadow.default` sombre passe sur `black.100` (au lieu de `dark-grey.solid.100`). L’encre doit rester plus sombre que toute surface sombre, page comprise, depuis que la page vaut `dark-grey.solid.100`. Avec le mélange à 65 % du DS, l’écart reste de l’ordre de celui du clair.
+- `page.spacing.gutter.mobile` passe sur `Space200` (16 px), comme Figma.
+

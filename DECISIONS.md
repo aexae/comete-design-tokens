@@ -775,3 +775,11 @@ Contexte : rapport « Thème posé sur un bloc : pratiques du marché et recomma
 - Choix de Claude, à confirmer par Axel : un seul pouce d’ascenseur. Le design system en avait deux en clair (`grey.solid.500` pour ScrollArea, `cool-grey.500` pour les zones défilantes natives). La valeur retenue est celle des zones natives, qui reste dans la rampe `cool-grey`. Le pouce de ScrollArea fonce donc d’un cran en clair. Le sombre ne change pas.
 - Le README documente le contrat de sélecteurs à viser pour surcharger un token, et renvoie les outils vers `tokens.flat.json`.
 
+## 2026-12-09 : surfaces sombres et gris sombre 200 calés sur Figma (0.82.0)
+
+Contexte : Axel a mis à jour dans Figma des variables de surface et de gris et demande de les reporter dans le code. Figma fait foi. Relevé complet des primitives grises (`grey`, `dark-grey`, `cool-grey`, `blue-grey`) et de toute la collection `semantics` : seuls les écarts ci-dessous concernent les gris et les surfaces.
+
+- Primitive `dark-grey.solid.200` : `#26272a` (au lieu de `#202124`). Elle porte `surface.overlay.default` en sombre, qui s’éclaircit d’autant.
+- Sombre : `surface.default` sur `dark-grey.solid.100` (au lieu de `300`), `surface.sunken.default` sur `dark-grey.solid.50` (au lieu de `100`), `surface.raise.default` sur `dark-grey.solid.300` (au lieu de `grey.solid.950`).
+- Le clair ne change pas. Les paires de contraste sous le seuil restent les mêmes (207, liste de référence inchangée).
+

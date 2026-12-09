@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.81.0",
+ "version": "0.82.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -176,7 +176,7 @@
   "darkGreyAlpha100A": 16711164,
   "darkGreySolid50": 1710104,
   "darkGreySolid100": 2039069,
-  "darkGreySolid200": 2367776,
+  "darkGreySolid200": 2762534,
   "darkGreySolid300": 3420464,
   "darkGreySolid400": 4407101,
   "darkGreySolid500": 7038563,

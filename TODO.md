@@ -20,6 +20,15 @@ Seules `card` et `border-width` passent le test de nommage et d’ordre. Pour ch
 - **Ordre seul** : `autosave-indicator`, `avatar`, `banner`, `page`, `page-toolbar`, `quick-actions-menu`.
 - **Sources hors composants** : `tokens/theme/*.json` et `tokens/base/**` ne sont pas encore soumis à la règle d’ordre.
 
+## Surfaces sombres revues dans Figma (0.82.0, 2026-12-09)
+
+Report fait en 0.82.0 (voir DECISIONS). Points relevés au passage, à arbitrer (Axel) :
+
+- **Hiérarchie sombre inversée entre raise et overlay** : `surface.raise.default` (`dark-grey.solid.300`, #303134) est plus clair que `surface.overlay.default` (`dark-grey.solid.200`, #26272a), alors que la description d’overlay le place au-dessus de raise. Une carte posée sur la page ressort plus qu’un Popover ou un Drawer.
+- **`surface.raise.hovered` et `pressed` sombres sur la rampe `grey` du thème clair** (`grey.solid.900` et `800`), et non sur `dark-grey`. Inchangés dans Figma.
+- **Ombre de défilement invisible sur la page sombre** : `background.scroll-shadow.default` sombre vaut `dark-grey.solid.100`, désormais égal à `surface.default` sombre. L’ombre ne se voit plus sur une zone posée sur la page (elle reste visible sur raise et overlay).
+- **Écart Figma ↔ code hors gris, non reporté** : `border/comete/primary/bold` et `border/brand/bold` en clair pointent dans Figma sur `comete/blue/700`, dans le code sur `comete.blue.900`. À confirmer avant report.
+
 ## Surfaces Figma : arbitrage contraste en attente (2026-12-04)
 
 **FAIT en 0.71.0** (valeurs revues par Axel dans Figma le 04/12, voir DECISIONS). Relevé précédent, pour mémoire : Aligner les surfaces sur Figma (alias relevés le 2026-12-04) casse 23 paires en sombre. Figma : `surface/default` sombre `dark-grey/solid/400`, `surface/sunken` sombre `dark-grey/solid/300`, `surface/raise` sombre `grey/solid/900`, `800`, `700`, `surface/inverted` clair `dark-grey/solid/400`, `surface/overlay` sombre `dark-grey/solid/300`. Les alias ont changé depuis le relevé du 2026-12-03 (section suivante) : Figma bouge encore.

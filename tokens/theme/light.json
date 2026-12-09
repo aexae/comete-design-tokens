@@ -5589,8 +5589,19 @@
       },
       "overlay": {
         "$type": "color",
+        "$value": "{border.surface.overlay-outer}",
+        "$deprecated": "Remplacé par `border.surface.overlay-outer` (contour double des calques, tokens 0.83.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser border.surface.overlay-outer."
+      },
+      "overlay-outer": {
+        "$type": "color",
         "$value": "{border.neutral.subtlest}",
-        "$description": "Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque."
+        "$description": "Contour extérieur d’un calque flottant, qui le détache de la page. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, Spotlight. Se double de border.surface.overlay-inner, posé juste à l’intérieur."
+      },
+      "overlay-inner": {
+        "$type": "color",
+        "$value": "{border.invisible}",
+        "$description": "Filet intérieur d’un calque flottant, posé juste sous border.surface.overlay-outer pour éclairer son bord sur un fond sombre. Exemples : Popover, ModalDialog, Drawer. Invisible quand le calque se détache assez de la page."
       }
     },
     "default": {
@@ -5626,7 +5637,7 @@
         },
         "bold": {
           "$type": "color",
-          "$value": "{comete.blue.900}",
+          "$value": "{comete.blue.700}",
           "$description": "Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default)."
         },
         "boldest": {
@@ -5675,7 +5686,7 @@
       },
       "bold": {
         "$type": "color",
-        "$value": "{comete.blue.900}",
+        "$value": "{comete.blue.700}",
         "$description": "Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider."
       },
       "boldest": {

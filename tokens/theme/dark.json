@@ -2013,7 +2013,7 @@
       "$description": "Surface surélevée au-dessus de la page, avec ses états. À combiner avec une élévation.",
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.300}",
+        "$value": "{dark-grey.solid.200}",
         "$description": "Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default).",
         "$extensions": {
           "fr.aexae.comete": {
@@ -2046,12 +2046,12 @@
       },
       "hovered": {
         "$type": "color",
-        "$value": "{grey.solid.900}",
+        "$value": "{dark-grey.solid.300}",
         "$description": "État survolé de surface.raise.default."
       },
       "pressed": {
         "$type": "color",
-        "$value": "{grey.solid.800}",
+        "$value": "{dark-grey.solid.400}",
         "$description": "État pressé de surface.raise.default."
       }
     },
@@ -2059,7 +2059,7 @@
       "$description": "Surface de la couche modale, au plus haut niveau.",
       "default": {
         "$type": "color",
-        "$value": "{dark-grey.solid.200}",
+        "$value": "{dark-grey.solid.300}",
         "$description": "Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default.",
         "$extensions": {
           "fr.aexae.comete": {
@@ -5584,13 +5584,24 @@
       "$description": "Contour d’une surface surélevée ou d’une couche modale, pour la détacher de la page quand l’ombre ne suffit pas.",
       "raise": {
         "$type": "color",
-        "$value": "{white.0}",
+        "$value": "{dark-grey.solid.100}",
         "$description": "Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface."
       },
       "overlay": {
         "$type": "color",
-        "$value": "{white.0}",
-        "$description": "Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque."
+        "$value": "{border.surface.overlay-outer}",
+        "$deprecated": "Remplacé par `border.surface.overlay-outer` (contour double des calques, tokens 0.83.0). Supprimé quand le DS et les apps auront migré.",
+        "$description": "DEPRECATED : utiliser border.surface.overlay-outer."
+      },
+      "overlay-outer": {
+        "$type": "color",
+        "$value": "{black.90}",
+        "$description": "Contour extérieur d’un calque flottant, qui le détache de la page. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, Spotlight. Se double de border.surface.overlay-inner, posé juste à l’intérieur."
+      },
+      "overlay-inner": {
+        "$type": "color",
+        "$value": "{dark-grey.solid.400}",
+        "$description": "Filet intérieur d’un calque flottant, posé juste sous border.surface.overlay-outer pour éclairer son bord sur un fond sombre. Exemples : Popover, ModalDialog, Drawer. Invisible quand le calque se détache assez de la page."
       }
     },
     "default": {

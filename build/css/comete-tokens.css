@@ -1200,21 +1200,23 @@
   --border-neutral-bold: #b5c1c4; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #374043; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
   --border-surface-raise: #eaedee; /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
-  --border-surface-overlay: #eaedee; /** Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. */
+  --border-surface-overlay: #eaedee; /** DEPRECATED : utiliser border.surface.overlay-outer. */
+  --border-surface-overlay-outer: #eaedee; /** Contour extérieur d’un calque flottant, qui le détache de la page. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, Spotlight. Se double de border.surface.overlay-inner, posé juste à l’intérieur. */
+  --border-surface-overlay-inner: #ffffff; /** Filet intérieur d’un calque flottant, posé juste sous border.surface.overlay-outer pour éclairer son bord sur un fond sombre. Exemples : Popover, ModalDialog, Drawer. Invisible quand le calque se détache assez de la page. */
   --border-default: #d8dedf; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #eaedee; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #b5c1c4; /** DEPRECATED : utiliser border.neutral.bold. */
   --border-inverted: #ffffff; /** Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. */
   --border-comete-primary-subtle: #c1e3fc; /** Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.default. Décorative : ne porte pas seule une information. */
-  --border-comete-primary-bold: #224986; /** Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). */
+  --border-comete-primary-bold: #2467d1; /** Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). */
   --border-comete-primary-boldest: #1e3661; /** Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold). */
   --border-comete-secondary-subtle: #fffa86; /** Filet d’accent Comète discret, pour un élément de décoration. Exemple : encart sur background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information. */
   --border-comete-secondary-bold: #f8bf01; /** Filet d’accent Comète appuyé, pour un élément de décoration qui doit ressortir. Exemple : soulignement d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold). */
   --border-comete-subtle: #c1e3fc; /** DEPRECATED : utiliser border.comete.primary.subtle. */
-  --border-comete-bold: #224986; /** DEPRECATED : utiliser border.comete.primary.bold. */
+  --border-comete-bold: #2467d1; /** DEPRECATED : utiliser border.comete.primary.bold. */
   --border-comete-boldest: #1e3661; /** DEPRECATED : utiliser border.comete.primary.boldest. */
   --border-brand-subtle: #c1e3fc; /** Miroir de border.comete.primary.subtle pour la charte du client, surchargé par BrandProvider. */
-  --border-brand-bold: #224986; /** Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider. */
+  --border-brand-bold: #2467d1; /** Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider. */
   --border-brand-boldest: #1e3661; /** Miroir de border.comete.primary.boldest pour la charte du client (BrandProvider). */
   --border-selected: #429aef; /** DEPRECATED : utiliser border.selected.default. */
   --border-selected-default: #429aef; /** Bordure ou trait de l’élément sélectionné. Exemples : onglet actif, option de Menu et de Select, DropIndicator. Ne pas cumuler avec border.focused.default sur un même bord. */
@@ -1548,10 +1550,10 @@
   --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
   --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
   --surface-sunken-default: #18181a; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
-  --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
-  --surface-raise-hovered: #3b3d42; /** État survolé de surface.raise.default. */
-  --surface-raise-pressed: #505258; /** État pressé de surface.raise.default. */
-  --surface-overlay-default: #26272a; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
+  --surface-raise-default: #26272a; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
+  --surface-raise-hovered: #303134; /** État survolé de surface.raise.default. */
+  --surface-raise-pressed: #3d3f43; /** État pressé de surface.raise.default. */
+  --surface-overlay-default: #303134; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
   --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
   --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
@@ -2132,8 +2134,10 @@
   --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
   --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
   --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
-  --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
-  --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. */
+  --border-surface-raise: #1d1d1f; /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
+  --border-surface-overlay: rgba(9, 9, 11, 0.9); /** DEPRECATED : utiliser border.surface.overlay-outer. */
+  --border-surface-overlay-outer: rgba(9, 9, 11, 0.9); /** Contour extérieur d’un calque flottant, qui le détache de la page. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, Spotlight. Se double de border.surface.overlay-inner, posé juste à l’intérieur. */
+  --border-surface-overlay-inner: #3d3f43; /** Filet intérieur d’un calque flottant, posé juste sous border.surface.overlay-outer pour éclairer son bord sur un fond sombre. Exemples : Popover, ModalDialog, Drawer. Invisible quand le calque se détache assez de la page. */
   --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
   --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
   --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -2482,10 +2486,10 @@
     --surface-inverted: #ffffff; /** Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. */
     --surface-comete: #1e3661; /** Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. */
     --surface-sunken-default: #18181a; /** Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. */
-    --surface-raise-default: #303134; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
-    --surface-raise-hovered: #3b3d42; /** État survolé de surface.raise.default. */
-    --surface-raise-pressed: #505258; /** État pressé de surface.raise.default. */
-    --surface-overlay-default: #26272a; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
+    --surface-raise-default: #26272a; /** Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). */
+    --surface-raise-hovered: #303134; /** État survolé de surface.raise.default. */
+    --surface-raise-pressed: #3d3f43; /** État pressé de surface.raise.default. */
+    --surface-overlay-default: #303134; /** Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. */
     --surface-overlay-success: #0e2d24; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-warning: #441f06; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
     --surface-overlay-critical: #2e1717; /** DEPRECATED : sans remplaçant direct, poser le contenu sur surface.overlay.default et porter le statut par un background ou un SectionMessage. */
@@ -3066,8 +3070,10 @@
     --border-neutral-subtle: #49585b; /** Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. */
     --border-neutral-bold: #6f8488; /** Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. */
     --border-neutral-boldest: #f4f4f4; /** Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. */
-    --border-surface-raise: rgba(255, 255, 255, 0); /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
-    --border-surface-overlay: rgba(255, 255, 255, 0); /** Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. */
+    --border-surface-raise: #1d1d1f; /** Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. */
+    --border-surface-overlay: rgba(9, 9, 11, 0.9); /** DEPRECATED : utiliser border.surface.overlay-outer. */
+    --border-surface-overlay-outer: rgba(9, 9, 11, 0.9); /** Contour extérieur d’un calque flottant, qui le détache de la page. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, Spotlight. Se double de border.surface.overlay-inner, posé juste à l’intérieur. */
+    --border-surface-overlay-inner: #3d3f43; /** Filet intérieur d’un calque flottant, posé juste sous border.surface.overlay-outer pour éclairer son bord sur un fond sombre. Exemples : Popover, ModalDialog, Drawer. Invisible quand le calque se détache assez de la page. */
     --border-default: #49585b; /** DEPRECATED : utiliser border.neutral.subtle. */
     --border-subtle: #3f4a4d; /** DEPRECATED : utiliser border.neutral.subtlest. */
     --border-bold: #6f8488; /** DEPRECATED : utiliser border.neutral.bold. */
@@ -3427,7 +3433,7 @@
   --bottom-nav-color-background: var(--surface-default); /** Fond de la barre */
   --bottom-nav-color-item-label-default: var(--text-neutral-subtle-default); /** Libellé d’un item au repos */
   --bottom-nav-color-item-label-selected: var(--text-selected-default); /** Libellé d’un item sélectionné ou ouvert */
-  --bottom-nav-color-item-icon-default: var(--icon-neutral-subtlest); /** Icône d’un item au repos */
+  --bottom-nav-color-item-icon-default: var(--icon-neutral-subtle); /** Icône d’un item au repos */
   --bottom-nav-color-item-icon-selected: var(--icon-selected); /** Icône d’un item sélectionné, et croix de fermeture d’un item ouvert */
   --bottom-nav-color-item-background-selected: var(--background-selected-subtle-default); /** Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus */
   --bottom-nav-color-action-background: var(--background-comete-primary-bold-default); /** Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. */
@@ -3942,7 +3948,7 @@
   --button-radius-touch: var(--control-radius-touch); /** Rayon des coins du bouton en densité touch. */
   --card-color-raised-border: var(--border-surface-raise); /** Contour de la carte raised. */
   --drawer-color-blanket: var(--blanket-default); /** Voile plein écran sous un drawer modal (mode overlay). Un seul voile pour toute une pile de drawers. */
-  --drawer-color-border: var(--border-surface-overlay); /** Contour du drawer, qui le détache de la page quand son ombre se voit peu. */
+  --drawer-color-border: var(--border-surface-overlay-inner); /** Contour du drawer, qui le détache de la page quand son ombre se voit peu. */
   --drawer-stack-color-blanket: var(--blanket-default); /** Voile qui assombrit un drawer recouvert par un autre drawer empilé, plus dense à chaque niveau. */
   --quick-actions-menu-color-blanket: var(--blanket-default); /** Voile plein écran sous les items */
 }

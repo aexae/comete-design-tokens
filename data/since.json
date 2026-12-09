@@ -471,6 +471,8 @@
  "--border-success-bold": "0.14.0",
  "--border-success-subtle": "0.14.0",
  "--border-surface-overlay": "0.65.0",
+ "--border-surface-overlay-inner": "0.83.0",
+ "--border-surface-overlay-outer": "0.83.0",
  "--border-surface-raise": "0.65.0",
  "--border-warning-bold": "0.14.0",
  "--border-warning-subtle": "0.14.0",

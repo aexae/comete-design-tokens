@@ -783,3 +783,16 @@ Contexte : Axel a mis à jour dans Figma des variables de surface et de gris et 
 - Sombre : `surface.default` sur `dark-grey.solid.100` (au lieu de `300`), `surface.sunken.default` sur `dark-grey.solid.50` (au lieu de `100`), `surface.raise.default` sur `dark-grey.solid.300` (au lieu de `grey.solid.950`).
 - Le clair ne change pas. Les paires de contraste sous le seuil restent les mêmes (207, liste de référence inchangée).
 
+## 2026-12-09 : surfaces sombres corrigées, bordures bold et double contour des calques (0.83.0)
+
+Contexte : Axel a corrigé dans Figma la hiérarchie sombre et les états de raise relevés en 0.82.0, demande d’aligner les bordures sur Figma et de reporter ses changements sur les couleurs et le Popover. Relevé complet (empreinte par famille de toutes les variables couleur et nombre de Figma comparée à `tokens.flat.json`, puis détail des familles divergentes).
+
+- Sombre : `surface.raise.default`, `hovered`, `pressed` sur `dark-grey.solid.200`, `300`, `400`. `surface.overlay.default` sur `dark-grey.solid.300`. Le calque redevient plus clair que la surface surélevée.
+- Clair : `border.comete.primary.bold` et `border.brand.bold` sur `comete.blue.700` (au lieu de `900`). Suivent Button outlined, Card outlined, Avatar.
+- Sombre : `border.surface.raise` sur `dark-grey.solid.100` (au lieu de transparent).
+- `border.surface.overlay` est scindé comme dans Figma : `border.surface.overlay-outer` (contour extérieur, `border.neutral.subtlest` en clair, `black.90` en sombre) et `border.surface.overlay-inner` (filet intérieur, `border.invisible` en clair, `dark-grey.solid.400` en sombre). Création validée par Axel en les créant dans Figma. `border.surface.overlay` reste en alias déprécié de `overlay-outer`.
+- `drawer.color.border` suit Figma et passe sur `border.surface.overlay-inner`.
+- `bottom-nav.color.item.icon.default` sur `icon.neutral.subtle` (Figma).
+- Non reporté : `page.spacing.gutter.mobile` (Figma 16, code 12), qui n’est pas une couleur.
+- Contrastes : 8 paires sorties de la liste de référence (207 → 199), aucune ajoutée.
+

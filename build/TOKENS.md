@@ -1,10 +1,10 @@
-# Tokens Comète 0.82.0
+# Tokens Comète 0.83.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
 > Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).
 
-## Sémantiques (772)
+## Sémantiques (773)
 
 ### background
 
@@ -228,10 +228,10 @@ Conteneurs empilés par profondeur, sans sens : page, creux, surélevé, couche 
 | `surface.inverted` | `--surface-inverted` | `#3d3f43` | `#ffffff` | Surface inversée par rapport au thème, pour un bloc qui s’oppose à la page. Texte en text.inverted.boldest.default. Pour une surface Comète identique dans les deux thèmes, utiliser surface.comete. |
 | `surface.comete` | `--surface-comete` | `#1e3661` | = | Surface de marque Comète, identique dans les deux thèmes. Exemples : en-tête, barre, bandeau. Sans état. Texte en text.on-dark-surface.neutral.boldest.default. |
 | `surface.sunken.default` | `--surface-sunken-default` | `#f4f4f4` | `#18181a` | Surface en creux sous la surface de base. Exemples : fond de page derrière des cartes, zone de dépôt. Pour un champ de saisie, utiliser background.field.default. |
-| `surface.raise.default` | `--surface-raise-default` | `#ffffff` | `#303134` | Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). |
-| `surface.raise.hovered` | `--surface-raise-hovered` | `#f8f8f8` | `#3b3d42` | État survolé de surface.raise.default. |
-| `surface.raise.pressed` | `--surface-raise-pressed` | `#f4f4f4` | `#505258` | État pressé de surface.raise.default. |
-| `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#26272a` | Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. |
+| `surface.raise.default` | `--surface-raise-default` | `#ffffff` | `#26272a` | Surface surélevée au-dessus de la page. Exemples : carte, tuile, panneau détaché. À combiner avec une élévation. Pas pour un calque flottant (utiliser surface.overlay.default). |
+| `surface.raise.hovered` | `--surface-raise-hovered` | `#f8f8f8` | `#303134` | État survolé de surface.raise.default. |
+| `surface.raise.pressed` | `--surface-raise-pressed` | `#f4f4f4` | `#3d3f43` | État pressé de surface.raise.default. |
+| `surface.overlay.default` | `--surface-overlay-default` | `#ffffff` | `#303134` | Surface d’un calque flottant, niveau le plus haut, au-dessus de surface.raise.default. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Une couche modale se pose sur blanket.default. |
 | `surface.mask.default` | `--surface-mask-default` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile local posé sur un élément, pas sur l’écran : chargement d’une table ou d’une liste, média en cours d’envoi, zone inactive. Pour la couche modale plein écran, utiliser blanket.default. |
 | `surface.mask.hovered` | `--surface-mask-hovered` | `rgba(8, 15, 33, 0.31)` | `rgba(191, 219, 248, 0.28)` | État survolé de surface.mask.default (média cliquable). |
 | `surface.mask.pressed` | `--surface-mask-pressed` | `rgba(11, 18, 14, 0.14)` | `rgba(166, 197, 226, 0.16)` | État pressé de surface.mask.default (média cliquable). |
@@ -743,16 +743,17 @@ Couleurs de bordure : séparateurs, contours de contrôles, focus, sélection et
 | `border.neutral.subtle` | `--border-neutral-subtle` | `#d8dedf` | `#49585b` | Bordure courante des conteneurs et des contrôles. Exemples : champ, Card outlined, Menu, Select, Table, Tabs, Tag. Décorative : ne porte pas seule une information. |
 | `border.neutral.bold` | `--border-neutral-bold` | `#b5c1c4` | `#6f8488` | Bordure appuyée. Exemples : Button outlined, Divider fort, champ survolé, onglet. Décorative : ne porte pas seule une information. |
 | `border.neutral.boldest` | `--border-neutral-boldest` | `#374043` | `#f4f4f4` | Bordure neutre la plus contrastée, pour un bloc qui doit trancher. Exemple : Bleed outlined. |
-| `border.surface.raise` | `--border-surface-raise` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. |
-| `border.surface.overlay` | `--border-surface-overlay` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour d’un calque flottant. Exemples : Popover, panneau des sélecteurs de date et d’heure, ModalDialog, Drawer, Spotlight. Invisible quand l’ombre suffit à détacher le calque. |
+| `border.surface.raise` | `--border-surface-raise` | `#eaedee` | `#1d1d1f` | Contour d’une surface surélevée. Exemples : Card raised, tuile. Invisible quand l’ombre suffit à détacher la surface. |
+| `border.surface.overlay-outer` | `--border-surface-overlay-outer` | `#eaedee` | `rgba(9, 9, 11, 0.9)` | Contour extérieur d’un calque flottant, qui le détache de la page. Exemples : Popover, menu, panneau des sélecteurs de date et d’heure, Spotlight. Se double de border.surface.overlay-inner, posé juste à l’intérieur. |
+| `border.surface.overlay-inner` | `--border-surface-overlay-inner` | `#ffffff` | `#3d3f43` | Filet intérieur d’un calque flottant, posé juste sous border.surface.overlay-outer pour éclairer son bord sur un fond sombre. Exemples : Popover, ModalDialog, Drawer. Invisible quand le calque se détache assez de la page. |
 | `border.inverted` | `--border-inverted` | `#ffffff` | `#252a2c` | Bordure sur un fond qui s’inverse avec le thème. Exemples : Card bold, Button outlined inverted. Sur une surface sombre fixe, utiliser border.on-dark-surface. |
 | `border.comete.primary.subtle` | `--border-comete-primary-subtle` | `#c1e3fc` | `#2354aa` | Bordure Comète discrète, pour un conteneur teinté. Exemple : encart sur background.comete.primary.subtlest.default. Décorative : ne porte pas seule une information. |
-| `border.comete.primary.bold` | `--border-comete-primary-bold` | `#224986` | `#dceefd` | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). |
+| `border.comete.primary.bold` | `--border-comete-primary-bold` | `#2467d1` | `#dceefd` | Bordure Comète appuyée, pour un contrôle ou un conteneur qui doit ressortir. Exemple : Button outlined comete. Pas pour l’anneau de focus (utiliser border.focused.default). |
 | `border.comete.primary.boldest` | `--border-comete-primary-boldest` | `#1e3661` | `#f0f8fe` | Bordure Comète la plus appuyée, pour un accent d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold). |
 | `border.comete.secondary.subtle` | `--border-comete-secondary-subtle` | `#fffa86` | `#975309` | Filet d’accent Comète discret, pour un élément de décoration. Exemple : encart sur background.comete.secondary.subtlest.default. Décoratif : ne porte pas seul une information. |
 | `border.comete.secondary.bold` | `--border-comete-secondary-bold` | `#f8bf01` | = | Filet d’accent Comète appuyé, pour un élément de décoration qui doit ressortir. Exemple : soulignement d’identité. Pas pour un contrôle (utiliser border.comete.primary.bold). |
 | `border.brand.subtle` | `--border-brand-subtle` | `#c1e3fc` | `#2354aa` | Miroir de border.comete.primary.subtle pour la charte du client, surchargé par BrandProvider. |
-| `border.brand.bold` | `--border-brand-bold` | `#224986` | `#dceefd` | Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider. |
+| `border.brand.bold` | `--border-brand-bold` | `#2467d1` | `#dceefd` | Miroir de border.comete.primary.bold pour la charte du client, surchargé par BrandProvider. |
 | `border.brand.boldest` | `--border-brand-boldest` | `#1e3661` | `#f0f8fe` | Miroir de border.comete.primary.boldest pour la charte du client (BrandProvider). |
 | `border.selected.default` | `--border-selected-default` | `#429aef` | `#66b8f4` | Bordure ou trait de l’élément sélectionné. Exemples : onglet actif, option de Menu et de Select, DropIndicator. Ne pas cumuler avec border.focused.default sur un même bord. |
 | `border.selected.inverted` | `--border-selected-inverted` | `#c1e3fc` | `#2354aa` | Bordure de sélection sur un fond bold ou inversé. Sur la page, utiliser border.selected.default. |
@@ -1095,7 +1096,7 @@ Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action 
 | `bottom-nav.color.background` | `--bottom-nav-color-background` | `#ffffff` | `#1d1d1f` | Fond de la barre |
 | `bottom-nav.color.item.label.default` | `--bottom-nav-color-item-label-default` | `#49585b` | `#b5c1c4` | Libellé d’un item au repos |
 | `bottom-nav.color.item.label.selected` | `--bottom-nav-color-item-label-selected` | `#2354aa` | `#c1e3fc` | Libellé d’un item sélectionné ou ouvert |
-| `bottom-nav.color.item.icon.default` | `--bottom-nav-color-item-icon-default` | `#6f8488` | = | Icône d’un item au repos |
+| `bottom-nav.color.item.icon.default` | `--bottom-nav-color-item-icon-default` | `#596b70` | `#8d9fa3` | Icône d’un item au repos |
 | `bottom-nav.color.item.icon.selected` | `--bottom-nav-color-item-icon-selected` | `#2c7ee4` | `#97d2f9` | Icône d’un item sélectionné, et croix de fermeture d’un item ouvert |
 | `bottom-nav.color.item.background.selected` | `--bottom-nav-color-item-background-selected` | `#dceefd` | `#1e3661` | Pastille derrière l’icône et le libellé d’un item sélectionné ou ouvert. Sert aussi de découpe au badge posé dessus |
 | `bottom-nav.color.action.background` | `--bottom-nav-color-action-background` | `#2467d1` | = | Fond du bouton d’action central (FAB), aux couleurs Comète. Jamais la charte du client. |
@@ -1202,7 +1203,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.outlined.subtlest.background.hovered` | `--button-color-outlined-subtlest-background-hovered` | `#eaedee` | `#3f4a4d` | Fond du bouton outlined subtlest au survol. Transparent au repos. |
 | `button.color.outlined.subtlest.background.pressed` | `--button-color-outlined-subtlest-background-pressed` | `#d8dedf` | `#49585b` | Fond du bouton outlined subtlest à l’appui. Transparent au repos. |
 | `button.color.outlined.comete.text.default` | `--button-color-outlined-comete-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton outlined comete. |
-| `button.color.outlined.comete.border.default` | `--button-color-outlined-comete-border-default` | `#224986` | `#dceefd` | Bordure au repos du bouton outlined comete. |
+| `button.color.outlined.comete.border.default` | `--button-color-outlined-comete-border-default` | `#2467d1` | `#dceefd` | Bordure au repos du bouton outlined comete. |
 | `button.color.outlined.comete.background.hovered` | `--button-color-outlined-comete-background-hovered` | `#c1e3fc` | `#2354aa` | Fond du bouton outlined comete au survol. Transparent au repos. |
 | `button.color.outlined.comete.background.pressed` | `--button-color-outlined-comete-background-pressed` | `#97d2f9` | `#2467d1` | Fond du bouton outlined comete à l’appui. Transparent au repos. |
 | `button.color.outlined.success.text.default` | `--button-color-outlined-success-text-default` | `#00784d` | `#2fd88e` | Texte au repos du bouton outlined success. |
@@ -1221,7 +1222,7 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.outlined.information.border.default` | `--button-color-outlined-information-border-default` | `#0076d8` | `#009bfe` | Bordure au repos du bouton outlined information. |
 | `button.color.outlined.information.background.hovered` | `--button-color-outlined-information-background-hovered` | `#b4e3ff` | `#034477` | Fond du bouton outlined information au survol. Transparent au repos. |
 | `button.color.outlined.information.background.pressed` | `--button-color-outlined-information-background-pressed` | `#71cdff` | `#005391` | Fond du bouton outlined information à l’appui. Transparent au repos. |
-| `button.color.outlined.brand.border.default` | `--button-color-outlined-brand-border-default` | `#224986` | `#dceefd` | Bordure au repos du bouton outlined brand. |
+| `button.color.outlined.brand.border.default` | `--button-color-outlined-brand-border-default` | `#2467d1` | `#dceefd` | Bordure au repos du bouton outlined brand. |
 | `button.color.outlined.brand.text.default` | `--button-color-outlined-brand-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton outlined brand. |
 | `button.color.outlined.brand.background.hovered` | `--button-color-outlined-brand-background-hovered` | `#c1e3fc` | `#2354aa` | Fond du bouton outlined brand au survol. Transparent au repos. |
 | `button.color.outlined.brand.background.pressed` | `--button-color-outlined-brand-background-pressed` | `#97d2f9` | `#2467d1` | Fond du bouton outlined brand à l’appui. Transparent au repos. |
@@ -1475,8 +1476,8 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.bold.accent.blue-grey.text` | `--card-color-bold-accent-blue-grey-text` | `#ffffff` | = | Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. |
 | `card.color.border.selected` | `--card-color-border-selected` | `#429aef` | `#66b8f4` | Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. |
 | `card.color.outlined.neutral.border` | `--card-color-outlined-neutral-border` | `#d8dedf` | `#49585b` | Bordure de la carte outlined neutral. |
-| `card.color.outlined.comete.border` | `--card-color-outlined-comete-border` | `#224986` | `#dceefd` | Bordure de la carte outlined comete. |
-| `card.color.outlined.brand.border` | `--card-color-outlined-brand-border` | `#224986` | `#dceefd` | Bordure de la carte outlined brand. |
+| `card.color.outlined.comete.border` | `--card-color-outlined-comete-border` | `#2467d1` | `#dceefd` | Bordure de la carte outlined comete. |
+| `card.color.outlined.brand.border` | `--card-color-outlined-brand-border` | `#2467d1` | `#dceefd` | Bordure de la carte outlined brand. |
 | `card.color.outlined.success.border` | `--card-color-outlined-success-border` | `#009b60` | `#0abf76` | Bordure de la carte outlined success. |
 | `card.color.outlined.warning.border` | `--card-color-outlined-warning-border` | `#f68909` | `#fca013` | Bordure de la carte outlined warning. |
 | `card.color.outlined.critical.border` | `--card-color-outlined-critical-border` | `#e12121` | `#f44040` | Bordure de la carte outlined critical. |
@@ -1486,10 +1487,10 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.outlined.accent.turquoise.border` | `--card-color-outlined-accent-turquoise-border` | `#00e2d5` | = | Bordure de la carte outlined accent turquoise. |
 | `card.color.outlined.accent.magenta.border` | `--card-color-outlined-accent-magenta-border` | `#da62ac` | = | Bordure de la carte outlined accent magenta. |
 | `card.color.outlined.accent.blue-grey.border` | `--card-color-outlined-accent-blue-grey-border` | `#58759f` | = | Bordure de la carte outlined accent blue-grey. |
-| `card.color.raised.border` | `--card-color-raised-border` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour de la carte raised. |
-| `card.color.raised.surface.default` | `--card-color-raised-surface-default` | `#ffffff` | `#303134` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
-| `card.color.raised.surface.hovered` | `--card-color-raised-surface-hovered` | `#f8f8f8` | `#3b3d42` | État survolé de card.color.raised.surface.default. |
-| `card.color.raised.surface.pressed` | `--card-color-raised-surface-pressed` | `#f4f4f4` | `#505258` | État pressé de card.color.raised.surface.default. |
+| `card.color.raised.border` | `--card-color-raised-border` | `#eaedee` | `#1d1d1f` | Contour de la carte raised. |
+| `card.color.raised.surface.default` | `--card-color-raised-surface-default` | `#ffffff` | `#26272a` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
+| `card.color.raised.surface.hovered` | `--card-color-raised-surface-hovered` | `#f8f8f8` | `#303134` | État survolé de card.color.raised.surface.default. |
+| `card.color.raised.surface.pressed` | `--card-color-raised-surface-pressed` | `#f4f4f4` | `#3d3f43` | État pressé de card.color.raised.surface.default. |
 | `card.color.subtle.neutral.background.default` | `--card-color-subtle-neutral-background-default` | `#f7f8f8` | `#374043` | Fond de la carte subtle neutral au repos. |
 | `card.color.subtle.neutral.background.hovered` | `--card-color-subtle-neutral-background-hovered` | `#eaedee` | `#3f4a4d` | État survolé de card.color.subtle.neutral.background.default. |
 | `card.color.subtle.neutral.background.pressed` | `--card-color-subtle-neutral-background-pressed` | `#d8dedf` | `#49585b` | État pressé de card.color.subtle.neutral.background.default. |
@@ -1549,8 +1550,8 @@ Panneau qui glisse depuis un bord de l’écran, pour une tâche secondaire sans
 | `drawer.body.spacing.padding-bottom` | `--drawer-body-spacing-padding-bottom` | `24px` | = | Marge sous le contenu défilant du drawer, qui le décolle du bord bas en fin de défilement. |
 | `drawer.border-width` | `--drawer-border-width` | `1px` | = | Épaisseur du contour du drawer. |
 | `drawer.color.blanket` | `--drawer-color-blanket` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile plein écran sous un drawer modal (mode overlay). Un seul voile pour toute une pile de drawers. |
-| `drawer.color.border` | `--drawer-color-border` | `#eaedee` | `rgba(255, 255, 255, 0)` | Contour du drawer, qui le détache de la page quand son ombre se voit peu. |
-| `drawer.color.surface` | `--drawer-color-surface` | `#ffffff` | `#26272a` | Surface du drawer, en mode overlay comme en mode inline. |
+| `drawer.color.border` | `--drawer-color-border` | `#ffffff` | `#3d3f43` | Contour du drawer, qui le détache de la page quand son ombre se voit peu. |
+| `drawer.color.surface` | `--drawer-color-surface` | `#ffffff` | `#303134` | Surface du drawer, en mode overlay comme en mode inline. |
 | `drawer.duration.enter` | `--drawer-duration-enter` | `300ms` | = | Durée du glissement d’entrée du drawer et du fondu de son voile. À combiner avec drawer.easing.enter. |
 | `drawer.duration.exit` | `--drawer-duration-exit` | `200ms` | = | Durée du glissement de sortie du drawer, plus courte que l’entrée. À combiner avec drawer.easing.exit. |
 | `drawer.easing.enter` | `--drawer-easing-enter` | `cubic-bezier(0, 0, 0.38, 0.9)` | = | Courbe du glissement d’entrée du drawer, qui décélère en arrivant. |
@@ -2656,7 +2657,7 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (819 paires, 207 sous le seuil)
+## Contrastes (819 paires, 199 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
@@ -3087,70 +3088,70 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `surface.sunken.default` | `icon.critical` | 3 | 4,30 | 9,24 |
 | `surface.sunken.default` | `icon.information` | 3 | 4,17 | 10,03 |
 | `surface.sunken.default` | `border.focused.default` | 3 | 3,66 | 8,21 |
-| `surface.raise.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `surface.raise.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 10,22 |
-| `surface.raise.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 7,34 |
-| `surface.raise.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `surface.raise.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 5,89 |
-| `surface.raise.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
-| `surface.raise.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 4,72 |
-| `surface.raise.hovered` | `text.neutral.subtlest.default` | 4,5 | 5,26 | 3,94 ✗ |
-| `surface.raise.pressed` | `text.neutral.subtlest.default` | 4,5 | 5,08 | 2,83 ✗ |
-| `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
-| `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 5,87 |
-| `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 4,21 ✗ |
-| `surface.raise.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
-| `surface.raise.hovered` | `text.warning.bold.default` | 4,5 | 3,77 ✗ | 6,32 |
-| `surface.raise.pressed` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 4,54 |
-| `surface.raise.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
-| `surface.raise.hovered` | `text.critical.bold.default` | 4,5 | 5,95 | 3,91 ✗ |
-| `surface.raise.pressed` | `text.critical.bold.default` | 4,5 | 5,74 | 2,81 ✗ |
-| `surface.raise.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
-| `surface.raise.hovered` | `text.information.bold.default` | 4,5 | 5,99 | 4,73 |
-| `surface.raise.pressed` | `text.information.bold.default` | 4,5 | 5,79 | 3,40 ✗ |
-| `surface.raise.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
-| `surface.raise.hovered` | `text.comete.primary.bold.default` | 4,5 | 5,02 | 5,03 |
-| `surface.raise.pressed` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 3,62 ✗ |
-| `surface.raise.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
-| `surface.raise.hovered` | `text.selected.default` | 4,5 | 6,77 | 8,11 |
-| `surface.raise.pressed` | `text.selected.default` | 4,5 | 6,54 | 5,82 |
-| `surface.raise.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
-| `surface.raise.hovered` | `icon.neutral.bold` | 3 | 6,99 | 9,24 |
-| `surface.raise.pressed` | `icon.neutral.bold` | 3 | 6,75 | 6,64 |
-| `surface.raise.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
-| `surface.raise.hovered` | `icon.neutral.subtle` | 3 | 5,26 | 3,94 |
-| `surface.raise.pressed` | `icon.neutral.subtle` | 3 | 5,08 | 2,83 ✗ |
-| `surface.raise.default` | `icon.success` | 3 | 5,54 | 7,02 |
-| `surface.raise.hovered` | `icon.success` | 3 | 5,21 | 5,87 |
-| `surface.raise.pressed` | `icon.success` | 3 | 5,03 | 4,21 |
-| `surface.raise.default` | `icon.warning` | 3 | 5,93 | 9,36 |
-| `surface.raise.hovered` | `icon.warning` | 3 | 5,59 | 7,82 |
-| `surface.raise.pressed` | `icon.warning` | 3 | 5,39 | 5,62 |
-| `surface.raise.default` | `icon.critical` | 3 | 4,73 | 6,78 |
-| `surface.raise.hovered` | `icon.critical` | 3 | 4,45 | 5,66 |
-| `surface.raise.pressed` | `icon.critical` | 3 | 4,30 | 4,07 |
-| `surface.raise.default` | `icon.information` | 3 | 4,58 | 7,36 |
-| `surface.raise.hovered` | `icon.information` | 3 | 4,31 | 6,15 |
-| `surface.raise.pressed` | `icon.information` | 3 | 4,17 | 4,42 |
-| `surface.raise.default` | `border.focused.default` | 3 | 4,03 | 6,02 |
-| `surface.raise.hovered` | `border.focused.default` | 3 | 3,79 | 5,03 |
-| `surface.raise.pressed` | `border.focused.default` | 3 | 3,66 | 3,62 |
-| `surface.overlay.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 14,04 |
-| `surface.overlay.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 8,10 |
-| `surface.overlay.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 5,42 |
-| `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 8,06 |
-| `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 8,69 |
-| `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 5,37 |
-| `surface.overlay.default` | `text.information.bold.default` | 4,5 | 6,36 | 6,50 |
-| `surface.overlay.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,92 |
-| `surface.overlay.default` | `text.selected.default` | 4,5 | 7,19 | 11,14 |
-| `surface.overlay.default` | `icon.neutral.bold` | 3 | 7,42 | 12,69 |
-| `surface.overlay.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,42 |
-| `surface.overlay.default` | `icon.success` | 3 | 5,54 | 8,06 |
-| `surface.overlay.default` | `icon.warning` | 3 | 5,93 | 10,75 |
-| `surface.overlay.default` | `icon.critical` | 3 | 4,73 | 7,78 |
-| `surface.overlay.default` | `icon.information` | 3 | 4,58 | 8,45 |
-| `surface.overlay.default` | `border.focused.default` | 3 | 4,03 | 6,92 |
+| `surface.raise.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 14,04 |
+| `surface.raise.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 12,22 |
+| `surface.raise.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 9,92 |
+| `surface.raise.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 8,10 |
+| `surface.raise.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 7,05 |
+| `surface.raise.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 5,72 |
+| `surface.raise.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 5,42 |
+| `surface.raise.hovered` | `text.neutral.subtlest.default` | 4,5 | 5,26 | 4,72 |
+| `surface.raise.pressed` | `text.neutral.subtlest.default` | 4,5 | 5,08 | 3,83 ✗ |
+| `surface.raise.default` | `text.success.bold.default` | 4,5 | 5,54 | 8,06 |
+| `surface.raise.hovered` | `text.success.bold.default` | 4,5 | 5,21 | 7,02 |
+| `surface.raise.pressed` | `text.success.bold.default` | 4,5 | 5,03 | 5,69 |
+| `surface.raise.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 8,69 |
+| `surface.raise.hovered` | `text.warning.bold.default` | 4,5 | 3,77 ✗ | 7,56 |
+| `surface.raise.pressed` | `text.warning.bold.default` | 4,5 | 3,64 ✗ | 6,14 |
+| `surface.raise.default` | `text.critical.bold.default` | 4,5 | 6,32 | 5,37 |
+| `surface.raise.hovered` | `text.critical.bold.default` | 4,5 | 5,95 | 4,67 |
+| `surface.raise.pressed` | `text.critical.bold.default` | 4,5 | 5,74 | 3,79 ✗ |
+| `surface.raise.default` | `text.information.bold.default` | 4,5 | 6,36 | 6,50 |
+| `surface.raise.hovered` | `text.information.bold.default` | 4,5 | 5,99 | 5,66 |
+| `surface.raise.pressed` | `text.information.bold.default` | 4,5 | 5,79 | 4,59 |
+| `surface.raise.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,92 |
+| `surface.raise.hovered` | `text.comete.primary.bold.default` | 4,5 | 5,02 | 6,02 |
+| `surface.raise.pressed` | `text.comete.primary.bold.default` | 4,5 | 4,85 | 4,89 |
+| `surface.raise.default` | `text.selected.default` | 4,5 | 7,19 | 11,14 |
+| `surface.raise.hovered` | `text.selected.default` | 4,5 | 6,77 | 9,70 |
+| `surface.raise.pressed` | `text.selected.default` | 4,5 | 6,54 | 7,87 |
+| `surface.raise.default` | `icon.neutral.bold` | 3 | 7,42 | 12,69 |
+| `surface.raise.hovered` | `icon.neutral.bold` | 3 | 6,99 | 11,05 |
+| `surface.raise.pressed` | `icon.neutral.bold` | 3 | 6,75 | 8,97 |
+| `surface.raise.default` | `icon.neutral.subtle` | 3 | 5,58 | 5,42 |
+| `surface.raise.hovered` | `icon.neutral.subtle` | 3 | 5,26 | 4,72 |
+| `surface.raise.pressed` | `icon.neutral.subtle` | 3 | 5,08 | 3,83 |
+| `surface.raise.default` | `icon.success` | 3 | 5,54 | 8,06 |
+| `surface.raise.hovered` | `icon.success` | 3 | 5,21 | 7,02 |
+| `surface.raise.pressed` | `icon.success` | 3 | 5,03 | 5,69 |
+| `surface.raise.default` | `icon.warning` | 3 | 5,93 | 10,75 |
+| `surface.raise.hovered` | `icon.warning` | 3 | 5,59 | 9,36 |
+| `surface.raise.pressed` | `icon.warning` | 3 | 5,39 | 7,59 |
+| `surface.raise.default` | `icon.critical` | 3 | 4,73 | 7,78 |
+| `surface.raise.hovered` | `icon.critical` | 3 | 4,45 | 6,78 |
+| `surface.raise.pressed` | `icon.critical` | 3 | 4,30 | 5,50 |
+| `surface.raise.default` | `icon.information` | 3 | 4,58 | 8,45 |
+| `surface.raise.hovered` | `icon.information` | 3 | 4,31 | 7,36 |
+| `surface.raise.pressed` | `icon.information` | 3 | 4,17 | 5,97 |
+| `surface.raise.default` | `border.focused.default` | 3 | 4,03 | 6,92 |
+| `surface.raise.hovered` | `border.focused.default` | 3 | 3,79 | 6,02 |
+| `surface.raise.pressed` | `border.focused.default` | 3 | 3,66 | 4,89 |
+| `surface.overlay.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 12,22 |
+| `surface.overlay.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 7,05 |
+| `surface.overlay.default` | `text.neutral.subtlest.default` | 4,5 | 5,58 | 4,72 |
+| `surface.overlay.default` | `text.success.bold.default` | 4,5 | 5,54 | 7,02 |
+| `surface.overlay.default` | `text.warning.bold.default` | 4,5 | 4,01 ✗ | 7,56 |
+| `surface.overlay.default` | `text.critical.bold.default` | 4,5 | 6,32 | 4,67 |
+| `surface.overlay.default` | `text.information.bold.default` | 4,5 | 6,36 | 5,66 |
+| `surface.overlay.default` | `text.comete.primary.bold.default` | 4,5 | 5,34 | 6,02 |
+| `surface.overlay.default` | `text.selected.default` | 4,5 | 7,19 | 9,70 |
+| `surface.overlay.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
+| `surface.overlay.default` | `icon.neutral.subtle` | 3 | 5,58 | 4,72 |
+| `surface.overlay.default` | `icon.success` | 3 | 5,54 | 7,02 |
+| `surface.overlay.default` | `icon.warning` | 3 | 5,93 | 9,36 |
+| `surface.overlay.default` | `icon.critical` | 3 | 4,73 | 6,78 |
+| `surface.overlay.default` | `icon.information` | 3 | 4,58 | 7,36 |
+| `surface.overlay.default` | `border.focused.default` | 3 | 4,03 | 6,02 |
 | `avatar.color.neutral.background.default` | `avatar.color.neutral.text` | 4,5 | 12,34 | 8,59 |
 | `avatar.color.neutral.background.hovered` | `avatar.color.neutral.text` | 4,5 | 10,67 | 6,97 |
 | `avatar.color.neutral.background.pressed` | `avatar.color.neutral.text` | 4,5 | 7,88 | 5,25 |
@@ -3229,7 +3230,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `banner.color.information.background` | `banner.color.information.icon` | 3 | 4,58 | 4,58 |
 | `bottom-nav.color.background` | `bottom-nav.color.item.label.default` | 4,5 | 7,42 | 9,13 |
 | `bottom-nav.color.background` | `bottom-nav.color.item.label.selected` | 4,5 | 7,19 | 12,55 |
-| `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 3,94 | 4,27 |
+| `bottom-nav.color.background` | `bottom-nav.color.item.icon.default` | 3 | 5,58 | 6,11 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.label.selected` | 4,5 | 6,06 | 8,92 |
 | `bottom-nav.color.item.background.selected` | `bottom-nav.color.item.icon.selected` | 3 | 3,39 | 7,35 |
 | `bottom-nav.color.action.background` | `bottom-nav.color.action.icon` | 3 | 5,34 | 5,34 |
@@ -3350,15 +3351,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.icon` | 3 | 6,66 | 6,66 |
 | `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.icon` | 3 | 8,78 | 4,71 |
 | `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.icon` | 3 | 10,30 | 3,15 |
-| `card.color.raised.surface.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 12,22 |
-| `card.color.raised.surface.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 10,22 |
-| `card.color.raised.surface.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 7,34 |
-| `card.color.raised.surface.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 7,05 |
-| `card.color.raised.surface.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 5,89 |
-| `card.color.raised.surface.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 4,24 ✗ |
-| `card.color.raised.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 11,05 |
-| `card.color.raised.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 9,24 |
-| `card.color.raised.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 6,64 |
+| `card.color.raised.surface.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 14,04 |
+| `card.color.raised.surface.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 12,22 |
+| `card.color.raised.surface.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 9,92 |
+| `card.color.raised.surface.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 8,10 |
+| `card.color.raised.surface.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 7,05 |
+| `card.color.raised.surface.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 5,72 |
+| `card.color.raised.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 12,69 |
+| `card.color.raised.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 11,05 |
+| `card.color.raised.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 8,97 |
 | `card.color.subtle.neutral.background.default` | `text.neutral.boldest.default` | 4,5 | 13,65 | 9,98 |
 | `card.color.subtle.neutral.background.hovered` | `text.neutral.boldest.default` | 4,5 | 12,34 | 8,59 |
 | `card.color.subtle.neutral.background.pressed` | `text.neutral.boldest.default` | 4,5 | 10,67 | 6,97 |
@@ -3482,7 +3483,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
 | `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 
-## Dépréciés (156)
+## Dépréciés (157)
 
 | Token | CSS | Raison et remplaçant |
 |---|---|---|
@@ -3612,6 +3613,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `text.on-dark-surface.comete.boldest.hovered` | `--text-on-dark-surface-comete-boldest-hovered` | Remplacé par `text.on-dark-surface.comete.primary.boldest.hovered` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `text.on-dark-surface.comete.boldest.pressed` | `--text-on-dark-surface-comete-boldest-pressed` | Remplacé par `text.on-dark-surface.comete.primary.boldest.pressed` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `border.neutral` | `--border-neutral` | Remplacé par `border.neutral.boldest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
+| `border.surface.overlay` | `--border-surface-overlay` | Remplacé par `border.surface.overlay-outer` (contour double des calques, tokens 0.83.0). Supprimé quand le DS et les apps auront migré. |
 | `border.default` | `--border-default` | Remplacé par `border.neutral.subtle` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `border.subtle` | `--border-subtle` | Remplacé par `border.neutral.subtlest` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |
 | `border.bold` | `--border-bold` | Remplacé par `border.neutral.bold` (renommage, tokens 0.52.0). Supprimé quand le DS et les apps auront migré. |

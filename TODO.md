@@ -4,6 +4,18 @@
 
 
 
+## Écarts de valeurs Figma ↔ code, relevé du 2026-12-09 (0.82.0)
+
+Comparaison de chaque variable Figma (valeur résolue et premier alias, clair et sombre) avec `build/tokens.flat.json` : 1 764 identiques. Corrigé dans Figma le jour même : `page-bar/border-width/compact` et `side-nav/border-width/surface` aliasent `border-width/default` (décision du 2026-12-03), `page-bar/color/subtitle` a sa syntaxe de code.
+
+- [ ] **Surfaces sombres** (Figma modifié après la 0.82.0) : `surface.raise.default` Figma `dark-grey/solid/200`, code `dark-grey.solid.300`. `surface.overlay.default` Figma `300`, code `200` (inversés). `surface.raise.hovered` Figma `dark-grey/solid/300`, code `grey.solid.900`. `surface.raise.pressed` Figma `dark-grey/solid/400`, code `grey.solid.800`. Suivent : `card.color.raised.surface.*`, `drawer.color.surface`.
+- [ ] **`border.comete.primary.bold` et `border.brand.bold` en clair** : Figma `comete/blue/700`, code `comete.blue.900` (déjà relevé, à confirmer). Suivent : Button outlined comete et brand, Card outlined.
+- [ ] **`page.spacing.gutter.mobile`** : Figma `space200` (16), code `space150` (12).
+- [ ] **`bottom-nav.color.item.icon.default`** : Figma `icon/neutral/subtle`, code `icon.neutral.subtlest`.
+- [ ] **Dépréciés encore présents dans `semantics` avec syntaxe de code** : `background.disabled.default`, `border.disabled`, `text.disabled`, `icon.disabled`, `text.link.default`, `surface.overlay.{critical,success,information,warning,accent.*}`. À supprimer de Figma quand plus aucun nœud ne les lie.
+- [ ] **10 variables `DEPRECATED-*` de `semantics` sans syntaxe de code** (`border/success`, `skeleton/default`…) : même traitement.
+- Écarts de forme seulement : alpha arrondi différemment (`white-30`, `black-30`, `white-90`, `black-90` : 0,3 donne 4c ou 4d), opacités en pourcentage et durées en texte dans Figma, élévations en chaîne de noms d’ombres.
+
 ## Thème de bloc, suites de la 0.76.0 (2026-12-05)
 
 - ~~**Variables Figma à créer**~~ : `background/skeleton/default`, `background/scrollbar/default`, `background/scrollbar/hovered`, `background/scroll-shadow/default` créées dans la collection `semantics`. Reste à publier la bibliothèque Figma.

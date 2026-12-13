@@ -1133,6 +1133,7 @@
  "--icon-subtlest": "0.14.0",
  "--icon-success": "0.14.0",
  "--icon-warning": "0.14.0",
+ "--icon-warning-subtle": "0.85.0",
  "--illustration-backdrop-color-surface": "0.70.0",
  "--illustration-device-color-background": "0.70.0",
  "--illustration-object-color-bold-background": "0.70.0",

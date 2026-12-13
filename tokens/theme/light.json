@@ -6183,9 +6183,16 @@
       "$description": "Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé."
     },
     "warning": {
-      "$type": "color",
-      "$value": "{orange.800}",
-      "$description": "Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé."
+      "$root": {
+        "$type": "color",
+        "$value": "{orange.800}",
+        "$description": "Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé."
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{orange.400}",
+        "$description": "Accent d’une icône duotone avertissement, posé à côté d’un tracé neutre qui porte la forme. Exemple : accent de l’icône Edit en duotone. Pas pour une icône seule, prendre icon.warning."
+      }
     },
     "critical": {
       "$type": "color",

@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.84.0",
+ "version": "0.85.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1238,6 +1238,7 @@
   "iconSelected": 14974508,
   "iconSuccess": 5076992,
   "iconWarning": 1068956,
+  "iconWarningSubtle": 3783166,
   "iconCritical": 2171361,
   "iconInformation": 14185984,
   "iconAccentPurple": 13000046,
@@ -8333,6 +8334,11 @@
   },
   {
    "name": "iconWarning",
+   "type": "color",
+   "tier": "theme"
+  },
+  {
+   "name": "iconWarningSubtle",
    "type": "color",
    "tier": "theme"
   },

@@ -1299,6 +1299,7 @@
   --icon-selected: #2c7ee4; /** Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected. */
   --icon-success: #00784d; /** Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. */
   --icon-warning: #9c4f10; /** Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé. */
+  --icon-warning-subtle: #feb939; /** Accent d’une icône duotone avertissement, posé à côté d’un tracé neutre qui porte la forme. Exemple : accent de l’icône Edit en duotone. Pas pour une icône seule, prendre icon.warning. */
   --icon-critical: #e12121; /** Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l’information : l’accompagner d’un libellé. */
   --icon-information: #0076d8; /** Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé. */
   --icon-accent-purple: #6e5dc6; /** Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. */
@@ -2234,6 +2235,7 @@
   --icon-selected: #97d2f9; /** Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected. */
   --icon-success: #2fd88e; /** Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. */
   --icon-warning: #ffd672; /** Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé. */
+  --icon-warning-subtle: #feb939; /** Accent d’une icône duotone avertissement, posé à côté d’un tracé neutre qui porte la forme. Exemple : accent de l’icône Edit en duotone. Pas pour une icône seule, prendre icon.warning. */
   --icon-critical: #ffa2a2; /** Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l’information : l’accompagner d’un libellé. */
   --icon-information: #71cdff; /** Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé. */
   --icon-accent-purple: #b5b8ec; /** Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. */
@@ -3170,6 +3172,7 @@
     --icon-selected: #97d2f9; /** Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected. */
     --icon-success: #2fd88e; /** Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. */
     --icon-warning: #ffd672; /** Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé. */
+    --icon-warning-subtle: #feb939; /** Accent d’une icône duotone avertissement, posé à côté d’un tracé neutre qui porte la forme. Exemple : accent de l’icône Edit en duotone. Pas pour une icône seule, prendre icon.warning. */
     --icon-critical: #ffa2a2; /** Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l’information : l’accompagner d’un libellé. */
     --icon-information: #71cdff; /** Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé. */
     --icon-accent-purple: #b5b8ec; /** Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. */

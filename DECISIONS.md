@@ -805,3 +805,9 @@ Contexte : Axel demande de traiter le Popover (tokens de composant, arrondis con
 - `background.scroll-shadow.default` sombre passe sur `black.100` (au lieu de `dark-grey.solid.100`). L’encre doit rester plus sombre que toute surface sombre, page comprise, depuis que la page vaut `dark-grey.solid.100`. Avec le mélange à 65 % du DS, l’écart reste de l’ordre de celui du clair.
 - `page.spacing.gutter.mobile` passe sur `Space200` (16 px), comme Figma.
 
+
+## 2026-12-13 : niveau `subtle` des couleurs d’icône de statut (0.85.0)
+
+- **Décision** : les rôles de statut des icônes peuvent avoir un niveau `subtle`, réservé à l’accent d’une icône duotone. Le niveau actuel (`icon.warning`, etc.) reste celui d’une icône seule, lisible à 3:1. Premier token : `icon.warning.subtle` (même teinte que `background.warning.bold.default`, dans les deux thèmes).
+- **Contexte** : l’accent jaune de l’icône Edit était lié à un token de fond. Pas de déclinaison subtlest à boldest : une quarantaine de tokens sans usage. Les autres rôles (`success`, `critical`, `information`) recevront leur `subtle` au premier besoin.
+- **Conséquence** : `icon.warning` devient un groupe (`$root` + `subtle`). Le nom CSS `--icon-warning` ne change pas, les références JSON s’écrivent `{icon.warning.$root}`. Variable Figma `icon/warning/subtle` créée (VariableID:22124:11).

@@ -1,10 +1,10 @@
-# Tokens Comète 0.84.0
+# Tokens Comète 0.85.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
 > Pour un usage programmatique, lire `build/tokens.flat.json` (même contenu, plus l'alias direct).
 
-## Sémantiques (773)
+## Sémantiques (774)
 
 ### background
 
@@ -832,6 +832,7 @@ Couleurs d’icône, pendants des familles de texte. Une icône de statut s’ac
 | `icon.selected` | `--icon-selected` | `#2c7ee4` | `#97d2f9` | Icône de l’élément sélectionné, aux côtés de text.selected.default. Exemples : item de List, BottomNav, Avatar selected. |
 | `icon.success` | `--icon-success` | `#00784d` | `#2fd88e` | Icône de statut succès, pour une réussite ou un statut validé. Exemples : Banner, SectionMessage, Tag success. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.warning` | `--icon-warning` | `#9c4f10` | `#ffd672` | Icône de statut avertissement, pour un point d’attention non bloquant. Exemples : Banner, SectionMessage, Tag warning. Ne porte pas seule l’information : l’accompagner d’un libellé. |
+| `icon.warning.subtle` | `--icon-warning-subtle` | `#feb939` | = | Accent d’une icône duotone avertissement, posé à côté d’un tracé neutre qui porte la forme. Exemple : accent de l’icône Edit en duotone. Pas pour une icône seule, prendre icon.warning. |
 | `icon.critical` | `--icon-critical` | `#e12121` | `#ffa2a2` | Icône de statut critique, pour une erreur, un danger ou une action destructrice. Exemples : Banner, SectionMessage, Tag critical. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.information` | `--icon-information` | `#0076d8` | `#71cdff` | Icône de statut information, pour une information neutre ou une aide. Exemples : Banner, SectionMessage, Tag information. Ne porte pas seule l’information : l’accompagner d’un libellé. |
 | `icon.accent.purple` | `--icon-accent-purple` | `#6e5dc6` | `#b5b8ec` | Icône de l’accent purple, catégorielle, sans sens de statut. Exemples : Avatar et IconTile purple. |

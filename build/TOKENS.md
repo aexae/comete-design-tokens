@@ -1,4 +1,4 @@
-# Tokens Comète 0.85.0
+# Tokens Comète 0.86.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (735)
+## Composants (739)
 
 ### autosave-indicator
 
@@ -1747,6 +1747,17 @@ Tokens du Spinner : tailles et couleurs.
 | `spinner.color.inverted` | `--spinner-color-inverted` | `#f7f8f8` | `#374043` | Spinner sur fond foncé (appearance inverted) |
 | `spinner.color.comete.light` | `--spinner-color-comete-light` | `#fff146` | = | Dégradé comète, pointe de la queue (repris du logo) |
 | `spinner.color.comete.dark` | `--spinner-color-comete-dark` | `#f8bf01` | = | Dégradé comète, tête (repris du logo) |
+
+### spotlight
+
+Met en lumière un élément avec une bulle explicative, pour l’onboarding ou la découverte d’une fonctionnalité. Sa carte reprend la surface du popover.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `spotlight.pulse.color` | `--spotlight-pulse-color` | `#2c7ee4` | `#66b8f4` | Trait de la pulsation qui entoure la cible du spotlight pour attirer le regard. Pas pour l’anneau de focus d’un contrôle (utiliser border.focused.default). |
+| `spotlight.pulse.duration` | `--spotlight-pulse-duration` | `2000ms` | = | Période de la pulsation autour de la cible du spotlight, répétée tant qu’il reste ouvert. Lente pour attirer le regard sans distraire. |
+| `spotlight.pulse.width` | `--spotlight-pulse-width` | `2px` | = | Épaisseur du trait de la pulsation au repos. Il double au plus fort de la pulsation. |
+| `spotlight.size.width` | `--spotlight-size-width` | `400px` | = | Largeur de la carte du spotlight, assez large pour un titre, deux ou trois lignes d’explication et les boutons du tour. La prop width la remplace. |
 
 ## Primitives (391)
 

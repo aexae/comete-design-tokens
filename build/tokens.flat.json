@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.85.0",
- "count": 2057,
+ "version": "0.86.0",
+ "count": 2061,
  "groups": [
   {
    "path": "background",
@@ -686,6 +686,12 @@
    "tier": "component",
    "description": "Tokens du Spinner : tailles et couleurs.",
    "since": "0.23.0"
+  },
+  {
+   "path": "spotlight",
+   "tier": "component",
+   "description": "Met en lumière un élément avec une bulle explicative, pour l’onboarding ou la découverte d’une fonctionnalité. Sa carte reprend la surface du popover.",
+   "since": "0.86.0"
   }
  ],
  "tokens": [
@@ -26517,6 +26523,54 @@
    "description": "Dégradé comète, tête (repris du logo)",
    "deprecated": null,
    "since": "0.23.0"
+  },
+  {
+   "path": "spotlight.pulse.color",
+   "css": "--spotlight-pulse-color",
+   "tier": "component",
+   "type": "color",
+   "light": "#2c7ee4",
+   "dark": "#66b8f4",
+   "alias": "border.focused.default",
+   "description": "Trait de la pulsation qui entoure la cible du spotlight pour attirer le regard. Pas pour l’anneau de focus d’un contrôle (utiliser border.focused.default).",
+   "deprecated": null,
+   "since": "0.86.0"
+  },
+  {
+   "path": "spotlight.pulse.duration",
+   "css": "--spotlight-pulse-duration",
+   "tier": "component",
+   "type": "duration",
+   "light": "2000ms",
+   "dark": "2000ms",
+   "alias": null,
+   "description": "Période de la pulsation autour de la cible du spotlight, répétée tant qu’il reste ouvert. Lente pour attirer le regard sans distraire.",
+   "deprecated": null,
+   "since": "0.86.0"
+  },
+  {
+   "path": "spotlight.pulse.width",
+   "css": "--spotlight-pulse-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "2px",
+   "dark": "2px",
+   "alias": "border-width.focused",
+   "description": "Épaisseur du trait de la pulsation au repos. Il double au plus fort de la pulsation.",
+   "deprecated": null,
+   "since": "0.86.0"
+  },
+  {
+   "path": "spotlight.size.width",
+   "css": "--spotlight-size-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "400px",
+   "dark": "400px",
+   "alias": null,
+   "description": "Largeur de la carte du spotlight, assez large pour un titre, deux ou trois lignes d’explication et les boutons du tour. La prop width la remplace.",
+   "deprecated": null,
+   "since": "0.86.0"
   }
  ],
  "contrast": [

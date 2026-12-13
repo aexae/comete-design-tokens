@@ -3243,6 +3243,8 @@
   --popover-size-min-width: 240px; /** Largeur minimale du popover, pour qu’un contenu court ne donne pas un panneau étriqué. */
   --side-nav-size-header-min-height: 72px; /** Hauteur minimale de l’en-tête. */
   --side-nav-size-width: 240px; /** Largeur du panneau déployé. */
+  --spotlight-pulse-duration: 2000ms; /** Période de la pulsation autour de la cible du spotlight, répétée tant qu’il reste ouvert. Lente pour attirer le regard sans distraire. */
+  --spotlight-size-width: 400px; /** Largeur de la carte du spotlight, assez large pour un titre, deux ou trois lignes d’explication et les boutons du tour. La prop width la remplace. */
   --avatar-group-border-width-xsmall: var(--size0125); /** Anneau de séparation des avatars xsmall empilés (couleur du conteneur, prop borderColor) */
   --avatar-group-border-width-small: var(--size0125); /** Anneau de séparation des avatars small empilés (couleur du conteneur, prop borderColor) */
   --avatar-group-border-width-medium: var(--size025); /** Anneau de séparation des avatars medium empilés (couleur du conteneur, prop borderColor) */
@@ -3947,6 +3949,8 @@
   --spinner-color-inverted: var(--icon-inverted); /** Spinner sur fond foncé (appearance inverted) */
   --spinner-color-comete-light: var(--logo-comete-gradient-light); /** Dégradé comète, pointe de la queue (repris du logo) */
   --spinner-color-comete-dark: var(--logo-comete-gradient-dark); /** Dégradé comète, tête (repris du logo) */
+  --spotlight-pulse-color: var(--border-focused-default); /** Trait de la pulsation qui entoure la cible du spotlight pour attirer le regard. Pas pour l’anneau de focus d’un contrôle (utiliser border.focused.default). */
+  --spotlight-pulse-width: var(--border-width-focused); /** Épaisseur du trait de la pulsation au repos. Il double au plus fort de la pulsation. */
   --bottom-nav-color-action-cradle: var(--bottom-nav-color-background); /** Anneau (cradle) autour de la moitié haute du bouton d’action */
   --button-spacing-compact-padding-x: var(--control-padding-x-compact); /** Marge intérieure horizontale du bouton en densité compact. */
   --button-spacing-default-padding-x: var(--control-padding-x-default); /** Marge intérieure horizontale du bouton en densité default. */

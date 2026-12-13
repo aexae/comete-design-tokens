@@ -103,6 +103,7 @@ const COMPONENTS = new Set([
   "badge",
   "drawer",
   "popover",
+  "spotlight",
 ]);
 const isComponentToken = (token: { path: string[] }) => COMPONENTS.has(token.path[0] ?? "");
 const componentSD = new StyleDictionary({

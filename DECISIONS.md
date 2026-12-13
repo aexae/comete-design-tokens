@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-13 — famille `spotlight` (0.86.0)
+
+- **Décision** (Axel, option « tokens spotlight.* ») : la largeur de la carte du Spotlight et la période de sa pulsation deviennent des tokens de composant, plutôt que des multiples écrits en dur de `size` ou de `duration` (`duration.slower` plafonne bien en dessous de la période voulue).
+- `spotlight.pulse.color` et `spotlight.pulse.width` aliasent `border.focused.default` et `border-width.focused` : la pulsation garde l’apparence d’un anneau de focus, avec ses propres tokens pour que Figma s’y lie.
+- La carte n’a pas de token de surface : elle reprend ceux du popover (`popover.*`).
+
 ## 2026-12-07 — `drawer.radius.side` retiré (0.81.0)
 
 - **Décision** (Axel, « je ne vois aucun radius en horizontal et c’est mieux, on reste à 0 ») : les drawers left et right n’ont aucun coin arrondi. `drawer.radius.side` est retiré sans dépréciation (publié la veille, seul le DS l’utilisait). `drawer.radius.bottom` garde ses 16 px.

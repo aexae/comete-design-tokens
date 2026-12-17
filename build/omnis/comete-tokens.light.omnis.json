@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.86.0",
+ "version": "0.87.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1470,6 +1470,7 @@
   "bottomNavSpacingPaddingBottom": 24,
   "bottomNavSpacingPaddingTop": 4,
   "bottomNavSpacingPaddingX": 12,
+  "buttonGroupSpacingGap": 8,
   "buttonColorContainedNeutralTextDefault": 2894373,
   "buttonColorContainedNeutralBackgroundDefault": 15658474,
   "buttonColorContainedNeutralBackgroundHovered": 14671576,
@@ -9497,6 +9498,11 @@
   },
   {
    "name": "bottomNavSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "buttonGroupSpacingGap",
    "type": "dimension",
    "tier": "component"
   },

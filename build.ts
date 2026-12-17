@@ -86,6 +86,7 @@ for (const theme of ["light", "dark"]) {
 // pour qu'ils héritent automatiquement du thème via les variables sémantiques.
 const COMPONENTS = new Set([
   "button",
+  "button-group",
   "spinner",
   "avatar",
   "avatar-group",

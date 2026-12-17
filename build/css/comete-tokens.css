@@ -3455,6 +3455,7 @@
   --bottom-nav-spacing-padding-bottom: var(--space300); /** Marge intérieure basse de la barre, réserve la zone du home indicator iOS */
   --bottom-nav-spacing-padding-top: var(--space050); /** Marge intérieure haute de la barre */
   --bottom-nav-spacing-padding-x: var(--space150); /** Marges intérieures gauche et droite de la barre */
+  --button-group-spacing-gap: var(--space100); /** Écart entre les boutons d’un groupe, en rangée comme en pile. Exemples : Annuler et Enregistrer dans un pied de drawer, de dialogue ou de formulaire. Toute rangée de boutons passe par ButtonGroup plutôt que par un écart posé à la main. */
   --button-color-contained-neutral-text-default: var(--text-neutral-boldest-default); /** Texte au repos du bouton contained neutral. */
   --button-color-contained-neutral-background-default: var(--background-neutral-subtle-default); /** Fond au repos du bouton contained neutral. Texte en button.color.contained.neutral.text.default. */
   --button-color-contained-neutral-background-hovered: var(--background-neutral-subtle-hovered); /** État survolé de button.color.contained.neutral.background.default. */

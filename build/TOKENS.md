@@ -1,4 +1,4 @@
-# Tokens Comète 0.86.0
+# Tokens Comète 0.87.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (739)
+## Composants (740)
 
 ### autosave-indicator
 
@@ -1120,6 +1120,14 @@ Tokens de la BottomNav, barre de navigation mobile, et de son bouton d’action 
 | `bottom-nav.spacing.padding-bottom` | `--bottom-nav-spacing-padding-bottom` | `24px` | = | Marge intérieure basse de la barre, réserve la zone du home indicator iOS |
 | `bottom-nav.spacing.padding-top` | `--bottom-nav-spacing-padding-top` | `4px` | = | Marge intérieure haute de la barre |
 | `bottom-nav.spacing.padding-x` | `--bottom-nav-spacing-padding-x` | `12px` | = | Marges intérieures gauche et droite de la barre |
+
+### button-group
+
+Aligne de 2 à 4 boutons liés, comme les actions d’un pied de formulaire, de dialogue ou de drawer.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `button-group.spacing.gap` | `--button-group-spacing-gap` | `8px` | = | Écart entre les boutons d’un groupe, en rangée comme en pile. Exemples : Annuler et Enregistrer dans un pied de drawer, de dialogue ou de formulaire. Toute rangée de boutons passe par ButtonGroup plutôt que par un écart posé à la main. |
 
 ### button
 

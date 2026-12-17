@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.86.0",
- "count": 2061,
+ "version": "0.87.0",
+ "count": 2062,
  "groups": [
   {
    "path": "background",
@@ -626,6 +626,12 @@
    "tier": "component",
    "description": "Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons par densité, focus, sélection, opacité désactivée.",
    "since": "0.20.0"
+  },
+  {
+   "path": "button-group",
+   "tier": "component",
+   "description": "Aligne de 2 à 4 boutons liés, comme les actions d’un pied de formulaire, de dialogue ou de drawer.",
+   "since": "0.87.0"
   },
   {
    "path": "card",
@@ -19609,6 +19615,18 @@
    "description": "Marges intérieures gauche et droite de la barre",
    "deprecated": null,
    "since": "0.31.0"
+  },
+  {
+   "path": "button-group.spacing.gap",
+   "css": "--button-group-spacing-gap",
+   "tier": "component",
+   "type": "dimension",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
+   "description": "Écart entre les boutons d’un groupe, en rangée comme en pile. Exemples : Annuler et Enregistrer dans un pied de drawer, de dialogue ou de formulaire. Toute rangée de boutons passe par ButtonGroup plutôt que par un écart posé à la main.",
+   "deprecated": null,
+   "since": "0.87.0"
   },
   {
    "path": "button.color.contained.neutral.text.default",

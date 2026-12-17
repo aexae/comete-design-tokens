@@ -2,6 +2,11 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-17 — famille `button-group` (0.87.0)
+
+- **Décision** (Axel) : l’écart entre les boutons d’un groupe devient `button-group.spacing.gap`, pour standardiser toute rangée de boutons et éviter qu’un développeur improvise un écart. Il aliase `Space100`, l’écart déjà utilisé par le DS et par Figma.
+- Les pieds de Drawer, de ModalDialog et du Spotlight posent aujourd’hui leur propre écart. Ils passent par ButtonGroup côté DS (Drawer d’abord, les autres suivent).
+
 ## 2026-12-13 — famille `spotlight` (0.86.0)
 
 - **Décision** (Axel, option « tokens spotlight.* ») : la largeur de la carte du Spotlight et la période de sa pulsation deviennent des tokens de composant, plutôt que des multiples écrits en dur de `size` ou de `duration` (`duration.slower` plafonne bien en dessous de la période voulue).

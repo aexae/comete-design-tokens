@@ -772,6 +772,7 @@
  "--button-color-subtle-warning-background-hovered": "0.24.0",
  "--button-color-subtle-warning-background-pressed": "0.24.0",
  "--button-color-subtle-warning-text-default": "0.24.0",
+ "--button-group-spacing-gap": "0.87.0",
  "--button-opacity-disabled": "0.24.0",
  "--button-radius-compact": "0.24.0",
  "--button-radius-default": "0.24.0",

@@ -3233,6 +3233,8 @@
   --avatar-group-spacing-overlap-xlarge: -16px; /** Chevauchement des avatars xlarge empilés, en marge négative proportionnelle au diamètre. */
   --avatar-group-spacing-overlap-xxlarge: -24px; /** Chevauchement des avatars xxlarge empilés, en marge négative proportionnelle au diamètre. */
   --avatar-group-spacing-overlap-xxxlarge: -32px; /** Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. */
+  --calendar-size-min-width: 280px; /** Largeur minimale d’un calendrier, pour que la grille des jours garde des cellules confortables quel que soit le mois affiché. */
+  --calendar-time-size-max-height: 240px; /** Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile. */
   --drawer-size-medium: 480px; /** Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. */
   --drawer-size-narrow: 320px; /** Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. */
   --drawer-size-wide: 640px; /** Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. */
@@ -3280,6 +3282,11 @@
   --bottom-nav-size-action-offset: var(--size175); /** Dépassement du bouton d’action au-dessus du bord haut de la barre */
   --bottom-nav-size-item-icon: var(--size300); /** Icône d’un item */
   --button-opacity-disabled: var(--opacity-disabled); /** Opacité du bouton désactivé (couleur conservée, estompée) */
+  --calendar-cell-size-default: var(--size400); /** Hauteur d’une cellule de date et d’une ligne de semaine. */
+  --calendar-cell-size-large: var(--size600); /** Hauteur d’une cellule de mois ou d’année, plus haute que celle d’une date car la grille a moins de lignes. */
+  --calendar-size-min-height: var(--size3200); /** Hauteur minimale d’un calendrier, pour qu’il ne saute pas en passant d’un mois de quatre semaines à un mois de six. */
+  --calendar-time-option-size-min-height: var(--size400); /** Hauteur minimale d’un créneau horaire, alignée sur une option de Select. */
+  --calendar-today-size-indicator: var(--size050); /** Épaisseur du trait sous le jour courant et du repère de la semaine en cours. */
   --card-drag-handle-size-icon: var(--size200); /** Taille de l’icône de la poignée de glissement d’une carte. */
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
@@ -3728,6 +3735,33 @@
   --button-spacing-default-padding-y: var(--space050); /** Marge intérieure verticale du bouton en densité default. */
   --button-spacing-touch-gap: var(--space050); /** Espace entre l’icône et le libellé du bouton en densité touch. */
   --button-spacing-touch-padding-y: var(--space100); /** Marge intérieure verticale du bouton en densité touch. */
+  --calendar-cell-color-background-hovered: var(--background-neutral-subtle-hovered); /** Fond d’une cellule ou d’une ligne de semaine survolée, non sélectionnée. */
+  --calendar-cell-color-background-pressed: var(--background-neutral-subtle-pressed); /** Fond d’une cellule ou d’une ligne de semaine pendant le clic. */
+  --calendar-cell-color-background-range-edge: var(--background-selected-bold-default); /** Fond plein du début et de la fin d’une plage sélectionnée, qui marque ses bornes. À combiner avec calendar.cell.color.text.range-edge. */
+  --calendar-cell-color-background-range-middle: var(--background-selected-subtle-default); /** Fond des cellules comprises entre le début et la fin d’une plage, en bande continue. */
+  --calendar-cell-color-background-selected: var(--background-selected-subtle-default); /** Fond de la date, du mois, de l’année ou de la semaine choisie, hors plage. */
+  --calendar-cell-color-text-default: var(--text-neutral-subtle-default); /** Numéro d’une date, nom d’un mois ou année, au repos. */
+  --calendar-cell-color-text-muted: var(--text-neutral-subtlest-default); /** Date hors du mois affiché ou indisponible, lisible mais en retrait. Une date indisponible est aussi barrée. */
+  --calendar-cell-color-text-range-edge: var(--text-inverted-boldest-default); /** Texte du début et de la fin d’une plage, posé sur calendar.cell.color.background.range-edge. */
+  --calendar-cell-color-text-range-middle: var(--text-neutral-boldest-default); /** Texte des cellules comprises dans une plage, posé sur calendar.cell.color.background.range-middle. */
+  --calendar-cell-color-text-selected: var(--text-selected-default); /** Texte de la cellule choisie, hors plage. À combiner avec calendar.cell.color.background.selected. */
+  --calendar-cell-radius: var(--radius0375); /** Coins d’une cellule de date, de mois ou d’année, et des extrémités d’une plage sélectionnée. */
+  --calendar-dual-spacing-gap: var(--space200); /** Écart entre deux calendriers côte à côte. Exemples : plage de dates sur deux mois, plage de mois sur deux années. */
+  --calendar-heading-color-text: var(--text-neutral-boldest-default); /** Titre de l’en-tête du calendrier, qui nomme la période affichée. Exemples : mois et année, plage d’années. */
+  --calendar-spacing-gap: var(--space050); /** Écart entre l’en-tête de navigation et la grille du calendrier. */
+  --calendar-spacing-padding: var(--space100); /** Marge intérieure du calendrier, autour de l’en-tête et de la grille. */
+  --calendar-time-option-color-background-selected: var(--background-selected-bold-default); /** Fond plein du créneau horaire choisi. */
+  --calendar-time-option-color-background-selected-hovered: var(--background-selected-bold-hovered); /** Fond du créneau horaire choisi, survolé. */
+  --calendar-time-option-color-text-default: var(--text-neutral-boldest-default); /** Heure d’un créneau au repos. */
+  --calendar-time-option-color-text-selected: var(--text-inverted-boldest-default); /** Heure du créneau choisi, posée sur calendar.time.option.color.background.selected. */
+  --calendar-time-option-radius: var(--radius050); /** Coins d’un créneau de la liste horaire. */
+  --calendar-time-option-spacing-padding-x: var(--space150); /** Marge horizontale d’un créneau horaire, alignée sur une option de Select. */
+  --calendar-time-option-spacing-padding-y: var(--space075); /** Marge verticale d’un créneau horaire, alignée sur une option de Select. */
+  --calendar-today-color-indicator: var(--border-selected-default); /** Trait sous le jour courant et repère de la semaine en cours. Pas pour l’anneau de focus (utiliser border.focused.default). */
+  --calendar-today-color-text: var(--text-selected-default); /** Numéro du jour courant, en graisse plus forte, pour le repérer dans la grille. */
+  --calendar-week-color-background-current: var(--background-neutral-subtle-default); /** Fond de la ligne de la semaine en cours, quand elle n’est pas sélectionnée. */
+  --calendar-week-color-divider: var(--border-neutral-subtle); /** Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. */
+  --calendar-weekday-color-text: var(--text-neutral-subtlest-default); /** Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. */
   --card-border-width-default: var(--border-width-default); /** Épaisseur de la bordure de la carte outlined. */
   --card-border-width-selected: var(--border-width-selected); /** Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. */
   --card-color-bold-neutral-background-default: var(--background-neutral-bold-default); /** Fond de la carte bold neutral au repos. Texte en card.color.bold.neutral.text. */
@@ -3860,7 +3894,7 @@
   --drawer-handle-color-background: var(--background-neutral-bold-default); /** Poignée de glissement d’un drawer bottom, qui se tire vers le bas pour le fermer. */
   --drawer-header-spacing-padding-y: var(--space200); /** Marge verticale de l’en-tête du drawer, autour du titre, du bouton retour et du bouton fermer. */
   --drawer-radius-bottom: var(--radius200); /** Coins hauts d’un drawer bottom, les coins collés au bas de l’écran restant droits. Les drawers left et right n’ont aucun coin. Aucun coin en taille full ni sous tablet. */
-  --drawer-spacing-gap: var(--space100); /** Écart entre les éléments de l’en-tête et entre les boutons du pied du drawer. */
+  --drawer-spacing-gap: var(--space100); /** Écart entre les éléments de l’en-tête et du pied du drawer. Les boutons du pied se regroupent dans un ButtonGroup, qui porte leur écart. */
   --drawer-spacing-padding-x: var(--space300); /** Marge horizontale de l’en-tête, du contenu et du pied du drawer. */
   --drawer-stack-spacing-inset: var(--space125); /** Retrait d’un drawer recouvert sur ses bords libres, par niveau d’empilement, pour qu’il dépasse derrière le drawer du dessus. */
   --drawer-subtitle-color-text: var(--text-neutral-subtle-default); /** Sous-titre de l’en-tête du drawer, sous le titre. Exemples : site d’un agent, nombre de résultats filtrés. */

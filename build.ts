@@ -87,6 +87,7 @@ for (const theme of ["light", "dark"]) {
 const COMPONENTS = new Set([
   "button",
   "button-group",
+  "calendar",
   "spinner",
   "avatar",
   "avatar-group",

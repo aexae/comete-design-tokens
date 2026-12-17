@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.87.0",
+ "version": "0.88.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1750,6 +1750,40 @@
   "buttonRadiusDefault": 6,
   "buttonRadiusTouch": 8,
   "buttonOpacityDisabled": 0.38,
+  "calendarCellColorBackgroundHovered": 5986377,
+  "calendarCellColorBackgroundPressed": 7367513,
+  "calendarCellColorBackgroundRangeEdge": 16573377,
+  "calendarCellColorBackgroundRangeMiddle": 6370846,
+  "calendarCellColorBackgroundSelected": 6370846,
+  "calendarCellColorTextDefault": 12894645,
+  "calendarCellColorTextMuted": 10723213,
+  "calendarCellColorTextRangeEdge": 2894373,
+  "calendarCellColorTextRangeMiddle": 16316663,
+  "calendarCellColorTextSelected": 16573377,
+  "calendarCellRadius": 3,
+  "calendarCellSizeDefault": 32,
+  "calendarCellSizeLarge": 48,
+  "calendarDualSpacingGap": 16,
+  "calendarHeadingColorText": 16316663,
+  "calendarSizeMinHeight": 256,
+  "calendarSizeMinWidth": 280,
+  "calendarSpacingGap": 4,
+  "calendarSpacingPadding": 8,
+  "calendarTimeOptionColorBackgroundSelected": 16573377,
+  "calendarTimeOptionColorBackgroundSelectedHovered": 16641756,
+  "calendarTimeOptionColorTextDefault": 16316663,
+  "calendarTimeOptionColorTextSelected": 2894373,
+  "calendarTimeOptionRadius": 4,
+  "calendarTimeOptionSizeMinHeight": 32,
+  "calendarTimeOptionSpacingPaddingX": 12,
+  "calendarTimeOptionSpacingPaddingY": 6,
+  "calendarTimeSizeMaxHeight": 240,
+  "calendarTodayColorIndicator": 16037990,
+  "calendarTodayColorText": 16573377,
+  "calendarTodaySizeIndicator": 4,
+  "calendarWeekColorBackgroundCurrent": 5065279,
+  "calendarWeekColorDivider": 5986377,
+  "calendarWeekdayColorText": 10723213,
   "cardBorderWidthDefault": 1,
   "cardBorderWidthSelected": 2,
   "cardColorBoldNeutralBackgroundDefault": 7367513,
@@ -10899,6 +10933,176 @@
   {
    "name": "buttonOpacityDisabled",
    "type": "number",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorBackgroundHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorBackgroundRangeEdge",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorBackgroundRangeMiddle",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorBackgroundSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorTextDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorTextMuted",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorTextRangeEdge",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorTextRangeMiddle",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellColorTextSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellSizeDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellSizeLarge",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarDualSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarHeadingColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarSizeMinHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarSizeMinWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarSpacingPadding",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionColorBackgroundSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionColorBackgroundSelectedHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionColorTextDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionColorTextSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionSizeMinHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeOptionSpacingPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeSizeMaxHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTodayColorIndicator",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTodayColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTodaySizeIndicator",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarWeekColorBackgroundCurrent",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarWeekColorDivider",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarWeekdayColorText",
+   "type": "color",
    "tier": "component"
   },
   {

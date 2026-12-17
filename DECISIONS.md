@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-17 — famille `calendar` (0.88.0)
+
+- **Décision** (Axel, « créé ses tokens ») : 34 tokens `calendar.*` couvrent conteneur, en-tête, jours de la semaine, cellules (taille, rayon, états), jour courant, semaine en cours, double calendrier et liste horaire.
+- **Sélection sur la famille `selected`**, comme Figma : cellule choisie en `background.selected.subtle` et `text.selected`, bornes de plage en `background.selected.bold`, intervalle en `background.selected.subtle`. Le code détournait `border.comete.primary.bold` (un token de bordure) pour le fond des bornes, et `text.information.bold` (un rôle de statut) pour le texte choisi. Rendu légèrement changé : bornes un peu plus sombres en clair, plus claires en sombre, intervalle plus clair.
+- **Jour courant** : trait en `border.selected.default` au lieu de `border.focused.default`, réservé à l’anneau de focus.
+- **Liste horaire** alignée sur les options de Select : 32 px de haut (28 px avant), marges `Space075` / `Space150`, créneau choisi en `background.selected.bold`.
+- **Gardé du code contre Figma** : noms des jours en `text.neutral.subtlest` (Figma : `subtle`), pour les détacher des dates. Pas de bordure sur la cellule choisie (Figma en posait une).
+- `drawer.spacing.gap` : description mise à jour, les boutons du pied passent par ButtonGroup.
+
 ## 2026-12-17 — famille `button-group` (0.87.0)
 
 - **Décision** (Axel) : l’écart entre les boutons d’un groupe devient `button-group.spacing.gap`, pour standardiser toute rangée de boutons et éviter qu’un développeur improvise un écart. Il aliase `Space100`, l’écart déjà utilisé par le DS et par Figma.

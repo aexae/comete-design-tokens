@@ -1,4 +1,4 @@
-# Tokens Comète 0.87.0
+# Tokens Comète 0.88.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (740)
+## Composants (774)
 
 ### autosave-indicator
 
@@ -1415,6 +1415,47 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.radius.touch` | `--button-radius-touch` | `8px` | = | Rayon des coins du bouton en densité touch. |
 | `button.opacity.disabled` | `--button-opacity-disabled` | `0.38` | = | Opacité du bouton désactivé (couleur conservée, estompée) |
 
+### calendar
+
+Grille de dates, de semaines, de mois, d’années ou de créneaux horaires, seule ou dans le calque d’un sélecteur comme DatePicker.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `calendar.cell.color.background.hovered` | `--calendar-cell-color-background-hovered` | `#d8dedf` | `#49585b` | Fond d’une cellule ou d’une ligne de semaine survolée, non sélectionnée. |
+| `calendar.cell.color.background.pressed` | `--calendar-cell-color-background-pressed` | `#b5c1c4` | `#596b70` | Fond d’une cellule ou d’une ligne de semaine pendant le clic. |
+| `calendar.cell.color.background.range-edge` | `--calendar-cell-color-background-range-edge` | `#2354aa` | `#c1e3fc` | Fond plein du début et de la fin d’une plage sélectionnée, qui marque ses bornes. À combiner avec calendar.cell.color.text.range-edge. |
+| `calendar.cell.color.background.range-middle` | `--calendar-cell-color-background-range-middle` | `#dceefd` | `#1e3661` | Fond des cellules comprises entre le début et la fin d’une plage, en bande continue. |
+| `calendar.cell.color.background.selected` | `--calendar-cell-color-background-selected` | `#dceefd` | `#1e3661` | Fond de la date, du mois, de l’année ou de la semaine choisie, hors plage. |
+| `calendar.cell.color.text.default` | `--calendar-cell-color-text-default` | `#49585b` | `#b5c1c4` | Numéro d’une date, nom d’un mois ou année, au repos. |
+| `calendar.cell.color.text.muted` | `--calendar-cell-color-text-muted` | `#596b70` | `#8d9fa3` | Date hors du mois affiché ou indisponible, lisible mais en retrait. Une date indisponible est aussi barrée. |
+| `calendar.cell.color.text.range-edge` | `--calendar-cell-color-text-range-edge` | `#ffffff` | `#252a2c` | Texte du début et de la fin d’une plage, posé sur calendar.cell.color.background.range-edge. |
+| `calendar.cell.color.text.range-middle` | `--calendar-cell-color-text-range-middle` | `#252a2c` | `#f7f8f8` | Texte des cellules comprises dans une plage, posé sur calendar.cell.color.background.range-middle. |
+| `calendar.cell.color.text.selected` | `--calendar-cell-color-text-selected` | `#2354aa` | `#c1e3fc` | Texte de la cellule choisie, hors plage. À combiner avec calendar.cell.color.background.selected. |
+| `calendar.cell.radius` | `--calendar-cell-radius` | `3px` | = | Coins d’une cellule de date, de mois ou d’année, et des extrémités d’une plage sélectionnée. |
+| `calendar.cell.size.default` | `--calendar-cell-size-default` | `32px` | = | Hauteur d’une cellule de date et d’une ligne de semaine. |
+| `calendar.cell.size.large` | `--calendar-cell-size-large` | `48px` | = | Hauteur d’une cellule de mois ou d’année, plus haute que celle d’une date car la grille a moins de lignes. |
+| `calendar.dual.spacing.gap` | `--calendar-dual-spacing-gap` | `16px` | = | Écart entre deux calendriers côte à côte. Exemples : plage de dates sur deux mois, plage de mois sur deux années. |
+| `calendar.heading.color.text` | `--calendar-heading-color-text` | `#252a2c` | `#f7f8f8` | Titre de l’en-tête du calendrier, qui nomme la période affichée. Exemples : mois et année, plage d’années. |
+| `calendar.size.min-height` | `--calendar-size-min-height` | `256px` | = | Hauteur minimale d’un calendrier, pour qu’il ne saute pas en passant d’un mois de quatre semaines à un mois de six. |
+| `calendar.size.min-width` | `--calendar-size-min-width` | `280px` | = | Largeur minimale d’un calendrier, pour que la grille des jours garde des cellules confortables quel que soit le mois affiché. |
+| `calendar.spacing.gap` | `--calendar-spacing-gap` | `4px` | = | Écart entre l’en-tête de navigation et la grille du calendrier. |
+| `calendar.spacing.padding` | `--calendar-spacing-padding` | `8px` | = | Marge intérieure du calendrier, autour de l’en-tête et de la grille. |
+| `calendar.time.option.color.background.selected` | `--calendar-time-option-color-background-selected` | `#2354aa` | `#c1e3fc` | Fond plein du créneau horaire choisi. |
+| `calendar.time.option.color.background.selected-hovered` | `--calendar-time-option-color-background-selected-hovered` | `#224986` | `#dceefd` | Fond du créneau horaire choisi, survolé. |
+| `calendar.time.option.color.text.default` | `--calendar-time-option-color-text-default` | `#252a2c` | `#f7f8f8` | Heure d’un créneau au repos. |
+| `calendar.time.option.color.text.selected` | `--calendar-time-option-color-text-selected` | `#ffffff` | `#252a2c` | Heure du créneau choisi, posée sur calendar.time.option.color.background.selected. |
+| `calendar.time.option.radius` | `--calendar-time-option-radius` | `4px` | = | Coins d’un créneau de la liste horaire. |
+| `calendar.time.option.size.min-height` | `--calendar-time-option-size-min-height` | `32px` | = | Hauteur minimale d’un créneau horaire, alignée sur une option de Select. |
+| `calendar.time.option.spacing.padding-x` | `--calendar-time-option-spacing-padding-x` | `12px` | = | Marge horizontale d’un créneau horaire, alignée sur une option de Select. |
+| `calendar.time.option.spacing.padding-y` | `--calendar-time-option-spacing-padding-y` | `6px` | = | Marge verticale d’un créneau horaire, alignée sur une option de Select. |
+| `calendar.time.size.max-height` | `--calendar-time-size-max-height` | `240px` | = | Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile. |
+| `calendar.today.color.indicator` | `--calendar-today-color-indicator` | `#429aef` | `#66b8f4` | Trait sous le jour courant et repère de la semaine en cours. Pas pour l’anneau de focus (utiliser border.focused.default). |
+| `calendar.today.color.text` | `--calendar-today-color-text` | `#2354aa` | `#c1e3fc` | Numéro du jour courant, en graisse plus forte, pour le repérer dans la grille. |
+| `calendar.today.size.indicator` | `--calendar-today-size-indicator` | `4px` | = | Épaisseur du trait sous le jour courant et du repère de la semaine en cours. |
+| `calendar.week.color.background.current` | `--calendar-week-color-background-current` | `#eaedee` | `#3f4a4d` | Fond de la ligne de la semaine en cours, quand elle n’est pas sélectionnée. |
+| `calendar.week.color.divider` | `--calendar-week-color-divider` | `#d8dedf` | `#49585b` | Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. |
+| `calendar.weekday.color.text` | `--calendar-weekday-color-text` | `#596b70` | `#8d9fa3` | Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. |
+
 ### card
 
 Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélection, déplacement.
@@ -1576,7 +1617,7 @@ Panneau qui glisse depuis un bord de l’écran, pour une tâche secondaire sans
 | `drawer.size.medium` | `--drawer-size-medium` | `480px` | = | Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. |
 | `drawer.size.narrow` | `--drawer-size-narrow` | `320px` | = | Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. |
 | `drawer.size.wide` | `--drawer-size-wide` | `640px` | = | Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. |
-| `drawer.spacing.gap` | `--drawer-spacing-gap` | `8px` | = | Écart entre les éléments de l’en-tête et entre les boutons du pied du drawer. |
+| `drawer.spacing.gap` | `--drawer-spacing-gap` | `8px` | = | Écart entre les éléments de l’en-tête et du pied du drawer. Les boutons du pied se regroupent dans un ButtonGroup, qui porte leur écart. |
 | `drawer.spacing.padding-x` | `--drawer-spacing-padding-x` | `24px` | = | Marge horizontale de l’en-tête, du contenu et du pied du drawer. |
 | `drawer.stack.color.blanket` | `--drawer-stack-color-blanket` | `rgba(5, 12, 31, 0.49)` | `rgba(155, 180, 202, 0.5)` | Voile qui assombrit un drawer recouvert par un autre drawer empilé, plus dense à chaque niveau. |
 | `drawer.stack.opacity.shade` | `--drawer-stack-opacity-shade` | `0.25` | = | Part du voile posée sur un drawer recouvert, par niveau d’empilement. Exemple : fiche d’agent ouverte depuis une liste dans un drawer. |

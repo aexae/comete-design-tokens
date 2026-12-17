@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.88.0",
+ "version": "0.89.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1754,15 +1754,16 @@
   "calendarCellColorBackgroundPressed": 7367513,
   "calendarCellColorBackgroundRangeEdge": 16573377,
   "calendarCellColorBackgroundRangeMiddle": 6370846,
-  "calendarCellColorBackgroundSelected": 6370846,
-  "calendarCellColorTextDefault": 12894645,
+  "calendarCellColorBackgroundSelected": 16573377,
+  "calendarCellColorTextDefault": 16316663,
   "calendarCellColorTextMuted": 10723213,
   "calendarCellColorTextRangeEdge": 2894373,
   "calendarCellColorTextRangeMiddle": 16316663,
-  "calendarCellColorTextSelected": 16573377,
+  "calendarCellColorTextSelected": 2894373,
   "calendarCellRadius": 3,
   "calendarCellSizeDefault": 32,
   "calendarCellSizeLarge": 48,
+  "calendarCellSizeTouch": 48,
   "calendarDualSpacingGap": 16,
   "calendarHeadingColorText": 16316663,
   "calendarSizeMinHeight": 256,
@@ -1778,8 +1779,8 @@
   "calendarTimeOptionSpacingPaddingX": 12,
   "calendarTimeOptionSpacingPaddingY": 6,
   "calendarTimeSizeMaxHeight": 240,
-  "calendarTodayColorIndicator": 16037990,
-  "calendarTodayColorText": 16573377,
+  "calendarTodayColorIndicator": 16053492,
+  "calendarTodayColorText": 16316663,
   "calendarTodaySizeIndicator": 4,
   "calendarWeekColorBackgroundCurrent": 5065279,
   "calendarWeekColorDivider": 5986377,
@@ -10997,6 +10998,11 @@
   },
   {
    "name": "calendarCellSizeLarge",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarCellSizeTouch",
    "type": "dimension",
    "tier": "component"
   },

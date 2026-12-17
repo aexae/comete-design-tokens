@@ -1,4 +1,4 @@
-# Tokens Comète 0.88.0
+# Tokens Comète 0.89.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (774)
+## Composants (775)
 
 ### autosave-indicator
 
@@ -1425,15 +1425,16 @@ Grille de dates, de semaines, de mois, d’années ou de créneaux horaires, seu
 | `calendar.cell.color.background.pressed` | `--calendar-cell-color-background-pressed` | `#b5c1c4` | `#596b70` | Fond d’une cellule ou d’une ligne de semaine pendant le clic. |
 | `calendar.cell.color.background.range-edge` | `--calendar-cell-color-background-range-edge` | `#2354aa` | `#c1e3fc` | Fond plein du début et de la fin d’une plage sélectionnée, qui marque ses bornes. À combiner avec calendar.cell.color.text.range-edge. |
 | `calendar.cell.color.background.range-middle` | `--calendar-cell-color-background-range-middle` | `#dceefd` | `#1e3661` | Fond des cellules comprises entre le début et la fin d’une plage, en bande continue. |
-| `calendar.cell.color.background.selected` | `--calendar-cell-color-background-selected` | `#dceefd` | `#1e3661` | Fond de la date, du mois, de l’année ou de la semaine choisie, hors plage. |
-| `calendar.cell.color.text.default` | `--calendar-cell-color-text-default` | `#49585b` | `#b5c1c4` | Numéro d’une date, nom d’un mois ou année, au repos. |
+| `calendar.cell.color.background.selected` | `--calendar-cell-color-background-selected` | `#2354aa` | `#c1e3fc` | Fond plein de la date, du mois, de l’année ou de la semaine choisie, hors plage. À combiner avec calendar.cell.color.text.selected. |
+| `calendar.cell.color.text.default` | `--calendar-cell-color-text-default` | `#252a2c` | `#f7f8f8` | Numéro d’une date du mois affiché, nom d’un mois ou année, au repos. Contraste net avec calendar.cell.color.text.muted. |
 | `calendar.cell.color.text.muted` | `--calendar-cell-color-text-muted` | `#596b70` | `#8d9fa3` | Date hors du mois affiché ou indisponible, lisible mais en retrait. Une date indisponible est aussi barrée. |
 | `calendar.cell.color.text.range-edge` | `--calendar-cell-color-text-range-edge` | `#ffffff` | `#252a2c` | Texte du début et de la fin d’une plage, posé sur calendar.cell.color.background.range-edge. |
 | `calendar.cell.color.text.range-middle` | `--calendar-cell-color-text-range-middle` | `#252a2c` | `#f7f8f8` | Texte des cellules comprises dans une plage, posé sur calendar.cell.color.background.range-middle. |
-| `calendar.cell.color.text.selected` | `--calendar-cell-color-text-selected` | `#2354aa` | `#c1e3fc` | Texte de la cellule choisie, hors plage. À combiner avec calendar.cell.color.background.selected. |
+| `calendar.cell.color.text.selected` | `--calendar-cell-color-text-selected` | `#ffffff` | `#252a2c` | Texte de la cellule choisie, hors plage, posé sur calendar.cell.color.background.selected. |
 | `calendar.cell.radius` | `--calendar-cell-radius` | `3px` | = | Coins d’une cellule de date, de mois ou d’année, et des extrémités d’une plage sélectionnée. |
 | `calendar.cell.size.default` | `--calendar-cell-size-default` | `32px` | = | Hauteur d’une cellule de date et d’une ligne de semaine. |
 | `calendar.cell.size.large` | `--calendar-cell-size-large` | `48px` | = | Hauteur d’une cellule de mois ou d’année, plus haute que celle d’une date car la grille a moins de lignes. |
+| `calendar.cell.size.touch` | `--calendar-cell-size-touch` | `48px` | = | Hauteur d’une cellule de date et d’une ligne de semaine en densité touch, pour une cible tactile confortable sur mobile et tablette. |
 | `calendar.dual.spacing.gap` | `--calendar-dual-spacing-gap` | `16px` | = | Écart entre deux calendriers côte à côte. Exemples : plage de dates sur deux mois, plage de mois sur deux années. |
 | `calendar.heading.color.text` | `--calendar-heading-color-text` | `#252a2c` | `#f7f8f8` | Titre de l’en-tête du calendrier, qui nomme la période affichée. Exemples : mois et année, plage d’années. |
 | `calendar.size.min-height` | `--calendar-size-min-height` | `256px` | = | Hauteur minimale d’un calendrier, pour qu’il ne saute pas en passant d’un mois de quatre semaines à un mois de six. |
@@ -1449,9 +1450,9 @@ Grille de dates, de semaines, de mois, d’années ou de créneaux horaires, seu
 | `calendar.time.option.spacing.padding-x` | `--calendar-time-option-spacing-padding-x` | `12px` | = | Marge horizontale d’un créneau horaire, alignée sur une option de Select. |
 | `calendar.time.option.spacing.padding-y` | `--calendar-time-option-spacing-padding-y` | `6px` | = | Marge verticale d’un créneau horaire, alignée sur une option de Select. |
 | `calendar.time.size.max-height` | `--calendar-time-size-max-height` | `240px` | = | Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile. |
-| `calendar.today.color.indicator` | `--calendar-today-color-indicator` | `#429aef` | `#66b8f4` | Trait sous le jour courant et repère de la semaine en cours. Pas pour l’anneau de focus (utiliser border.focused.default). |
-| `calendar.today.color.text` | `--calendar-today-color-text` | `#2354aa` | `#c1e3fc` | Numéro du jour courant, en graisse plus forte, pour le repérer dans la grille. |
-| `calendar.today.size.indicator` | `--calendar-today-size-indicator` | `4px` | = | Épaisseur du trait sous le jour courant et du repère de la semaine en cours. |
+| `calendar.today.color.indicator` | `--calendar-today-color-indicator` | `#374043` | `#f4f4f4` | Contour du jour courant et repère de la semaine en cours, neutres pour ne pas se confondre avec la sélection. Pas pour l’anneau de focus (utiliser border.focused.default). |
+| `calendar.today.color.text` | `--calendar-today-color-text` | `#252a2c` | `#f7f8f8` | Numéro du jour courant et de la semaine en cours, en graisse plus forte. Le contour calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. |
+| `calendar.today.size.indicator` | `--calendar-today-size-indicator` | `4px` | = | Épaisseur du repère vertical de la semaine en cours, dans le sélecteur de semaine. |
 | `calendar.week.color.background.current` | `--calendar-week-color-background-current` | `#eaedee` | `#3f4a4d` | Fond de la ligne de la semaine en cours, quand elle n’est pas sélectionnée. |
 | `calendar.week.color.divider` | `--calendar-week-color-divider` | `#d8dedf` | `#49585b` | Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. |
 | `calendar.weekday.color.text` | `--calendar-weekday-color-text` | `#596b70` | `#8d9fa3` | Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. |

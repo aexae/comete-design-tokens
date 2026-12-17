@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-17 — Calendar : choix plein, jour courant neutre, densité touch (0.89.0)
+
+- **Décision** (Axel, recommandations du rapport Calendar) :
+  - date, mois, année ou semaine choisie en fond plein (`background.selected.bold`, texte `text.inverted.boldest`), comme Material, Atlassian, Spectrum et Carbon. Une date seule ne paraît plus moins choisie qu’une borne de plage ;
+  - dates du mois en `text.neutral.boldest` : les dates hors du mois, en `text.neutral.subtlest`, s’en détachent nettement (elles étaient presque de la même teinte que `subtle`) ;
+  - jour courant marqué par un contour neutre (`border.neutral.boldest`) et non plus par la couleur de la sélection, comme Material et Fluent. Le repère de la semaine en cours suit ;
+  - `calendar.cell.size.touch` (48 px) pour la densité touch, au niveau des cibles tactiles d’iOS (44) et d’Android (48).
+- Les noms des tokens `today.*` sont gardés, seules leurs cibles et descriptions changent.
+
 ## 2026-12-17 — famille `calendar` (0.88.0)
 
 - **Décision** (Axel, « créé ses tokens ») : 34 tokens `calendar.*` couvrent conteneur, en-tête, jours de la semaine, cellules (taille, rayon, états), jour courant, semaine en cours, double calendrier et liste horaire.

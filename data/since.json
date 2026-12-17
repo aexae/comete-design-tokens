@@ -804,6 +804,7 @@
  "--calendar-cell-radius": "0.88.0",
  "--calendar-cell-size-default": "0.88.0",
  "--calendar-cell-size-large": "0.88.0",
+ "--calendar-cell-size-touch": "0.89.0",
  "--calendar-dual-spacing-gap": "0.88.0",
  "--calendar-heading-color-text": "0.88.0",
  "--calendar-size-min-height": "0.88.0",

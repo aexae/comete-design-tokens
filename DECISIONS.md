@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-18 — Divider : famille divider (0.97.0)
+
+- **Décision** (Axel) : famille `divider` pour que la page ❖ Divider puisse passer « Ready for
+  dev ». `divider.color.subtle` (apparence par défaut) et `divider.color.bold` aliasent
+  `border.neutral.subtlest` et `border.neutral.bold`, `divider.size.thickness` aliase
+  `border-width.default`, `divider.spacing.margin` aliase `Space050`.
+- Figma suit le code : le ❖ Divider prend les deux apparences, `subtle` par défaut (il n'avait que le
+  trait `border/neutral/bold`).
+
 
 
 

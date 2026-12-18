@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.96.0",
- "count": 2138,
+ "version": "0.97.0",
+ "count": 2142,
  "groups": [
   {
    "path": "background",
@@ -656,6 +656,12 @@
    "tier": "component",
    "description": "Fragment technique dans une phrase, statique ou cliquable. Exemples : Code dans un texte d’aide, rubrique de paie à insérer dans une formule.",
    "since": "0.96.0"
+  },
+  {
+   "path": "divider",
+   "tier": "component",
+   "description": "Trait qui sépare deux groupes de contenu. Exemples : sections d’une liste, blocs d’un formulaire, actions d’une barre d’outils.",
+   "since": "0.97.0"
   },
   {
    "path": "drawer",
@@ -25729,6 +25735,54 @@
    "description": "Retrait du texte de chaque côté du fragment de Code.",
    "deprecated": null,
    "since": "0.96.0"
+  },
+  {
+   "path": "divider.color.subtle",
+   "css": "--divider-color-subtle",
+   "tier": "component",
+   "type": "color",
+   "light": "#eaedee",
+   "dark": "#3f4a4d",
+   "alias": "border.neutral.subtlest",
+   "description": "Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau.",
+   "deprecated": null,
+   "since": "0.97.0"
+  },
+  {
+   "path": "divider.color.bold",
+   "css": "--divider-color-bold",
+   "tier": "component",
+   "type": "color",
+   "light": "#b5c1c4",
+   "dark": "#6f8488",
+   "alias": "border.neutral.bold",
+   "description": "Trait du Divider bold, pour une séparation plus marquée. Exemple : entre deux grandes sections d’une page.",
+   "deprecated": null,
+   "since": "0.97.0"
+  },
+  {
+   "path": "divider.size.thickness",
+   "css": "--divider-size-thickness",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1px",
+   "dark": "1px",
+   "alias": "border-width.default",
+   "description": "Épaisseur du trait du Divider, horizontal ou vertical.",
+   "deprecated": null,
+   "since": "0.97.0"
+  },
+  {
+   "path": "divider.spacing.margin",
+   "css": "--divider-spacing-margin",
+   "tier": "component",
+   "type": "dimension",
+   "light": "4px",
+   "dark": "4px",
+   "alias": "Space050",
+   "description": "Marge de part et d’autre du trait du Divider, au-dessus et au-dessous en horizontal, à gauche et à droite en vertical.",
+   "deprecated": null,
+   "since": "0.97.0"
   },
   {
    "path": "drawer.body.spacing.padding-bottom",

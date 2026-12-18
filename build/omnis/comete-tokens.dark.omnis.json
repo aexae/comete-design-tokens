@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.96.0",
+ "version": "0.97.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1947,6 +1947,10 @@
   "codeColorTextSelected": 16573377,
   "codeRadius": 3,
   "codeSpacingPaddingX": 4,
+  "dividerColorSubtle": 5065279,
+  "dividerColorBold": 8946799,
+  "dividerSizeThickness": 1,
+  "dividerSpacingMargin": 4,
   "drawerBodySpacingPaddingBottom": 24,
   "drawerBorderWidth": 1,
   "drawerColorBlanket": 7694684,
@@ -11959,6 +11963,26 @@
   },
   {
    "name": "codeSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "dividerColorSubtle",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "dividerColorBold",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "dividerSizeThickness",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "dividerSpacingMargin",
    "type": "dimension",
    "tier": "component"
   },

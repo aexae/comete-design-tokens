@@ -1,4 +1,4 @@
-# Tokens Comète 0.96.0
+# Tokens Comète 0.97.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (816)
+## Composants (820)
 
 ### autosave-indicator
 
@@ -1646,6 +1646,17 @@ Fragment technique dans une phrase, statique ou cliquable. Exemples : Code dans 
 | `code.color.text.selected` | `--code-color-text-selected` | `#2354aa` | `#c1e3fc` | Texte du fragment de Code marqué actif, sur code.color.background.selected.default. |
 | `code.radius` | `--code-radius` | `3px` | = | Arrondi du fond du fragment de Code. |
 | `code.spacing.padding-x` | `--code-spacing-padding-x` | `4px` | = | Retrait du texte de chaque côté du fragment de Code. |
+
+### divider
+
+Trait qui sépare deux groupes de contenu. Exemples : sections d’une liste, blocs d’un formulaire, actions d’une barre d’outils.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `divider.color.subtle` | `--divider-color-subtle` | `#eaedee` | `#3f4a4d` | Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau. |
+| `divider.color.bold` | `--divider-color-bold` | `#b5c1c4` | `#6f8488` | Trait du Divider bold, pour une séparation plus marquée. Exemple : entre deux grandes sections d’une page. |
+| `divider.size.thickness` | `--divider-size-thickness` | `1px` | = | Épaisseur du trait du Divider, horizontal ou vertical. |
+| `divider.spacing.margin` | `--divider-spacing-margin` | `4px` | = | Marge de part et d’autre du trait du Divider, au-dessus et au-dessous en horizontal, à gauche et à droite en vertical. |
 
 ### drawer
 

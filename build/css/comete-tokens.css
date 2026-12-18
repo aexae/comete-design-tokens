@@ -3238,8 +3238,8 @@
   --drawer-size-medium: 480px; /** Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. */
   --drawer-size-narrow: 320px; /** Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. */
   --drawer-size-wide: 640px; /** Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. */
-  --page-toolbar-size-search-min-width: 160px; /** Largeur minimale du champ de recherche (placeholder lisible). */
   --page-toolbar-size-search-max-width: 240px; /** Largeur maximale du champ de recherche. */
+  --page-toolbar-size-search-min-width: 120px; /** Largeur minimale du champ de recherche (placeholder lisible). */
   --page-size-content-max-width-medium: 960px; /** Largeur maximale du contenu de la Page en contentWidth medium. Exemples : page de détail, assistant en plusieurs étapes. */
   --page-size-content-max-width-narrow: 720px; /** Largeur maximale du contenu de la Page en contentWidth narrow. Exemples : formulaire, réglages, fiche de lecture. */
   --popover-size-min-width: 240px; /** Largeur minimale du popover, pour qu’un contenu court ne donne pas un panneau étriqué. */
@@ -3320,15 +3320,15 @@
   --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte, hors zone de sécurité iOS */
   --page-size-content-max-width-wide: var(--breakpoint-laptop); /** Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. */
   --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d’un item, qui contient la pastille d’icône et son padding vertical. */
-  --side-nav-size-rail-width: var(--size1000); /** Largeur du panneau en mode rail */
-  --side-nav-size-item-icon: var(--size300); /** Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y. */
-  --side-nav-size-rail-item-min-height: var(--size400); /** Hauteur minimale d’un item en rail */
-  --side-nav-size-header-logo: var(--size500); /** Hauteur maximale du logo de l’en-tête */
-  --side-nav-size-footer-brand: var(--size300); /** Hauteur maximale de la marque du pied */
-  --side-nav-size-empty-icon: var(--size500); /** Pastille de l’icône de l’état vide */
   --side-nav-border-width-divider: var(--size025); /** Épaisseur du séparateur */
   --side-nav-opacity-disabled: var(--opacity-disabled); /** Opacité d’un item désactivé (standard disabled par opacité) */
   --side-nav-opacity-footer-brand: var(--opacity-50); /** Opacité de la marque du pied, pour l’estomper. */
+  --side-nav-size-empty-icon: var(--size500); /** Pastille de l’icône de l’état vide */
+  --side-nav-size-footer-brand: var(--size300); /** Hauteur maximale de la marque du pied */
+  --side-nav-size-header-logo: var(--size500); /** Hauteur maximale du logo de l’en-tête */
+  --side-nav-size-item-icon: var(--size300); /** Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y. */
+  --side-nav-size-rail-item-min-height: var(--size400); /** Hauteur minimale d’un item en rail */
+  --side-nav-size-rail-width: var(--size1000); /** Largeur du panneau en mode rail */
   --spinner-size-xsmall: var(--size100); /** Diamètre du spinner xsmall. */
   --spinner-size-small: var(--size200); /** Diamètre du spinner small. */
   --spinner-size-medium: var(--size300); /** Diamètre du spinner medium. */
@@ -3973,8 +3973,8 @@
   --page-bar-spacing-title-padding-y: var(--space025); /** Retrait vertical du titre pour ne pas rogner les jambages tronqués */
   --page-bar-border-width-compact: var(--border-width-default); /** Épaisseur du filet bas de la barre compacte */
   --page-toolbar-spacing-gap: var(--space100); /** Espace entre recherche, filtres, start et end */
-  --page-toolbar-spacing-padding-y: var(--space100); /** Retrait vertical de la toolbar */
   --page-toolbar-spacing-group-gap: var(--space100); /** Espace entre les éléments des zones filters, start et end */
+  --page-toolbar-spacing-padding-y: var(--space100); /** Retrait vertical de la toolbar */
   --page-spacing-body-padding-top: var(--space100); /** Retrait haut du Body, sous la toolbar. Pas de retrait bas */
   --page-spacing-gutter-mobile: var(--space200); /** Gouttière horizontale de la page sous le breakpoint laptop (mobile et tablette), partagée par Bar, Toolbar et Body */
   --page-spacing-gutter-laptop: var(--space300); /** Gouttière horizontale de la page à partir du breakpoint laptop, partagée par Bar, Toolbar et Body */
@@ -3997,10 +3997,13 @@
   --quick-actions-menu-item-spacing-padding-end: var(--space300); /** Marge intérieure côté libellé */
   --quick-actions-menu-item-radius: var(--radius-round); /** Coins d’un item (pilule) */
   --quick-actions-menu-item-elevation: var(--elevation-medium); /** Ombre d’un item, qui flotte au-dessus du voile */
-  --side-nav-color-surface-background: var(--surface-default); /** Fond du panneau de navigation (aussi le fond au survol d’un item désactivé) */
-  --side-nav-color-surface-border: var(--border-neutral-subtlest); /** Bordure droite du panneau, séparation avec le contenu */
-  --side-nav-color-header-title: var(--text-neutral-boldest-default); /** Nom de l’application dans l’en-tête */
+  --side-nav-border-width-surface: var(--border-width-default); /** Bordure droite du panneau */
+  --side-nav-color-divider: var(--border-neutral-subtlest); /** Séparateur entre groupes d’items */
+  --side-nav-color-empty-description: var(--text-neutral-subtle-default); /** Description de l’état vide */
+  --side-nav-color-empty-icon-background: var(--background-neutral-subtlest-default); /** Pastille de l’icône de l’état vide */
+  --side-nav-color-empty-title: var(--text-neutral-boldest-default); /** Titre de l’état vide */
   --side-nav-color-header-subtitle: var(--text-neutral-subtle-default); /** Sous-titre de l’en-tête (module, client) */
+  --side-nav-color-header-title: var(--text-neutral-boldest-default); /** Nom de l’application dans l’en-tête */
   --side-nav-color-item-background-hovered: var(--background-neutral-subtlest-hovered); /** Fond d’un item au survol */
   --side-nav-color-item-background-pressed: var(--background-neutral-subtlest-pressed); /** Fond d’un item à l’appui */
   --side-nav-color-item-text: var(--text-neutral-subtle-default); /** Libellé d’un item non sélectionné */
@@ -4009,33 +4012,31 @@
   --side-nav-color-item-selected-background-pressed: var(--background-selected-subtle-pressed); /** Fond de l’item de la page courante à l’appui */
   --side-nav-color-item-selected-text: var(--text-selected-default); /** Libellé de l’item de la page courante */
   --side-nav-color-section-title: var(--text-neutral-subtle-default); /** Titre de section (capitales) */
-  --side-nav-color-divider: var(--border-neutral-subtlest); /** Séparateur entre groupes d’items */
-  --side-nav-color-empty-icon-background: var(--background-neutral-subtlest-default); /** Pastille de l’icône de l’état vide */
-  --side-nav-color-empty-title: var(--text-neutral-boldest-default); /** Titre de l’état vide */
-  --side-nav-color-empty-description: var(--text-neutral-subtle-default); /** Description de l’état vide */
-  --side-nav-spacing-gutter: var(--space100); /** Gouttière horizontale du panneau, reprise à droite par la zone défilante */
-  --side-nav-spacing-inset: var(--space150); /** Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied */
-  --side-nav-spacing-header-gap: var(--space150); /** Espace entre le logo, le nom et le bouton de bascule */
-  --side-nav-spacing-header-padding-top: var(--space300); /** Marge haute de l’en-tête */
-  --side-nav-spacing-header-padding-bottom: var(--space100); /** Marge basse de l’en-tête */
-  --side-nav-spacing-item-gap: var(--space150); /** Espace entre l’icône et le libellé */
-  --side-nav-spacing-item-padding-y: var(--space050); /** Padding vertical d’un item. Avec l’icône, il fixe la hauteur de l’item. */
-  --side-nav-spacing-rail-padding-x: var(--space050); /** Retrait horizontal des items et titres de section en rail */
-  --side-nav-spacing-rail-item-gap: var(--space025); /** Espace entre l’icône et le libellé court en rail */
-  --side-nav-spacing-section-title-padding-top: var(--space200); /** Marge au-dessus d’un titre de section */
-  --side-nav-spacing-section-title-padding-bottom: var(--space025); /** Marge sous un titre de section */
-  --side-nav-spacing-divider-margin-y: var(--space075); /** Marge verticale du séparateur */
-  --side-nav-spacing-footer-padding-y: var(--space200); /** Marge verticale du pied */
-  --side-nav-spacing-empty-gap: var(--space150); /** Espace entre l’icône, le texte et l’action de l’état vide */
-  --side-nav-spacing-empty-padding-y: var(--space400); /** Marge verticale de l’état vide */
-  --side-nav-spacing-empty-padding-x: var(--space200); /** Marge horizontale de l’état vide */
-  --side-nav-spacing-empty-text-gap: var(--space050); /** Espace entre le titre et la description de l’état vide */
-  --side-nav-spacing-empty-action: var(--space100); /** Marge au-dessus de l’action de l’état vide */
-  --side-nav-spacing-skeleton-gap: var(--space075); /** Espace entre les lignes d’un placeholder de chargement */
-  --side-nav-radius-item: var(--radius0375); /** Coins d’un item */
+  --side-nav-color-surface-background: var(--surface-default); /** Fond du panneau de navigation (aussi le fond au survol d’un item désactivé) */
+  --side-nav-color-surface-border: var(--border-neutral-subtlest); /** Bordure droite du panneau, séparation avec le contenu */
   --side-nav-radius-divider: var(--radius0125); /** Coins du séparateur */
   --side-nav-radius-empty-icon: var(--radius-round); /** Pastille ronde de l’état vide */
-  --side-nav-border-width-surface: var(--border-width-default); /** Bordure droite du panneau */
+  --side-nav-radius-item: var(--radius0375); /** Coins d’un item */
+  --side-nav-size-header-toggle: var(--control-height-default); /** Bouton de bascule de l’en-tête, déployer ou réduire la nav. Sert à le centrer dans le rail. */
+  --side-nav-spacing-divider-margin-y: var(--space075); /** Marge verticale du séparateur */
+  --side-nav-spacing-empty-action: var(--space100); /** Marge au-dessus de l’action de l’état vide */
+  --side-nav-spacing-empty-gap: var(--space150); /** Espace entre l’icône, le texte et l’action de l’état vide */
+  --side-nav-spacing-empty-padding-x: var(--space200); /** Marge horizontale de l’état vide */
+  --side-nav-spacing-empty-padding-y: var(--space400); /** Marge verticale de l’état vide */
+  --side-nav-spacing-empty-text-gap: var(--space050); /** Espace entre le titre et la description de l’état vide */
+  --side-nav-spacing-footer-padding-y: var(--space200); /** Marge verticale du pied */
+  --side-nav-spacing-gutter: var(--space100); /** Gouttière horizontale du panneau, reprise à droite par la zone défilante */
+  --side-nav-spacing-header-gap: var(--space150); /** Espace entre le logo, le nom et le bouton de bascule */
+  --side-nav-spacing-header-padding-bottom: var(--space200); /** Marge basse de l’en-tête */
+  --side-nav-spacing-header-padding-top: var(--space300); /** Marge haute de l’en-tête */
+  --side-nav-spacing-inset: var(--space150); /** Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied */
+  --side-nav-spacing-item-gap: var(--space150); /** Espace entre l’icône et le libellé */
+  --side-nav-spacing-item-padding-y: var(--space050); /** Padding vertical d’un item. Avec l’icône, il fixe la hauteur de l’item. */
+  --side-nav-spacing-rail-item-gap: var(--space025); /** Espace entre l’icône et le libellé court en rail */
+  --side-nav-spacing-rail-padding-x: var(--space050); /** Retrait horizontal des items et titres de section en rail */
+  --side-nav-spacing-section-title-padding-bottom: var(--space025); /** Marge sous un titre de section */
+  --side-nav-spacing-section-title-padding-top: var(--space200); /** Marge au-dessus d’un titre de section */
+  --side-nav-spacing-skeleton-gap: var(--space075); /** Espace entre les lignes d’un placeholder de chargement */
   --spinner-color-default: var(--icon-neutral-bold); /** Couleur du spinner posé sur la page, quand l’apparence inherit n’a pas de couleur à hériter. */
   --spinner-color-inverted: var(--icon-inverted); /** Spinner sur fond foncé (appearance inverted) */
   --spinner-color-comete-light: var(--logo-comete-gradient-light); /** Dégradé comète, pointe de la queue (repris du logo) */

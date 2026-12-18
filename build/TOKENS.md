@@ -1,4 +1,4 @@
-# Tokens Comète 0.98.0
+# Tokens Comète 0.99.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (830)
+## Composants (831)
 
 ### autosave-indicator
 
@@ -1751,11 +1751,11 @@ Tokens de la PageToolbar : recherche, filtres et actions sous la barre de titre.
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `page-toolbar.spacing.gap` | `--page-toolbar-spacing-gap` | `8px` | = | Espace entre recherche, filtres, start et end |
-| `page-toolbar.spacing.padding-y` | `--page-toolbar-spacing-padding-y` | `8px` | = | Retrait vertical de la toolbar |
-| `page-toolbar.spacing.group.gap` | `--page-toolbar-spacing-group-gap` | `8px` | = | Espace entre les éléments des zones filters, start et end |
-| `page-toolbar.size.search.min-width` | `--page-toolbar-size-search-min-width` | `160px` | = | Largeur minimale du champ de recherche (placeholder lisible). |
 | `page-toolbar.size.search.max-width` | `--page-toolbar-size-search-max-width` | `240px` | = | Largeur maximale du champ de recherche. |
+| `page-toolbar.size.search.min-width` | `--page-toolbar-size-search-min-width` | `120px` | = | Largeur minimale du champ de recherche (placeholder lisible). |
+| `page-toolbar.spacing.gap` | `--page-toolbar-spacing-gap` | `8px` | = | Espace entre recherche, filtres, start et end |
+| `page-toolbar.spacing.group.gap` | `--page-toolbar-spacing-group-gap` | `8px` | = | Espace entre les éléments des zones filters, start et end |
+| `page-toolbar.spacing.padding-y` | `--page-toolbar-spacing-padding-y` | `8px` | = | Retrait vertical de la toolbar |
 
 ### page
 
@@ -1814,10 +1814,14 @@ Tokens de la SideNav : panneau, rail, en-tête, items, sections, pied et état v
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `side-nav.color.surface.background` | `--side-nav-color-surface-background` | `#ffffff` | `#1d1d1f` | Fond du panneau de navigation (aussi le fond au survol d’un item désactivé) |
-| `side-nav.color.surface.border` | `--side-nav-color-surface-border` | `#eaedee` | `#3f4a4d` | Bordure droite du panneau, séparation avec le contenu |
-| `side-nav.color.header.title` | `--side-nav-color-header-title` | `#252a2c` | `#f7f8f8` | Nom de l’application dans l’en-tête |
+| `side-nav.border-width.divider` | `--side-nav-border-width-divider` | `2px` | = | Épaisseur du séparateur |
+| `side-nav.border-width.surface` | `--side-nav-border-width-surface` | `1px` | = | Bordure droite du panneau |
+| `side-nav.color.divider` | `--side-nav-color-divider` | `#eaedee` | `#3f4a4d` | Séparateur entre groupes d’items |
+| `side-nav.color.empty.description` | `--side-nav-color-empty-description` | `#49585b` | `#b5c1c4` | Description de l’état vide |
+| `side-nav.color.empty.icon-background` | `--side-nav-color-empty-icon-background` | `#f7f8f8` | `#374043` | Pastille de l’icône de l’état vide |
+| `side-nav.color.empty.title` | `--side-nav-color-empty-title` | `#252a2c` | `#f7f8f8` | Titre de l’état vide |
 | `side-nav.color.header.subtitle` | `--side-nav-color-header-subtitle` | `#49585b` | `#b5c1c4` | Sous-titre de l’en-tête (module, client) |
+| `side-nav.color.header.title` | `--side-nav-color-header-title` | `#252a2c` | `#f7f8f8` | Nom de l’application dans l’en-tête |
 | `side-nav.color.item.background.hovered` | `--side-nav-color-item-background-hovered` | `#eaedee` | `#3f4a4d` | Fond d’un item au survol |
 | `side-nav.color.item.background.pressed` | `--side-nav-color-item-background-pressed` | `#d8dedf` | `#49585b` | Fond d’un item à l’appui |
 | `side-nav.color.item.text` | `--side-nav-color-item-text` | `#49585b` | `#b5c1c4` | Libellé d’un item non sélectionné |
@@ -1826,44 +1830,41 @@ Tokens de la SideNav : panneau, rail, en-tête, items, sections, pied et état v
 | `side-nav.color.item-selected.background.pressed` | `--side-nav-color-item-selected-background-pressed` | `#97d2f9` | `#2354aa` | Fond de l’item de la page courante à l’appui |
 | `side-nav.color.item-selected.text` | `--side-nav-color-item-selected-text` | `#2354aa` | `#c1e3fc` | Libellé de l’item de la page courante |
 | `side-nav.color.section-title` | `--side-nav-color-section-title` | `#49585b` | `#b5c1c4` | Titre de section (capitales) |
-| `side-nav.color.divider` | `--side-nav-color-divider` | `#eaedee` | `#3f4a4d` | Séparateur entre groupes d’items |
-| `side-nav.color.empty.icon-background` | `--side-nav-color-empty-icon-background` | `#f7f8f8` | `#374043` | Pastille de l’icône de l’état vide |
-| `side-nav.color.empty.title` | `--side-nav-color-empty-title` | `#252a2c` | `#f7f8f8` | Titre de l’état vide |
-| `side-nav.color.empty.description` | `--side-nav-color-empty-description` | `#49585b` | `#b5c1c4` | Description de l’état vide |
-| `side-nav.size.rail-width` | `--side-nav-size-rail-width` | `80px` | = | Largeur du panneau en mode rail |
-| `side-nav.size.item.icon` | `--side-nav-size-item-icon` | `24px` | = | Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y. |
-| `side-nav.size.rail-item.min-height` | `--side-nav-size-rail-item-min-height` | `32px` | = | Hauteur minimale d’un item en rail |
-| `side-nav.size.header.logo` | `--side-nav-size-header-logo` | `40px` | = | Hauteur maximale du logo de l’en-tête |
-| `side-nav.size.header.min-height` | `--side-nav-size-header-min-height` | `72px` | = | Hauteur minimale de l’en-tête. |
-| `side-nav.size.footer-brand` | `--side-nav-size-footer-brand` | `24px` | = | Hauteur maximale de la marque du pied |
-| `side-nav.size.empty.icon` | `--side-nav-size-empty-icon` | `40px` | = | Pastille de l’icône de l’état vide |
-| `side-nav.size.width` | `--side-nav-size-width` | `240px` | = | Largeur du panneau déployé. |
-| `side-nav.spacing.gutter` | `--side-nav-spacing-gutter` | `8px` | = | Gouttière horizontale du panneau, reprise à droite par la zone défilante |
-| `side-nav.spacing.inset` | `--side-nav-spacing-inset` | `12px` | = | Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied |
-| `side-nav.spacing.header.gap` | `--side-nav-spacing-header-gap` | `12px` | = | Espace entre le logo, le nom et le bouton de bascule |
-| `side-nav.spacing.header.padding-top` | `--side-nav-spacing-header-padding-top` | `24px` | = | Marge haute de l’en-tête |
-| `side-nav.spacing.header.padding-bottom` | `--side-nav-spacing-header-padding-bottom` | `8px` | = | Marge basse de l’en-tête |
-| `side-nav.spacing.item.gap` | `--side-nav-spacing-item-gap` | `12px` | = | Espace entre l’icône et le libellé |
-| `side-nav.spacing.item.padding-y` | `--side-nav-spacing-item-padding-y` | `4px` | = | Padding vertical d’un item. Avec l’icône, il fixe la hauteur de l’item. |
-| `side-nav.spacing.rail.padding-x` | `--side-nav-spacing-rail-padding-x` | `4px` | = | Retrait horizontal des items et titres de section en rail |
-| `side-nav.spacing.rail.item-gap` | `--side-nav-spacing-rail-item-gap` | `2px` | = | Espace entre l’icône et le libellé court en rail |
-| `side-nav.spacing.section-title.padding-top` | `--side-nav-spacing-section-title-padding-top` | `16px` | = | Marge au-dessus d’un titre de section |
-| `side-nav.spacing.section-title.padding-bottom` | `--side-nav-spacing-section-title-padding-bottom` | `2px` | = | Marge sous un titre de section |
-| `side-nav.spacing.divider.margin-y` | `--side-nav-spacing-divider-margin-y` | `6px` | = | Marge verticale du séparateur |
-| `side-nav.spacing.footer.padding-y` | `--side-nav-spacing-footer-padding-y` | `16px` | = | Marge verticale du pied |
-| `side-nav.spacing.empty.gap` | `--side-nav-spacing-empty-gap` | `12px` | = | Espace entre l’icône, le texte et l’action de l’état vide |
-| `side-nav.spacing.empty.padding-y` | `--side-nav-spacing-empty-padding-y` | `32px` | = | Marge verticale de l’état vide |
-| `side-nav.spacing.empty.padding-x` | `--side-nav-spacing-empty-padding-x` | `16px` | = | Marge horizontale de l’état vide |
-| `side-nav.spacing.empty.text-gap` | `--side-nav-spacing-empty-text-gap` | `4px` | = | Espace entre le titre et la description de l’état vide |
-| `side-nav.spacing.empty.action` | `--side-nav-spacing-empty-action` | `8px` | = | Marge au-dessus de l’action de l’état vide |
-| `side-nav.spacing.skeleton.gap` | `--side-nav-spacing-skeleton-gap` | `6px` | = | Espace entre les lignes d’un placeholder de chargement |
-| `side-nav.radius.item` | `--side-nav-radius-item` | `3px` | = | Coins d’un item |
-| `side-nav.radius.divider` | `--side-nav-radius-divider` | `1px` | = | Coins du séparateur |
-| `side-nav.radius.empty-icon` | `--side-nav-radius-empty-icon` | `1024px` | = | Pastille ronde de l’état vide |
-| `side-nav.border-width.surface` | `--side-nav-border-width-surface` | `1px` | = | Bordure droite du panneau |
-| `side-nav.border-width.divider` | `--side-nav-border-width-divider` | `2px` | = | Épaisseur du séparateur |
+| `side-nav.color.surface.background` | `--side-nav-color-surface-background` | `#ffffff` | `#1d1d1f` | Fond du panneau de navigation (aussi le fond au survol d’un item désactivé) |
+| `side-nav.color.surface.border` | `--side-nav-color-surface-border` | `#eaedee` | `#3f4a4d` | Bordure droite du panneau, séparation avec le contenu |
 | `side-nav.opacity.disabled` | `--side-nav-opacity-disabled` | `0.38` | = | Opacité d’un item désactivé (standard disabled par opacité) |
 | `side-nav.opacity.footer-brand` | `--side-nav-opacity-footer-brand` | `0.5` | = | Opacité de la marque du pied, pour l’estomper. |
+| `side-nav.radius.divider` | `--side-nav-radius-divider` | `1px` | = | Coins du séparateur |
+| `side-nav.radius.empty-icon` | `--side-nav-radius-empty-icon` | `1024px` | = | Pastille ronde de l’état vide |
+| `side-nav.radius.item` | `--side-nav-radius-item` | `3px` | = | Coins d’un item |
+| `side-nav.size.empty.icon` | `--side-nav-size-empty-icon` | `40px` | = | Pastille de l’icône de l’état vide |
+| `side-nav.size.footer-brand` | `--side-nav-size-footer-brand` | `24px` | = | Hauteur maximale de la marque du pied |
+| `side-nav.size.header.logo` | `--side-nav-size-header-logo` | `40px` | = | Hauteur maximale du logo de l’en-tête |
+| `side-nav.size.header.min-height` | `--side-nav-size-header-min-height` | `72px` | = | Hauteur minimale de l’en-tête. |
+| `side-nav.size.header.toggle` | `--side-nav-size-header-toggle` | `32px` | = | Bouton de bascule de l’en-tête, déployer ou réduire la nav. Sert à le centrer dans le rail. |
+| `side-nav.size.item.icon` | `--side-nav-size-item-icon` | `24px` | = | Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y. |
+| `side-nav.size.rail-item.min-height` | `--side-nav-size-rail-item-min-height` | `32px` | = | Hauteur minimale d’un item en rail |
+| `side-nav.size.rail-width` | `--side-nav-size-rail-width` | `80px` | = | Largeur du panneau en mode rail |
+| `side-nav.size.width` | `--side-nav-size-width` | `240px` | = | Largeur du panneau déployé. |
+| `side-nav.spacing.divider.margin-y` | `--side-nav-spacing-divider-margin-y` | `6px` | = | Marge verticale du séparateur |
+| `side-nav.spacing.empty.action` | `--side-nav-spacing-empty-action` | `8px` | = | Marge au-dessus de l’action de l’état vide |
+| `side-nav.spacing.empty.gap` | `--side-nav-spacing-empty-gap` | `12px` | = | Espace entre l’icône, le texte et l’action de l’état vide |
+| `side-nav.spacing.empty.padding-x` | `--side-nav-spacing-empty-padding-x` | `16px` | = | Marge horizontale de l’état vide |
+| `side-nav.spacing.empty.padding-y` | `--side-nav-spacing-empty-padding-y` | `32px` | = | Marge verticale de l’état vide |
+| `side-nav.spacing.empty.text-gap` | `--side-nav-spacing-empty-text-gap` | `4px` | = | Espace entre le titre et la description de l’état vide |
+| `side-nav.spacing.footer.padding-y` | `--side-nav-spacing-footer-padding-y` | `16px` | = | Marge verticale du pied |
+| `side-nav.spacing.gutter` | `--side-nav-spacing-gutter` | `8px` | = | Gouttière horizontale du panneau, reprise à droite par la zone défilante |
+| `side-nav.spacing.header.gap` | `--side-nav-spacing-header-gap` | `12px` | = | Espace entre le logo, le nom et le bouton de bascule |
+| `side-nav.spacing.header.padding-bottom` | `--side-nav-spacing-header-padding-bottom` | `16px` | = | Marge basse de l’en-tête |
+| `side-nav.spacing.header.padding-top` | `--side-nav-spacing-header-padding-top` | `24px` | = | Marge haute de l’en-tête |
+| `side-nav.spacing.inset` | `--side-nav-spacing-inset` | `12px` | = | Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied |
+| `side-nav.spacing.item.gap` | `--side-nav-spacing-item-gap` | `12px` | = | Espace entre l’icône et le libellé |
+| `side-nav.spacing.item.padding-y` | `--side-nav-spacing-item-padding-y` | `4px` | = | Padding vertical d’un item. Avec l’icône, il fixe la hauteur de l’item. |
+| `side-nav.spacing.rail.item-gap` | `--side-nav-spacing-rail-item-gap` | `2px` | = | Espace entre l’icône et le libellé court en rail |
+| `side-nav.spacing.rail.padding-x` | `--side-nav-spacing-rail-padding-x` | `4px` | = | Retrait horizontal des items et titres de section en rail |
+| `side-nav.spacing.section-title.padding-bottom` | `--side-nav-spacing-section-title-padding-bottom` | `2px` | = | Marge sous un titre de section |
+| `side-nav.spacing.section-title.padding-top` | `--side-nav-spacing-section-title-padding-top` | `16px` | = | Marge au-dessus d’un titre de section |
+| `side-nav.spacing.skeleton.gap` | `--side-nav-spacing-skeleton-gap` | `6px` | = | Espace entre les lignes d’un placeholder de chargement |
 
 ### spinner
 
@@ -3632,15 +3633,15 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `quick-actions-menu.item.color.background.default` | `quick-actions-menu.item.color.text` | 4,5 | 13,65 | 9,98 |
 | `quick-actions-menu.item.color.background.hovered` | `quick-actions-menu.item.color.text` | 4,5 | 12,34 | 8,59 |
 | `quick-actions-menu.item.color.background.pressed` | `quick-actions-menu.item.color.text` | 4,5 | 10,67 | 6,97 |
+| `side-nav.color.item-selected.background.default` | `side-nav.color.item-selected.text` | 4,5 | 6,06 | 8,92 |
+| `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
+| `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 | `side-nav.color.surface.background` | `side-nav.color.header.title` | 4,5 | 14,52 | 15,82 |
 | `side-nav.color.surface.background` | `side-nav.color.header.subtitle` | 4,5 | 7,42 | 9,13 |
 | `side-nav.color.surface.background` | `side-nav.color.item.text` | 4,5 | 7,42 | 9,13 |
 | `side-nav.color.surface.background` | `side-nav.color.section-title` | 4,5 | 7,42 | 9,13 |
 | `side-nav.color.surface.background` | `side-nav.color.empty.title` | 4,5 | 14,52 | 15,82 |
 | `side-nav.color.surface.background` | `side-nav.color.empty.description` | 4,5 | 7,42 | 9,13 |
-| `side-nav.color.item-selected.background.default` | `side-nav.color.item-selected.text` | 4,5 | 6,06 | 8,92 |
-| `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
-| `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 
 ## Dépréciés (157)
 

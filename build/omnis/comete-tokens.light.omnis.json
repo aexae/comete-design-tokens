@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.98.0",
+ "version": "0.99.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -2005,11 +2005,11 @@
   "pageBarSpacingCompactPaddingY": 8,
   "pageBarSpacingTitlePaddingY": 2,
   "pageBarBorderWidthCompact": 1,
-  "pageToolbarSpacingGap": 8,
-  "pageToolbarSpacingPaddingY": 8,
-  "pageToolbarSpacingGroupGap": 8,
-  "pageToolbarSizeSearchMinWidth": 160,
   "pageToolbarSizeSearchMaxWidth": 240,
+  "pageToolbarSizeSearchMinWidth": 120,
+  "pageToolbarSpacingGap": 8,
+  "pageToolbarSpacingGroupGap": 8,
+  "pageToolbarSpacingPaddingY": 8,
   "pageSizeContentMaxWidthMedium": 960,
   "pageSizeContentMaxWidthNarrow": 720,
   "pageSizeContentMaxWidthWide": 1200,
@@ -2038,10 +2038,14 @@
   "quickActionsMenuItemSpacingPaddingStart": 8,
   "quickActionsMenuItemSpacingPaddingEnd": 24,
   "quickActionsMenuItemRadius": 1024,
-  "sideNavColorSurfaceBackground": 16777215,
-  "sideNavColorSurfaceBorder": 15658474,
-  "sideNavColorHeaderTitle": 2894373,
+  "sideNavBorderWidthDivider": 2,
+  "sideNavBorderWidthSurface": 1,
+  "sideNavColorDivider": 15658474,
+  "sideNavColorEmptyDescription": 5986377,
+  "sideNavColorEmptyIconBackground": 16316663,
+  "sideNavColorEmptyTitle": 2894373,
   "sideNavColorHeaderSubtitle": 5986377,
+  "sideNavColorHeaderTitle": 2894373,
   "sideNavColorItemBackgroundHovered": 15658474,
   "sideNavColorItemBackgroundPressed": 14671576,
   "sideNavColorItemText": 5986377,
@@ -2050,44 +2054,41 @@
   "sideNavColorItemSelectedBackgroundPressed": 16372375,
   "sideNavColorItemSelectedText": 11162659,
   "sideNavColorSectionTitle": 5986377,
-  "sideNavColorDivider": 15658474,
-  "sideNavColorEmptyIconBackground": 16316663,
-  "sideNavColorEmptyTitle": 2894373,
-  "sideNavColorEmptyDescription": 5986377,
-  "sideNavSizeRailWidth": 80,
-  "sideNavSizeItemIcon": 24,
-  "sideNavSizeRailItemMinHeight": 32,
-  "sideNavSizeHeaderLogo": 40,
-  "sideNavSizeHeaderMinHeight": 72,
-  "sideNavSizeFooterBrand": 24,
-  "sideNavSizeEmptyIcon": 40,
-  "sideNavSizeWidth": 240,
-  "sideNavSpacingGutter": 8,
-  "sideNavSpacingInset": 12,
-  "sideNavSpacingHeaderGap": 12,
-  "sideNavSpacingHeaderPaddingTop": 24,
-  "sideNavSpacingHeaderPaddingBottom": 8,
-  "sideNavSpacingItemGap": 12,
-  "sideNavSpacingItemPaddingY": 4,
-  "sideNavSpacingRailPaddingX": 4,
-  "sideNavSpacingRailItemGap": 2,
-  "sideNavSpacingSectionTitlePaddingTop": 16,
-  "sideNavSpacingSectionTitlePaddingBottom": 2,
-  "sideNavSpacingDividerMarginY": 6,
-  "sideNavSpacingFooterPaddingY": 16,
-  "sideNavSpacingEmptyGap": 12,
-  "sideNavSpacingEmptyPaddingY": 32,
-  "sideNavSpacingEmptyPaddingX": 16,
-  "sideNavSpacingEmptyTextGap": 4,
-  "sideNavSpacingEmptyAction": 8,
-  "sideNavSpacingSkeletonGap": 6,
-  "sideNavRadiusItem": 3,
-  "sideNavRadiusDivider": 1,
-  "sideNavRadiusEmptyIcon": 1024,
-  "sideNavBorderWidthSurface": 1,
-  "sideNavBorderWidthDivider": 2,
+  "sideNavColorSurfaceBackground": 16777215,
+  "sideNavColorSurfaceBorder": 15658474,
   "sideNavOpacityDisabled": 0.38,
   "sideNavOpacityFooterBrand": 0.5,
+  "sideNavRadiusDivider": 1,
+  "sideNavRadiusEmptyIcon": 1024,
+  "sideNavRadiusItem": 3,
+  "sideNavSizeEmptyIcon": 40,
+  "sideNavSizeFooterBrand": 24,
+  "sideNavSizeHeaderLogo": 40,
+  "sideNavSizeHeaderMinHeight": 72,
+  "sideNavSizeHeaderToggle": 32,
+  "sideNavSizeItemIcon": 24,
+  "sideNavSizeRailItemMinHeight": 32,
+  "sideNavSizeRailWidth": 80,
+  "sideNavSizeWidth": 240,
+  "sideNavSpacingDividerMarginY": 6,
+  "sideNavSpacingEmptyAction": 8,
+  "sideNavSpacingEmptyGap": 12,
+  "sideNavSpacingEmptyPaddingX": 16,
+  "sideNavSpacingEmptyPaddingY": 32,
+  "sideNavSpacingEmptyTextGap": 4,
+  "sideNavSpacingFooterPaddingY": 16,
+  "sideNavSpacingGutter": 8,
+  "sideNavSpacingHeaderGap": 12,
+  "sideNavSpacingHeaderPaddingBottom": 16,
+  "sideNavSpacingHeaderPaddingTop": 24,
+  "sideNavSpacingInset": 12,
+  "sideNavSpacingItemGap": 12,
+  "sideNavSpacingItemPaddingY": 4,
+  "sideNavSpacingRailItemGap": 2,
+  "sideNavSpacingRailPaddingX": 4,
+  "sideNavSpacingSectionTitlePaddingBottom": 2,
+  "sideNavSpacingSectionTitlePaddingTop": 16,
+  "sideNavSpacingSkeletonGap": 6,
   "spinnerSizeXsmall": 8,
   "spinnerSizeSmall": 16,
   "spinnerSizeMedium": 24,
@@ -12267,17 +12268,7 @@
    "tier": "component"
   },
   {
-   "name": "pageToolbarSpacingGap",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "pageToolbarSpacingPaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "pageToolbarSpacingGroupGap",
+   "name": "pageToolbarSizeSearchMaxWidth",
    "type": "dimension",
    "tier": "component"
   },
@@ -12287,7 +12278,17 @@
    "tier": "component"
   },
   {
-   "name": "pageToolbarSizeSearchMaxWidth",
+   "name": "pageToolbarSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "pageToolbarSpacingGroupGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "pageToolbarSpacingPaddingY",
    "type": "dimension",
    "tier": "component"
   },
@@ -12432,22 +12433,42 @@
    "tier": "component"
   },
   {
-   "name": "sideNavColorSurfaceBackground",
+   "name": "sideNavBorderWidthDivider",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavBorderWidthSurface",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavColorDivider",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "sideNavColorSurfaceBorder",
+   "name": "sideNavColorEmptyDescription",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "sideNavColorHeaderTitle",
+   "name": "sideNavColorEmptyIconBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavColorEmptyTitle",
    "type": "color",
    "tier": "component"
   },
   {
    "name": "sideNavColorHeaderSubtitle",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavColorHeaderTitle",
    "type": "color",
    "tier": "component"
   },
@@ -12492,37 +12513,47 @@
    "tier": "component"
   },
   {
-   "name": "sideNavColorDivider",
+   "name": "sideNavColorSurfaceBackground",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "sideNavColorEmptyIconBackground",
+   "name": "sideNavColorSurfaceBorder",
    "type": "color",
    "tier": "component"
   },
   {
-   "name": "sideNavColorEmptyTitle",
-   "type": "color",
+   "name": "sideNavOpacityDisabled",
+   "type": "number",
    "tier": "component"
   },
   {
-   "name": "sideNavColorEmptyDescription",
-   "type": "color",
+   "name": "sideNavOpacityFooterBrand",
+   "type": "number",
    "tier": "component"
   },
   {
-   "name": "sideNavSizeRailWidth",
+   "name": "sideNavRadiusDivider",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "sideNavSizeItemIcon",
+   "name": "sideNavRadiusEmptyIcon",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "sideNavSizeRailItemMinHeight",
+   "name": "sideNavRadiusItem",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSizeEmptyIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSizeFooterBrand",
    "type": "dimension",
    "tier": "component"
   },
@@ -12537,12 +12568,22 @@
    "tier": "component"
   },
   {
-   "name": "sideNavSizeFooterBrand",
+   "name": "sideNavSizeHeaderToggle",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "sideNavSizeEmptyIcon",
+   "name": "sideNavSizeItemIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSizeRailItemMinHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSizeRailWidth",
    "type": "dimension",
    "tier": "component"
   },
@@ -12552,12 +12593,42 @@
    "tier": "component"
   },
   {
-   "name": "sideNavSpacingGutter",
+   "name": "sideNavSpacingDividerMarginY",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "sideNavSpacingInset",
+   "name": "sideNavSpacingEmptyAction",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingEmptyGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingEmptyPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingEmptyPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingEmptyTextGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingFooterPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingGutter",
    "type": "dimension",
    "tier": "component"
   },
@@ -12567,12 +12638,17 @@
    "tier": "component"
   },
   {
+   "name": "sideNavSpacingHeaderPaddingBottom",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
    "name": "sideNavSpacingHeaderPaddingTop",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "sideNavSpacingHeaderPaddingBottom",
+   "name": "sideNavSpacingInset",
    "type": "dimension",
    "tier": "component"
   },
@@ -12587,17 +12663,12 @@
    "tier": "component"
   },
   {
-   "name": "sideNavSpacingRailPaddingX",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
    "name": "sideNavSpacingRailItemGap",
    "type": "dimension",
    "tier": "component"
   },
   {
-   "name": "sideNavSpacingSectionTitlePaddingTop",
+   "name": "sideNavSpacingRailPaddingX",
    "type": "dimension",
    "tier": "component"
   },
@@ -12607,78 +12678,13 @@
    "tier": "component"
   },
   {
-   "name": "sideNavSpacingDividerMarginY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavSpacingFooterPaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavSpacingEmptyGap",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavSpacingEmptyPaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavSpacingEmptyPaddingX",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavSpacingEmptyTextGap",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavSpacingEmptyAction",
+   "name": "sideNavSpacingSectionTitlePaddingTop",
    "type": "dimension",
    "tier": "component"
   },
   {
    "name": "sideNavSpacingSkeletonGap",
    "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavRadiusItem",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavRadiusDivider",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavRadiusEmptyIcon",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavBorderWidthSurface",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavBorderWidthDivider",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavOpacityDisabled",
-   "type": "number",
-   "tier": "component"
-  },
-  {
-   "name": "sideNavOpacityFooterBrand",
-   "type": "number",
    "tier": "component"
   },
   {

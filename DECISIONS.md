@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-18 — SideNav et PageToolbar : bouton de bascule du rail, recherche à 120 (0.99.0)
+
+- **Décision** (Axel) : la largeur minimale de la recherche de la PageToolbar passe à 120 px (`page-toolbar.size.search.min-width`), alignée sur Figma.
+- **Décision** (Axel, « le rail doit utiliser un token de side-nav ») : `side-nav.size.header.toggle` sert à centrer le bouton de bascule de l’en-tête dans le rail. Le bouton est un `Button` du DS en densité default : le token aliase `Control.Height.Default` pour suivre sa hauteur.
+- **Décision** (Axel, Figma modifié le 2026-12-18) : marge basse de l’en-tête de la SideNav (`side-nav.spacing.header.padding-bottom`) passée de `Space100` à `Space200`.
+
 ## 2026-12-18 — Kbd : famille kbd (0.98.0)
 
 - **Décision** (Axel, aspect validé dans Figma le 2026-12-18, « créé les tokens ») : famille `kbd.*` de 10 tokens pour la touche clavier Kbd. Fond `surface.raise`, contour `border.neutral.bold`, texte `text.neutral.boldest`.

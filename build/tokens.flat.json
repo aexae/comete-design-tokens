@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.98.0",
- "count": 2152,
+ "version": "0.99.0",
+ "count": 2153,
  "groups": [
   {
    "path": "background",
@@ -26505,6 +26505,30 @@
    "since": "0.31.0"
   },
   {
+   "path": "page-toolbar.size.search.max-width",
+   "css": "--page-toolbar-size-search-max-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "240px",
+   "dark": "240px",
+   "alias": null,
+   "description": "Largeur maximale du champ de recherche.",
+   "deprecated": null,
+   "since": "0.33.0"
+  },
+  {
+   "path": "page-toolbar.size.search.min-width",
+   "css": "--page-toolbar-size-search-min-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "120px",
+   "dark": "120px",
+   "alias": null,
+   "description": "Largeur minimale du champ de recherche (placeholder lisible).",
+   "deprecated": null,
+   "since": "0.33.0"
+  },
+  {
    "path": "page-toolbar.spacing.gap",
    "css": "--page-toolbar-spacing-gap",
    "tier": "component",
@@ -26513,18 +26537,6 @@
    "dark": "8px",
    "alias": "Space100",
    "description": "Espace entre recherche, filtres, start et end",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "page-toolbar.spacing.padding-y",
-   "css": "--page-toolbar-spacing-padding-y",
-   "tier": "component",
-   "type": "dimension",
-   "light": "8px",
-   "dark": "8px",
-   "alias": "Space100",
-   "description": "Retrait vertical de la toolbar",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -26541,28 +26553,16 @@
    "since": "0.31.0"
   },
   {
-   "path": "page-toolbar.size.search.min-width",
-   "css": "--page-toolbar-size-search-min-width",
+   "path": "page-toolbar.spacing.padding-y",
+   "css": "--page-toolbar-spacing-padding-y",
    "tier": "component",
    "type": "dimension",
-   "light": "160px",
-   "dark": "160px",
-   "alias": null,
-   "description": "Largeur minimale du champ de recherche (placeholder lisible).",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
+   "description": "Retrait vertical de la toolbar",
    "deprecated": null,
-   "since": "0.33.0"
-  },
-  {
-   "path": "page-toolbar.size.search.max-width",
-   "css": "--page-toolbar-size-search-max-width",
-   "tier": "component",
-   "type": "dimension",
-   "light": "240px",
-   "dark": "240px",
-   "alias": null,
-   "description": "Largeur maximale du champ de recherche.",
-   "deprecated": null,
-   "since": "0.33.0"
+   "since": "0.31.0"
   },
   {
    "path": "page.size.content-max-width.medium",
@@ -26930,48 +26930,74 @@
    "since": "0.48.0"
   },
   {
-   "path": "side-nav.color.surface.background",
-   "css": "--side-nav-color-surface-background",
+   "path": "side-nav.border-width.divider",
+   "css": "--side-nav-border-width-divider",
    "tier": "component",
-   "type": "color",
-   "light": "#ffffff",
-   "dark": "#1d1d1f",
-   "alias": "surface.default",
-   "description": "Fond du panneau de navigation (aussi le fond au survol d’un item désactivé)",
+   "type": "dimension",
+   "light": "2px",
+   "dark": "2px",
+   "alias": "Size025",
+   "description": "Épaisseur du séparateur",
    "deprecated": null,
-   "pairs": {
-    "text": [
-     "side-nav.color.header.title",
-     "side-nav.color.header.subtitle",
-     "side-nav.color.item.text",
-     "side-nav.color.section-title",
-     "side-nav.color.empty.title",
-     "side-nav.color.empty.description"
-    ]
-   },
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.color.surface.border",
-   "css": "--side-nav-color-surface-border",
+   "path": "side-nav.border-width.surface",
+   "css": "--side-nav-border-width-surface",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1px",
+   "dark": "1px",
+   "alias": "border-width.default",
+   "description": "Bordure droite du panneau",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.color.divider",
+   "css": "--side-nav-color-divider",
    "tier": "component",
    "type": "color",
    "light": "#eaedee",
    "dark": "#3f4a4d",
    "alias": "border.neutral.subtlest",
-   "description": "Bordure droite du panneau, séparation avec le contenu",
+   "description": "Séparateur entre groupes d’items",
    "deprecated": null,
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.color.header.title",
-   "css": "--side-nav-color-header-title",
+   "path": "side-nav.color.empty.description",
+   "css": "--side-nav-color-empty-description",
+   "tier": "component",
+   "type": "color",
+   "light": "#49585b",
+   "dark": "#b5c1c4",
+   "alias": "text.neutral.subtle.default",
+   "description": "Description de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.color.empty.icon-background",
+   "css": "--side-nav-color-empty-icon-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#f7f8f8",
+   "dark": "#374043",
+   "alias": "background.neutral.subtlest.default",
+   "description": "Pastille de l’icône de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.color.empty.title",
+   "css": "--side-nav-color-empty-title",
    "tier": "component",
    "type": "color",
    "light": "#252a2c",
    "dark": "#f7f8f8",
    "alias": "text.neutral.boldest.default",
-   "description": "Nom de l’application dans l’en-tête",
+   "description": "Titre de l’état vide",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -26984,6 +27010,18 @@
    "dark": "#b5c1c4",
    "alias": "text.neutral.subtle.default",
    "description": "Sous-titre de l’en-tête (module, client)",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.color.header.title",
+   "css": "--side-nav-color-header-title",
+   "tier": "component",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#f7f8f8",
+   "alias": "text.neutral.boldest.default",
+   "description": "Nom de l’application dans l’en-tête",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27089,86 +27127,120 @@
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.color.divider",
-   "css": "--side-nav-color-divider",
+   "path": "side-nav.color.surface.background",
+   "css": "--side-nav-color-surface-background",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#1d1d1f",
+   "alias": "surface.default",
+   "description": "Fond du panneau de navigation (aussi le fond au survol d’un item désactivé)",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "side-nav.color.header.title",
+     "side-nav.color.header.subtitle",
+     "side-nav.color.item.text",
+     "side-nav.color.section-title",
+     "side-nav.color.empty.title",
+     "side-nav.color.empty.description"
+    ]
+   },
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.color.surface.border",
+   "css": "--side-nav-color-surface-border",
    "tier": "component",
    "type": "color",
    "light": "#eaedee",
    "dark": "#3f4a4d",
    "alias": "border.neutral.subtlest",
-   "description": "Séparateur entre groupes d’items",
+   "description": "Bordure droite du panneau, séparation avec le contenu",
    "deprecated": null,
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.color.empty.icon-background",
-   "css": "--side-nav-color-empty-icon-background",
+   "path": "side-nav.opacity.disabled",
+   "css": "--side-nav-opacity-disabled",
    "tier": "component",
-   "type": "color",
-   "light": "#f7f8f8",
-   "dark": "#374043",
-   "alias": "background.neutral.subtlest.default",
+   "type": "number",
+   "light": "0.38",
+   "dark": "0.38",
+   "alias": "opacity.disabled",
+   "description": "Opacité d’un item désactivé (standard disabled par opacité)",
+   "deprecated": null,
+   "since": "0.33.0"
+  },
+  {
+   "path": "side-nav.opacity.footer-brand",
+   "css": "--side-nav-opacity-footer-brand",
+   "tier": "component",
+   "type": "number",
+   "light": "0.5",
+   "dark": "0.5",
+   "alias": "opacity.50",
+   "description": "Opacité de la marque du pied, pour l’estomper.",
+   "deprecated": null,
+   "since": "0.33.0"
+  },
+  {
+   "path": "side-nav.radius.divider",
+   "css": "--side-nav-radius-divider",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1px",
+   "dark": "1px",
+   "alias": "Radius0125",
+   "description": "Coins du séparateur",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.radius.empty-icon",
+   "css": "--side-nav-radius-empty-icon",
+   "tier": "component",
+   "type": "dimension",
+   "light": "1024px",
+   "dark": "1024px",
+   "alias": "RadiusRound",
+   "description": "Pastille ronde de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.radius.item",
+   "css": "--side-nav-radius-item",
+   "tier": "component",
+   "type": "dimension",
+   "light": "3px",
+   "dark": "3px",
+   "alias": "Radius0375",
+   "description": "Coins d’un item",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.size.empty.icon",
+   "css": "--side-nav-size-empty-icon",
+   "tier": "component",
+   "type": "dimension",
+   "light": "40px",
+   "dark": "40px",
+   "alias": "Size500",
    "description": "Pastille de l’icône de l’état vide",
    "deprecated": null,
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.color.empty.title",
-   "css": "--side-nav-color-empty-title",
-   "tier": "component",
-   "type": "color",
-   "light": "#252a2c",
-   "dark": "#f7f8f8",
-   "alias": "text.neutral.boldest.default",
-   "description": "Titre de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.color.empty.description",
-   "css": "--side-nav-color-empty-description",
-   "tier": "component",
-   "type": "color",
-   "light": "#49585b",
-   "dark": "#b5c1c4",
-   "alias": "text.neutral.subtle.default",
-   "description": "Description de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.size.rail-width",
-   "css": "--side-nav-size-rail-width",
-   "tier": "component",
-   "type": "dimension",
-   "light": "80px",
-   "dark": "80px",
-   "alias": "Size1000",
-   "description": "Largeur du panneau en mode rail",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.size.item.icon",
-   "css": "--side-nav-size-item-icon",
+   "path": "side-nav.size.footer-brand",
+   "css": "--side-nav-size-footer-brand",
    "tier": "component",
    "type": "dimension",
    "light": "24px",
    "dark": "24px",
    "alias": "Size300",
-   "description": "Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y.",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.size.rail-item.min-height",
-   "css": "--side-nav-size-rail-item-min-height",
-   "tier": "component",
-   "type": "dimension",
-   "light": "32px",
-   "dark": "32px",
-   "alias": "Size400",
-   "description": "Hauteur minimale d’un item en rail",
+   "description": "Hauteur maximale de la marque du pied",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27197,26 +27269,50 @@
    "since": "0.33.0"
   },
   {
-   "path": "side-nav.size.footer-brand",
-   "css": "--side-nav-size-footer-brand",
+   "path": "side-nav.size.header.toggle",
+   "css": "--side-nav-size-header-toggle",
+   "tier": "component",
+   "type": "dimension",
+   "light": "32px",
+   "dark": "32px",
+   "alias": "Control.Height.Default",
+   "description": "Bouton de bascule de l’en-tête, déployer ou réduire la nav. Sert à le centrer dans le rail.",
+   "deprecated": null,
+   "since": "0.99.0"
+  },
+  {
+   "path": "side-nav.size.item.icon",
+   "css": "--side-nav-size-item-icon",
    "tier": "component",
    "type": "dimension",
    "light": "24px",
    "dark": "24px",
    "alias": "Size300",
-   "description": "Hauteur maximale de la marque du pied",
+   "description": "Icône d’un item. Fixe aussi la hauteur de ligne : hauteur d’item = icône + 2 × spacing.item.padding-y.",
    "deprecated": null,
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.size.empty.icon",
-   "css": "--side-nav-size-empty-icon",
+   "path": "side-nav.size.rail-item.min-height",
+   "css": "--side-nav-size-rail-item-min-height",
    "tier": "component",
    "type": "dimension",
-   "light": "40px",
-   "dark": "40px",
-   "alias": "Size500",
-   "description": "Pastille de l’icône de l’état vide",
+   "light": "32px",
+   "dark": "32px",
+   "alias": "Size400",
+   "description": "Hauteur minimale d’un item en rail",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.size.rail-width",
+   "css": "--side-nav-size-rail-width",
+   "tier": "component",
+   "type": "dimension",
+   "light": "80px",
+   "dark": "80px",
+   "alias": "Size1000",
+   "description": "Largeur du panneau en mode rail",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27233,6 +27329,90 @@
    "since": "0.33.0"
   },
   {
+   "path": "side-nav.spacing.divider.margin-y",
+   "css": "--side-nav-spacing-divider-margin-y",
+   "tier": "component",
+   "type": "dimension",
+   "light": "6px",
+   "dark": "6px",
+   "alias": "Space075",
+   "description": "Marge verticale du séparateur",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.spacing.empty.action",
+   "css": "--side-nav-spacing-empty-action",
+   "tier": "component",
+   "type": "dimension",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
+   "description": "Marge au-dessus de l’action de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.spacing.empty.gap",
+   "css": "--side-nav-spacing-empty-gap",
+   "tier": "component",
+   "type": "dimension",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Space150",
+   "description": "Espace entre l’icône, le texte et l’action de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.spacing.empty.padding-x",
+   "css": "--side-nav-spacing-empty-padding-x",
+   "tier": "component",
+   "type": "dimension",
+   "light": "16px",
+   "dark": "16px",
+   "alias": "Space200",
+   "description": "Marge horizontale de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.spacing.empty.padding-y",
+   "css": "--side-nav-spacing-empty-padding-y",
+   "tier": "component",
+   "type": "dimension",
+   "light": "32px",
+   "dark": "32px",
+   "alias": "Space400",
+   "description": "Marge verticale de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.spacing.empty.text-gap",
+   "css": "--side-nav-spacing-empty-text-gap",
+   "tier": "component",
+   "type": "dimension",
+   "light": "4px",
+   "dark": "4px",
+   "alias": "Space050",
+   "description": "Espace entre le titre et la description de l’état vide",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
+   "path": "side-nav.spacing.footer.padding-y",
+   "css": "--side-nav-spacing-footer-padding-y",
+   "tier": "component",
+   "type": "dimension",
+   "light": "16px",
+   "dark": "16px",
+   "alias": "Space200",
+   "description": "Marge verticale du pied",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
    "path": "side-nav.spacing.gutter",
    "css": "--side-nav-spacing-gutter",
    "tier": "component",
@@ -27241,18 +27421,6 @@
    "dark": "8px",
    "alias": "Space100",
    "description": "Gouttière horizontale du panneau, reprise à droite par la zone défilante",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.inset",
-   "css": "--side-nav-spacing-inset",
-   "tier": "component",
-   "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
-   "description": "Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27269,6 +27437,18 @@
    "since": "0.31.0"
   },
   {
+   "path": "side-nav.spacing.header.padding-bottom",
+   "css": "--side-nav-spacing-header-padding-bottom",
+   "tier": "component",
+   "type": "dimension",
+   "light": "16px",
+   "dark": "16px",
+   "alias": "Space200",
+   "description": "Marge basse de l’en-tête",
+   "deprecated": null,
+   "since": "0.31.0"
+  },
+  {
    "path": "side-nav.spacing.header.padding-top",
    "css": "--side-nav-spacing-header-padding-top",
    "tier": "component",
@@ -27281,14 +27461,14 @@
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.spacing.header.padding-bottom",
-   "css": "--side-nav-spacing-header-padding-bottom",
+   "path": "side-nav.spacing.inset",
+   "css": "--side-nav-spacing-inset",
    "tier": "component",
    "type": "dimension",
-   "light": "8px",
-   "dark": "8px",
-   "alias": "Space100",
-   "description": "Marge basse de l’en-tête",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Space150",
+   "description": "Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27317,18 +27497,6 @@
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.spacing.rail.padding-x",
-   "css": "--side-nav-spacing-rail-padding-x",
-   "tier": "component",
-   "type": "dimension",
-   "light": "4px",
-   "dark": "4px",
-   "alias": "Space050",
-   "description": "Retrait horizontal des items et titres de section en rail",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
    "path": "side-nav.spacing.rail.item-gap",
    "css": "--side-nav-spacing-rail-item-gap",
    "tier": "component",
@@ -27341,14 +27509,14 @@
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.spacing.section-title.padding-top",
-   "css": "--side-nav-spacing-section-title-padding-top",
+   "path": "side-nav.spacing.rail.padding-x",
+   "css": "--side-nav-spacing-rail-padding-x",
    "tier": "component",
    "type": "dimension",
-   "light": "16px",
-   "dark": "16px",
-   "alias": "Space200",
-   "description": "Marge au-dessus d’un titre de section",
+   "light": "4px",
+   "dark": "4px",
+   "alias": "Space050",
+   "description": "Retrait horizontal des items et titres de section en rail",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27365,86 +27533,14 @@
    "since": "0.31.0"
   },
   {
-   "path": "side-nav.spacing.divider.margin-y",
-   "css": "--side-nav-spacing-divider-margin-y",
-   "tier": "component",
-   "type": "dimension",
-   "light": "6px",
-   "dark": "6px",
-   "alias": "Space075",
-   "description": "Marge verticale du séparateur",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.footer.padding-y",
-   "css": "--side-nav-spacing-footer-padding-y",
+   "path": "side-nav.spacing.section-title.padding-top",
+   "css": "--side-nav-spacing-section-title-padding-top",
    "tier": "component",
    "type": "dimension",
    "light": "16px",
    "dark": "16px",
    "alias": "Space200",
-   "description": "Marge verticale du pied",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.empty.gap",
-   "css": "--side-nav-spacing-empty-gap",
-   "tier": "component",
-   "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
-   "description": "Espace entre l’icône, le texte et l’action de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.empty.padding-y",
-   "css": "--side-nav-spacing-empty-padding-y",
-   "tier": "component",
-   "type": "dimension",
-   "light": "32px",
-   "dark": "32px",
-   "alias": "Space400",
-   "description": "Marge verticale de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.empty.padding-x",
-   "css": "--side-nav-spacing-empty-padding-x",
-   "tier": "component",
-   "type": "dimension",
-   "light": "16px",
-   "dark": "16px",
-   "alias": "Space200",
-   "description": "Marge horizontale de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.empty.text-gap",
-   "css": "--side-nav-spacing-empty-text-gap",
-   "tier": "component",
-   "type": "dimension",
-   "light": "4px",
-   "dark": "4px",
-   "alias": "Space050",
-   "description": "Espace entre le titre et la description de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.spacing.empty.action",
-   "css": "--side-nav-spacing-empty-action",
-   "tier": "component",
-   "type": "dimension",
-   "light": "8px",
-   "dark": "8px",
-   "alias": "Space100",
-   "description": "Marge au-dessus de l’action de l’état vide",
+   "description": "Marge au-dessus d’un titre de section",
    "deprecated": null,
    "since": "0.31.0"
   },
@@ -27459,90 +27555,6 @@
    "description": "Espace entre les lignes d’un placeholder de chargement",
    "deprecated": null,
    "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.radius.item",
-   "css": "--side-nav-radius-item",
-   "tier": "component",
-   "type": "dimension",
-   "light": "3px",
-   "dark": "3px",
-   "alias": "Radius0375",
-   "description": "Coins d’un item",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.radius.divider",
-   "css": "--side-nav-radius-divider",
-   "tier": "component",
-   "type": "dimension",
-   "light": "1px",
-   "dark": "1px",
-   "alias": "Radius0125",
-   "description": "Coins du séparateur",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.radius.empty-icon",
-   "css": "--side-nav-radius-empty-icon",
-   "tier": "component",
-   "type": "dimension",
-   "light": "1024px",
-   "dark": "1024px",
-   "alias": "RadiusRound",
-   "description": "Pastille ronde de l’état vide",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.border-width.surface",
-   "css": "--side-nav-border-width-surface",
-   "tier": "component",
-   "type": "dimension",
-   "light": "1px",
-   "dark": "1px",
-   "alias": "border-width.default",
-   "description": "Bordure droite du panneau",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.border-width.divider",
-   "css": "--side-nav-border-width-divider",
-   "tier": "component",
-   "type": "dimension",
-   "light": "2px",
-   "dark": "2px",
-   "alias": "Size025",
-   "description": "Épaisseur du séparateur",
-   "deprecated": null,
-   "since": "0.31.0"
-  },
-  {
-   "path": "side-nav.opacity.disabled",
-   "css": "--side-nav-opacity-disabled",
-   "tier": "component",
-   "type": "number",
-   "light": "0.38",
-   "dark": "0.38",
-   "alias": "opacity.disabled",
-   "description": "Opacité d’un item désactivé (standard disabled par opacité)",
-   "deprecated": null,
-   "since": "0.33.0"
-  },
-  {
-   "path": "side-nav.opacity.footer-brand",
-   "css": "--side-nav-opacity-footer-brand",
-   "tier": "component",
-   "type": "number",
-   "light": "0.5",
-   "dark": "0.5",
-   "alias": "opacity.50",
-   "description": "Opacité de la marque du pied, pour l’estomper.",
-   "deprecated": null,
-   "since": "0.33.0"
   },
   {
    "path": "spinner.size.xsmall",
@@ -34183,6 +34195,30 @@
    "dark": 6.97
   },
   {
+   "background": "side-nav.color.item-selected.background.default",
+   "with": "side-nav.color.item-selected.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.06,
+   "dark": 8.92
+  },
+  {
+   "background": "side-nav.color.item-selected.background.hovered",
+   "with": "side-nav.color.item-selected.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 5.36,
+   "dark": 6.62
+  },
+  {
+   "background": "side-nav.color.item-selected.background.pressed",
+   "with": "side-nav.color.item-selected.text",
+   "role": "text",
+   "min": 4.5,
+   "light": 4.42,
+   "dark": 5.36
+  },
+  {
    "background": "side-nav.color.surface.background",
    "with": "side-nav.color.header.title",
    "role": "text",
@@ -34229,30 +34265,6 @@
    "min": 4.5,
    "light": 7.42,
    "dark": 9.13
-  },
-  {
-   "background": "side-nav.color.item-selected.background.default",
-   "with": "side-nav.color.item-selected.text",
-   "role": "text",
-   "min": 4.5,
-   "light": 6.06,
-   "dark": 8.92
-  },
-  {
-   "background": "side-nav.color.item-selected.background.hovered",
-   "with": "side-nav.color.item-selected.text",
-   "role": "text",
-   "min": 4.5,
-   "light": 5.36,
-   "dark": 6.62
-  },
-  {
-   "background": "side-nav.color.item-selected.background.pressed",
-   "with": "side-nav.color.item-selected.text",
-   "role": "text",
-   "min": 4.5,
-   "light": 4.42,
-   "dark": 5.36
   }
  ]
 }

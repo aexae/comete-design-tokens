@@ -1438,6 +1438,7 @@
  "--side-nav-size-footer-brand": "0.31.0",
  "--side-nav-size-header-logo": "0.31.0",
  "--side-nav-size-header-min-height": "0.33.0",
+ "--side-nav-size-header-toggle": "0.99.0",
  "--side-nav-size-item-icon": "0.31.0",
  "--side-nav-size-rail-item-min-height": "0.31.0",
  "--side-nav-size-rail-width": "0.31.0",

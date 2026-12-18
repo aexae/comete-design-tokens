@@ -4,6 +4,14 @@
 
 
 
+
+## 2026-12-18 — Calendar : la TimeList suit ListItem (0.94.0)
+
+- **Décision** (Axel) : dans Figma, la TimeList est composée de ❖ List et `<ListItem>` (sélection en fond léger, texte 16 px, lignes de 40 px), et non plus du sous-composant d’option de Select. Les créneaux lisent les tokens sémantiques de List.
+- Les 8 tokens `calendar.time.option.*` (choix plein, rayon, hauteur et marges d’une option) sont supprimés, sans dépréciation préalable : seul le DS les lisait et il passe sur ListItem dans la même livraison.
+- Créés avec l’accord d’Axel : `calendar.time.spacing.padding-x` et `padding-y`, marge de la liste autour des créneaux (Figma liait cette marge aux tokens d’option).
+- `calendar.time.size.max-height` garde 240 px (Axel) : la liste reste à la hauteur d’un Calendar posé à côté.
+
 ## 2026-12-18 — Calendar : numéro clair sur la pastille du jour choisi (0.93.0)
 
 - **Décision** (Axel, option C de la frame de démonstration) : la pastille du jour courant choisi reste `background.comete.primary.bold.default`, même bleu dans les deux thèmes, et son numéro passe sur un token créé avec son accord, `calendar.today.color.text-selected` (`text.on-dark-surface.neutral.boldest.default`).

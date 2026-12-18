@@ -1,4 +1,4 @@
-# Tokens Comète 0.93.0
+# Tokens Comète 0.94.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (776)
+## Composants (770)
 
 ### autosave-indicator
 
@@ -1441,15 +1441,9 @@ Grille de dates, de semaines, de mois, d’années ou de créneaux horaires, seu
 | `calendar.size.min-width` | `--calendar-size-min-width` | `280px` | = | Largeur minimale d’un calendrier, pour que la grille des jours garde des cellules confortables quel que soit le mois affiché. |
 | `calendar.spacing.gap` | `--calendar-spacing-gap` | `4px` | = | Écart entre l’en-tête de navigation et la grille du calendrier. |
 | `calendar.spacing.padding` | `--calendar-spacing-padding` | `8px` | = | Marge intérieure du calendrier, autour de l’en-tête et de la grille. |
-| `calendar.time.option.color.background.selected` | `--calendar-time-option-color-background-selected` | `#2354aa` | `#c1e3fc` | Fond plein du créneau horaire choisi. |
-| `calendar.time.option.color.background.selected-hovered` | `--calendar-time-option-color-background-selected-hovered` | `#224986` | `#dceefd` | Fond du créneau horaire choisi, survolé. |
-| `calendar.time.option.color.text.default` | `--calendar-time-option-color-text-default` | `#252a2c` | `#f7f8f8` | Heure d’un créneau au repos. |
-| `calendar.time.option.color.text.selected` | `--calendar-time-option-color-text-selected` | `#ffffff` | `#252a2c` | Heure du créneau choisi, posée sur calendar.time.option.color.background.selected. |
-| `calendar.time.option.radius` | `--calendar-time-option-radius` | `4px` | = | Coins d’un créneau de la liste horaire. |
-| `calendar.time.option.size.min-height` | `--calendar-time-option-size-min-height` | `32px` | = | Hauteur minimale d’un créneau horaire, alignée sur une option de Select. |
-| `calendar.time.option.spacing.padding-x` | `--calendar-time-option-spacing-padding-x` | `12px` | = | Marge horizontale d’un créneau horaire, alignée sur une option de Select. |
-| `calendar.time.option.spacing.padding-y` | `--calendar-time-option-spacing-padding-y` | `6px` | = | Marge verticale d’un créneau horaire, alignée sur une option de Select. |
-| `calendar.time.size.max-height` | `--calendar-time-size-max-height` | `240px` | = | Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile. |
+| `calendar.time.size.max-height` | `--calendar-time-size-max-height` | `240px` | = | Hauteur visible de la liste des créneaux horaires, au-delà de laquelle elle défile. Exemple : TimeList posée à côté d’un Calendar. |
+| `calendar.time.spacing.padding-x` | `--calendar-time-spacing-padding-x` | `12px` | = | Marge horizontale autour des créneaux de la liste horaire, entre le bord de la zone défilante et les lignes. |
+| `calendar.time.spacing.padding-y` | `--calendar-time-spacing-padding-y` | `6px` | = | Marge verticale autour des créneaux de la liste horaire, pour que le premier et le dernier ne collent pas au bord en défilant. |
 | `calendar.today.color.indicator` | `--calendar-today-color-indicator` | `#eaedee` | `#3f4a4d` | Pastille ronde derrière le numéro du jour courant et le numéro de la semaine en cours, au repos ou au survol. Neutre pour ne pas se confondre avec la sélection, qui remplit la cellule. |
 | `calendar.today.color.text` | `--calendar-today-color-text` | `#252a2c` | `#f7f8f8` | Numéro du jour courant et de la semaine en cours, en graisse normale. La pastille calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. |
 | `calendar.today.color.indicator-selected` | `--calendar-today-color-indicator-selected` | `#2467d1` | = | Pastille du jour courant quand il est choisi ou borne d’une plage, posée sur calendar.cell.color.background.selected. Exemples : date du jour choisie, semaine en cours choisie. |

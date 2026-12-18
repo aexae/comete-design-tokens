@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.93.0",
+ "version": "0.94.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1770,15 +1770,9 @@
   "calendarSizeMinWidth": 280,
   "calendarSpacingGap": 4,
   "calendarSpacingPadding": 8,
-  "calendarTimeOptionColorBackgroundSelected": 16573377,
-  "calendarTimeOptionColorBackgroundSelectedHovered": 16641756,
-  "calendarTimeOptionColorTextDefault": 16316663,
-  "calendarTimeOptionColorTextSelected": 2894373,
-  "calendarTimeOptionRadius": 4,
-  "calendarTimeOptionSizeMinHeight": 32,
-  "calendarTimeOptionSpacingPaddingX": 12,
-  "calendarTimeOptionSpacingPaddingY": 6,
   "calendarTimeSizeMaxHeight": 240,
+  "calendarTimeSpacingPaddingX": 12,
+  "calendarTimeSpacingPaddingY": 6,
   "calendarTodayColorIndicator": 5065279,
   "calendarTodayColorText": 16316663,
   "calendarTodayColorIndicatorSelected": 13723428,
@@ -11038,47 +11032,17 @@
    "tier": "component"
   },
   {
-   "name": "calendarTimeOptionColorBackgroundSelected",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionColorBackgroundSelectedHovered",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionColorTextDefault",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionColorTextSelected",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionRadius",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionSizeMinHeight",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionSpacingPaddingX",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
-   "name": "calendarTimeOptionSpacingPaddingY",
-   "type": "dimension",
-   "tier": "component"
-  },
-  {
    "name": "calendarTimeSizeMaxHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTimeSpacingPaddingY",
    "type": "dimension",
    "tier": "component"
   },

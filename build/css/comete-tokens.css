@@ -3234,7 +3234,7 @@
   --avatar-group-spacing-overlap-xxlarge: -24px; /** Chevauchement des avatars xxlarge empilés, en marge négative proportionnelle au diamètre. */
   --avatar-group-spacing-overlap-xxxlarge: -32px; /** Chevauchement des avatars xxxlarge empilés, en marge négative proportionnelle au diamètre. */
   --calendar-size-min-width: 280px; /** Largeur minimale d’un calendrier, pour que la grille des jours garde des cellules confortables quel que soit le mois affiché. */
-  --calendar-time-size-max-height: 240px; /** Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile. */
+  --calendar-time-size-max-height: 240px; /** Hauteur visible de la liste des créneaux horaires, au-delà de laquelle elle défile. Exemple : TimeList posée à côté d’un Calendar. */
   --drawer-size-medium: 480px; /** Largeur par défaut du drawer. Exemples : filtres, fiche de détail, formulaire court. */
   --drawer-size-narrow: 320px; /** Largeur d’un drawer narrow, ou hauteur d’un drawer bottom. Exemples : détail court, liste de notifications. */
   --drawer-size-wide: 640px; /** Largeur d’un drawer wide, pour un contenu en deux colonnes ou un tableau étroit. */
@@ -3286,7 +3286,6 @@
   --calendar-cell-size-large: var(--size600); /** Hauteur d’une cellule de mois ou d’année, plus haute que celle d’une date car la grille a moins de lignes. */
   --calendar-cell-size-touch: var(--size600); /** Hauteur d’une cellule de date et d’une ligne de semaine en densité touch, pour une cible tactile confortable sur mobile et tablette. */
   --calendar-size-min-height: var(--size3200); /** Hauteur minimale d’un calendrier, pour qu’il ne saute pas en passant d’un mois de quatre semaines à un mois de six. */
-  --calendar-time-option-size-min-height: var(--size400); /** Hauteur minimale d’un créneau horaire, alignée sur une option de Select. */
   --card-drag-handle-size-icon: var(--size200); /** Taille de l’icône de la poignée de glissement d’une carte. */
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
@@ -3750,13 +3749,8 @@
   --calendar-heading-color-text: var(--text-neutral-boldest-default); /** Titre de l’en-tête du calendrier, qui nomme la période affichée. Exemples : mois et année, plage d’années. */
   --calendar-spacing-gap: var(--space050); /** Écart entre l’en-tête de navigation et la grille du calendrier. */
   --calendar-spacing-padding: var(--space100); /** Marge intérieure du calendrier, autour de l’en-tête et de la grille. */
-  --calendar-time-option-color-background-selected: var(--background-selected-bold-default); /** Fond plein du créneau horaire choisi. */
-  --calendar-time-option-color-background-selected-hovered: var(--background-selected-bold-hovered); /** Fond du créneau horaire choisi, survolé. */
-  --calendar-time-option-color-text-default: var(--text-neutral-boldest-default); /** Heure d’un créneau au repos. */
-  --calendar-time-option-color-text-selected: var(--text-inverted-boldest-default); /** Heure du créneau choisi, posée sur calendar.time.option.color.background.selected. */
-  --calendar-time-option-radius: var(--radius050); /** Coins d’un créneau de la liste horaire. */
-  --calendar-time-option-spacing-padding-x: var(--space150); /** Marge horizontale d’un créneau horaire, alignée sur une option de Select. */
-  --calendar-time-option-spacing-padding-y: var(--space075); /** Marge verticale d’un créneau horaire, alignée sur une option de Select. */
+  --calendar-time-spacing-padding-x: var(--space150); /** Marge horizontale autour des créneaux de la liste horaire, entre le bord de la zone défilante et les lignes. */
+  --calendar-time-spacing-padding-y: var(--space075); /** Marge verticale autour des créneaux de la liste horaire, pour que le premier et le dernier ne collent pas au bord en défilant. */
   --calendar-today-color-indicator: var(--background-neutral-subtle-default); /** Pastille ronde derrière le numéro du jour courant et le numéro de la semaine en cours, au repos ou au survol. Neutre pour ne pas se confondre avec la sélection, qui remplit la cellule. */
   --calendar-today-color-text: var(--text-neutral-boldest-default); /** Numéro du jour courant et de la semaine en cours, en graisse normale. La pastille calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. */
   --calendar-today-color-indicator-selected: var(--background-comete-primary-bold-default); /** Pastille du jour courant quand il est choisi ou borne d’une plage, posée sur calendar.cell.color.background.selected. Exemples : date du jour choisie, semaine en cours choisie. */

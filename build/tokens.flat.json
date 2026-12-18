@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.93.0",
- "count": 2098,
+ "version": "0.94.0",
+ "count": 2092,
  "groups": [
   {
    "path": "background",
@@ -23298,102 +23298,6 @@
    "since": "0.88.0"
   },
   {
-   "path": "calendar.time.option.color.background.selected",
-   "css": "--calendar-time-option-color-background-selected",
-   "tier": "component",
-   "type": "color",
-   "light": "#2354aa",
-   "dark": "#c1e3fc",
-   "alias": "background.selected.bold.default",
-   "description": "Fond plein du créneau horaire choisi.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.color.background.selected-hovered",
-   "css": "--calendar-time-option-color-background-selected-hovered",
-   "tier": "component",
-   "type": "color",
-   "light": "#224986",
-   "dark": "#dceefd",
-   "alias": "background.selected.bold.hovered",
-   "description": "Fond du créneau horaire choisi, survolé.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.color.text.default",
-   "css": "--calendar-time-option-color-text-default",
-   "tier": "component",
-   "type": "color",
-   "light": "#252a2c",
-   "dark": "#f7f8f8",
-   "alias": "text.neutral.boldest.default",
-   "description": "Heure d’un créneau au repos.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.color.text.selected",
-   "css": "--calendar-time-option-color-text-selected",
-   "tier": "component",
-   "type": "color",
-   "light": "#ffffff",
-   "dark": "#252a2c",
-   "alias": "text.inverted.boldest.default",
-   "description": "Heure du créneau choisi, posée sur calendar.time.option.color.background.selected.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.radius",
-   "css": "--calendar-time-option-radius",
-   "tier": "component",
-   "type": "dimension",
-   "light": "4px",
-   "dark": "4px",
-   "alias": "Radius050",
-   "description": "Coins d’un créneau de la liste horaire.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.size.min-height",
-   "css": "--calendar-time-option-size-min-height",
-   "tier": "component",
-   "type": "dimension",
-   "light": "32px",
-   "dark": "32px",
-   "alias": "Size400",
-   "description": "Hauteur minimale d’un créneau horaire, alignée sur une option de Select.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.spacing.padding-x",
-   "css": "--calendar-time-option-spacing-padding-x",
-   "tier": "component",
-   "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
-   "description": "Marge horizontale d’un créneau horaire, alignée sur une option de Select.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.time.option.spacing.padding-y",
-   "css": "--calendar-time-option-spacing-padding-y",
-   "tier": "component",
-   "type": "dimension",
-   "light": "6px",
-   "dark": "6px",
-   "alias": "Space075",
-   "description": "Marge verticale d’un créneau horaire, alignée sur une option de Select.",
-   "deprecated": null,
-   "since": "0.88.0"
-  },
-  {
    "path": "calendar.time.size.max-height",
    "css": "--calendar-time-size-max-height",
    "tier": "component",
@@ -23401,9 +23305,33 @@
    "light": "240px",
    "dark": "240px",
    "alias": null,
-   "description": "Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile.",
+   "description": "Hauteur visible de la liste des créneaux horaires, au-delà de laquelle elle défile. Exemple : TimeList posée à côté d’un Calendar.",
    "deprecated": null,
    "since": "0.88.0"
+  },
+  {
+   "path": "calendar.time.spacing.padding-x",
+   "css": "--calendar-time-spacing-padding-x",
+   "tier": "component",
+   "type": "dimension",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Space150",
+   "description": "Marge horizontale autour des créneaux de la liste horaire, entre le bord de la zone défilante et les lignes.",
+   "deprecated": null,
+   "since": "0.94.0"
+  },
+  {
+   "path": "calendar.time.spacing.padding-y",
+   "css": "--calendar-time-spacing-padding-y",
+   "tier": "component",
+   "type": "dimension",
+   "light": "6px",
+   "dark": "6px",
+   "alias": "Space075",
+   "description": "Marge verticale autour des créneaux de la liste horaire, pour que le premier et le dernier ne collent pas au bord en défilant.",
+   "deprecated": null,
+   "since": "0.94.0"
   },
   {
    "path": "calendar.today.color.indicator",

@@ -89,6 +89,7 @@ const COMPONENTS = new Set([
   "button-group",
   "calendar",
   "checkbox",
+  "code",
   "spinner",
   "avatar",
   "avatar-group",

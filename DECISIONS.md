@@ -5,6 +5,13 @@
 
 
 
+## 2026-12-18 — Code : famille code, fragment cliquable (0.96.0)
+
+- **Décision** (Axel, arbitrage du 2026-12-18) : famille `code.*` de 10 tokens, alias de tokens existants. Remplace les variables Figma `DEPRECATED-code/*`.
+- Fond au repos inchangé (`background.neutral.subtle`), discret sur blanc : la police mono signale le code.
+- Code devient cliquable quand une action est fournie (insérer une rubrique dans une formule) : survol et clic sur `background.neutral.subtle.*`, fragment actif sur la famille `selected` (`background.selected.subtle.*`, `text.selected.default`) comme List et Calendar. Focus par FocusRing, désactivé par opacité, sans token.
+- Pas de token de taille de texte : Code reprend la taille du texte qui l’entoure.
+
 ## 2026-12-18 — Checkbox : famille checkbox, contraste en thème sombre (0.95.0)
 
 - **Décision** (Axel, « traite les 18 points », choix validés le 2026-12-18) : famille `checkbox.*` de 36 tokens, alias de tokens existants, posée d’abord dans Figma pour validation.

@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.95.0",
+ "version": "0.96.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1937,6 +1937,16 @@
   "checkboxTargetSizeCompact": 20,
   "checkboxTargetSizeDefault": 24,
   "checkboxTargetSizeTouch": 48,
+  "codeColorBackgroundDefault": 15658474,
+  "codeColorBackgroundHovered": 14671576,
+  "codeColorBackgroundPressed": 12894645,
+  "codeColorBackgroundSelectedDefault": 16641756,
+  "codeColorBackgroundSelectedHovered": 16573377,
+  "codeColorBackgroundSelectedPressed": 16372375,
+  "codeColorTextDefault": 2894373,
+  "codeColorTextSelected": 11162659,
+  "codeRadius": 3,
+  "codeSpacingPaddingX": 4,
   "drawerBodySpacingPaddingBottom": 24,
   "drawerBorderWidth": 1,
   "drawerColorBlanket": 9537668,
@@ -11899,6 +11909,56 @@
   },
   {
    "name": "checkboxTargetSizeTouch",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorBackgroundDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorBackgroundHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorBackgroundSelectedDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorBackgroundSelectedHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorBackgroundSelectedPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorTextDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeColorTextSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "codeRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "codeSpacingPaddingX",
    "type": "dimension",
    "tier": "component"
   },

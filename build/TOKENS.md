@@ -1,4 +1,4 @@
-# Tokens Comète 0.95.0
+# Tokens Comète 0.96.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (806)
+## Composants (816)
 
 ### autosave-indicator
 
@@ -1629,6 +1629,23 @@ Case à cocher et son groupe : case, coche, halo de survol, zone cliquable par d
 | `checkbox.target.size.compact` | `--checkbox-target-size-compact` | `20px` | = | Zone de l’indicateur en densité compact. Le libellé élargit la zone cliquable. |
 | `checkbox.target.size.default` | `--checkbox-target-size-default` | `24px` | = | Zone de l’indicateur en densité default. Le libellé élargit la zone cliquable. |
 | `checkbox.target.size.touch` | `--checkbox-target-size-touch` | `48px` | = | Zone de l’indicateur en densité touch, cible tactile recommandée. |
+
+### code
+
+Fragment technique dans une phrase, statique ou cliquable. Exemples : Code dans un texte d’aide, rubrique de paie à insérer dans une formule.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `code.color.background.default` | `--code-color-background-default` | `#eaedee` | `#3f4a4d` | Fond du fragment de Code au repos. Texte en code.color.text.default. |
+| `code.color.background.hovered` | `--code-color-background-hovered` | `#d8dedf` | `#49585b` | État survolé de code.color.background.default. |
+| `code.color.background.pressed` | `--code-color-background-pressed` | `#b5c1c4` | `#596b70` | État pressé de code.color.background.default. |
+| `code.color.background.selected.default` | `--code-color-background-selected-default` | `#dceefd` | `#1e3661` | Fond du fragment de Code cliquable marqué actif, comme la rubrique en cours dans une formule. Texte en code.color.text.selected. |
+| `code.color.background.selected.hovered` | `--code-color-background-selected-hovered` | `#c1e3fc` | `#224986` | État survolé de code.color.background.selected.default. |
+| `code.color.background.selected.pressed` | `--code-color-background-selected-pressed` | `#97d2f9` | `#2354aa` | État pressé de code.color.background.selected.default. |
+| `code.color.text.default` | `--code-color-text-default` | `#252a2c` | `#f7f8f8` | Texte du fragment de Code, sur code.color.background.default. |
+| `code.color.text.selected` | `--code-color-text-selected` | `#2354aa` | `#c1e3fc` | Texte du fragment de Code marqué actif, sur code.color.background.selected.default. |
+| `code.radius` | `--code-radius` | `3px` | = | Arrondi du fond du fragment de Code. |
+| `code.spacing.padding-x` | `--code-spacing-padding-x` | `4px` | = | Retrait du texte de chaque côté du fragment de Code. |
 
 ### drawer
 

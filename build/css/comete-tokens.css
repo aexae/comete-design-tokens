@@ -3917,6 +3917,16 @@
   --checkbox-mark-color-default: var(--icon-inverted); /** Coche et tiret dessinés sur le fond plein de la case cochée ou en lecture seule. */
   --checkbox-mark-color-invalid: var(--icon-on-dark-surface); /** Coche et tiret dessinés sur le fond plein de la case cochée d’un champ en erreur. */
   --checkbox-spacing-gap: var(--space050); /** Espace entre l’indicateur et le libellé. */
+  --code-color-background-default: var(--background-neutral-subtle-default); /** Fond du fragment de Code au repos. Texte en code.color.text.default. */
+  --code-color-background-hovered: var(--background-neutral-subtle-hovered); /** État survolé de code.color.background.default. */
+  --code-color-background-pressed: var(--background-neutral-subtle-pressed); /** État pressé de code.color.background.default. */
+  --code-color-background-selected-default: var(--background-selected-subtle-default); /** Fond du fragment de Code cliquable marqué actif, comme la rubrique en cours dans une formule. Texte en code.color.text.selected. */
+  --code-color-background-selected-hovered: var(--background-selected-subtle-hovered); /** État survolé de code.color.background.selected.default. */
+  --code-color-background-selected-pressed: var(--background-selected-subtle-pressed); /** État pressé de code.color.background.selected.default. */
+  --code-color-text-default: var(--text-neutral-boldest-default); /** Texte du fragment de Code, sur code.color.background.default. */
+  --code-color-text-selected: var(--text-selected-default); /** Texte du fragment de Code marqué actif, sur code.color.background.selected.default. */
+  --code-radius: var(--radius0375); /** Arrondi du fond du fragment de Code. */
+  --code-spacing-padding-x: var(--space050); /** Retrait du texte de chaque côté du fragment de Code. */
   --drawer-body-spacing-padding-bottom: var(--space300); /** Marge sous le contenu défilant du drawer, qui le décolle du bord bas en fin de défilement. */
   --drawer-border-width: var(--border-width-default); /** Épaisseur du contour du drawer. */
   --drawer-color-surface: var(--surface-overlay-default); /** Surface du drawer, en mode overlay comme en mode inline. */

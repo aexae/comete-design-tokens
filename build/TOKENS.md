@@ -1,4 +1,4 @@
-# Tokens Comète 0.91.0
+# Tokens Comète 0.92.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -3559,7 +3559,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
 | `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 
-## Dépréciés (159)
+## Dépréciés (157)
 
 | Token | CSS | Raison et remplaçant |
 |---|---|---|
@@ -3720,5 +3720,3 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `icon.day` | `--icon-day` | Remplacé par `icon.cycle.day` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.on-light-surface.comete` | `--icon-on-light-surface-comete` | Remplacé par `icon.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.on-dark-surface.comete` | `--icon-on-dark-surface-comete` | Remplacé par `icon.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
-| `calendar.today.size.indicator` | `--calendar-today-size-indicator` | Sans remplaçant direct : la barre verticale de la semaine en cours est remplacée par la pastille du jour courant (tokens 0.90.0). |
-| `calendar.week.color.background.current` | `--calendar-week-color-background-current` | Sans remplaçant direct : la semaine en cours n’a plus de fond, la pastille du jour courant la marque (tokens 0.91.0). |

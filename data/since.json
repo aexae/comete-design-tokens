@@ -824,8 +824,6 @@
  "--calendar-today-color-indicator-range": "0.91.0",
  "--calendar-today-color-indicator-selected": "0.91.0",
  "--calendar-today-color-text": "0.88.0",
- "--calendar-today-size-indicator": "0.88.0",
- "--calendar-week-color-background-current": "0.88.0",
  "--calendar-week-color-divider": "0.88.0",
  "--calendar-weekday-color-text": "0.88.0",
  "--card-border-width-default": "0.59.0",

@@ -3287,7 +3287,6 @@
   --calendar-cell-size-touch: var(--size600); /** Hauteur d’une cellule de date et d’une ligne de semaine en densité touch, pour une cible tactile confortable sur mobile et tablette. */
   --calendar-size-min-height: var(--size3200); /** Hauteur minimale d’un calendrier, pour qu’il ne saute pas en passant d’un mois de quatre semaines à un mois de six. */
   --calendar-time-option-size-min-height: var(--size400); /** Hauteur minimale d’un créneau horaire, alignée sur une option de Select. */
-  --calendar-today-size-indicator: var(--size050); /** DEPRECATED : sans remplaçant direct, la semaine en cours est marquée par la pastille calendar.today.color.indicator. */
   --card-drag-handle-size-icon: var(--size200); /** Taille de l’icône de la poignée de glissement d’une carte. */
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
@@ -3762,7 +3761,6 @@
   --calendar-today-color-text: var(--text-neutral-boldest-default); /** Numéro du jour courant et de la semaine en cours, en graisse normale. La pastille calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. */
   --calendar-today-color-indicator-selected: var(--background-comete-primary-bold-default); /** Pastille du jour courant quand il est choisi ou borne d’une plage, posée sur calendar.cell.color.background.selected. Exemples : date du jour choisie, semaine en cours choisie. */
   --calendar-today-color-indicator-range: var(--background-information-subtle-default); /** Pastille du jour courant compris dans une plage, posée sur calendar.cell.color.background.range-middle. */
-  --calendar-week-color-background-current: var(--background-neutral-subtle-default); /** DEPRECATED : sans remplaçant direct, la semaine en cours est marquée par la pastille calendar.today.color.indicator. */
   --calendar-week-color-divider: var(--border-neutral-subtle); /** Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. */
   --calendar-weekday-color-text: var(--text-neutral-subtlest-default); /** Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. */
   --card-border-width-default: var(--border-width-default); /** Épaisseur de la bordure de la carte outlined. */

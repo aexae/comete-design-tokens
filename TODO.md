@@ -452,6 +452,3 @@ Figma fait foi (Axel). Neuf valeurs diffèrent. Alignement essayé puis retiré 
   dans les deux thèmes) n’atteint que 2,7:1, sous le 4,5:1 du WCAG AA. Piste : aliaser
   `indicator-selected` sur un token qui s’éclaircit en sombre (par exemple
   `background.selected.bold.hovered`), à valider avec Axel.
-- **`calendar.today.size.indicator`** (0.90.0) et **`calendar.week.color.background.current`**
-  (0.91.0) dépréciés : le DS ne les lit plus depuis alpha.274. À supprimer avec leurs variables
-  Figma (aucun nœud ne les lie).

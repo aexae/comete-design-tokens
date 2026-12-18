@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.91.0",
- "count": 2099,
+ "version": "0.92.0",
+ "count": 2097,
  "groups": [
   {
    "path": "background",
@@ -23452,30 +23452,6 @@
    "description": "Pastille du jour courant compris dans une plage, posée sur calendar.cell.color.background.range-middle.",
    "deprecated": null,
    "since": "0.91.0"
-  },
-  {
-   "path": "calendar.today.size.indicator",
-   "css": "--calendar-today-size-indicator",
-   "tier": "component",
-   "type": "dimension",
-   "light": "4px",
-   "dark": "4px",
-   "alias": "Size050",
-   "description": "DEPRECATED : sans remplaçant direct, la semaine en cours est marquée par la pastille calendar.today.color.indicator.",
-   "deprecated": "Sans remplaçant direct : la barre verticale de la semaine en cours est remplacée par la pastille du jour courant (tokens 0.90.0).",
-   "since": "0.88.0"
-  },
-  {
-   "path": "calendar.week.color.background.current",
-   "css": "--calendar-week-color-background-current",
-   "tier": "component",
-   "type": "color",
-   "light": "#eaedee",
-   "dark": "#3f4a4d",
-   "alias": "background.neutral.subtle.default",
-   "description": "DEPRECATED : sans remplaçant direct, la semaine en cours est marquée par la pastille calendar.today.color.indicator.",
-   "deprecated": "Sans remplaçant direct : la semaine en cours n’a plus de fond, la pastille du jour courant la marque (tokens 0.91.0).",
-   "since": "0.88.0"
   },
   {
    "path": "calendar.week.color.divider",

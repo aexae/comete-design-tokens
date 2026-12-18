@@ -2,6 +2,11 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+
+## 2026-12-18 — Calendar : suppression des tokens de la barre et du fond de semaine (0.92.0)
+
+- **Décision** (Axel) : `calendar.today.size.indicator` et `calendar.week.color.background.current`, dépréciés en 0.90.0 et 0.91.0, sont supprimés avec leurs variables Figma. Ni le DS (depuis alpha.274), ni un autre dépôt, ni un nœud Figma ne les lisait.
+
 ## 2026-12-18 — Calendar : jour courant en pastille (0.90.0)
 
 - **Décision** (Axel, ajustements Figma du 2026-12-18) : le jour courant est marqué par une pastille ronde derrière son numéro, en graisse normale, au lieu d’un contour. La semaine en cours prend la même pastille sur son numéro, la barre verticale disparaît.

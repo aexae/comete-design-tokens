@@ -5,6 +5,14 @@
 
 
 
+## 2026-12-18 — Checkbox : famille checkbox, contraste en thème sombre (0.95.0)
+
+- **Décision** (Axel, « traite les 18 points », choix validés le 2026-12-18) : famille `checkbox.*` de 36 tokens, alias de tokens existants, posée d’abord dans Figma pour validation.
+- Contour de la case vide sur `icon.neutral.subtle`, `bold` et `boldest` (repos, survol, clic) : seul gris à 3:1 au moins sur toutes les surfaces dans les deux thèmes. L’ancien contour (`background.neutral.bold.default`) tombait à 2,3:1 dans les calques sombres. Mélange icône et bordure assumé (Axel).
+- Case cochée sur la famille `selected` (`background.selected.bold.*`), comme Switch et Calendar, et non plus sur `information` ni `comete`.
+- Case cochée en erreur sur `background.critical.bold.*` (Axel préfère bold à boldest), coche en `icon.on-dark-surface` (`checkbox.mark.color.invalid`) pour rester lisible sur le rouge en sombre. Limite : le rouge plein fait 2,75:1 sur une surface de calque sombre.
+- Densités compact, default, touch : case 16, 16, 20, zone 20, 24, 48, halo 24, 32, 40.
+
 ## 2026-12-18 — Calendar : la TimeList suit ListItem (0.94.0)
 
 - **Décision** (Axel) : dans Figma, la TimeList est composée de ❖ List et `<ListItem>` (sélection en fond léger, texte 16 px, lignes de 40 px), et non plus du sous-composant d’option de Select. Les créneaux lisent les tokens sémantiques de List.

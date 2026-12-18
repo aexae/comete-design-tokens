@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.94.0",
+ "version": "0.95.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1901,6 +1901,42 @@
   "cardRadius": 8,
   "cardSkeletonSpacingGap": 8,
   "cardSkeletonSpacingPadding": 16,
+  "checkboxBoxBorderWidth": 2,
+  "checkboxBoxColorBackgroundInvalidDefault": 2171361,
+  "checkboxBoxColorBackgroundInvalidHovered": 4210932,
+  "checkboxBoxColorBackgroundInvalidPressed": 7171580,
+  "checkboxBoxColorBackgroundReadonly": 10723213,
+  "checkboxBoxColorBackgroundSelectedDefault": 16573377,
+  "checkboxBoxColorBackgroundSelectedHovered": 16641756,
+  "checkboxBoxColorBackgroundSelectedPressed": 16709872,
+  "checkboxBoxColorBorderDefault": 10723213,
+  "checkboxBoxColorBorderHovered": 15658474,
+  "checkboxBoxColorBorderInvalid": 4210932,
+  "checkboxBoxColorBorderPressed": 16316663,
+  "checkboxBoxRadius": 2,
+  "checkboxBoxSizeCompact": 16,
+  "checkboxBoxSizeDefault": 16,
+  "checkboxBoxSizeTouch": 20,
+  "checkboxGroupSpacingColumnGap": 24,
+  "checkboxGroupSpacingRowGap": 8,
+  "checkboxHaloColorHovered": 5986377,
+  "checkboxHaloColorInvalidHovered": 1710722,
+  "checkboxHaloColorInvalidPressed": 1513373,
+  "checkboxHaloColorPressed": 7367513,
+  "checkboxHaloColorSelectedHovered": 8800546,
+  "checkboxHaloColorSelectedPressed": 11162659,
+  "checkboxHaloSizeCompact": 24,
+  "checkboxHaloSizeDefault": 32,
+  "checkboxHaloSizeTouch": 40,
+  "checkboxMarkColorDefault": 4407351,
+  "checkboxMarkColorInvalid": 16777215,
+  "checkboxMarkSizeCompact": 12,
+  "checkboxMarkSizeDefault": 12,
+  "checkboxMarkSizeTouch": 16,
+  "checkboxSpacingGap": 4,
+  "checkboxTargetSizeCompact": 20,
+  "checkboxTargetSizeDefault": 24,
+  "checkboxTargetSizeTouch": 48,
   "drawerBodySpacingPaddingBottom": 24,
   "drawerBorderWidth": 1,
   "drawerColorBlanket": 7694684,
@@ -11683,6 +11719,186 @@
   },
   {
    "name": "cardSkeletonSpacingPadding",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxBorderWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundInvalidDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundInvalidHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundInvalidPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundReadonly",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundSelectedDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundSelectedHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBackgroundSelectedPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBorderDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBorderHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBorderInvalid",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxColorBorderPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxSizeCompact",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxSizeDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxBoxSizeTouch",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxGroupSpacingColumnGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxGroupSpacingRowGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloColorHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloColorInvalidHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloColorInvalidPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloColorPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloColorSelectedHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloColorSelectedPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloSizeCompact",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloSizeDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxHaloSizeTouch",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxMarkColorDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxMarkColorInvalid",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxMarkSizeCompact",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxMarkSizeDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxMarkSizeTouch",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxTargetSizeCompact",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxTargetSizeDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "checkboxTargetSizeTouch",
    "type": "dimension",
    "tier": "component"
   },

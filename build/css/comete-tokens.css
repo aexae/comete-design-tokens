@@ -3290,6 +3290,18 @@
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-opacity-disabled: var(--opacity-disabled); /** Opacité d’une carte désactivée, posée sur la carte entière. */
+  --checkbox-box-size-compact: var(--size200); /** Côté de la case en densité compact, dans un tableau dense par exemple. */
+  --checkbox-box-size-default: var(--size200); /** Côté de la case en densité default. */
+  --checkbox-box-size-touch: var(--size250); /** Côté de la case en densité touch, pour un écran tactile. */
+  --checkbox-halo-size-compact: var(--size300); /** Diamètre du halo de survol en densité compact. */
+  --checkbox-halo-size-default: var(--size400); /** Diamètre du halo de survol en densité default. */
+  --checkbox-halo-size-touch: var(--size500); /** Diamètre du halo de survol en densité touch. */
+  --checkbox-mark-size-compact: var(--size150); /** Taille de la coche et du tiret en densité compact. */
+  --checkbox-mark-size-default: var(--size150); /** Taille de la coche et du tiret en densité default. */
+  --checkbox-mark-size-touch: var(--size200); /** Taille de la coche et du tiret en densité touch. */
+  --checkbox-target-size-compact: var(--size250); /** Zone de l’indicateur en densité compact. Le libellé élargit la zone cliquable. */
+  --checkbox-target-size-default: var(--size300); /** Zone de l’indicateur en densité default. Le libellé élargit la zone cliquable. */
+  --checkbox-target-size-touch: var(--size600); /** Zone de l’indicateur en densité touch, cible tactile recommandée. */
   --drawer-duration-enter: var(--duration-slow); /** Durée du glissement d’entrée du drawer et du fondu de son voile. À combiner avec drawer.easing.enter. */
   --drawer-duration-exit: var(--duration-normal); /** Durée du glissement de sortie du drawer, plus courte que l’entrée. À combiner avec drawer.easing.exit. */
   --drawer-easing-enter: var(--easing-entrance); /** Courbe du glissement d’entrée du drawer, qui décélère en arrivant. */
@@ -3881,6 +3893,30 @@
   --card-radius: var(--radius100); /** Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. */
   --card-skeleton-spacing-gap: var(--space100); /** Écart entre les squelettes d’une carte en chargement. */
   --card-skeleton-spacing-padding: var(--space200); /** Marge intérieure d’une carte en chargement. */
+  --checkbox-box-border-width: var(--border-width-selected); /** Épaisseur du contour de la case non cochée. */
+  --checkbox-box-color-background-invalid-default: var(--background-critical-bold-default); /** Fond de la case cochée ou en partie cochée d’un champ en erreur. Coche ou tiret en checkbox.mark.color.invalid. */
+  --checkbox-box-color-background-invalid-hovered: var(--background-critical-bold-hovered); /** État survolé de checkbox.box.color.background.invalid.default. */
+  --checkbox-box-color-background-invalid-pressed: var(--background-critical-bold-pressed); /** État pressé de checkbox.box.color.background.invalid.default. */
+  --checkbox-box-color-background-readonly: var(--icon-neutral-subtle); /** Fond de la case cochée en lecture seule : la valeur se lit mais ne se change pas. Coche ou tiret en checkbox.mark.color.default. */
+  --checkbox-box-color-background-selected-default: var(--background-selected-bold-default); /** Fond de la case cochée ou en partie cochée. Coche ou tiret en checkbox.mark.color.default. */
+  --checkbox-box-color-background-selected-hovered: var(--background-selected-bold-hovered); /** État survolé de checkbox.box.color.background.selected.default. */
+  --checkbox-box-color-background-selected-pressed: var(--background-selected-bold-pressed); /** État pressé de checkbox.box.color.background.selected.default. */
+  --checkbox-box-color-border-default: var(--icon-neutral-subtle); /** Contour de la case non cochée, au repos. Exemples : Checkbox, case de sélection du Table, option multiple du Menu. */
+  --checkbox-box-color-border-hovered: var(--icon-neutral-bold); /** État survolé de checkbox.box.color.border.default. */
+  --checkbox-box-color-border-invalid: var(--border-critical-bold); /** Contour de la case non cochée d’un champ en erreur, dans tous les états. À accompagner d’un message d’erreur. */
+  --checkbox-box-color-border-pressed: var(--icon-neutral-boldest); /** État pressé de checkbox.box.color.border.default. */
+  --checkbox-box-radius: var(--radius025); /** Arrondi des angles de la case. */
+  --checkbox-group-spacing-column-gap: var(--space300); /** Espace horizontal entre deux cases d’un CheckboxGroup en ligne. */
+  --checkbox-group-spacing-row-gap: var(--space100); /** Espace vertical entre deux cases d’un CheckboxGroup, en colonne ou quand la ligne passe à la ligne. */
+  --checkbox-halo-color-hovered: var(--background-neutral-subtle-hovered); /** Halo rond derrière la case non cochée survolée. Signale la zone cliquable. */
+  --checkbox-halo-color-invalid-hovered: var(--background-critical-subtlest-hovered); /** Halo rond derrière la case en erreur survolée. */
+  --checkbox-halo-color-invalid-pressed: var(--background-critical-subtlest-pressed); /** Halo rond derrière la case en erreur pendant le clic. */
+  --checkbox-halo-color-pressed: var(--background-neutral-subtle-pressed); /** Halo rond derrière la case non cochée pendant le clic. */
+  --checkbox-halo-color-selected-hovered: var(--background-selected-subtle-hovered); /** Halo rond derrière la case cochée survolée. */
+  --checkbox-halo-color-selected-pressed: var(--background-selected-subtle-pressed); /** Halo rond derrière la case cochée pendant le clic. */
+  --checkbox-mark-color-default: var(--icon-inverted); /** Coche et tiret dessinés sur le fond plein de la case cochée ou en lecture seule. */
+  --checkbox-mark-color-invalid: var(--icon-on-dark-surface); /** Coche et tiret dessinés sur le fond plein de la case cochée d’un champ en erreur. */
+  --checkbox-spacing-gap: var(--space050); /** Espace entre l’indicateur et le libellé. */
   --drawer-body-spacing-padding-bottom: var(--space300); /** Marge sous le contenu défilant du drawer, qui le décolle du bord bas en fin de défilement. */
   --drawer-border-width: var(--border-width-default); /** Épaisseur du contour du drawer. */
   --drawer-color-surface: var(--surface-overlay-default); /** Surface du drawer, en mode overlay comme en mode inline. */

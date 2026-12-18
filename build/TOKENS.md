@@ -1,4 +1,4 @@
-# Tokens Comète 0.94.0
+# Tokens Comète 0.95.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (770)
+## Composants (806)
 
 ### autosave-indicator
 
@@ -1586,6 +1586,49 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.radius` | `--card-radius` | `8px` | = | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
 | `card.skeleton.spacing.gap` | `--card-skeleton-spacing-gap` | `8px` | = | Écart entre les squelettes d’une carte en chargement. |
 | `card.skeleton.spacing.padding` | `--card-skeleton-spacing-padding` | `16px` | = | Marge intérieure d’une carte en chargement. |
+
+### checkbox
+
+Case à cocher et son groupe : case, coche, halo de survol, zone cliquable par densité. Exemples : Checkbox, CheckboxGroup, sélection du Table, option multiple du Menu.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `checkbox.box.border-width` | `--checkbox-box-border-width` | `2px` | = | Épaisseur du contour de la case non cochée. |
+| `checkbox.box.color.background.invalid.default` | `--checkbox-box-color-background-invalid-default` | `#e12121` | = | Fond de la case cochée ou en partie cochée d’un champ en erreur. Coche ou tiret en checkbox.mark.color.invalid. |
+| `checkbox.box.color.background.invalid.hovered` | `--checkbox-box-color-background-invalid-hovered` | `#be1717` | `#f44040` | État survolé de checkbox.box.color.background.invalid.default. |
+| `checkbox.box.color.background.invalid.pressed` | `--checkbox-box-color-background-invalid-pressed` | `#9d1717` | `#fc6d6d` | État pressé de checkbox.box.color.background.invalid.default. |
+| `checkbox.box.color.background.readonly` | `--checkbox-box-color-background-readonly` | `#596b70` | `#8d9fa3` | Fond de la case cochée en lecture seule : la valeur se lit mais ne se change pas. Coche ou tiret en checkbox.mark.color.default. |
+| `checkbox.box.color.background.selected.default` | `--checkbox-box-color-background-selected-default` | `#2354aa` | `#c1e3fc` | Fond de la case cochée ou en partie cochée. Coche ou tiret en checkbox.mark.color.default. |
+| `checkbox.box.color.background.selected.hovered` | `--checkbox-box-color-background-selected-hovered` | `#224986` | `#dceefd` | État survolé de checkbox.box.color.background.selected.default. |
+| `checkbox.box.color.background.selected.pressed` | `--checkbox-box-color-background-selected-pressed` | `#1e3661` | `#f0f8fe` | État pressé de checkbox.box.color.background.selected.default. |
+| `checkbox.box.color.border.default` | `--checkbox-box-color-border-default` | `#596b70` | `#8d9fa3` | Contour de la case non cochée, au repos. Exemples : Checkbox, case de sélection du Table, option multiple du Menu. |
+| `checkbox.box.color.border.hovered` | `--checkbox-box-color-border-hovered` | `#49585b` | `#eaedee` | État survolé de checkbox.box.color.border.default. |
+| `checkbox.box.color.border.invalid` | `--checkbox-box-color-border-invalid` | `#e12121` | `#f44040` | Contour de la case non cochée d’un champ en erreur, dans tous les états. À accompagner d’un message d’erreur. |
+| `checkbox.box.color.border.pressed` | `--checkbox-box-color-border-pressed` | `#252a2c` | `#f7f8f8` | État pressé de checkbox.box.color.border.default. |
+| `checkbox.box.radius` | `--checkbox-box-radius` | `2px` | = | Arrondi des angles de la case. |
+| `checkbox.box.size.compact` | `--checkbox-box-size-compact` | `16px` | = | Côté de la case en densité compact, dans un tableau dense par exemple. |
+| `checkbox.box.size.default` | `--checkbox-box-size-default` | `16px` | = | Côté de la case en densité default. |
+| `checkbox.box.size.touch` | `--checkbox-box-size-touch` | `20px` | = | Côté de la case en densité touch, pour un écran tactile. |
+| `checkbox.group.spacing.column-gap` | `--checkbox-group-spacing-column-gap` | `24px` | = | Espace horizontal entre deux cases d’un CheckboxGroup en ligne. |
+| `checkbox.group.spacing.row-gap` | `--checkbox-group-spacing-row-gap` | `8px` | = | Espace vertical entre deux cases d’un CheckboxGroup, en colonne ou quand la ligne passe à la ligne. |
+| `checkbox.halo.color.hovered` | `--checkbox-halo-color-hovered` | `#d8dedf` | `#49585b` | Halo rond derrière la case non cochée survolée. Signale la zone cliquable. |
+| `checkbox.halo.color.invalid-hovered` | `--checkbox-halo-color-invalid-hovered` | `#ffc8c8` | `#821a1a` | Halo rond derrière la case en erreur survolée. |
+| `checkbox.halo.color.invalid-pressed` | `--checkbox-halo-color-invalid-pressed` | `#ffa2a2` | `#9d1717` | Halo rond derrière la case en erreur pendant le clic. |
+| `checkbox.halo.color.pressed` | `--checkbox-halo-color-pressed` | `#b5c1c4` | `#596b70` | Halo rond derrière la case non cochée pendant le clic. |
+| `checkbox.halo.color.selected-hovered` | `--checkbox-halo-color-selected-hovered` | `#c1e3fc` | `#224986` | Halo rond derrière la case cochée survolée. |
+| `checkbox.halo.color.selected-pressed` | `--checkbox-halo-color-selected-pressed` | `#97d2f9` | `#2354aa` | Halo rond derrière la case cochée pendant le clic. |
+| `checkbox.halo.size.compact` | `--checkbox-halo-size-compact` | `24px` | = | Diamètre du halo de survol en densité compact. |
+| `checkbox.halo.size.default` | `--checkbox-halo-size-default` | `32px` | = | Diamètre du halo de survol en densité default. |
+| `checkbox.halo.size.touch` | `--checkbox-halo-size-touch` | `40px` | = | Diamètre du halo de survol en densité touch. |
+| `checkbox.mark.color.default` | `--checkbox-mark-color-default` | `#f7f8f8` | `#374043` | Coche et tiret dessinés sur le fond plein de la case cochée ou en lecture seule. |
+| `checkbox.mark.color.invalid` | `--checkbox-mark-color-invalid` | `#ffffff` | = | Coche et tiret dessinés sur le fond plein de la case cochée d’un champ en erreur. |
+| `checkbox.mark.size.compact` | `--checkbox-mark-size-compact` | `12px` | = | Taille de la coche et du tiret en densité compact. |
+| `checkbox.mark.size.default` | `--checkbox-mark-size-default` | `12px` | = | Taille de la coche et du tiret en densité default. |
+| `checkbox.mark.size.touch` | `--checkbox-mark-size-touch` | `16px` | = | Taille de la coche et du tiret en densité touch. |
+| `checkbox.spacing.gap` | `--checkbox-spacing-gap` | `4px` | = | Espace entre l’indicateur et le libellé. |
+| `checkbox.target.size.compact` | `--checkbox-target-size-compact` | `20px` | = | Zone de l’indicateur en densité compact. Le libellé élargit la zone cliquable. |
+| `checkbox.target.size.default` | `--checkbox-target-size-default` | `24px` | = | Zone de l’indicateur en densité default. Le libellé élargit la zone cliquable. |
+| `checkbox.target.size.touch` | `--checkbox-target-size-touch` | `48px` | = | Zone de l’indicateur en densité touch, cible tactile recommandée. |
 
 ### drawer
 

@@ -445,3 +445,12 @@ Figma fait foi (Axel). Neuf valeurs diffèrent. Alignement essayé puis retiré 
 - [ ] Une surcharge posée sur `:root` seul par une application (couleur de marque par exemple) est écrasée dans un bloc `[data-theme]`, qui redéclare tout le sémantique : la surcharge doit viser les mêmes sélecteurs.
 - [ ] Contrôle en navigateur fait dans Chromium seulement (trois cas de racine, blocs imbriqués), pas dans Safari ni Firefox.
 - [ ] Pastilles de résultat : `icon.on-dark-surface` (blanc) sur `background.critical.bold.default` n’est pas couvert par un test de contraste propre aux illustrations.
+
+- **Calendar, jour courant choisi en thème sombre (0.90.0)** : le texte de la date choisie
+  (`calendar.cell.color.text.selected`, sombre en thème sombre) posé sur la pastille
+  `calendar.today.color.indicator-selected` (`background.comete.primary.bold.default`, même bleu
+  dans les deux thèmes) n’atteint que 2,7:1, sous le 4,5:1 du WCAG AA. Piste : aliaser
+  `indicator-selected` sur un token qui s’éclaircit en sombre (par exemple
+  `background.selected.bold.hovered`), à valider avec Axel.
+- **`calendar.today.size.indicator`** déprécié en 0.90.0 : à supprimer quand le DS ne le lit plus
+  (alpha.274) et que sa variable Figma est retirée.

@@ -2,6 +2,13 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-18 — Calendar : jour courant en pastille (0.90.0)
+
+- **Décision** (Axel, ajustements Figma du 2026-12-18) : le jour courant est marqué par une pastille ronde derrière son numéro, en graisse normale, au lieu d’un contour. La semaine en cours prend la même pastille sur son numéro, la barre verticale disparaît.
+- `calendar.today.color.indicator` passe sur `background.neutral.subtle.default`. Deux tokens créés avec l’accord d’Axel : `indicator-selected` (`background.comete.primary.bold.default`, jour courant choisi ou borne de plage) et `indicator-range` (`background.information.subtle.default`, jour courant dans une plage).
+- `calendar.today.size.indicator` déprécié, sans remplaçant (plus de barre verticale).
+- Écart signalé : en sombre, le texte de la date choisie sur `indicator-selected` reste sous 4,5:1 (TODO).
+
 ## 2026-12-17 — Calendar : choix plein, jour courant neutre, densité touch (0.89.0)
 
 - **Décision** (Axel, recommandations du rapport Calendar) :

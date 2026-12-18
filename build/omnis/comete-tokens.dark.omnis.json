@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.92.0",
+ "version": "0.93.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1783,6 +1783,7 @@
   "calendarTodayColorText": 16316663,
   "calendarTodayColorIndicatorSelected": 13723428,
   "calendarTodayColorIndicatorRange": 9523968,
+  "calendarTodayColorTextSelected": 16777215,
   "calendarWeekColorDivider": 5986377,
   "calendarWeekdayColorText": 10723213,
   "cardBorderWidthDefault": 1,
@@ -11098,6 +11099,11 @@
   },
   {
    "name": "calendarTodayColorIndicatorRange",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "calendarTodayColorTextSelected",
    "type": "color",
    "tier": "component"
   },

@@ -1,4 +1,4 @@
-# Tokens Comète 0.92.0
+# Tokens Comète 0.93.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (775)
+## Composants (776)
 
 ### autosave-indicator
 
@@ -1454,6 +1454,7 @@ Grille de dates, de semaines, de mois, d’années ou de créneaux horaires, seu
 | `calendar.today.color.text` | `--calendar-today-color-text` | `#252a2c` | `#f7f8f8` | Numéro du jour courant et de la semaine en cours, en graisse normale. La pastille calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. |
 | `calendar.today.color.indicator-selected` | `--calendar-today-color-indicator-selected` | `#2467d1` | = | Pastille du jour courant quand il est choisi ou borne d’une plage, posée sur calendar.cell.color.background.selected. Exemples : date du jour choisie, semaine en cours choisie. |
 | `calendar.today.color.indicator-range` | `--calendar-today-color-indicator-range` | `#b4e3ff` | `#005391` | Pastille du jour courant compris dans une plage, posée sur calendar.cell.color.background.range-middle. |
+| `calendar.today.color.text-selected` | `--calendar-today-color-text-selected` | `#ffffff` | = | Numéro du jour courant choisi ou borne d’une plage, posé sur calendar.today.color.indicator-selected. Reste clair dans les deux thèmes, comme la pastille qu’il recouvre. |
 | `calendar.week.color.divider` | `--calendar-week-color-divider` | `#d8dedf` | `#49585b` | Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. |
 | `calendar.weekday.color.text` | `--calendar-weekday-color-text` | `#596b70` | `#8d9fa3` | Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. |
 

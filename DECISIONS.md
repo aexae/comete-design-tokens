@@ -3,6 +3,12 @@
 > Journal des décisions (date, décision, contexte / raison).
 
 
+
+## 2026-12-18 — Calendar : numéro clair sur la pastille du jour choisi (0.93.0)
+
+- **Décision** (Axel, option C de la frame de démonstration) : la pastille du jour courant choisi reste `background.comete.primary.bold.default`, même bleu dans les deux thèmes, et son numéro passe sur un token créé avec son accord, `calendar.today.color.text-selected` (`text.on-dark-surface.neutral.boldest.default`).
+- **Pourquoi** : en sombre, le texte de la sélection (sombre) n’atteignait que 2,7:1 sur cette pastille. `icon.selected` en pastille corrigeait le sombre mais tombait à 4,0:1 en clair, rendait la pastille presque invisible en sombre (1,2:1) et faisait d’un token d’icône un fond. Avec C, le numéro atteint 5,3:1 dans les deux thèmes.
+
 ## 2026-12-18 — Calendar : suppression des tokens de la barre et du fond de semaine (0.92.0)
 
 - **Décision** (Axel) : `calendar.today.size.indicator` et `calendar.week.color.background.current`, dépréciés en 0.90.0 et 0.91.0, sont supprimés avec leurs variables Figma. Ni le DS (depuis alpha.274), ni un autre dépôt, ni un nœud Figma ne les lisait.

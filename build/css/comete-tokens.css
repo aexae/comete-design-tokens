@@ -3761,6 +3761,7 @@
   --calendar-today-color-text: var(--text-neutral-boldest-default); /** Numéro du jour courant et de la semaine en cours, en graisse normale. La pastille calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. */
   --calendar-today-color-indicator-selected: var(--background-comete-primary-bold-default); /** Pastille du jour courant quand il est choisi ou borne d’une plage, posée sur calendar.cell.color.background.selected. Exemples : date du jour choisie, semaine en cours choisie. */
   --calendar-today-color-indicator-range: var(--background-information-subtle-default); /** Pastille du jour courant compris dans une plage, posée sur calendar.cell.color.background.range-middle. */
+  --calendar-today-color-text-selected: var(--text-on-dark-surface-neutral-boldest-default); /** Numéro du jour courant choisi ou borne d’une plage, posé sur calendar.today.color.indicator-selected. Reste clair dans les deux thèmes, comme la pastille qu’il recouvre. */
   --calendar-week-color-divider: var(--border-neutral-subtle); /** Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. */
   --calendar-weekday-color-text: var(--text-neutral-subtlest-default); /** Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. */
   --card-border-width-default: var(--border-width-default); /** Épaisseur de la bordure de la carte outlined. */

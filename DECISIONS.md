@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-18 — Figma : remplaçants de `text/link/default` et `icon/accent`
+
+- **Décision** (Axel) : dans Figma, `DEPRECATED-text/link/default` est remplacé par
+  `text/information/subtle/default` et `DEPRECATED-icon/accent` par `icon/accent/purple`.
+  `DEPRECATED-text/accent-inverted`, sans usage restant, est supprimée.
+- Les calques et les 4 alias de `DEPRECATED-components` (lien du Button, discovery du
+  SectionMessage, accents du Tag) sont reliés, puis les 3 variables supprimées. Le fichier entier a
+  été vérifié par l'API REST avant la suppression.
+
 ## 2026-12-18 — Divider : famille divider (0.97.0)
 
 - **Décision** (Axel) : famille `divider` pour que la page ❖ Divider puisse passer « Ready for

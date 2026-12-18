@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.97.0",
+ "version": "0.98.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1984,6 +1984,16 @@
   "illustrationResultColorCriticalBackground": 2171361,
   "illustrationScreenColorSurface": 16777215,
   "illustrationStrokeColorIcon": 11162659,
+  "kbdBorderWidthBottom": 2,
+  "kbdBorderWidthDefault": 1,
+  "kbdColorBackground": 16777215,
+  "kbdColorBorder": 12894645,
+  "kbdColorText": 2894373,
+  "kbdRadius": 4,
+  "kbdSizeMinWidthL": 24,
+  "kbdSizeMinWidthM": 20,
+  "kbdSizeMinWidthS": 16,
+  "kbdSpacingPaddingX": 4,
   "pageBarColorTitle": 2894373,
   "pageBarColorSubtitle": 5986377,
   "pageBarColorCompactBackground": 16777215,
@@ -12149,6 +12159,56 @@
   {
    "name": "illustrationStrokeColorIcon",
    "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "kbdBorderWidthBottom",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "kbdBorderWidthDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "kbdColorBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "kbdColorBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "kbdColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "kbdRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "kbdSizeMinWidthL",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "kbdSizeMinWidthM",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "kbdSizeMinWidthS",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "kbdSpacingPaddingX",
+   "type": "dimension",
    "tier": "component"
   },
   {

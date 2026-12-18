@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-18 — Kbd : famille kbd (0.98.0)
+
+- **Décision** (Axel, aspect validé dans Figma le 2026-12-18, « créé les tokens ») : famille `kbd.*` de 10 tokens pour la touche clavier Kbd. Fond `surface.raise`, contour `border.neutral.bold`, texte `text.neutral.boldest`.
+- Relief par un contour du bas plus épais (`kbd.border-width.bottom`, primitive), au lieu de `border-width.selected` qui sert à la sélection.
+- Largeur minimale par taille (s, m, l) pour qu’une touche d’un caractère ne soit pas plus étroite que haute.
+
 ## 2026-12-18 — Figma : remplaçants de `text/link/default` et `icon/accent`
 
 - **Décision** (Axel) : dans Figma, `DEPRECATED-text/link/default` est remplacé par

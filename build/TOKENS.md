@@ -1,4 +1,4 @@
-# Tokens Comète 0.97.0
+# Tokens Comète 0.98.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (820)
+## Composants (830)
 
 ### autosave-indicator
 
@@ -1709,6 +1709,23 @@ Tokens des illustrations Comète : disque de fond, appareil, écran, objet clair
 | `illustration.result.color.critical.background` | `--illustration-result-color-critical-background` | `#e12121` | = | Pastille de résultat en échec d’une illustration, posée sur l’écran ou la scène. Exemples : échec de lecture dans NfcBadgeScan. Symbole en icon.on-dark-surface. |
 | `illustration.screen.color.surface` | `--illustration-screen-color-surface` | `#ffffff` | `#1d1d1f` | Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. |
 | `illustration.stroke.color.icon` | `--illustration-stroke-color-icon` | `#2354aa` | `#c1e3fc` | Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. |
+
+### kbd
+
+Touche ou raccourci clavier dans une phrase. Exemples : Kbd dans un texte d’aide, Ctrl + S dans une infobulle ou un menu.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `kbd.border-width.bottom` | `--kbd-border-width-bottom` | `2px` | = | Épaisseur du contour du bas de la touche Kbd, qui lui donne son relief. |
+| `kbd.border-width.default` | `--kbd-border-width-default` | `1px` | = | Épaisseur du contour de la touche Kbd, en haut et sur les côtés. |
+| `kbd.color.background` | `--kbd-color-background` | `#ffffff` | `#26272a` | Fond de la touche Kbd. Texte en kbd.color.text, contour en kbd.color.border. |
+| `kbd.color.border` | `--kbd-color-border` | `#b5c1c4` | `#6f8488` | Contour de la touche Kbd, plus épais en bas. |
+| `kbd.color.text` | `--kbd-color-text` | `#252a2c` | `#f7f8f8` | Texte de la touche Kbd, sur kbd.color.background. |
+| `kbd.radius` | `--kbd-radius` | `4px` | = | Arrondi de la touche Kbd. |
+| `kbd.size.min-width.l` | `--kbd-size-min-width-l` | `24px` | = | Largeur minimale de la touche Kbd en taille l, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. |
+| `kbd.size.min-width.m` | `--kbd-size-min-width-m` | `20px` | = | Largeur minimale de la touche Kbd en taille m, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. |
+| `kbd.size.min-width.s` | `--kbd-size-min-width-s` | `16px` | = | Largeur minimale de la touche Kbd en taille s, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. |
+| `kbd.spacing.padding-x` | `--kbd-spacing-padding-x` | `4px` | = | Retrait du texte de chaque côté de la touche Kbd. |
 
 ### page-bar
 

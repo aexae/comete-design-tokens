@@ -3313,6 +3313,10 @@
   --illustration-object-color-boldest-background: var(--comete-blue-600); /** Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. */
   --illustration-object-color-subtle-background: var(--comete-blue-200); /** Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. */
   --illustration-object-color-subtlest-background: var(--comete-blue-100); /** Corps d’un objet clair dessiné, de teinte fixe quel que soit le thème. Exemples : carte d’un badge. */
+  --kbd-border-width-bottom: var(--size025); /** Épaisseur du contour du bas de la touche Kbd, qui lui donne son relief. */
+  --kbd-size-min-width-l: var(--size300); /** Largeur minimale de la touche Kbd en taille l, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. */
+  --kbd-size-min-width-m: var(--size250); /** Largeur minimale de la touche Kbd en taille m, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. */
+  --kbd-size-min-width-s: var(--size200); /** Largeur minimale de la touche Kbd en taille s, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. */
   --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte, hors zone de sécurité iOS */
   --page-size-content-max-width-wide: var(--breakpoint-laptop); /** Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. */
   --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d’un item, qui contient la pastille d’icône et son padding vertical. */
@@ -3952,6 +3956,12 @@
   --illustration-result-color-critical-background: var(--background-critical-bold-default); /** Pastille de résultat en échec d’une illustration, posée sur l’écran ou la scène. Exemples : échec de lecture dans NfcBadgeScan. Symbole en icon.on-dark-surface. */
   --illustration-screen-color-surface: var(--surface-default); /** Écran d’un appareil dessiné, qui suit le thème de la page. Exemples : écran du téléphone dans NfcBadgeScan. */
   --illustration-stroke-color-icon: var(--icon-comete-primary); /** Trait ou symbole dessiné sur l’écran d’une illustration. Exemples : ondes de lecture NFC. */
+  --kbd-border-width-default: var(--border-width-default); /** Épaisseur du contour de la touche Kbd, en haut et sur les côtés. */
+  --kbd-color-background: var(--surface-raise-default); /** Fond de la touche Kbd. Texte en kbd.color.text, contour en kbd.color.border. */
+  --kbd-color-border: var(--border-neutral-bold); /** Contour de la touche Kbd, plus épais en bas. */
+  --kbd-color-text: var(--text-neutral-boldest-default); /** Texte de la touche Kbd, sur kbd.color.background. */
+  --kbd-radius: var(--radius050); /** Arrondi de la touche Kbd. */
+  --kbd-spacing-padding-x: var(--space050); /** Retrait du texte de chaque côté de la touche Kbd. */
   --page-bar-color-title: var(--text-neutral-boldest-default); /** Titre de la barre de page */
   --page-bar-color-subtitle: var(--text-neutral-subtle-default); /** Sous-titre de la barre de page, sous le titre. Exemples : site actif, entité. */
   --page-bar-color-compact-background: var(--surface-default); /** Fond de la barre compacte, épinglée en haut au défilement */

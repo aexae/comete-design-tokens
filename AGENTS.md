@@ -55,8 +55,10 @@ Après une correction, lancer `pnpm descriptions:baseline` pour retirer l'écart
 
 Limite : une description saisie directement dans Figma n'est vérifiée par rien. Toujours écrire
 le texte dans le JSON d'abord, puis le reporter dans Figma avec `pnpm figma:descriptions`
-(`scripts/figma-descriptions.ts` : `check` compare les empreintes, `apply` écrit les écarts, le
-JSON fait foi). Les scripts générés s'exécutent dans Figma par le plugin (MCP `use_figma`), car
+(`scripts/figma-descriptions.ts` : `check` compare les empreintes, `report` contrôle la code
+syntax WEB des variables, `apply` écrit les écarts, le JSON fait foi). La code syntax WEB
+(`var(--nom)`) est ce que Dev Mode et le MCP Figma donnent au développeur : toute variable
+créée dans Figma en porte une, sinon `report` échoue. Les scripts générés s'exécutent dans Figma par le plugin (MCP `use_figma`), car
 l'API REST des variables est réservée au plan Enterprise.
 
 ## Contrastes

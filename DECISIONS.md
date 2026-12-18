@@ -5,6 +5,22 @@
 
 
 
+## 2026-12-18 — Contrôle de la code syntax WEB, version de TOKENS.md
+
+- **Décision** (Axel) : `pnpm figma:descriptions report` contrôle la code syntax WEB des variables
+  Figma. Échec si une variable n'en a pas, si elle n'a pas la forme `var(--nom)`, si elle vise un
+  token inconnu, ou si un token actif n'a pas de variable (hors `popover.elevation` et
+  `quick-actions-menu.item.elevation`, styles d'effet dans Figma). Les variables liées à un token
+  déprécié sont signalées sans bloquer. Les collections dont le nom commence par `_` sont ignorées.
+- **Version de TOKENS.md** : conservée dans le titre. Elle est écrite par le build depuis
+  `package.json`, la CI refuse un `build/` commité obsolète et la publication reconstruit. Un test
+  vérifie en plus que le titre porte la version du paquet.
+
+**Contexte / raison** : sans Code Connect (plan Figma ni Organization ni Enterprise), la code
+syntax est le seul lien entre une variable Figma et son token pour le développeur (Dev Mode, MCP).
+Audit du jour : aucune variable active sans code syntax. Un faux écart de version de TOKENS.md
+venait d'une réinstallation pendant la lecture, pas du build.
+
 ## 2026-12-18 — Code : famille code, fragment cliquable (0.96.0)
 
 - **Décision** (Axel, arbitrage du 2026-12-18) : famille `code.*` de 10 tokens, alias de tokens existants. Remplace les variables Figma `DEPRECATED-code/*`.

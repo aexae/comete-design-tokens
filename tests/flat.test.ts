@@ -79,4 +79,10 @@ describe("export plat des tokens", () => {
     expect(existsSync(join(BUILD, "TOKENS.md"))).toBe(true);
     expect(readFileSync(join(BUILD, "TOKENS.md"), "utf-8")).toContain("| Token | CSS | Clair | Sombre | Description |");
   });
+
+  it("should title TOKENS.md with the package version", () => {
+    const pkg = JSON.parse(readFileSync(join(process.cwd(), "package.json"), "utf-8")) as { version: string };
+    const title = readFileSync(join(BUILD, "TOKENS.md"), "utf-8").split("\n", 1)[0];
+    expect(title).toBe(`# Tokens Comète ${pkg.version}`);
+  });
 });

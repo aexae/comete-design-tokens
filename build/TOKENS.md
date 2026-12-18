@@ -1,4 +1,4 @@
-# Tokens Comète 0.89.0
+# Tokens Comète 0.90.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (775)
+## Composants (776)
 
 ### autosave-indicator
 
@@ -1450,9 +1450,10 @@ Grille de dates, de semaines, de mois, d’années ou de créneaux horaires, seu
 | `calendar.time.option.spacing.padding-x` | `--calendar-time-option-spacing-padding-x` | `12px` | = | Marge horizontale d’un créneau horaire, alignée sur une option de Select. |
 | `calendar.time.option.spacing.padding-y` | `--calendar-time-option-spacing-padding-y` | `6px` | = | Marge verticale d’un créneau horaire, alignée sur une option de Select. |
 | `calendar.time.size.max-height` | `--calendar-time-size-max-height` | `240px` | = | Hauteur maximale de la liste des créneaux horaires, au-delà de laquelle elle défile. |
-| `calendar.today.color.indicator` | `--calendar-today-color-indicator` | `#374043` | `#f4f4f4` | Contour du jour courant et repère de la semaine en cours, neutres pour ne pas se confondre avec la sélection. Pas pour l’anneau de focus (utiliser border.focused.default). |
-| `calendar.today.color.text` | `--calendar-today-color-text` | `#252a2c` | `#f7f8f8` | Numéro du jour courant et de la semaine en cours, en graisse plus forte. Le contour calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. |
-| `calendar.today.size.indicator` | `--calendar-today-size-indicator` | `4px` | = | Épaisseur du repère vertical de la semaine en cours, dans le sélecteur de semaine. |
+| `calendar.today.color.indicator` | `--calendar-today-color-indicator` | `#eaedee` | `#3f4a4d` | Pastille ronde derrière le numéro du jour courant et le numéro de la semaine en cours, au repos ou au survol. Neutre pour ne pas se confondre avec la sélection, qui remplit la cellule. |
+| `calendar.today.color.text` | `--calendar-today-color-text` | `#252a2c` | `#f7f8f8` | Numéro du jour courant et de la semaine en cours, en graisse normale. La pastille calendar.today.color.indicator les distingue, pas la couleur, pour ne pas les confondre avec la sélection. |
+| `calendar.today.color.indicator-selected` | `--calendar-today-color-indicator-selected` | `#2467d1` | = | Pastille du jour courant quand il est choisi ou borne d’une plage, posée sur calendar.cell.color.background.selected. Exemples : date du jour choisie, semaine en cours choisie. |
+| `calendar.today.color.indicator-range` | `--calendar-today-color-indicator-range` | `#b4e3ff` | `#005391` | Pastille du jour courant compris dans une plage, posée sur calendar.cell.color.background.range-middle. |
 | `calendar.week.color.background.current` | `--calendar-week-color-background-current` | `#eaedee` | `#3f4a4d` | Fond de la ligne de la semaine en cours, quand elle n’est pas sélectionnée. |
 | `calendar.week.color.divider` | `--calendar-week-color-divider` | `#d8dedf` | `#49585b` | Trait qui sépare le numéro de semaine des jours, dans le sélecteur de semaine. |
 | `calendar.weekday.color.text` | `--calendar-weekday-color-text` | `#596b70` | `#8d9fa3` | Noms abrégés des jours et numéro de semaine en tête de colonne, plus discrets que les dates. |
@@ -3559,7 +3560,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `side-nav.color.item-selected.background.hovered` | `side-nav.color.item-selected.text` | 4,5 | 5,36 | 6,62 |
 | `side-nav.color.item-selected.background.pressed` | `side-nav.color.item-selected.text` | 4,5 | 4,42 ✗ | 5,36 |
 
-## Dépréciés (157)
+## Dépréciés (158)
 
 | Token | CSS | Raison et remplaçant |
 |---|---|---|
@@ -3720,3 +3721,4 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `icon.day` | `--icon-day` | Remplacé par `icon.cycle.day` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.on-light-surface.comete` | `--icon-on-light-surface-comete` | Remplacé par `icon.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.on-dark-surface.comete` | `--icon-on-dark-surface-comete` | Remplacé par `icon.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `calendar.today.size.indicator` | `--calendar-today-size-indicator` | Sans remplaçant direct : la barre verticale de la semaine en cours est remplacée par la pastille du jour courant (tokens 0.90.0). |

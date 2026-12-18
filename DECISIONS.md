@@ -6,7 +6,7 @@
 
 - **Décision** (Axel, ajustements Figma du 2026-12-18) : le jour courant est marqué par une pastille ronde derrière son numéro, en graisse normale, au lieu d’un contour. La semaine en cours prend la même pastille sur son numéro, la barre verticale disparaît.
 - `calendar.today.color.indicator` passe sur `background.neutral.subtle.default`. Deux tokens créés avec l’accord d’Axel : `indicator-selected` (`background.comete.primary.bold.default`, jour courant choisi ou borne de plage) et `indicator-range` (`background.information.subtle.default`, jour courant dans une plage).
-- `calendar.today.size.indicator` déprécié, sans remplaçant (plus de barre verticale).
+- `calendar.today.size.indicator` déprécié, sans remplaçant (plus de barre verticale). En 0.91.0, `calendar.week.color.background.current` aussi : dans Figma, la ligne de la semaine en cours n’a plus de fond.
 - Écart signalé : en sombre, le texte de la date choisie sur `indicator-selected` reste sous 4,5:1 (TODO).
 
 ## 2026-12-17 — Calendar : choix plein, jour courant neutre, densité touch (0.89.0)

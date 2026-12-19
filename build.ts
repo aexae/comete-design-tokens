@@ -106,6 +106,7 @@ const COMPONENTS = new Set([
   "quick-actions-menu",
   "blanket",
   "card",
+  "icon-tile",
   "illustration",
   "badge",
   "drawer",

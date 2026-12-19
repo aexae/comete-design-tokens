@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.103.0",
+ "version": "0.104.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1994,6 +1994,40 @@
   "dropIndicatorSizeAngle": 4,
   "dropIndicatorSizeCap": 6,
   "dropIndicatorSizeThickness": 2,
+  "iconTileColorAccentBlueGreyBackground": 3351838,
+  "iconTileColorAccentBlueGreyIcon": 13744552,
+  "iconTileColorAccentMagentaBackground": 2953287,
+  "iconTileColorAccentMagentaIcon": 14332655,
+  "iconTileColorAccentPurpleBackground": 4334633,
+  "iconTileColorAccentPurpleIcon": 15513781,
+  "iconTileColorAccentTealBackground": 4008719,
+  "iconTileColorAccentTealIcon": 15191673,
+  "iconTileColorAccentTurquoiseBackground": 3815168,
+  "iconTileColorAccentTurquoiseIcon": 16383802,
+  "iconTileColorBrandBackground": 8800546,
+  "iconTileColorBrandIcon": 16573377,
+  "iconTileColorCometeBackground": 8800546,
+  "iconTileColorCometeIcon": 16573377,
+  "iconTileColorCriticalBackground": 1513262,
+  "iconTileColorCriticalIcon": 10658559,
+  "iconTileColorInformationBackground": 5844994,
+  "iconTileColorInformationIcon": 16764273,
+  "iconTileColorNeutralBackground": 4407351,
+  "iconTileColorNeutralIcon": 15658474,
+  "iconTileColorSuccessBackground": 2370830,
+  "iconTileColorSuccessIcon": 9361455,
+  "iconTileColorWarningBackground": 401220,
+  "iconTileColorWarningIcon": 7526143,
+  "iconTileRadiusCircle": 1024,
+  "iconTileRadiusSquare": 6,
+  "iconTileSizeXsmallContainer": 24,
+  "iconTileSizeXsmallIcon": 16,
+  "iconTileSizeSmallContainer": 32,
+  "iconTileSizeSmallIcon": 20,
+  "iconTileSizeMediumContainer": 40,
+  "iconTileSizeMediumIcon": 24,
+  "iconTileSizeLargeContainer": 48,
+  "iconTileSizeLargeIcon": 28,
   "illustrationBackdropColorSurface": 1710104,
   "illustrationDeviceColorBackground": 13723428,
   "illustrationObjectColorBoldBackground": 16372375,
@@ -12232,6 +12266,176 @@
   },
   {
    "name": "dropIndicatorSizeThickness",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentBlueGreyBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentBlueGreyIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentMagentaBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentMagentaIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentPurpleBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentPurpleIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentTealBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentTealIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentTurquoiseBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorAccentTurquoiseIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorBrandBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorBrandIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorCometeBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorCometeIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorCriticalBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorCriticalIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorInformationBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorInformationIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorNeutralBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorNeutralIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorSuccessBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorSuccessIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorWarningBackground",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileColorWarningIcon",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileRadiusCircle",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileRadiusSquare",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeXsmallContainer",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeXsmallIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeSmallContainer",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeSmallIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeMediumContainer",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeMediumIcon",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeLargeContainer",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "iconTileSizeLargeIcon",
    "type": "dimension",
    "tier": "component"
   },

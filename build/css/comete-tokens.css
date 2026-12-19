@@ -3332,6 +3332,14 @@
   --drawer-stack-opacity-shade: var(--opacity-25); /** Part du voile posée sur un drawer recouvert, par niveau d’empilement. Exemple : fiche d’agent ouverte depuis une liste dans un drawer. */
   --drop-indicator-size-angle: var(--size050); /** Demi-hauteur du triangle rentrant aux extrémités du DropIndicator en apparence angle. */
   --drop-indicator-size-cap: var(--size075); /** Diamètre de la pastille ronde aux extrémités du DropIndicator en apparence round. */
+  --icon-tile-size-xsmall-container: var(--size300); /** Côté de la tuile IconTile xsmall. */
+  --icon-tile-size-xsmall-icon: var(--size200); /** Icône de la tuile IconTile xsmall. */
+  --icon-tile-size-small-container: var(--size400); /** Côté de la tuile IconTile small. */
+  --icon-tile-size-small-icon: var(--size250); /** Icône de la tuile IconTile small. */
+  --icon-tile-size-medium-container: var(--size500); /** Côté de la tuile IconTile medium. */
+  --icon-tile-size-medium-icon: var(--size300); /** Icône de la tuile IconTile medium. */
+  --icon-tile-size-large-container: var(--size600); /** Côté de la tuile IconTile large. */
+  --icon-tile-size-large-icon: var(--size350); /** Icône de la tuile IconTile large. */
   --illustration-object-color-bold-background: var(--comete-blue-300); /** Détail figuré sur un objet clair dessiné. Exemples : lignes de texte d’un badge. */
   --illustration-object-color-boldest-background: var(--comete-blue-600); /** Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. */
   --illustration-object-color-subtle-background: var(--comete-blue-200); /** Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. */
@@ -3971,6 +3979,32 @@
   --drawer-title-color-text: var(--text-neutral-boldest-default); /** Titre de l’en-tête du drawer, qui donne son nom accessible au panneau. */
   --drop-indicator-color-default: var(--border-selected-default); /** Trait et extrémités du DropIndicator, pastilles rondes comme triangles. Exemple : position d’insertion entre deux lignes d’une Table. */
   --drop-indicator-size-thickness: var(--border-width-selected); /** Épaisseur du trait du DropIndicator, horizontal ou vertical. */
+  --icon-tile-color-accent-blue-grey-background: var(--background-accent-blue-grey-subtlest-default); /** Fond de la tuile IconTile accent-blue-grey. Icône en icon-tile.color.accent-blue-grey.icon. */
+  --icon-tile-color-accent-blue-grey-icon: var(--icon-accent-blue-grey); /** Icône de la tuile IconTile accent-blue-grey, sur icon-tile.color.accent-blue-grey.background. */
+  --icon-tile-color-accent-magenta-background: var(--background-accent-magenta-subtlest-default); /** Fond de la tuile IconTile accent-magenta. Icône en icon-tile.color.accent-magenta.icon. */
+  --icon-tile-color-accent-magenta-icon: var(--icon-accent-magenta); /** Icône de la tuile IconTile accent-magenta, sur icon-tile.color.accent-magenta.background. */
+  --icon-tile-color-accent-purple-background: var(--background-accent-purple-subtlest-default); /** Fond de la tuile IconTile accent-purple. Icône en icon-tile.color.accent-purple.icon. */
+  --icon-tile-color-accent-purple-icon: var(--icon-accent-purple); /** Icône de la tuile IconTile accent-purple, sur icon-tile.color.accent-purple.background. */
+  --icon-tile-color-accent-teal-background: var(--background-accent-teal-subtlest-default); /** Fond de la tuile IconTile accent-teal. Icône en icon-tile.color.accent-teal.icon. */
+  --icon-tile-color-accent-teal-icon: var(--icon-accent-teal); /** Icône de la tuile IconTile accent-teal, sur icon-tile.color.accent-teal.background. */
+  --icon-tile-color-accent-turquoise-background: var(--background-accent-turquoise-subtlest-default); /** Fond de la tuile IconTile accent-turquoise. Icône en icon-tile.color.accent-turquoise.icon. */
+  --icon-tile-color-accent-turquoise-icon: var(--icon-accent-turquoise); /** Icône de la tuile IconTile accent-turquoise, sur icon-tile.color.accent-turquoise.background. */
+  --icon-tile-color-brand-background: var(--background-brand-subtlest-default); /** Fond de la tuile IconTile brand. Icône en icon-tile.color.brand.icon. */
+  --icon-tile-color-brand-icon: var(--icon-brand); /** Icône de la tuile IconTile brand, sur icon-tile.color.brand.background. */
+  --icon-tile-color-comete-background: var(--background-comete-primary-subtlest-default); /** Fond de la tuile IconTile comete. Icône en icon-tile.color.comete.icon. */
+  --icon-tile-color-comete-icon: var(--icon-comete-primary); /** Icône de la tuile IconTile comete, sur icon-tile.color.comete.background. */
+  --icon-tile-color-critical-background: var(--background-critical-subtlest-default); /** Fond de la tuile IconTile critical. Icône en icon-tile.color.critical.icon. */
+  --icon-tile-color-critical-icon: var(--icon-critical); /** Icône de la tuile IconTile critical, sur icon-tile.color.critical.background. */
+  --icon-tile-color-information-background: var(--background-information-subtlest-default); /** Fond de la tuile IconTile information. Icône en icon-tile.color.information.icon. */
+  --icon-tile-color-information-icon: var(--icon-information); /** Icône de la tuile IconTile information, sur icon-tile.color.information.background. */
+  --icon-tile-color-neutral-background: var(--background-neutral-subtlest-default); /** Fond de la tuile IconTile neutral. Icône en icon-tile.color.neutral.icon. */
+  --icon-tile-color-neutral-icon: var(--icon-neutral-bold); /** Icône de la tuile IconTile neutral, sur icon-tile.color.neutral.background. */
+  --icon-tile-color-success-background: var(--background-success-subtlest-default); /** Fond de la tuile IconTile success. Icône en icon-tile.color.success.icon. */
+  --icon-tile-color-success-icon: var(--icon-success); /** Icône de la tuile IconTile success, sur icon-tile.color.success.background. */
+  --icon-tile-color-warning-background: var(--background-warning-subtlest-default); /** Fond de la tuile IconTile warning. Icône en icon-tile.color.warning.icon. */
+  --icon-tile-color-warning-icon: var(--icon-warning); /** Icône de la tuile IconTile warning, sur icon-tile.color.warning.background. */
+  --icon-tile-radius-circle: var(--radius-round); /** Arrondi de la tuile IconTile ronde. */
+  --icon-tile-radius-square: var(--radius075); /** Arrondi de la tuile IconTile carrée. */
   --illustration-backdrop-color-surface: var(--surface-sunken-default); /** Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. */
   --illustration-device-color-background: var(--background-comete-primary-bold-default); /** Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. */
   --illustration-object-color-icon: var(--icon-on-light-surface-comete-primary); /** Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. */

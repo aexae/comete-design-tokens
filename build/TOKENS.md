@@ -1,4 +1,4 @@
-# Tokens Comète 0.103.0
+# Tokens Comète 0.104.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (852)
+## Composants (886)
 
 ### autosave-indicator
 
@@ -1717,6 +1717,47 @@ Trait qui montre où l’élément sera déposé pendant un glisser-déposer. Ex
 | `drop-indicator.size.angle` | `--drop-indicator-size-angle` | `4px` | = | Demi-hauteur du triangle rentrant aux extrémités du DropIndicator en apparence angle. |
 | `drop-indicator.size.cap` | `--drop-indicator-size-cap` | `6px` | = | Diamètre de la pastille ronde aux extrémités du DropIndicator en apparence round. |
 | `drop-indicator.size.thickness` | `--drop-indicator-size-thickness` | `2px` | = | Épaisseur du trait du DropIndicator, horizontal ou vertical. |
+
+### icon-tile
+
+Icône sur une tuile colorée. Exemples : IconTile dans un en-tête de carte, pastille d’action de QuickActionsMenu.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `icon-tile.color.accent-blue-grey.background` | `--icon-tile-color-accent-blue-grey-background` | `#eaedf4` | `#1e2533` | Fond de la tuile IconTile accent-blue-grey. Icône en icon-tile.color.accent-blue-grey.icon. |
+| `icon-tile.color.accent-blue-grey.icon` | `--icon-tile-color-accent-blue-grey-icon` | `#58759f` | `#a8b9d1` | Icône de la tuile IconTile accent-blue-grey, sur icon-tile.color.accent-blue-grey.background. |
+| `icon-tile.color.accent-magenta.background` | `--icon-tile-color-accent-magenta-background` | `#f9eaf5` | `#47102d` | Fond de la tuile IconTile accent-magenta. Icône en icon-tile.color.accent-magenta.icon. |
+| `icon-tile.color.accent-magenta.icon` | `--icon-tile-color-accent-magenta-icon` | `#c63c8a` | `#efb2da` | Icône de la tuile IconTile accent-magenta, sur icon-tile.color.accent-magenta.background. |
+| `icon-tile.color.accent-purple.background` | `--icon-tile-color-accent-purple-background` | `#e6e8f9` | `#292442` | Fond de la tuile IconTile accent-purple. Icône en icon-tile.color.accent-purple.icon. |
+| `icon-tile.color.accent-purple.icon` | `--icon-tile-color-accent-purple-icon` | `#6e5dc6` | `#b5b8ec` | Icône de la tuile IconTile accent-purple, sur icon-tile.color.accent-purple.background. |
+| `icon-tile.color.accent-teal.background` | `--icon-tile-color-accent-teal-background` | `#d5f1f8` | `#0f2b3d` | Fond de la tuile IconTile accent-teal. Icône en icon-tile.color.accent-teal.icon. |
+| `icon-tile.color.accent-teal.icon` | `--icon-tile-color-accent-teal-icon` | `#1c759e` | `#79cee7` | Icône de la tuile IconTile accent-teal, sur icon-tile.color.accent-teal.background. |
+| `icon-tile.color.accent-turquoise.background` | `--icon-tile-color-accent-turquoise-background` | `#c0fffc` | `#00373a` | Fond de la tuile IconTile accent-turquoise. Icône en icon-tile.color.accent-turquoise.icon. |
+| `icon-tile.color.accent-turquoise.icon` | `--icon-tile-color-accent-turquoise-icon` | `#00918d` | `#3afff9` | Icône de la tuile IconTile accent-turquoise, sur icon-tile.color.accent-turquoise.background. |
+| `icon-tile.color.brand.background` | `--icon-tile-color-brand-background` | `#dceefd` | `#224986` | Fond de la tuile IconTile brand. Icône en icon-tile.color.brand.icon. |
+| `icon-tile.color.brand.icon` | `--icon-tile-color-brand-icon` | `#2354aa` | `#c1e3fc` | Icône de la tuile IconTile brand, sur icon-tile.color.brand.background. |
+| `icon-tile.color.comete.background` | `--icon-tile-color-comete-background` | `#dceefd` | `#224986` | Fond de la tuile IconTile comete. Icône en icon-tile.color.comete.icon. |
+| `icon-tile.color.comete.icon` | `--icon-tile-color-comete-icon` | `#2354aa` | `#c1e3fc` | Icône de la tuile IconTile comete, sur icon-tile.color.comete.background. |
+| `icon-tile.color.critical.background` | `--icon-tile-color-critical-background` | `#ffe1e1` | `#2e1717` | Fond de la tuile IconTile critical. Icône en icon-tile.color.critical.icon. |
+| `icon-tile.color.critical.icon` | `--icon-tile-color-critical-icon` | `#e12121` | `#ffa2a2` | Icône de la tuile IconTile critical, sur icon-tile.color.critical.background. |
+| `icon-tile.color.information.background` | `--icon-tile-color-information-background` | `#ddf1ff` | `#023059` | Fond de la tuile IconTile information. Icône en icon-tile.color.information.icon. |
+| `icon-tile.color.information.icon` | `--icon-tile-color-information-icon` | `#0076d8` | `#71cdff` | Icône de la tuile IconTile information, sur icon-tile.color.information.background. |
+| `icon-tile.color.neutral.background` | `--icon-tile-color-neutral-background` | `#f7f8f8` | `#374043` | Fond de la tuile IconTile neutral. Icône en icon-tile.color.neutral.icon. |
+| `icon-tile.color.neutral.icon` | `--icon-tile-color-neutral-icon` | `#49585b` | `#eaedee` | Icône de la tuile IconTile neutral, sur icon-tile.color.neutral.background. |
+| `icon-tile.color.success.background` | `--icon-tile-color-success-background` | `#d0fbe2` | `#0e2d24` | Fond de la tuile IconTile success. Icône en icon-tile.color.success.icon. |
+| `icon-tile.color.success.icon` | `--icon-tile-color-success-icon` | `#00784d` | `#2fd88e` | Icône de la tuile IconTile success, sur icon-tile.color.success.background. |
+| `icon-tile.color.warning.background` | `--icon-tile-color-warning-background` | `#fff6d4` | `#441f06` | Fond de la tuile IconTile warning. Icône en icon-tile.color.warning.icon. |
+| `icon-tile.color.warning.icon` | `--icon-tile-color-warning-icon` | `#9c4f10` | `#ffd672` | Icône de la tuile IconTile warning, sur icon-tile.color.warning.background. |
+| `icon-tile.radius.circle` | `--icon-tile-radius-circle` | `1024px` | = | Arrondi de la tuile IconTile ronde. |
+| `icon-tile.radius.square` | `--icon-tile-radius-square` | `6px` | = | Arrondi de la tuile IconTile carrée. |
+| `icon-tile.size.xsmall.container` | `--icon-tile-size-xsmall-container` | `24px` | = | Côté de la tuile IconTile xsmall. |
+| `icon-tile.size.xsmall.icon` | `--icon-tile-size-xsmall-icon` | `16px` | = | Icône de la tuile IconTile xsmall. |
+| `icon-tile.size.small.container` | `--icon-tile-size-small-container` | `32px` | = | Côté de la tuile IconTile small. |
+| `icon-tile.size.small.icon` | `--icon-tile-size-small-icon` | `20px` | = | Icône de la tuile IconTile small. |
+| `icon-tile.size.medium.container` | `--icon-tile-size-medium-container` | `40px` | = | Côté de la tuile IconTile medium. |
+| `icon-tile.size.medium.icon` | `--icon-tile-size-medium-icon` | `24px` | = | Icône de la tuile IconTile medium. |
+| `icon-tile.size.large.container` | `--icon-tile-size-large-container` | `48px` | = | Côté de la tuile IconTile large. |
+| `icon-tile.size.large.icon` | `--icon-tile-size-large-icon` | `28px` | = | Icône de la tuile IconTile large. |
 
 ### illustration
 

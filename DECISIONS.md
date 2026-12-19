@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-19 — IconTile : famille icon-tile (0.104.0)
+
+- **Décision** (Axel, 2026-12-19) : famille `icon-tile.*` de 34 tokens, sur le modèle d’Avatar. Fond `*.subtlest.default` et icône du même rôle pour chacune des 12 apparences, côté de tuile et taille d’icône par taille, arrondi carré et rond.
+- **Tailles d’icône** 16, 20, 24 et 28 (Size200 à Size350) pour les tuiles de 24, 32, 40 et 48, identiques dans Figma et dans le code. Figma posait 14, 18, 24 et 26 avec marge, sans variable, et le code 16, 20, 24 et 24.
+- Famille ajoutée à `COMPLIANT` de `tests/component-naming.test.ts`.
+
 ## 2026-12-19 — DropIndicator : famille drop-indicator (0.103.0)
 
 - **Décision** (Axel) : famille `drop-indicator` pour que la page ❖ DropIndicator puisse passer

@@ -10,7 +10,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { orderViolations } from "../scripts/token-order.js";
 
-const COMPLIANT = ["badge", "card", "drawer", "illustration"];
+const COMPLIANT = ["badge", "card", "drawer", "icon-tile", "illustration"];
 
 /**
  * Enfants déclarés de chaque famille conforme. Seuls eux peuvent précéder la catégorie :

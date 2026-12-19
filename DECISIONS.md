@@ -949,3 +949,10 @@ Contexte : Axel demande de traiter le Popover (tokens de composant, arrondis con
 
 - Décision : `side-nav.spacing.rail.gutter` (Space050) et `side-nav.spacing.rail.header-padding-bottom` (Space300).
 - Contexte : la gouttière du rail passe à 4 px (ajustement d'Axel dans Figma, valeur jusque-là non liée). La marge basse de l'en-tête en rail porte l'en-tête à la hauteur du mode déployé, pour que le premier item ne remonte pas au changement de mode.
+
+## 2026-12-19 : Figma, fin des variables dépréciées de `semantics` hors disabled
+
+- Décision (Axel) : les 9 `DEPRECATED-surface/overlay/*` sont reliés à `surface/overlay`, `DEPRECATED-skeleton/subtle` à `background/skeleton/default`, l’alias Tag outlined brand de `DEPRECATED-border/brand` à `border/brand/bold`. Les 11 variables sont supprimées après vérification du fichier entier par l’API REST.
+- Décision (Axel) : les 4 `*.disabled` restent marquées dépréciées (préfixe, description, masquées de la publication) et disparaissent au fur et à mesure de la création des tokens de composant, sans migration dédiée.
+- Contexte : une surface ne porte pas de sens, d’où l’absence d’équivalent de statut. Le Skeleton du code n’a qu’une teinte.
+

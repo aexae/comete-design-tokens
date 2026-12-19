@@ -1,4 +1,4 @@
-# Tokens Comète 0.99.0
+# Tokens Comète 0.100.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (831)
+## Composants (846)
 
 ### autosave-indicator
 
@@ -1461,13 +1461,13 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.border-width.default` | `--card-border-width-default` | `1px` | = | Épaisseur de la bordure de la carte outlined. |
 | `card.border-width.selected` | `--card-border-width-selected` | `2px` | = | Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. |
 | `card.color.bold.neutral.background.default` | `--card-color-bold-neutral-background-default` | `#49585b` | `#596b70` | Fond de la carte bold neutral au repos. Texte en card.color.bold.neutral.text. |
-| `card.color.bold.neutral.background.hovered` | `--card-color-bold-neutral-background-hovered` | `#3f4a4d` | `#6f8488` | État survolé de card.color.bold.neutral.background.default. |
-| `card.color.bold.neutral.background.pressed` | `--card-color-bold-neutral-background-pressed` | `#374043` | `#8d9fa3` | État pressé de card.color.bold.neutral.background.default. |
+| `card.color.bold.neutral.background.hovered` | `--card-color-bold-neutral-background-hovered` | `#3f4a4d` | = | État survolé de card.color.bold.neutral.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.neutral.background.pressed` | `--card-color-bold-neutral-background-pressed` | `#374043` | = | État pressé de card.color.bold.neutral.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.neutral.icon` | `--card-color-bold-neutral-icon` | `#ffffff` | = | Icônes posées sur la carte bold neutral, dans les deux thèmes. |
 | `card.color.bold.neutral.text` | `--card-color-bold-neutral-text` | `#ffffff` | = | Texte posé sur la carte bold neutral, dans les deux thèmes. |
 | `card.color.bold.comete.background.default` | `--card-color-bold-comete-background-default` | `#2467d1` | = | Fond de la carte bold comete au repos. Texte en card.color.bold.comete.text. |
-| `card.color.bold.comete.background.hovered` | `--card-color-bold-comete-background-hovered` | `#2354aa` | `#2c7ee4` | État survolé de card.color.bold.comete.background.default. |
-| `card.color.bold.comete.background.pressed` | `--card-color-bold-comete-background-pressed` | `#224986` | `#429aef` | État pressé de card.color.bold.comete.background.default. |
+| `card.color.bold.comete.background.hovered` | `--card-color-bold-comete-background-hovered` | `#2354aa` | = | État survolé de card.color.bold.comete.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.comete.background.pressed` | `--card-color-bold-comete-background-pressed` | `#224986` | = | État pressé de card.color.bold.comete.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.comete.icon` | `--card-color-bold-comete-icon` | `#ffffff` | = | Icônes posées sur la carte bold comete, dans les deux thèmes. |
 | `card.color.bold.comete.text` | `--card-color-bold-comete-text` | `#ffffff` | = | Texte posé sur la carte bold comete, dans les deux thèmes. |
 | `card.color.bold.brand.background.default` | `--card-color-bold-brand-background-default` | `#2467d1` | = | Fond de la carte bold brand au repos. Texte en card.color.bold.brand.text. |
@@ -1476,8 +1476,8 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.bold.brand.icon` | `--card-color-bold-brand-icon` | `#ffffff` | = | Icônes posées sur la carte bold brand, dans les deux thèmes. |
 | `card.color.bold.brand.text` | `--card-color-bold-brand-text` | `#ffffff` | = | Texte posé sur la carte bold brand, dans les deux thèmes. |
 | `card.color.bold.success.background.default` | `--card-color-bold-success-background-default` | `#00784d` | = | Fond de la carte bold success au repos. Texte en card.color.bold.success.text. |
-| `card.color.bold.success.background.hovered` | `--card-color-bold-success-background-hovered` | `#036240` | `#009b60` | État survolé de card.color.bold.success.background.default. |
-| `card.color.bold.success.background.pressed` | `--card-color-bold-success-background-pressed` | `#245041` | `#0abf76` | État pressé de card.color.bold.success.background.default. |
+| `card.color.bold.success.background.hovered` | `--card-color-bold-success-background-hovered` | `#036240` | = | État survolé de card.color.bold.success.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.success.background.pressed` | `--card-color-bold-success-background-pressed` | `#245041` | = | État pressé de card.color.bold.success.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.success.icon` | `--card-color-bold-success-icon` | `#ffffff` | = | Icônes posées sur la carte bold success, dans les deux thèmes. |
 | `card.color.bold.success.text` | `--card-color-bold-success-text` | `#ffffff` | = | Texte posé sur la carte bold success, dans les deux thèmes. |
 | `card.color.bold.warning.background.default` | `--card-color-bold-warning-background-default` | `#feb939` | = | Fond de la carte bold warning au repos. Texte en card.color.bold.warning.text. |
@@ -1486,23 +1486,23 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.bold.warning.icon` | `--card-color-bold-warning-icon` | `#252a2c` | = | Icônes posées sur la carte bold warning, dans les deux thèmes. |
 | `card.color.bold.warning.text` | `--card-color-bold-warning-text` | `#252a2c` | = | Texte posé sur la carte bold warning, dans les deux thèmes. |
 | `card.color.bold.critical.background.default` | `--card-color-bold-critical-background-default` | `#e12121` | = | Fond de la carte bold critical au repos. Texte en card.color.bold.critical.text. |
-| `card.color.bold.critical.background.hovered` | `--card-color-bold-critical-background-hovered` | `#be1717` | `#f44040` | État survolé de card.color.bold.critical.background.default. |
-| `card.color.bold.critical.background.pressed` | `--card-color-bold-critical-background-pressed` | `#9d1717` | `#fc6d6d` | État pressé de card.color.bold.critical.background.default. |
+| `card.color.bold.critical.background.hovered` | `--card-color-bold-critical-background-hovered` | `#be1717` | = | État survolé de card.color.bold.critical.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.critical.background.pressed` | `--card-color-bold-critical-background-pressed` | `#9d1717` | = | État pressé de card.color.bold.critical.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.critical.icon` | `--card-color-bold-critical-icon` | `#ffffff` | = | Icônes posées sur la carte bold critical, dans les deux thèmes. |
 | `card.color.bold.critical.text` | `--card-color-bold-critical-text` | `#ffffff` | = | Texte posé sur la carte bold critical, dans les deux thèmes. |
 | `card.color.bold.information.background.default` | `--card-color-bold-information-background-default` | `#0076d8` | = | Fond de la carte bold information au repos. Texte en card.color.bold.information.text. |
-| `card.color.bold.information.background.hovered` | `--card-color-bold-information-background-hovered` | `#0060b0` | `#009bfe` | État survolé de card.color.bold.information.background.default. |
-| `card.color.bold.information.background.pressed` | `--card-color-bold-information-background-pressed` | `#005391` | `#26b5ff` | État pressé de card.color.bold.information.background.default. |
+| `card.color.bold.information.background.hovered` | `--card-color-bold-information-background-hovered` | `#0060b0` | = | État survolé de card.color.bold.information.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.information.background.pressed` | `--card-color-bold-information-background-pressed` | `#005391` | = | État pressé de card.color.bold.information.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.information.icon` | `--card-color-bold-information-icon` | `#ffffff` | = | Icônes posées sur la carte bold information, dans les deux thèmes. |
 | `card.color.bold.information.text` | `--card-color-bold-information-text` | `#ffffff` | = | Texte posé sur la carte bold information, dans les deux thèmes. |
 | `card.color.bold.accent.purple.background.default` | `--card-color-bold-accent-purple-background-default` | `#6e5dc6` | = | Fond de la carte bold accent purple au repos. Texte en card.color.bold.accent.purple.text. |
-| `card.color.bold.accent.purple.background.hovered` | `--card-color-bold-accent-purple-background-hovered` | `#5e4db2` | `#8270db` | État survolé de card.color.bold.accent.purple.background.default. |
-| `card.color.bold.accent.purple.background.pressed` | `--card-color-bold-accent-purple-background-pressed` | `#453d72` | `#9897e2` | État pressé de card.color.bold.accent.purple.background.default. |
+| `card.color.bold.accent.purple.background.hovered` | `--card-color-bold-accent-purple-background-hovered` | `#5e4db2` | = | État survolé de card.color.bold.accent.purple.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.accent.purple.background.pressed` | `--card-color-bold-accent-purple-background-pressed` | `#453d72` | = | État pressé de card.color.bold.accent.purple.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.accent.purple.icon` | `--card-color-bold-accent-purple-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent purple, dans les deux thèmes. |
 | `card.color.bold.accent.purple.text` | `--card-color-bold-accent-purple-text` | `#ffffff` | = | Texte posé sur la carte bold accent purple, dans les deux thèmes. |
 | `card.color.bold.accent.teal.background.default` | `--card-color-bold-accent-teal-background-default` | `#1c759e` | = | Fond de la carte bold accent teal au repos. Texte en card.color.bold.accent.teal.text. |
-| `card.color.bold.accent.teal.background.hovered` | `--card-color-bold-accent-teal-background-hovered` | `#1e6080` | `#1f92bb` | État survolé de card.color.bold.accent.teal.background.default. |
-| `card.color.bold.accent.teal.background.pressed` | `--card-color-bold-accent-teal-background-pressed` | `#215069` | `#42b2d7` | État pressé de card.color.bold.accent.teal.background.default. |
+| `card.color.bold.accent.teal.background.hovered` | `--card-color-bold-accent-teal-background-hovered` | `#1e6080` | = | État survolé de card.color.bold.accent.teal.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.accent.teal.background.pressed` | `--card-color-bold-accent-teal-background-pressed` | `#215069` | = | État pressé de card.color.bold.accent.teal.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.accent.teal.icon` | `--card-color-bold-accent-teal-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent teal, dans les deux thèmes. |
 | `card.color.bold.accent.teal.text` | `--card-color-bold-accent-teal-text` | `#ffffff` | = | Texte posé sur la carte bold accent teal, dans les deux thèmes. |
 | `card.color.bold.accent.turquoise.background.default` | `--card-color-bold-accent-turquoise-background-default` | `#00b7b1` | = | Fond de la carte bold accent turquoise au repos. Texte en card.color.bold.accent.turquoise.text. |
@@ -1511,79 +1511,94 @@ Tokens de la Card : variantes outlined, raised, subtle et bold, états, sélecti
 | `card.color.bold.accent.turquoise.icon` | `--card-color-bold-accent-turquoise-icon` | `#252a2c` | = | Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. |
 | `card.color.bold.accent.turquoise.text` | `--card-color-bold-accent-turquoise-text` | `#252a2c` | = | Texte posé sur la carte bold accent turquoise, dans les deux thèmes. |
 | `card.color.bold.accent.magenta.background.default` | `--card-color-bold-accent-magenta-background-default` | `#c63c8a` | = | Fond de la carte bold accent magenta au repos. Texte en card.color.bold.accent.magenta.text. |
-| `card.color.bold.accent.magenta.background.hovered` | `--card-color-bold-accent-magenta-background-hovered` | `#aa2c6f` | `#da62ac` | État survolé de card.color.bold.accent.magenta.background.default. |
-| `card.color.bold.accent.magenta.background.pressed` | `--card-color-bold-accent-magenta-background-pressed` | `#8d275d` | `#e581c1` | État pressé de card.color.bold.accent.magenta.background.default. |
+| `card.color.bold.accent.magenta.background.hovered` | `--card-color-bold-accent-magenta-background-hovered` | `#aa2c6f` | = | État survolé de card.color.bold.accent.magenta.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.accent.magenta.background.pressed` | `--card-color-bold-accent-magenta-background-pressed` | `#8d275d` | = | État pressé de card.color.bold.accent.magenta.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.accent.magenta.icon` | `--card-color-bold-accent-magenta-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent magenta, dans les deux thèmes. |
 | `card.color.bold.accent.magenta.text` | `--card-color-bold-accent-magenta-text` | `#ffffff` | = | Texte posé sur la carte bold accent magenta, dans les deux thèmes. |
 | `card.color.bold.accent.blue-grey.background.default` | `--card-color-bold-accent-blue-grey-background-default` | `#455d84` | = | Fond de la carte bold accent blue-grey au repos. Texte en card.color.bold.accent.blue-grey.text. |
-| `card.color.bold.accent.blue-grey.background.hovered` | `--card-color-bold-accent-blue-grey-background-hovered` | `#384b6c` | `#58759f` | État survolé de card.color.bold.accent.blue-grey.background.default. |
-| `card.color.bold.accent.blue-grey.background.pressed` | `--card-color-bold-accent-blue-grey-background-pressed` | `#32415a` | `#7993b7` | État pressé de card.color.bold.accent.blue-grey.background.default. |
+| `card.color.bold.accent.blue-grey.background.hovered` | `--card-color-bold-accent-blue-grey-background-hovered` | `#384b6c` | = | État survolé de card.color.bold.accent.blue-grey.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
+| `card.color.bold.accent.blue-grey.background.pressed` | `--card-color-bold-accent-blue-grey-background-pressed` | `#32415a` | = | État pressé de card.color.bold.accent.blue-grey.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. |
 | `card.color.bold.accent.blue-grey.icon` | `--card-color-bold-accent-blue-grey-icon` | `#ffffff` | = | Icônes posées sur la carte bold accent blue-grey, dans les deux thèmes. |
 | `card.color.bold.accent.blue-grey.text` | `--card-color-bold-accent-blue-grey-text` | `#ffffff` | = | Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. |
-| `card.color.border.selected` | `--card-color-border-selected` | `#429aef` | `#66b8f4` | Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. |
-| `card.color.outlined.neutral.border` | `--card-color-outlined-neutral-border` | `#d8dedf` | `#49585b` | Bordure de la carte outlined neutral. |
-| `card.color.outlined.comete.border` | `--card-color-outlined-comete-border` | `#2467d1` | `#dceefd` | Bordure de la carte outlined comete. |
-| `card.color.outlined.brand.border` | `--card-color-outlined-brand-border` | `#2467d1` | `#dceefd` | Bordure de la carte outlined brand. |
-| `card.color.outlined.success.border` | `--card-color-outlined-success-border` | `#009b60` | `#0abf76` | Bordure de la carte outlined success. |
-| `card.color.outlined.warning.border` | `--card-color-outlined-warning-border` | `#f68909` | `#fca013` | Bordure de la carte outlined warning. |
-| `card.color.outlined.critical.border` | `--card-color-outlined-critical-border` | `#e12121` | `#f44040` | Bordure de la carte outlined critical. |
-| `card.color.outlined.information.border` | `--card-color-outlined-information-border` | `#0076d8` | `#009bfe` | Bordure de la carte outlined information. |
+| `card.color.border.selected` | `--card-color-border-selected` | `#2467d1` | `#dceefd` | Contour de la carte sélectionnée dans un CardGroup, par-dessus son contour de repos. À combiner avec card.border-width.selected. Pas pour l’anneau de focus (utiliser border.focused.default). |
 | `card.color.outlined.accent.purple.border` | `--card-color-outlined-accent-purple-border` | `#8270db` | = | Bordure de la carte outlined accent purple. |
 | `card.color.outlined.accent.teal.border` | `--card-color-outlined-accent-teal-border` | `#1f92bb` | = | Bordure de la carte outlined accent teal. |
-| `card.color.outlined.accent.turquoise.border` | `--card-color-outlined-accent-turquoise-border` | `#00e2d5` | = | Bordure de la carte outlined accent turquoise. |
+| `card.color.outlined.accent.turquoise.border` | `--card-color-outlined-accent-turquoise-border` | `#00918d` | = | Contour de la carte outlined de l’accent turquoise, lisible sur la surface de la carte dans les deux thèmes. |
 | `card.color.outlined.accent.magenta.border` | `--card-color-outlined-accent-magenta-border` | `#da62ac` | = | Bordure de la carte outlined accent magenta. |
 | `card.color.outlined.accent.blue-grey.border` | `--card-color-outlined-accent-blue-grey-border` | `#58759f` | = | Bordure de la carte outlined accent blue-grey. |
-| `card.color.raised.border` | `--card-color-raised-border` | `#eaedee` | `#1d1d1f` | Contour de la carte raised. |
+| `card.color.outlined.brand.border` | `--card-color-outlined-brand-border` | `#2467d1` | `#dceefd` | Bordure de la carte outlined brand. |
+| `card.color.outlined.comete.border` | `--card-color-outlined-comete-border` | `#2467d1` | `#dceefd` | Bordure de la carte outlined comete. |
+| `card.color.outlined.critical.border` | `--card-color-outlined-critical-border` | `#e12121` | `#f44040` | Bordure de la carte outlined critical. |
+| `card.color.outlined.information.border` | `--card-color-outlined-information-border` | `#0076d8` | `#009bfe` | Bordure de la carte outlined information. |
+| `card.color.outlined.neutral.border` | `--card-color-outlined-neutral-border` | `#d8dedf` | `#49585b` | Bordure de la carte outlined neutral. |
+| `card.color.outlined.success.border` | `--card-color-outlined-success-border` | `#009b60` | `#0abf76` | Bordure de la carte outlined success. |
+| `card.color.outlined.surface.default` | `--card-color-outlined-surface-default` | `#ffffff` | `#1d1d1f` | Surface de la carte outlined au repos, opaque sous son contour. Exemples : carte de profil, carte de document. |
+| `card.color.outlined.surface.hovered` | `--card-color-outlined-surface-hovered` | `#f8f8f8` | `#303134` | État survolé de card.color.outlined.surface.default. |
+| `card.color.outlined.surface.pressed` | `--card-color-outlined-surface-pressed` | `#f4f4f4` | `#3d3f43` | État pressé de card.color.outlined.surface.default. |
+| `card.color.outlined.warning.border` | `--card-color-outlined-warning-border` | `#c56509` | = | Contour de la carte outlined warning, lisible sur la surface de la carte dans les deux thèmes. |
+| `card.color.raised.border` | `--card-color-raised-border` | `#eaedee` | `#3f4a4d` | Contour de la carte raised, qui la détache de la page quand l’ombre ne suffit pas. |
 | `card.color.raised.surface.default` | `--card-color-raised-surface-default` | `#ffffff` | `#26272a` | Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. |
 | `card.color.raised.surface.hovered` | `--card-color-raised-surface-hovered` | `#f8f8f8` | `#303134` | État survolé de card.color.raised.surface.default. |
 | `card.color.raised.surface.pressed` | `--card-color-raised-surface-pressed` | `#f4f4f4` | `#3d3f43` | État pressé de card.color.raised.surface.default. |
 | `card.color.subtle.neutral.background.default` | `--card-color-subtle-neutral-background-default` | `#f7f8f8` | `#374043` | Fond de la carte subtle neutral au repos. |
 | `card.color.subtle.neutral.background.hovered` | `--card-color-subtle-neutral-background-hovered` | `#eaedee` | `#3f4a4d` | État survolé de card.color.subtle.neutral.background.default. |
 | `card.color.subtle.neutral.background.pressed` | `--card-color-subtle-neutral-background-pressed` | `#d8dedf` | `#49585b` | État pressé de card.color.subtle.neutral.background.default. |
+| `card.color.subtle.neutral.border` | `--card-color-subtle-neutral-border` | `#d8dedf` | `#49585b` | Contour discret de la carte subtle neutral, qui détache son fond teinté de la page. |
 | `card.color.subtle.comete.background.default` | `--card-color-subtle-comete-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle comete au repos. |
 | `card.color.subtle.comete.background.hovered` | `--card-color-subtle-comete-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.color.subtle.comete.background.default. |
 | `card.color.subtle.comete.background.pressed` | `--card-color-subtle-comete-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.color.subtle.comete.background.default. |
+| `card.color.subtle.comete.border` | `--card-color-subtle-comete-border` | `#c1e3fc` | `#2354aa` | Contour discret de la carte subtle comete, qui détache son fond teinté de la page. |
 | `card.color.subtle.brand.background.default` | `--card-color-subtle-brand-background-default` | `#dceefd` | `#224986` | Fond de la carte subtle brand au repos. |
 | `card.color.subtle.brand.background.hovered` | `--card-color-subtle-brand-background-hovered` | `#c1e3fc` | `#2354aa` | État survolé de card.color.subtle.brand.background.default. |
 | `card.color.subtle.brand.background.pressed` | `--card-color-subtle-brand-background-pressed` | `#97d2f9` | `#2467d1` | État pressé de card.color.subtle.brand.background.default. |
+| `card.color.subtle.brand.border` | `--card-color-subtle-brand-border` | `#c1e3fc` | `#2354aa` | Contour discret de la carte subtle brand, qui détache son fond teinté de la page. |
 | `card.color.subtle.success.background.default` | `--card-color-subtle-success-background-default` | `#d0fbe2` | `#0e2d24` | Fond de la carte subtle success au repos. |
 | `card.color.subtle.success.background.hovered` | `--card-color-subtle-success-background-hovered` | `#a4f6ca` | `#245041` | État survolé de card.color.subtle.success.background.default. |
 | `card.color.subtle.success.background.pressed` | `--card-color-subtle-success-background-pressed` | `#6aebae` | `#036240` | État pressé de card.color.subtle.success.background.default. |
+| `card.color.subtle.success.border` | `--card-color-subtle-success-border` | `#a4f6ca` | `#036240` | Contour discret de la carte subtle success, qui détache son fond teinté de la page. |
 | `card.color.subtle.warning.background.default` | `--card-color-subtle-warning-background-default` | `#fff6d4` | `#441f06` | Fond de la carte subtle warning au repos. |
 | `card.color.subtle.warning.background.hovered` | `--card-color-subtle-warning-background-hovered` | `#ffe8a9` | `#7e4210` | État survolé de card.color.subtle.warning.background.default. |
 | `card.color.subtle.warning.background.pressed` | `--card-color-subtle-warning-background-pressed` | `#ffd672` | `#9c4f10` | État pressé de card.color.subtle.warning.background.default. |
+| `card.color.subtle.warning.border` | `--card-color-subtle-warning-border` | `#ffe8a9` | `#9c4f10` | Contour discret de la carte subtle warning, qui détache son fond teinté de la page. |
 | `card.color.subtle.critical.background.default` | `--card-color-subtle-critical-background-default` | `#ffe1e1` | `#2e1717` | Fond de la carte subtle critical au repos. |
 | `card.color.subtle.critical.background.hovered` | `--card-color-subtle-critical-background-hovered` | `#ffc8c8` | `#821a1a` | État survolé de card.color.subtle.critical.background.default. |
 | `card.color.subtle.critical.background.pressed` | `--card-color-subtle-critical-background-pressed` | `#ffa2a2` | `#9d1717` | État pressé de card.color.subtle.critical.background.default. |
+| `card.color.subtle.critical.border` | `--card-color-subtle-critical-border` | `#ffc8c8` | `#9d1717` | Contour discret de la carte subtle critical, qui détache son fond teinté de la page. |
 | `card.color.subtle.information.background.default` | `--card-color-subtle-information-background-default` | `#ddf1ff` | `#023059` | Fond de la carte subtle information au repos. |
 | `card.color.subtle.information.background.hovered` | `--card-color-subtle-information-background-hovered` | `#b4e3ff` | `#034477` | État survolé de card.color.subtle.information.background.default. |
 | `card.color.subtle.information.background.pressed` | `--card-color-subtle-information-background-pressed` | `#71cdff` | `#005391` | État pressé de card.color.subtle.information.background.default. |
+| `card.color.subtle.information.border` | `--card-color-subtle-information-border` | `#b4e3ff` | `#005391` | Contour discret de la carte subtle information, qui détache son fond teinté de la page. |
 | `card.color.subtle.accent.purple.background.default` | `--card-color-subtle-accent-purple-background-default` | `#e6e8f9` | `#292442` | Fond de la carte subtle accent purple au repos. |
 | `card.color.subtle.accent.purple.background.hovered` | `--card-color-subtle-accent-purple-background-hovered` | `#d1d4f4` | `#453d72` | État survolé de card.color.subtle.accent.purple.background.default. |
 | `card.color.subtle.accent.purple.background.pressed` | `--card-color-subtle-accent-purple-background-pressed` | `#b5b8ec` | `#51458e` | État pressé de card.color.subtle.accent.purple.background.default. |
+| `card.color.subtle.accent.purple.border` | `--card-color-subtle-accent-purple-border` | `#d1d4f4` | `#51458e` | Contour discret de la carte subtle de l’accent purple, qui détache son fond teinté de la page. |
 | `card.color.subtle.accent.teal.background.default` | `--card-color-subtle-accent-teal-background-default` | `#d5f1f8` | `#0f2b3d` | Fond de la carte subtle accent teal au repos. |
 | `card.color.subtle.accent.teal.background.hovered` | `--card-color-subtle-accent-teal-background-hovered` | `#afe3f2` | `#1f435a` | État survolé de card.color.subtle.accent.teal.background.default. |
 | `card.color.subtle.accent.teal.background.pressed` | `--card-color-subtle-accent-teal-background-pressed` | `#79cee7` | `#215069` | État pressé de card.color.subtle.accent.teal.background.default. |
+| `card.color.subtle.accent.teal.border` | `--card-color-subtle-accent-teal-border` | `#afe3f2` | `#215069` | Contour discret de la carte subtle de l’accent teal, qui détache son fond teinté de la page. |
 | `card.color.subtle.accent.turquoise.background.default` | `--card-color-subtle-accent-turquoise-background-default` | `#c0fffc` | `#00373a` | Fond de la carte subtle accent turquoise au repos. |
 | `card.color.subtle.accent.turquoise.background.hovered` | `--card-color-subtle-accent-turquoise-background-hovered` | `#81fffb` | `#045d5d` | État survolé de card.color.subtle.accent.turquoise.background.default. |
 | `card.color.subtle.accent.turquoise.background.pressed` | `--card-color-subtle-accent-turquoise-background-pressed` | `#3afff9` | `#007271` | État pressé de card.color.subtle.accent.turquoise.background.default. |
+| `card.color.subtle.accent.turquoise.border` | `--card-color-subtle-accent-turquoise-border` | `#81fffb` | `#007271` | Contour discret de la carte subtle de l’accent turquoise, qui détache son fond teinté de la page. |
 | `card.color.subtle.accent.magenta.background.default` | `--card-color-subtle-accent-magenta-background-default` | `#f9eaf5` | `#47102d` | Fond de la carte subtle accent magenta au repos. |
 | `card.color.subtle.accent.magenta.background.hovered` | `--card-color-subtle-accent-magenta-background-hovered` | `#f6d4eb` | `#762550` | État survolé de card.color.subtle.accent.magenta.background.default. |
 | `card.color.subtle.accent.magenta.background.pressed` | `--card-color-subtle-accent-magenta-background-pressed` | `#efb2da` | `#8d275d` | État pressé de card.color.subtle.accent.magenta.background.default. |
+| `card.color.subtle.accent.magenta.border` | `--card-color-subtle-accent-magenta-border` | `#f6d4eb` | `#8d275d` | Contour discret de la carte subtle de l’accent magenta, qui détache son fond teinté de la page. |
 | `card.color.subtle.accent.blue-grey.background.default` | `--card-color-subtle-accent-blue-grey-background-default` | `#eaedf4` | `#1e2533` | Fond de la carte subtle accent blue-grey au repos. |
 | `card.color.subtle.accent.blue-grey.background.hovered` | `--card-color-subtle-accent-blue-grey-background-hovered` | `#d1d9e6` | `#2c374b` | État survolé de card.color.subtle.accent.blue-grey.background.default. |
 | `card.color.subtle.accent.blue-grey.background.pressed` | `--card-color-subtle-accent-blue-grey-background-pressed` | `#a8b9d1` | `#32415a` | État pressé de card.color.subtle.accent.blue-grey.background.default. |
+| `card.color.subtle.accent.blue-grey.border` | `--card-color-subtle-accent-blue-grey-border` | `#d1d9e6` | `#32415a` | Contour discret de la carte subtle de l’accent blue-grey, qui détache son fond teinté de la page. |
 | `card.drag-handle.color.icon` | `--card-drag-handle-color-icon` | `#6f8488` | = | Icône de la poignée de glissement d’une carte. |
 | `card.drag-handle.size.icon` | `--card-drag-handle-size-icon` | `16px` | = | Taille de l’icône de la poignée de glissement d’une carte. |
+| `card.drag-handle.size.target` | `--card-drag-handle-size-target` | `24px` | = | Côté minimal de la zone cliquable de la poignée de déplacement, autour de son icône. |
 | `card.duration.transition` | `--card-duration-transition` | `100ms` | = | Durée des transitions de couleur et d’ombre d’une carte actionnable. |
 | `card.easing.transition` | `--card-easing-transition` | `cubic-bezier(0.2, 0, 0.38, 0.9)` | = | Courbe des transitions de couleur et d’ombre d’une carte actionnable. |
 | `card.elevation.bold` | `--card-elevation-bold` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte bold, constante dans tous ses états. |
 | `card.elevation.dragged` | `--card-elevation-dragged` | `0px 2px 3px 0px #1e36611f, 0px 6px 10px 4px #1e36611f` | = | Ombre d’une carte en cours de glissement, toutes apparences. |
-| `card.elevation.outlined.hovered` | `--card-elevation-outlined-hovered` | `0px 1px 2px 0px #1e366114, 0px 2px 6px 2px #1e366114` | = | Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence. |
-| `card.elevation.outlined.pressed` | `--card-elevation-outlined-pressed` | `0px 0px 0px 0px #00000000, 0px 0px 0px 0px #00000000` | = | Ombre à l’appui d’une carte outlined actionnable. |
 | `card.elevation.raised` | `--card-elevation-raised` | `0px 1px 2px 0px #1e36610d, 0px 1px 3px 0px #1e36610d` | = | Ombre de la carte raised, constante dans tous ses états. |
 | `card.opacity.disabled` | `--card-opacity-disabled` | `0.38` | = | Opacité d’une carte désactivée, posée sur la carte entière. |
 | `card.radius` | `--card-radius` | `8px` | = | Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. |
+| `card.selection-indicator.spacing.offset` | `--card-selection-indicator-spacing-offset` | `12px` | = | Écart entre le coin de la carte sélectionnable et sa case ou son bouton radio. |
 | `card.skeleton.spacing.gap` | `--card-skeleton-spacing-gap` | `8px` | = | Écart entre les squelettes d’une carte en chargement. |
 | `card.skeleton.spacing.padding` | `--card-skeleton-spacing-padding` | `16px` | = | Marge intérieure d’une carte en chargement. |
 
@@ -2817,7 +2832,7 @@ Ordre d’empilement des calques, du flux de la page aux infobulles.
 | `z-index.toast` | `--z-index-toast` | `600` | = | Notifications éphémères. Exemple : Snackbar. |
 | `z-index.tooltip` | `--z-index-tooltip` | `700` | = | Infobulles, au-dessus de tout. |
 
-## Contrastes (819 paires, 199 sous le seuil)
+## Contrastes (828 paires, 173 sous le seuil)
 
 Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calculées pour l’état par défaut et les états hovered et pressed. Seuil : 4,5 pour un texte, 3 pour une icône ou une bordure. ✗ : sous le seuil.
 
@@ -3440,17 +3455,17 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `button.color.selected.background.hovered` | `button.color.selected.text.default` | 4,5 | 5,36 | 6,62 |
 | `button.color.selected.background.pressed` | `button.color.selected.text.default` | 4,5 | 4,42 ✗ | 5,36 |
 | `card.color.bold.neutral.background.default` | `card.color.bold.neutral.text` | 4,5 | 7,42 | 5,58 |
-| `card.color.bold.neutral.background.hovered` | `card.color.bold.neutral.text` | 4,5 | 9,14 | 3,94 ✗ |
-| `card.color.bold.neutral.background.pressed` | `card.color.bold.neutral.text` | 4,5 | 10,62 | 2,76 ✗ |
+| `card.color.bold.neutral.background.hovered` | `card.color.bold.neutral.text` | 4,5 | 9,14 | 9,14 |
+| `card.color.bold.neutral.background.pressed` | `card.color.bold.neutral.text` | 4,5 | 10,62 | 10,62 |
 | `card.color.bold.neutral.background.default` | `card.color.bold.neutral.icon` | 3 | 7,42 | 5,58 |
-| `card.color.bold.neutral.background.hovered` | `card.color.bold.neutral.icon` | 3 | 9,14 | 3,94 |
-| `card.color.bold.neutral.background.pressed` | `card.color.bold.neutral.icon` | 3 | 10,62 | 2,76 ✗ |
+| `card.color.bold.neutral.background.hovered` | `card.color.bold.neutral.icon` | 3 | 9,14 | 9,14 |
+| `card.color.bold.neutral.background.pressed` | `card.color.bold.neutral.icon` | 3 | 10,62 | 10,62 |
 | `card.color.bold.comete.background.default` | `card.color.bold.comete.text` | 4,5 | 5,34 | 5,34 |
-| `card.color.bold.comete.background.hovered` | `card.color.bold.comete.text` | 4,5 | 7,19 | 4,03 ✗ |
-| `card.color.bold.comete.background.pressed` | `card.color.bold.comete.text` | 4,5 | 8,88 | 2,96 ✗ |
+| `card.color.bold.comete.background.hovered` | `card.color.bold.comete.text` | 4,5 | 7,19 | 7,19 |
+| `card.color.bold.comete.background.pressed` | `card.color.bold.comete.text` | 4,5 | 8,88 | 8,88 |
 | `card.color.bold.comete.background.default` | `card.color.bold.comete.icon` | 3 | 5,34 | 5,34 |
-| `card.color.bold.comete.background.hovered` | `card.color.bold.comete.icon` | 3 | 7,19 | 4,03 |
-| `card.color.bold.comete.background.pressed` | `card.color.bold.comete.icon` | 3 | 8,88 | 2,96 ✗ |
+| `card.color.bold.comete.background.hovered` | `card.color.bold.comete.icon` | 3 | 7,19 | 7,19 |
+| `card.color.bold.comete.background.pressed` | `card.color.bold.comete.icon` | 3 | 8,88 | 8,88 |
 | `card.color.bold.brand.background.default` | `card.color.bold.brand.text` | 4,5 | 5,34 | 5,34 |
 | `card.color.bold.brand.background.hovered` | `card.color.bold.brand.text` | 4,5 | 7,19 | 4,03 ✗ |
 | `card.color.bold.brand.background.pressed` | `card.color.bold.brand.text` | 4,5 | 8,88 | 2,96 ✗ |
@@ -3458,11 +3473,11 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.brand.background.hovered` | `card.color.bold.brand.icon` | 3 | 7,19 | 4,03 |
 | `card.color.bold.brand.background.pressed` | `card.color.bold.brand.icon` | 3 | 8,88 | 2,96 ✗ |
 | `card.color.bold.success.background.default` | `card.color.bold.success.text` | 4,5 | 5,54 | 5,54 |
-| `card.color.bold.success.background.hovered` | `card.color.bold.success.text` | 4,5 | 7,43 | 3,59 ✗ |
-| `card.color.bold.success.background.pressed` | `card.color.bold.success.text` | 4,5 | 9,14 | 2,41 ✗ |
+| `card.color.bold.success.background.hovered` | `card.color.bold.success.text` | 4,5 | 7,43 | 7,43 |
+| `card.color.bold.success.background.pressed` | `card.color.bold.success.text` | 4,5 | 9,14 | 9,14 |
 | `card.color.bold.success.background.default` | `card.color.bold.success.icon` | 3 | 5,54 | 5,54 |
-| `card.color.bold.success.background.hovered` | `card.color.bold.success.icon` | 3 | 7,43 | 3,59 |
-| `card.color.bold.success.background.pressed` | `card.color.bold.success.icon` | 3 | 9,14 | 2,41 ✗ |
+| `card.color.bold.success.background.hovered` | `card.color.bold.success.icon` | 3 | 7,43 | 7,43 |
+| `card.color.bold.success.background.pressed` | `card.color.bold.success.icon` | 3 | 9,14 | 9,14 |
 | `card.color.bold.warning.background.default` | `card.color.bold.warning.text` | 4,5 | 8,44 | 8,44 |
 | `card.color.bold.warning.background.hovered` | `card.color.bold.warning.text` | 4,5 | 7,04 | 10,45 |
 | `card.color.bold.warning.background.pressed` | `card.color.bold.warning.text` | 4,5 | 5,88 | 12,01 |
@@ -3470,29 +3485,29 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.warning.background.hovered` | `card.color.bold.warning.icon` | 3 | 7,04 | 10,45 |
 | `card.color.bold.warning.background.pressed` | `card.color.bold.warning.icon` | 3 | 5,88 | 12,01 |
 | `card.color.bold.critical.background.default` | `card.color.bold.critical.text` | 4,5 | 4,73 | 4,73 |
-| `card.color.bold.critical.background.hovered` | `card.color.bold.critical.text` | 4,5 | 6,32 | 3,71 ✗ |
-| `card.color.bold.critical.background.pressed` | `card.color.bold.critical.text` | 4,5 | 8,18 | 2,78 ✗ |
+| `card.color.bold.critical.background.hovered` | `card.color.bold.critical.text` | 4,5 | 6,32 | 6,32 |
+| `card.color.bold.critical.background.pressed` | `card.color.bold.critical.text` | 4,5 | 8,18 | 8,18 |
 | `card.color.bold.critical.background.default` | `card.color.bold.critical.icon` | 3 | 4,73 | 4,73 |
-| `card.color.bold.critical.background.hovered` | `card.color.bold.critical.icon` | 3 | 6,32 | 3,71 |
-| `card.color.bold.critical.background.pressed` | `card.color.bold.critical.icon` | 3 | 8,18 | 2,78 ✗ |
+| `card.color.bold.critical.background.hovered` | `card.color.bold.critical.icon` | 3 | 6,32 | 6,32 |
+| `card.color.bold.critical.background.pressed` | `card.color.bold.critical.icon` | 3 | 8,18 | 8,18 |
 | `card.color.bold.information.background.default` | `card.color.bold.information.text` | 4,5 | 4,58 | 4,58 |
-| `card.color.bold.information.background.hovered` | `card.color.bold.information.text` | 4,5 | 6,36 | 2,95 ✗ |
-| `card.color.bold.information.background.pressed` | `card.color.bold.information.text` | 4,5 | 7,94 | 2,30 ✗ |
+| `card.color.bold.information.background.hovered` | `card.color.bold.information.text` | 4,5 | 6,36 | 6,36 |
+| `card.color.bold.information.background.pressed` | `card.color.bold.information.text` | 4,5 | 7,94 | 7,94 |
 | `card.color.bold.information.background.default` | `card.color.bold.information.icon` | 3 | 4,58 | 4,58 |
-| `card.color.bold.information.background.hovered` | `card.color.bold.information.icon` | 3 | 6,36 | 2,95 ✗ |
-| `card.color.bold.information.background.pressed` | `card.color.bold.information.icon` | 3 | 7,94 | 2,30 ✗ |
+| `card.color.bold.information.background.hovered` | `card.color.bold.information.icon` | 3 | 6,36 | 6,36 |
+| `card.color.bold.information.background.pressed` | `card.color.bold.information.icon` | 3 | 7,94 | 7,94 |
 | `card.color.bold.accent.purple.background.default` | `card.color.bold.accent.purple.text` | 4,5 | 5,19 | 5,19 |
-| `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.text` | 4,5 | 6,60 | 3,97 ✗ |
-| `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.text` | 4,5 | 9,71 | 2,67 ✗ |
+| `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.text` | 4,5 | 6,60 | 6,60 |
+| `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.text` | 4,5 | 9,71 | 9,71 |
 | `card.color.bold.accent.purple.background.default` | `card.color.bold.accent.purple.icon` | 3 | 5,19 | 5,19 |
-| `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.icon` | 3 | 6,60 | 3,97 |
-| `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.icon` | 3 | 9,71 | 2,67 ✗ |
+| `card.color.bold.accent.purple.background.hovered` | `card.color.bold.accent.purple.icon` | 3 | 6,60 | 6,60 |
+| `card.color.bold.accent.purple.background.pressed` | `card.color.bold.accent.purple.icon` | 3 | 9,71 | 9,71 |
 | `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.text` | 4,5 | 5,14 | 5,14 |
-| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.text` | 4,5 | 6,91 | 3,57 ✗ |
-| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.text` | 4,5 | 8,69 | 2,45 ✗ |
+| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.text` | 4,5 | 6,91 | 6,91 |
+| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.text` | 4,5 | 8,69 | 8,69 |
 | `card.color.bold.accent.teal.background.default` | `card.color.bold.accent.teal.icon` | 3 | 5,14 | 5,14 |
-| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.icon` | 3 | 6,91 | 3,57 |
-| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.icon` | 3 | 8,69 | 2,45 ✗ |
+| `card.color.bold.accent.teal.background.hovered` | `card.color.bold.accent.teal.icon` | 3 | 6,91 | 6,91 |
+| `card.color.bold.accent.teal.background.pressed` | `card.color.bold.accent.teal.icon` | 3 | 8,69 | 8,69 |
 | `card.color.bold.accent.turquoise.background.default` | `card.color.bold.accent.turquoise.text` | 4,5 | 5,81 | 5,81 |
 | `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.text` | 4,5 | 8,88 | 8,88 |
 | `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.text` | 4,5 | 11,44 | 11,44 |
@@ -3500,17 +3515,26 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `card.color.bold.accent.turquoise.background.hovered` | `card.color.bold.accent.turquoise.icon` | 3 | 8,88 | 8,88 |
 | `card.color.bold.accent.turquoise.background.pressed` | `card.color.bold.accent.turquoise.icon` | 3 | 11,44 | 11,44 |
 | `card.color.bold.accent.magenta.background.default` | `card.color.bold.accent.magenta.text` | 4,5 | 4,76 | 4,76 |
-| `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.text` | 4,5 | 6,37 | 3,32 ✗ |
-| `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.text` | 4,5 | 8,14 | 2,55 ✗ |
+| `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.text` | 4,5 | 6,37 | 6,37 |
+| `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.text` | 4,5 | 8,14 | 8,14 |
 | `card.color.bold.accent.magenta.background.default` | `card.color.bold.accent.magenta.icon` | 3 | 4,76 | 4,76 |
-| `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.icon` | 3 | 6,37 | 3,32 |
-| `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.icon` | 3 | 8,14 | 2,55 ✗ |
+| `card.color.bold.accent.magenta.background.hovered` | `card.color.bold.accent.magenta.icon` | 3 | 6,37 | 6,37 |
+| `card.color.bold.accent.magenta.background.pressed` | `card.color.bold.accent.magenta.icon` | 3 | 8,14 | 8,14 |
 | `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.text` | 4,5 | 6,66 | 6,66 |
-| `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.text` | 4,5 | 8,78 | 4,71 |
-| `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.text` | 4,5 | 10,30 | 3,15 ✗ |
+| `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.text` | 4,5 | 8,78 | 8,78 |
+| `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.text` | 4,5 | 10,30 | 10,30 |
 | `card.color.bold.accent.blue-grey.background.default` | `card.color.bold.accent.blue-grey.icon` | 3 | 6,66 | 6,66 |
-| `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.icon` | 3 | 8,78 | 4,71 |
-| `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.icon` | 3 | 10,30 | 3,15 |
+| `card.color.bold.accent.blue-grey.background.hovered` | `card.color.bold.accent.blue-grey.icon` | 3 | 8,78 | 8,78 |
+| `card.color.bold.accent.blue-grey.background.pressed` | `card.color.bold.accent.blue-grey.icon` | 3 | 10,30 | 10,30 |
+| `card.color.outlined.surface.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 15,82 |
+| `card.color.outlined.surface.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 12,22 |
+| `card.color.outlined.surface.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 9,92 |
+| `card.color.outlined.surface.default` | `text.neutral.subtle.default` | 4,5 | 7,42 | 9,13 |
+| `card.color.outlined.surface.hovered` | `text.neutral.subtle.default` | 4,5 | 6,99 | 7,05 |
+| `card.color.outlined.surface.pressed` | `text.neutral.subtle.default` | 4,5 | 6,75 | 5,72 |
+| `card.color.outlined.surface.default` | `icon.neutral.bold` | 3 | 7,42 | 14,30 |
+| `card.color.outlined.surface.hovered` | `icon.neutral.bold` | 3 | 6,99 | 11,05 |
+| `card.color.outlined.surface.pressed` | `icon.neutral.bold` | 3 | 6,75 | 8,97 |
 | `card.color.raised.surface.default` | `text.neutral.boldest.default` | 4,5 | 14,52 | 14,04 |
 | `card.color.raised.surface.hovered` | `text.neutral.boldest.default` | 4,5 | 13,67 | 12,22 |
 | `card.color.raised.surface.pressed` | `text.neutral.boldest.default` | 4,5 | 13,20 | 9,92 |
@@ -3643,7 +3667,7 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `side-nav.color.surface.background` | `side-nav.color.empty.title` | 4,5 | 14,52 | 15,82 |
 | `side-nav.color.surface.background` | `side-nav.color.empty.description` | 4,5 | 7,42 | 9,13 |
 
-## Dépréciés (157)
+## Dépréciés (159)
 
 | Token | CSS | Raison et remplaçant |
 |---|---|---|
@@ -3804,3 +3828,5 @@ Paires déclarées dans `$extensions["fr.aexae.comete"].pairs` des fonds, calcul
 | `icon.day` | `--icon-day` | Remplacé par `icon.cycle.day` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.on-light-surface.comete` | `--icon-on-light-surface-comete` | Remplacé par `icon.on-light-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
 | `icon.on-dark-surface.comete` | `--icon-on-dark-surface-comete` | Remplacé par `icon.on-dark-surface.comete.primary` (renommage, tokens 0.63.0). Supprimé quand le DS et les apps auront migré. |
+| `card.elevation.outlined.hovered` | `--card-elevation-outlined-hovered` | Remplacé par `card.color.outlined.surface.hovered` (la carte outlined réagit par sa surface, tokens 0.100.0). Supprimé quand le DS et les apps auront migré. |
+| `card.elevation.outlined.pressed` | `--card-elevation-outlined-pressed` | Remplacé par `card.color.outlined.surface.pressed` (la carte outlined réagit par sa surface, tokens 0.100.0). Supprimé quand le DS et les apps auront migré. |

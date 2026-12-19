@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.99.0",
- "count": 2153,
+ "version": "0.100.0",
+ "count": 2170,
  "groups": [
   {
    "path": "background",
@@ -23491,9 +23491,9 @@
    "tier": "component",
    "type": "color",
    "light": "#3f4a4d",
-   "dark": "#6f8488",
-   "alias": "background.neutral.bold.hovered",
-   "description": "État survolé de card.color.bold.neutral.background.default.",
+   "dark": "#3f4a4d",
+   "alias": "cool-grey.800",
+   "description": "État survolé de card.color.bold.neutral.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23503,9 +23503,9 @@
    "tier": "component",
    "type": "color",
    "light": "#374043",
-   "dark": "#8d9fa3",
-   "alias": "background.neutral.bold.pressed",
-   "description": "État pressé de card.color.bold.neutral.background.default.",
+   "dark": "#374043",
+   "alias": "cool-grey.900",
+   "description": "État pressé de card.color.bold.neutral.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23559,9 +23559,9 @@
    "tier": "component",
    "type": "color",
    "light": "#2354aa",
-   "dark": "#2c7ee4",
-   "alias": "background.comete.primary.bold.hovered",
-   "description": "État survolé de card.color.bold.comete.background.default.",
+   "dark": "#2354aa",
+   "alias": "comete.blue.800",
+   "description": "État survolé de card.color.bold.comete.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23571,9 +23571,9 @@
    "tier": "component",
    "type": "color",
    "light": "#224986",
-   "dark": "#429aef",
-   "alias": "background.comete.primary.bold.pressed",
-   "description": "État pressé de card.color.bold.comete.background.default.",
+   "dark": "#224986",
+   "alias": "comete.blue.900",
+   "description": "État pressé de card.color.bold.comete.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23695,9 +23695,9 @@
    "tier": "component",
    "type": "color",
    "light": "#036240",
-   "dark": "#009b60",
-   "alias": "background.success.bold.hovered",
-   "description": "État survolé de card.color.bold.success.background.default.",
+   "dark": "#036240",
+   "alias": "green.800",
+   "description": "État survolé de card.color.bold.success.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23707,9 +23707,9 @@
    "tier": "component",
    "type": "color",
    "light": "#245041",
-   "dark": "#0abf76",
-   "alias": "background.success.bold.pressed",
-   "description": "État pressé de card.color.bold.success.background.default.",
+   "dark": "#245041",
+   "alias": "green.900",
+   "description": "État pressé de card.color.bold.success.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23831,9 +23831,9 @@
    "tier": "component",
    "type": "color",
    "light": "#be1717",
-   "dark": "#f44040",
-   "alias": "background.critical.bold.hovered",
-   "description": "État survolé de card.color.bold.critical.background.default.",
+   "dark": "#be1717",
+   "alias": "red.700",
+   "description": "État survolé de card.color.bold.critical.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23843,9 +23843,9 @@
    "tier": "component",
    "type": "color",
    "light": "#9d1717",
-   "dark": "#fc6d6d",
-   "alias": "background.critical.bold.pressed",
-   "description": "État pressé de card.color.bold.critical.background.default.",
+   "dark": "#9d1717",
+   "alias": "red.800",
+   "description": "État pressé de card.color.bold.critical.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23899,9 +23899,9 @@
    "tier": "component",
    "type": "color",
    "light": "#0060b0",
-   "dark": "#009bfe",
-   "alias": "background.information.bold.hovered",
-   "description": "État survolé de card.color.bold.information.background.default.",
+   "dark": "#0060b0",
+   "alias": "blue.700",
+   "description": "État survolé de card.color.bold.information.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23911,9 +23911,9 @@
    "tier": "component",
    "type": "color",
    "light": "#005391",
-   "dark": "#26b5ff",
-   "alias": "background.information.bold.pressed",
-   "description": "État pressé de card.color.bold.information.background.default.",
+   "dark": "#005391",
+   "alias": "blue.800",
+   "description": "État pressé de card.color.bold.information.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23967,9 +23967,9 @@
    "tier": "component",
    "type": "color",
    "light": "#5e4db2",
-   "dark": "#8270db",
-   "alias": "background.accent.purple.bold.hovered",
-   "description": "État survolé de card.color.bold.accent.purple.background.default.",
+   "dark": "#5e4db2",
+   "alias": "purple.700",
+   "description": "État survolé de card.color.bold.accent.purple.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -23979,9 +23979,9 @@
    "tier": "component",
    "type": "color",
    "light": "#453d72",
-   "dark": "#9897e2",
-   "alias": "background.accent.purple.bold.pressed",
-   "description": "État pressé de card.color.bold.accent.purple.background.default.",
+   "dark": "#453d72",
+   "alias": "purple.900",
+   "description": "État pressé de card.color.bold.accent.purple.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24035,9 +24035,9 @@
    "tier": "component",
    "type": "color",
    "light": "#1e6080",
-   "dark": "#1f92bb",
-   "alias": "background.accent.teal.bold.hovered",
-   "description": "État survolé de card.color.bold.accent.teal.background.default.",
+   "dark": "#1e6080",
+   "alias": "teal.700",
+   "description": "État survolé de card.color.bold.accent.teal.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24047,9 +24047,9 @@
    "tier": "component",
    "type": "color",
    "light": "#215069",
-   "dark": "#42b2d7",
-   "alias": "background.accent.teal.bold.pressed",
-   "description": "État pressé de card.color.bold.accent.teal.background.default.",
+   "dark": "#215069",
+   "alias": "teal.800",
+   "description": "État pressé de card.color.bold.accent.teal.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24171,9 +24171,9 @@
    "tier": "component",
    "type": "color",
    "light": "#aa2c6f",
-   "dark": "#da62ac",
-   "alias": "background.accent.magenta.bold.hovered",
-   "description": "État survolé de card.color.bold.accent.magenta.background.default.",
+   "dark": "#aa2c6f",
+   "alias": "magenta.700",
+   "description": "État survolé de card.color.bold.accent.magenta.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24183,9 +24183,9 @@
    "tier": "component",
    "type": "color",
    "light": "#8d275d",
-   "dark": "#e581c1",
-   "alias": "background.accent.magenta.bold.pressed",
-   "description": "État pressé de card.color.bold.accent.magenta.background.default.",
+   "dark": "#8d275d",
+   "alias": "magenta.800",
+   "description": "État pressé de card.color.bold.accent.magenta.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24239,9 +24239,9 @@
    "tier": "component",
    "type": "color",
    "light": "#384b6c",
-   "dark": "#58759f",
-   "alias": "background.accent.blue-grey.bold.hovered",
-   "description": "État survolé de card.color.bold.accent.blue-grey.background.default.",
+   "dark": "#384b6c",
+   "alias": "blue-grey.700",
+   "description": "État survolé de card.color.bold.accent.blue-grey.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24251,9 +24251,9 @@
    "tier": "component",
    "type": "color",
    "light": "#32415a",
-   "dark": "#7993b7",
-   "alias": "background.accent.blue-grey.bold.pressed",
-   "description": "État pressé de card.color.bold.accent.blue-grey.background.default.",
+   "dark": "#32415a",
+   "alias": "blue-grey.800",
+   "description": "État pressé de card.color.bold.accent.blue-grey.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24286,96 +24286,12 @@
    "css": "--card-color-border-selected",
    "tier": "component",
    "type": "color",
-   "light": "#429aef",
-   "dark": "#66b8f4",
-   "alias": "border.selected.default",
-   "description": "Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus.",
-   "deprecated": null,
-   "since": "0.59.0"
-  },
-  {
-   "path": "card.color.outlined.neutral.border",
-   "css": "--card-color-outlined-neutral-border",
-   "tier": "component",
-   "type": "color",
-   "light": "#d8dedf",
-   "dark": "#49585b",
-   "alias": "border.neutral.subtle",
-   "description": "Bordure de la carte outlined neutral.",
-   "deprecated": null,
-   "since": "0.67.0"
-  },
-  {
-   "path": "card.color.outlined.comete.border",
-   "css": "--card-color-outlined-comete-border",
-   "tier": "component",
-   "type": "color",
    "light": "#2467d1",
    "dark": "#dceefd",
    "alias": "border.comete.primary.bold",
-   "description": "Bordure de la carte outlined comete.",
+   "description": "Contour de la carte sélectionnée dans un CardGroup, par-dessus son contour de repos. À combiner avec card.border-width.selected. Pas pour l’anneau de focus (utiliser border.focused.default).",
    "deprecated": null,
-   "since": "0.67.0"
-  },
-  {
-   "path": "card.color.outlined.brand.border",
-   "css": "--card-color-outlined-brand-border",
-   "tier": "component",
-   "type": "color",
-   "light": "#2467d1",
-   "dark": "#dceefd",
-   "alias": "border.brand.bold",
-   "description": "Bordure de la carte outlined brand.",
-   "deprecated": null,
-   "since": "0.67.0"
-  },
-  {
-   "path": "card.color.outlined.success.border",
-   "css": "--card-color-outlined-success-border",
-   "tier": "component",
-   "type": "color",
-   "light": "#009b60",
-   "dark": "#0abf76",
-   "alias": "border.success.bold",
-   "description": "Bordure de la carte outlined success.",
-   "deprecated": null,
-   "since": "0.67.0"
-  },
-  {
-   "path": "card.color.outlined.warning.border",
-   "css": "--card-color-outlined-warning-border",
-   "tier": "component",
-   "type": "color",
-   "light": "#f68909",
-   "dark": "#fca013",
-   "alias": "border.warning.bold",
-   "description": "Bordure de la carte outlined warning.",
-   "deprecated": null,
-   "since": "0.67.0"
-  },
-  {
-   "path": "card.color.outlined.critical.border",
-   "css": "--card-color-outlined-critical-border",
-   "tier": "component",
-   "type": "color",
-   "light": "#e12121",
-   "dark": "#f44040",
-   "alias": "border.critical.bold",
-   "description": "Bordure de la carte outlined critical.",
-   "deprecated": null,
-   "since": "0.67.0"
-  },
-  {
-   "path": "card.color.outlined.information.border",
-   "css": "--card-color-outlined-information-border",
-   "tier": "component",
-   "type": "color",
-   "light": "#0076d8",
-   "dark": "#009bfe",
-   "alias": "border.information.bold",
-   "description": "Bordure de la carte outlined information.",
-   "deprecated": null,
-   "since": "0.67.0"
+   "since": "0.59.0"
   },
   {
    "path": "card.color.outlined.accent.purple.border",
@@ -24406,10 +24322,10 @@
    "css": "--card-color-outlined-accent-turquoise-border",
    "tier": "component",
    "type": "color",
-   "light": "#00e2d5",
-   "dark": "#00e2d5",
-   "alias": "border.accent.turquoise.bold",
-   "description": "Bordure de la carte outlined accent turquoise.",
+   "light": "#00918d",
+   "dark": "#00918d",
+   "alias": "turquoise.700",
+   "description": "Contour de la carte outlined de l’accent turquoise, lisible sur la surface de la carte dans les deux thèmes.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24438,14 +24354,143 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.outlined.brand.border",
+   "css": "--card-color-outlined-brand-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#dceefd",
+   "alias": "border.brand.bold",
+   "description": "Bordure de la carte outlined brand.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
+   "path": "card.color.outlined.comete.border",
+   "css": "--card-color-outlined-comete-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#2467d1",
+   "dark": "#dceefd",
+   "alias": "border.comete.primary.bold",
+   "description": "Bordure de la carte outlined comete.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
+   "path": "card.color.outlined.critical.border",
+   "css": "--card-color-outlined-critical-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#e12121",
+   "dark": "#f44040",
+   "alias": "border.critical.bold",
+   "description": "Bordure de la carte outlined critical.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
+   "path": "card.color.outlined.information.border",
+   "css": "--card-color-outlined-information-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#0076d8",
+   "dark": "#009bfe",
+   "alias": "border.information.bold",
+   "description": "Bordure de la carte outlined information.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
+   "path": "card.color.outlined.neutral.border",
+   "css": "--card-color-outlined-neutral-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#d8dedf",
+   "dark": "#49585b",
+   "alias": "border.neutral.subtle",
+   "description": "Bordure de la carte outlined neutral.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
+   "path": "card.color.outlined.success.border",
+   "css": "--card-color-outlined-success-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#009b60",
+   "dark": "#0abf76",
+   "alias": "border.success.bold",
+   "description": "Bordure de la carte outlined success.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
+   "path": "card.color.outlined.surface.default",
+   "css": "--card-color-outlined-surface-default",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#1d1d1f",
+   "alias": "surface.default",
+   "description": "Surface de la carte outlined au repos, opaque sous son contour. Exemples : carte de profil, carte de document.",
+   "deprecated": null,
+   "pairs": {
+    "text": [
+     "text.neutral.boldest.default",
+     "text.neutral.subtle.default"
+    ],
+    "icon": [
+     "icon.neutral.bold"
+    ]
+   },
+   "since": "0.100.0"
+  },
+  {
+   "path": "card.color.outlined.surface.hovered",
+   "css": "--card-color-outlined-surface-hovered",
+   "tier": "component",
+   "type": "color",
+   "light": "#f8f8f8",
+   "dark": "#303134",
+   "alias": "surface.raise.hovered",
+   "description": "État survolé de card.color.outlined.surface.default.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
+   "path": "card.color.outlined.surface.pressed",
+   "css": "--card-color-outlined-surface-pressed",
+   "tier": "component",
+   "type": "color",
+   "light": "#f4f4f4",
+   "dark": "#3d3f43",
+   "alias": "surface.raise.pressed",
+   "description": "État pressé de card.color.outlined.surface.default.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
+   "path": "card.color.outlined.warning.border",
+   "css": "--card-color-outlined-warning-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#c56509",
+   "dark": "#c56509",
+   "alias": "orange.700",
+   "description": "Contour de la carte outlined warning, lisible sur la surface de la carte dans les deux thèmes.",
+   "deprecated": null,
+   "since": "0.67.0"
+  },
+  {
    "path": "card.color.raised.border",
    "css": "--card-color-raised-border",
    "tier": "component",
    "type": "color",
    "light": "#eaedee",
-   "dark": "#1d1d1f",
-   "alias": "border.surface.raise",
-   "description": "Contour de la carte raised.",
+   "dark": "#3f4a4d",
+   "alias": "border.neutral.subtlest",
+   "description": "Contour de la carte raised, qui la détache de la page quand l’ombre ne suffit pas.",
    "deprecated": null,
    "since": "0.67.0"
   },
@@ -24540,6 +24585,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.neutral.border",
+   "css": "--card-color-subtle-neutral-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#d8dedf",
+   "dark": "#49585b",
+   "alias": "border.neutral.subtle",
+   "description": "Contour discret de la carte subtle neutral, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.color.subtle.comete.background.default",
    "css": "--card-color-subtle-comete-background-default",
    "tier": "component",
@@ -24583,6 +24640,18 @@
    "description": "État pressé de card.color.subtle.comete.background.default.",
    "deprecated": null,
    "since": "0.67.0"
+  },
+  {
+   "path": "card.color.subtle.comete.border",
+   "css": "--card-color-subtle-comete-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#2354aa",
+   "alias": "border.comete.primary.subtle",
+   "description": "Contour discret de la carte subtle comete, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.color.subtle.brand.background.default",
@@ -24630,6 +24699,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.brand.border",
+   "css": "--card-color-subtle-brand-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#c1e3fc",
+   "dark": "#2354aa",
+   "alias": "border.brand.subtle",
+   "description": "Contour discret de la carte subtle brand, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.color.subtle.success.background.default",
    "css": "--card-color-subtle-success-background-default",
    "tier": "component",
@@ -24673,6 +24754,18 @@
    "description": "État pressé de card.color.subtle.success.background.default.",
    "deprecated": null,
    "since": "0.67.0"
+  },
+  {
+   "path": "card.color.subtle.success.border",
+   "css": "--card-color-subtle-success-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#a4f6ca",
+   "dark": "#036240",
+   "alias": "border.success.subtle",
+   "description": "Contour discret de la carte subtle success, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.color.subtle.warning.background.default",
@@ -24720,6 +24813,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.warning.border",
+   "css": "--card-color-subtle-warning-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffe8a9",
+   "dark": "#9c4f10",
+   "alias": "border.warning.subtle",
+   "description": "Contour discret de la carte subtle warning, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.color.subtle.critical.background.default",
    "css": "--card-color-subtle-critical-background-default",
    "tier": "component",
@@ -24763,6 +24868,18 @@
    "description": "État pressé de card.color.subtle.critical.background.default.",
    "deprecated": null,
    "since": "0.67.0"
+  },
+  {
+   "path": "card.color.subtle.critical.border",
+   "css": "--card-color-subtle-critical-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffc8c8",
+   "dark": "#9d1717",
+   "alias": "border.critical.subtle",
+   "description": "Contour discret de la carte subtle critical, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.color.subtle.information.background.default",
@@ -24810,6 +24927,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.information.border",
+   "css": "--card-color-subtle-information-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#b4e3ff",
+   "dark": "#005391",
+   "alias": "border.information.subtle",
+   "description": "Contour discret de la carte subtle information, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.color.subtle.accent.purple.background.default",
    "css": "--card-color-subtle-accent-purple-background-default",
    "tier": "component",
@@ -24853,6 +24982,18 @@
    "description": "État pressé de card.color.subtle.accent.purple.background.default.",
    "deprecated": null,
    "since": "0.67.0"
+  },
+  {
+   "path": "card.color.subtle.accent.purple.border",
+   "css": "--card-color-subtle-accent-purple-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#d1d4f4",
+   "dark": "#51458e",
+   "alias": "border.accent.purple.subtle",
+   "description": "Contour discret de la carte subtle de l’accent purple, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.color.subtle.accent.teal.background.default",
@@ -24900,6 +25041,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.accent.teal.border",
+   "css": "--card-color-subtle-accent-teal-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#afe3f2",
+   "dark": "#215069",
+   "alias": "border.accent.teal.subtle",
+   "description": "Contour discret de la carte subtle de l’accent teal, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.color.subtle.accent.turquoise.background.default",
    "css": "--card-color-subtle-accent-turquoise-background-default",
    "tier": "component",
@@ -24943,6 +25096,18 @@
    "description": "État pressé de card.color.subtle.accent.turquoise.background.default.",
    "deprecated": null,
    "since": "0.67.0"
+  },
+  {
+   "path": "card.color.subtle.accent.turquoise.border",
+   "css": "--card-color-subtle-accent-turquoise-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#81fffb",
+   "dark": "#007271",
+   "alias": "border.accent.turquoise.subtle",
+   "description": "Contour discret de la carte subtle de l’accent turquoise, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.color.subtle.accent.magenta.background.default",
@@ -24990,6 +25155,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.accent.magenta.border",
+   "css": "--card-color-subtle-accent-magenta-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#f6d4eb",
+   "dark": "#8d275d",
+   "alias": "border.accent.magenta.subtle",
+   "description": "Contour discret de la carte subtle de l’accent magenta, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.color.subtle.accent.blue-grey.background.default",
    "css": "--card-color-subtle-accent-blue-grey-background-default",
    "tier": "component",
@@ -25035,6 +25212,18 @@
    "since": "0.67.0"
   },
   {
+   "path": "card.color.subtle.accent.blue-grey.border",
+   "css": "--card-color-subtle-accent-blue-grey-border",
+   "tier": "component",
+   "type": "color",
+   "light": "#d1d9e6",
+   "dark": "#32415a",
+   "alias": "border.accent.blue-grey.subtle",
+   "description": "Contour discret de la carte subtle de l’accent blue-grey, qui détache son fond teinté de la page.",
+   "deprecated": null,
+   "since": "0.100.0"
+  },
+  {
    "path": "card.drag-handle.color.icon",
    "css": "--card-drag-handle-color-icon",
    "tier": "component",
@@ -25057,6 +25246,18 @@
    "description": "Taille de l’icône de la poignée de glissement d’une carte.",
    "deprecated": null,
    "since": "0.59.0"
+  },
+  {
+   "path": "card.drag-handle.size.target",
+   "css": "--card-drag-handle-size-target",
+   "tier": "component",
+   "type": "dimension",
+   "light": "24px",
+   "dark": "24px",
+   "alias": "Size300",
+   "description": "Côté minimal de la zone cliquable de la poignée de déplacement, autour de son icône.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.duration.transition",
@@ -25114,8 +25315,8 @@
    "light": "0px 1px 2px 0px #1e366114, 0px 2px 6px 2px #1e366114",
    "dark": "0px 1px 2px 0px #1e366114, 0px 2px 6px 2px #1e366114",
    "alias": "elevation.small",
-   "description": "Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence.",
-   "deprecated": null,
+   "description": "DEPRECATED : utiliser card.color.outlined.surface.hovered.",
+   "deprecated": "Remplacé par `card.color.outlined.surface.hovered` (la carte outlined réagit par sa surface, tokens 0.100.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.67.0"
   },
   {
@@ -25126,8 +25327,8 @@
    "light": "0px 0px 0px 0px #00000000, 0px 0px 0px 0px #00000000",
    "dark": "0px 0px 0px 0px #00000000, 0px 0px 0px 0px #00000000",
    "alias": "elevation.none",
-   "description": "Ombre à l’appui d’une carte outlined actionnable.",
-   "deprecated": null,
+   "description": "DEPRECATED : utiliser card.color.outlined.surface.pressed.",
+   "deprecated": "Remplacé par `card.color.outlined.surface.pressed` (la carte outlined réagit par sa surface, tokens 0.100.0). Supprimé quand le DS et les apps auront migré.",
    "since": "0.67.0"
   },
   {
@@ -25165,6 +25366,18 @@
    "description": "Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement.",
    "deprecated": null,
    "since": "0.59.0"
+  },
+  {
+   "path": "card.selection-indicator.spacing.offset",
+   "css": "--card-selection-indicator-spacing-offset",
+   "tier": "component",
+   "type": "dimension",
+   "light": "12px",
+   "dark": "12px",
+   "alias": "Space150",
+   "description": "Écart entre le coin de la carte sélectionnable et sa case ou son bouton radio.",
+   "deprecated": null,
+   "since": "0.100.0"
   },
   {
    "path": "card.skeleton.spacing.gap",
@@ -32656,7 +32869,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.14,
-   "dark": 3.94
+   "dark": 9.14
   },
   {
    "background": "card.color.bold.neutral.background.pressed",
@@ -32664,7 +32877,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.62,
-   "dark": 2.76
+   "dark": 10.62
   },
   {
    "background": "card.color.bold.neutral.background.default",
@@ -32680,7 +32893,7 @@
    "role": "icon",
    "min": 3,
    "light": 9.14,
-   "dark": 3.94
+   "dark": 9.14
   },
   {
    "background": "card.color.bold.neutral.background.pressed",
@@ -32688,7 +32901,7 @@
    "role": "icon",
    "min": 3,
    "light": 10.62,
-   "dark": 2.76
+   "dark": 10.62
   },
   {
    "background": "card.color.bold.comete.background.default",
@@ -32704,7 +32917,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.19,
-   "dark": 4.03
+   "dark": 7.19
   },
   {
    "background": "card.color.bold.comete.background.pressed",
@@ -32712,7 +32925,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.88,
-   "dark": 2.96
+   "dark": 8.88
   },
   {
    "background": "card.color.bold.comete.background.default",
@@ -32728,7 +32941,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.19,
-   "dark": 4.03
+   "dark": 7.19
   },
   {
    "background": "card.color.bold.comete.background.pressed",
@@ -32736,7 +32949,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.88,
-   "dark": 2.96
+   "dark": 8.88
   },
   {
    "background": "card.color.bold.brand.background.default",
@@ -32800,7 +33013,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.43,
-   "dark": 3.59
+   "dark": 7.43
   },
   {
    "background": "card.color.bold.success.background.pressed",
@@ -32808,7 +33021,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.14,
-   "dark": 2.41
+   "dark": 9.14
   },
   {
    "background": "card.color.bold.success.background.default",
@@ -32824,7 +33037,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.43,
-   "dark": 3.59
+   "dark": 7.43
   },
   {
    "background": "card.color.bold.success.background.pressed",
@@ -32832,7 +33045,7 @@
    "role": "icon",
    "min": 3,
    "light": 9.14,
-   "dark": 2.41
+   "dark": 9.14
   },
   {
    "background": "card.color.bold.warning.background.default",
@@ -32896,7 +33109,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.32,
-   "dark": 3.71
+   "dark": 6.32
   },
   {
    "background": "card.color.bold.critical.background.pressed",
@@ -32904,7 +33117,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.18,
-   "dark": 2.78
+   "dark": 8.18
   },
   {
    "background": "card.color.bold.critical.background.default",
@@ -32920,7 +33133,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.32,
-   "dark": 3.71
+   "dark": 6.32
   },
   {
    "background": "card.color.bold.critical.background.pressed",
@@ -32928,7 +33141,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.18,
-   "dark": 2.78
+   "dark": 8.18
   },
   {
    "background": "card.color.bold.information.background.default",
@@ -32944,7 +33157,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.36,
-   "dark": 2.95
+   "dark": 6.36
   },
   {
    "background": "card.color.bold.information.background.pressed",
@@ -32952,7 +33165,7 @@
    "role": "text",
    "min": 4.5,
    "light": 7.94,
-   "dark": 2.3
+   "dark": 7.94
   },
   {
    "background": "card.color.bold.information.background.default",
@@ -32968,7 +33181,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.36,
-   "dark": 2.95
+   "dark": 6.36
   },
   {
    "background": "card.color.bold.information.background.pressed",
@@ -32976,7 +33189,7 @@
    "role": "icon",
    "min": 3,
    "light": 7.94,
-   "dark": 2.3
+   "dark": 7.94
   },
   {
    "background": "card.color.bold.accent.purple.background.default",
@@ -32992,7 +33205,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.6,
-   "dark": 3.97
+   "dark": 6.6
   },
   {
    "background": "card.color.bold.accent.purple.background.pressed",
@@ -33000,7 +33213,7 @@
    "role": "text",
    "min": 4.5,
    "light": 9.71,
-   "dark": 2.67
+   "dark": 9.71
   },
   {
    "background": "card.color.bold.accent.purple.background.default",
@@ -33016,7 +33229,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.6,
-   "dark": 3.97
+   "dark": 6.6
   },
   {
    "background": "card.color.bold.accent.purple.background.pressed",
@@ -33024,7 +33237,7 @@
    "role": "icon",
    "min": 3,
    "light": 9.71,
-   "dark": 2.67
+   "dark": 9.71
   },
   {
    "background": "card.color.bold.accent.teal.background.default",
@@ -33040,7 +33253,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.91,
-   "dark": 3.57
+   "dark": 6.91
   },
   {
    "background": "card.color.bold.accent.teal.background.pressed",
@@ -33048,7 +33261,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.69,
-   "dark": 2.45
+   "dark": 8.69
   },
   {
    "background": "card.color.bold.accent.teal.background.default",
@@ -33064,7 +33277,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.91,
-   "dark": 3.57
+   "dark": 6.91
   },
   {
    "background": "card.color.bold.accent.teal.background.pressed",
@@ -33072,7 +33285,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.69,
-   "dark": 2.45
+   "dark": 8.69
   },
   {
    "background": "card.color.bold.accent.turquoise.background.default",
@@ -33136,7 +33349,7 @@
    "role": "text",
    "min": 4.5,
    "light": 6.37,
-   "dark": 3.32
+   "dark": 6.37
   },
   {
    "background": "card.color.bold.accent.magenta.background.pressed",
@@ -33144,7 +33357,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.14,
-   "dark": 2.55
+   "dark": 8.14
   },
   {
    "background": "card.color.bold.accent.magenta.background.default",
@@ -33160,7 +33373,7 @@
    "role": "icon",
    "min": 3,
    "light": 6.37,
-   "dark": 3.32
+   "dark": 6.37
   },
   {
    "background": "card.color.bold.accent.magenta.background.pressed",
@@ -33168,7 +33381,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.14,
-   "dark": 2.55
+   "dark": 8.14
   },
   {
    "background": "card.color.bold.accent.blue-grey.background.default",
@@ -33184,7 +33397,7 @@
    "role": "text",
    "min": 4.5,
    "light": 8.78,
-   "dark": 4.71
+   "dark": 8.78
   },
   {
    "background": "card.color.bold.accent.blue-grey.background.pressed",
@@ -33192,7 +33405,7 @@
    "role": "text",
    "min": 4.5,
    "light": 10.3,
-   "dark": 3.15
+   "dark": 10.3
   },
   {
    "background": "card.color.bold.accent.blue-grey.background.default",
@@ -33208,7 +33421,7 @@
    "role": "icon",
    "min": 3,
    "light": 8.78,
-   "dark": 4.71
+   "dark": 8.78
   },
   {
    "background": "card.color.bold.accent.blue-grey.background.pressed",
@@ -33216,7 +33429,79 @@
    "role": "icon",
    "min": 3,
    "light": 10.3,
-   "dark": 3.15
+   "dark": 10.3
+  },
+  {
+   "background": "card.color.outlined.surface.default",
+   "with": "text.neutral.boldest.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 14.52,
+   "dark": 15.82
+  },
+  {
+   "background": "card.color.outlined.surface.hovered",
+   "with": "text.neutral.boldest.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 13.67,
+   "dark": 12.22
+  },
+  {
+   "background": "card.color.outlined.surface.pressed",
+   "with": "text.neutral.boldest.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 13.2,
+   "dark": 9.92
+  },
+  {
+   "background": "card.color.outlined.surface.default",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 7.42,
+   "dark": 9.13
+  },
+  {
+   "background": "card.color.outlined.surface.hovered",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.99,
+   "dark": 7.05
+  },
+  {
+   "background": "card.color.outlined.surface.pressed",
+   "with": "text.neutral.subtle.default",
+   "role": "text",
+   "min": 4.5,
+   "light": 6.75,
+   "dark": 5.72
+  },
+  {
+   "background": "card.color.outlined.surface.default",
+   "with": "icon.neutral.bold",
+   "role": "icon",
+   "min": 3,
+   "light": 7.42,
+   "dark": 14.3
+  },
+  {
+   "background": "card.color.outlined.surface.hovered",
+   "with": "icon.neutral.bold",
+   "role": "icon",
+   "min": 3,
+   "light": 6.99,
+   "dark": 11.05
+  },
+  {
+   "background": "card.color.outlined.surface.pressed",
+   "with": "icon.neutral.bold",
+   "role": "icon",
+   "min": 3,
+   "light": 6.75,
+   "dark": 8.97
   },
   {
    "background": "card.color.raised.surface.default",

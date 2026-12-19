@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.99.0",
+ "version": "0.100.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1842,19 +1842,22 @@
   "cardColorBoldAccentBlueGreyBackgroundPressed": 5914930,
   "cardColorBoldAccentBlueGreyIcon": 16777215,
   "cardColorBoldAccentBlueGreyText": 16777215,
-  "cardColorBorderSelected": 15702594,
-  "cardColorOutlinedNeutralBorder": 14671576,
-  "cardColorOutlinedCometeBorder": 13723428,
-  "cardColorOutlinedBrandBorder": 13723428,
-  "cardColorOutlinedSuccessBorder": 6331136,
-  "cardColorOutlinedWarningBorder": 625142,
-  "cardColorOutlinedCriticalBorder": 2171361,
-  "cardColorOutlinedInformationBorder": 14185984,
+  "cardColorBorderSelected": 13723428,
   "cardColorOutlinedAccentPurpleBorder": 14381186,
   "cardColorOutlinedAccentTealBorder": 12292639,
-  "cardColorOutlinedAccentTurquoiseBorder": 14017024,
+  "cardColorOutlinedAccentTurquoiseBorder": 9277696,
   "cardColorOutlinedAccentMagentaBorder": 11297498,
   "cardColorOutlinedAccentBlueGreyBorder": 10450264,
+  "cardColorOutlinedBrandBorder": 13723428,
+  "cardColorOutlinedCometeBorder": 13723428,
+  "cardColorOutlinedCriticalBorder": 2171361,
+  "cardColorOutlinedInformationBorder": 14185984,
+  "cardColorOutlinedNeutralBorder": 14671576,
+  "cardColorOutlinedSuccessBorder": 6331136,
+  "cardColorOutlinedSurfaceDefault": 16777215,
+  "cardColorOutlinedSurfaceHovered": 16316664,
+  "cardColorOutlinedSurfacePressed": 16053492,
+  "cardColorOutlinedWarningBorder": 615877,
   "cardColorRaisedBorder": 15658474,
   "cardColorRaisedSurfaceDefault": 16777215,
   "cardColorRaisedSurfaceHovered": 16316664,
@@ -1862,43 +1865,57 @@
   "cardColorSubtleNeutralBackgroundDefault": 16316663,
   "cardColorSubtleNeutralBackgroundHovered": 15658474,
   "cardColorSubtleNeutralBackgroundPressed": 14671576,
+  "cardColorSubtleNeutralBorder": 14671576,
   "cardColorSubtleCometeBackgroundDefault": 16641756,
   "cardColorSubtleCometeBackgroundHovered": 16573377,
   "cardColorSubtleCometeBackgroundPressed": 16372375,
+  "cardColorSubtleCometeBorder": 16573377,
   "cardColorSubtleBrandBackgroundDefault": 16641756,
   "cardColorSubtleBrandBackgroundHovered": 16573377,
   "cardColorSubtleBrandBackgroundPressed": 16372375,
+  "cardColorSubtleBrandBorder": 16573377,
   "cardColorSubtleSuccessBackgroundDefault": 14875600,
   "cardColorSubtleSuccessBackgroundHovered": 13301412,
   "cardColorSubtleSuccessBackgroundPressed": 11463530,
+  "cardColorSubtleSuccessBorder": 13301412,
   "cardColorSubtleWarningBackgroundDefault": 13956863,
   "cardColorSubtleWarningBackgroundHovered": 11135231,
   "cardColorSubtleWarningBackgroundPressed": 7526143,
+  "cardColorSubtleWarningBorder": 11135231,
   "cardColorSubtleCriticalBackgroundDefault": 14803455,
   "cardColorSubtleCriticalBackgroundHovered": 13158655,
   "cardColorSubtleCriticalBackgroundPressed": 10658559,
+  "cardColorSubtleCriticalBorder": 13158655,
   "cardColorSubtleInformationBackgroundDefault": 16773597,
   "cardColorSubtleInformationBackgroundHovered": 16769972,
   "cardColorSubtleInformationBackgroundPressed": 16764273,
+  "cardColorSubtleInformationBorder": 16769972,
   "cardColorSubtleAccentPurpleBackgroundDefault": 16378086,
   "cardColorSubtleAccentPurpleBackgroundHovered": 16045265,
   "cardColorSubtleAccentPurpleBackgroundPressed": 15513781,
+  "cardColorSubtleAccentPurpleBorder": 16045265,
   "cardColorSubtleAccentTealBackgroundDefault": 16314837,
   "cardColorSubtleAccentTealBackgroundHovered": 15917999,
   "cardColorSubtleAccentTealBackgroundPressed": 15191673,
+  "cardColorSubtleAccentTealBorder": 15917999,
   "cardColorSubtleAccentTurquoiseBackgroundDefault": 16580544,
   "cardColorSubtleAccentTurquoiseBackgroundHovered": 16514945,
   "cardColorSubtleAccentTurquoiseBackgroundPressed": 16383802,
+  "cardColorSubtleAccentTurquoiseBorder": 16514945,
   "cardColorSubtleAccentMagentaBackgroundDefault": 16116473,
   "cardColorSubtleAccentMagentaBackgroundHovered": 15455478,
   "cardColorSubtleAccentMagentaBackgroundPressed": 14332655,
+  "cardColorSubtleAccentMagentaBorder": 15455478,
   "cardColorSubtleAccentBlueGreyBackgroundDefault": 16051690,
   "cardColorSubtleAccentBlueGreyBackgroundHovered": 15129041,
   "cardColorSubtleAccentBlueGreyBackgroundPressed": 13744552,
+  "cardColorSubtleAccentBlueGreyBorder": 15129041,
   "cardDragHandleColorIcon": 8946799,
   "cardDragHandleSizeIcon": 16,
+  "cardDragHandleSizeTarget": 24,
   "cardOpacityDisabled": 0.38,
   "cardRadius": 8,
+  "cardSelectionIndicatorSpacingOffset": 12,
   "cardSkeletonSpacingGap": 8,
   "cardSkeletonSpacingPadding": 16,
   "checkboxBoxBorderWidth": 2,
@@ -11458,41 +11475,6 @@
    "tier": "component"
   },
   {
-   "name": "cardColorOutlinedNeutralBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "cardColorOutlinedCometeBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "cardColorOutlinedBrandBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "cardColorOutlinedSuccessBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "cardColorOutlinedWarningBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "cardColorOutlinedCriticalBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
-   "name": "cardColorOutlinedInformationBorder",
-   "type": "color",
-   "tier": "component"
-  },
-  {
    "name": "cardColorOutlinedAccentPurpleBorder",
    "type": "color",
    "tier": "component"
@@ -11514,6 +11496,56 @@
   },
   {
    "name": "cardColorOutlinedAccentBlueGreyBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedBrandBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedCometeBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedCriticalBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedInformationBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedNeutralBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedSuccessBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedSurfaceDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedSurfaceHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedSurfacePressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorOutlinedWarningBorder",
    "type": "color",
    "tier": "component"
   },
@@ -11553,6 +11585,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleNeutralBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardColorSubtleCometeBackgroundDefault",
    "type": "color",
    "tier": "component"
@@ -11564,6 +11601,11 @@
   },
   {
    "name": "cardColorSubtleCometeBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorSubtleCometeBorder",
    "type": "color",
    "tier": "component"
   },
@@ -11583,6 +11625,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleBrandBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardColorSubtleSuccessBackgroundDefault",
    "type": "color",
    "tier": "component"
@@ -11594,6 +11641,11 @@
   },
   {
    "name": "cardColorSubtleSuccessBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorSubtleSuccessBorder",
    "type": "color",
    "tier": "component"
   },
@@ -11613,6 +11665,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleWarningBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardColorSubtleCriticalBackgroundDefault",
    "type": "color",
    "tier": "component"
@@ -11624,6 +11681,11 @@
   },
   {
    "name": "cardColorSubtleCriticalBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorSubtleCriticalBorder",
    "type": "color",
    "tier": "component"
   },
@@ -11643,6 +11705,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleInformationBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardColorSubtleAccentPurpleBackgroundDefault",
    "type": "color",
    "tier": "component"
@@ -11654,6 +11721,11 @@
   },
   {
    "name": "cardColorSubtleAccentPurpleBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorSubtleAccentPurpleBorder",
    "type": "color",
    "tier": "component"
   },
@@ -11673,6 +11745,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleAccentTealBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardColorSubtleAccentTurquoiseBackgroundDefault",
    "type": "color",
    "tier": "component"
@@ -11684,6 +11761,11 @@
   },
   {
    "name": "cardColorSubtleAccentTurquoiseBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "cardColorSubtleAccentTurquoiseBorder",
    "type": "color",
    "tier": "component"
   },
@@ -11703,6 +11785,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleAccentMagentaBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardColorSubtleAccentBlueGreyBackgroundDefault",
    "type": "color",
    "tier": "component"
@@ -11718,6 +11805,11 @@
    "tier": "component"
   },
   {
+   "name": "cardColorSubtleAccentBlueGreyBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
    "name": "cardDragHandleColorIcon",
    "type": "color",
    "tier": "component"
@@ -11728,12 +11820,22 @@
    "tier": "component"
   },
   {
+   "name": "cardDragHandleSizeTarget",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
    "name": "cardOpacityDisabled",
    "type": "number",
    "tier": "component"
   },
   {
    "name": "cardRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "cardSelectionIndicatorSpacingOffset",
    "type": "dimension",
    "tier": "component"
   },

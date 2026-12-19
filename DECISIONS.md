@@ -2,6 +2,17 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-19 — Card : surface de la carte outlined, contrastes, sélection (0.100.0)
+
+- **Décision** (Axel, « traite tout » après l’audit de Card du 2026-12-18) : la carte outlined reçoit une surface opaque, `card.color.outlined.surface.default` (alias `surface.default`), avec ses états `hovered` et `pressed` (alias `surface.raise.hovered` et `.pressed`, `surface.default` n’ayant pas d’états). Elle réagit par sa surface, comme les trois autres apparences. `card.elevation.outlined.hovered` et `.pressed` sont dépréciés.
+- **Choix de Claude, à valider par Axel** :
+  - `card.color.outlined.warning.border` et `card.color.outlined.accent.turquoise.border` pointent sur des primitives (`orange.700`, `turquoise.700`) : `border.warning.bold` et `border.accent.turquoise.bold` sont sous 3:1 en clair, et aucun sémantique de bordure n’atteint 3:1 dans les deux thèmes. Les sémantiques ne sont pas modifiés (ils servent aussi à Tag, Bleed et Button).
+  - Fonds survolés et pressés des cartes bold (hors `brand`, `warning`, `accent.turquoise`) sur les primitives des valeurs claires : ils foncent dans les deux thèmes. Les sémantiques `background.*.bold.hovered` s’éclaircissent en sombre sous un texte blanc, d’où 21 paires sous le seuil retirées de `tests/contrast.baseline.json`.
+  - `card.color.border.selected` passe de `border.selected.default` (2,96:1 sur blanc) à `border.comete.primary.bold`.
+  - `card.color.raised.border` passe de `border.surface.raise` (invisible en sombre) à `border.neutral.subtlest` (même valeur en clair).
+  - `card.color.subtle.<couleur>.border` (12 tokens) : contour discret de la carte subtle, alias `border.<rôle>.subtle`, prévu par sa description pour un encart teinté.
+  - `card.drag-handle.size.target` (24 px) et `card.selection-indicator.spacing.offset` (enfant `selection-indicator` déclaré dans le test de nommage). La case de sélection lit les tokens `checkbox.*`.
+
 ## 2026-12-18 — SideNav et PageToolbar : bouton de bascule du rail, recherche à 120 (0.99.0)
 
 - **Décision** (Axel) : la largeur minimale de la recherche de la PageToolbar passe à 120 px (`page-toolbar.size.search.min-width`), alignée sur Figma.

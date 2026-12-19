@@ -4,6 +4,14 @@
 
 
 
+## Card, suites de la 0.100.0 (2026-12-19)
+
+- [ ] **`card.color.bold.brand.background.hovered` et `.pressed` en sombre** : 4,03:1 puis 2,96:1 sous le texte blanc. Laissés sur `background.brand.bold.*` pour rester pilotés par le BrandProvider. Correction de fond : faire foncer `background.*.bold.hovered` et `.pressed` en sombre (touche aussi Button contained), ou générer des états sûrs dans le BrandProvider.
+- [ ] **`border.warning.bold` (2,47:1), `border.accent.turquoise.bold` (1,64:1) et `border.selected.default` (2,96:1) sous 3:1 en clair** : contournés pour Card par des alias propres. Restent en défaut pour Tag, Bleed, Button outlined, DropIndicator, Menu, Select et Tabs.
+- [ ] **Cartes subtle survolées et pressées** : 16 paires avec `text.neutral.subtle.default` restent dans `tests/contrast.baseline.json` (texte secondaire sous 4,5:1 sur le fond pressé).
+- [ ] **Variables Figma** : créer `card/color/outlined/surface/*`, `card/color/subtle/*/border`, `card/drag-handle/size/target`, `card/selection-indicator/spacing/offset`, réaliaser les variables modifiées, marquer les deux élévations dépréciées.
+- [ ] **Retirer `card.elevation.outlined.hovered` et `.pressed`** une fois le DS migré.
+
 ## Écarts de valeurs Figma ↔ code, relevé du 2026-12-09 (0.82.0)
 
 Comparaison de chaque variable Figma (valeur résolue et premier alias, clair et sombre) avec `build/tokens.flat.json` : 1 764 identiques. Corrigé dans Figma le jour même : `page-bar/border-width/compact` et `side-nav/border-width/surface` aliasent `border-width/default` (décision du 2026-12-03), `page-bar/color/subtitle` a sa syntaxe de code.

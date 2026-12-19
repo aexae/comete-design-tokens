@@ -18,7 +18,7 @@ const COMPLIANT = ["badge", "card", "drawer", "illustration"];
  */
 const CHILDREN: Record<string, string[]> = {
   badge: ["cutout"],
-  card: ["drag-handle", "skeleton"],
+  card: ["drag-handle", "selection-indicator", "skeleton"],
   drawer: ["body", "footer", "handle", "header", "stack", "subtitle", "title"],
   illustration: ["backdrop", "device", "object", "result", "screen", "stroke"],
 };

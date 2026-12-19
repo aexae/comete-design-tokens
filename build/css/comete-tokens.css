@@ -3286,7 +3286,28 @@
   --calendar-cell-size-large: var(--size600); /** Hauteur d’une cellule de mois ou d’année, plus haute que celle d’une date car la grille a moins de lignes. */
   --calendar-cell-size-touch: var(--size600); /** Hauteur d’une cellule de date et d’une ligne de semaine en densité touch, pour une cible tactile confortable sur mobile et tablette. */
   --calendar-size-min-height: var(--size3200); /** Hauteur minimale d’un calendrier, pour qu’il ne saute pas en passant d’un mois de quatre semaines à un mois de six. */
+  --card-color-bold-neutral-background-hovered: var(--cool-grey-800); /** État survolé de card.color.bold.neutral.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-neutral-background-pressed: var(--cool-grey-900); /** État pressé de card.color.bold.neutral.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-comete-background-hovered: var(--comete-blue-800); /** État survolé de card.color.bold.comete.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-comete-background-pressed: var(--comete-blue-900); /** État pressé de card.color.bold.comete.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-success-background-hovered: var(--green-800); /** État survolé de card.color.bold.success.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-success-background-pressed: var(--green-900); /** État pressé de card.color.bold.success.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-critical-background-hovered: var(--red-700); /** État survolé de card.color.bold.critical.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-critical-background-pressed: var(--red-800); /** État pressé de card.color.bold.critical.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-information-background-hovered: var(--blue-700); /** État survolé de card.color.bold.information.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-information-background-pressed: var(--blue-800); /** État pressé de card.color.bold.information.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-purple-background-hovered: var(--purple-700); /** État survolé de card.color.bold.accent.purple.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-purple-background-pressed: var(--purple-900); /** État pressé de card.color.bold.accent.purple.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-teal-background-hovered: var(--teal-700); /** État survolé de card.color.bold.accent.teal.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-teal-background-pressed: var(--teal-800); /** État pressé de card.color.bold.accent.teal.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-magenta-background-hovered: var(--magenta-700); /** État survolé de card.color.bold.accent.magenta.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-magenta-background-pressed: var(--magenta-800); /** État pressé de card.color.bold.accent.magenta.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-blue-grey-background-hovered: var(--blue-grey-700); /** État survolé de card.color.bold.accent.blue-grey.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-bold-accent-blue-grey-background-pressed: var(--blue-grey-800); /** État pressé de card.color.bold.accent.blue-grey.background.default. Fonce dans les deux thèmes, pour garder lisible le texte posé dessus. */
+  --card-color-outlined-accent-turquoise-border: var(--turquoise-700); /** Contour de la carte outlined de l’accent turquoise, lisible sur la surface de la carte dans les deux thèmes. */
+  --card-color-outlined-warning-border: var(--orange-700); /** Contour de la carte outlined warning, lisible sur la surface de la carte dans les deux thèmes. */
   --card-drag-handle-size-icon: var(--size200); /** Taille de l’icône de la poignée de glissement d’une carte. */
+  --card-drag-handle-size-target: var(--size300); /** Côté minimal de la zone cliquable de la poignée de déplacement, autour de son icône. */
   --card-duration-transition: var(--duration-fast); /** Durée des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-easing-transition: var(--easing-default); /** Courbe des transitions de couleur et d’ombre d’une carte actionnable. */
   --card-opacity-disabled: var(--opacity-disabled); /** Opacité d’une carte désactivée, posée sur la carte entière. */
@@ -3777,13 +3798,9 @@
   --card-border-width-default: var(--border-width-default); /** Épaisseur de la bordure de la carte outlined. */
   --card-border-width-selected: var(--border-width-selected); /** Épaisseur de la bordure d’une carte sélectionnée. À combiner avec card.color.border.selected. */
   --card-color-bold-neutral-background-default: var(--background-neutral-bold-default); /** Fond de la carte bold neutral au repos. Texte en card.color.bold.neutral.text. */
-  --card-color-bold-neutral-background-hovered: var(--background-neutral-bold-hovered); /** État survolé de card.color.bold.neutral.background.default. */
-  --card-color-bold-neutral-background-pressed: var(--background-neutral-bold-pressed); /** État pressé de card.color.bold.neutral.background.default. */
   --card-color-bold-neutral-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold neutral, dans les deux thèmes. */
   --card-color-bold-neutral-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold neutral, dans les deux thèmes. */
   --card-color-bold-comete-background-default: var(--background-comete-primary-bold-default); /** Fond de la carte bold comete au repos. Texte en card.color.bold.comete.text. */
-  --card-color-bold-comete-background-hovered: var(--background-comete-primary-bold-hovered); /** État survolé de card.color.bold.comete.background.default. */
-  --card-color-bold-comete-background-pressed: var(--background-comete-primary-bold-pressed); /** État pressé de card.color.bold.comete.background.default. */
   --card-color-bold-comete-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold comete, dans les deux thèmes. */
   --card-color-bold-comete-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold comete, dans les deux thèmes. */
   --card-color-bold-brand-background-default: var(--background-brand-bold-default); /** Fond de la carte bold brand au repos. Texte en card.color.bold.brand.text. */
@@ -3792,8 +3809,6 @@
   --card-color-bold-brand-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold brand, dans les deux thèmes. */
   --card-color-bold-brand-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold brand, dans les deux thèmes. */
   --card-color-bold-success-background-default: var(--background-success-bold-default); /** Fond de la carte bold success au repos. Texte en card.color.bold.success.text. */
-  --card-color-bold-success-background-hovered: var(--background-success-bold-hovered); /** État survolé de card.color.bold.success.background.default. */
-  --card-color-bold-success-background-pressed: var(--background-success-bold-pressed); /** État pressé de card.color.bold.success.background.default. */
   --card-color-bold-success-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold success, dans les deux thèmes. */
   --card-color-bold-success-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold success, dans les deux thèmes. */
   --card-color-bold-warning-background-default: var(--background-warning-bold-default); /** Fond de la carte bold warning au repos. Texte en card.color.bold.warning.text. */
@@ -3802,23 +3817,15 @@
   --card-color-bold-warning-icon: var(--icon-on-light-surface); /** Icônes posées sur la carte bold warning, dans les deux thèmes. */
   --card-color-bold-warning-text: var(--text-on-light-surface-neutral-boldest-default); /** Texte posé sur la carte bold warning, dans les deux thèmes. */
   --card-color-bold-critical-background-default: var(--background-critical-bold-default); /** Fond de la carte bold critical au repos. Texte en card.color.bold.critical.text. */
-  --card-color-bold-critical-background-hovered: var(--background-critical-bold-hovered); /** État survolé de card.color.bold.critical.background.default. */
-  --card-color-bold-critical-background-pressed: var(--background-critical-bold-pressed); /** État pressé de card.color.bold.critical.background.default. */
   --card-color-bold-critical-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold critical, dans les deux thèmes. */
   --card-color-bold-critical-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold critical, dans les deux thèmes. */
   --card-color-bold-information-background-default: var(--background-information-bold-default); /** Fond de la carte bold information au repos. Texte en card.color.bold.information.text. */
-  --card-color-bold-information-background-hovered: var(--background-information-bold-hovered); /** État survolé de card.color.bold.information.background.default. */
-  --card-color-bold-information-background-pressed: var(--background-information-bold-pressed); /** État pressé de card.color.bold.information.background.default. */
   --card-color-bold-information-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold information, dans les deux thèmes. */
   --card-color-bold-information-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold information, dans les deux thèmes. */
   --card-color-bold-accent-purple-background-default: var(--background-accent-purple-bold-default); /** Fond de la carte bold accent purple au repos. Texte en card.color.bold.accent.purple.text. */
-  --card-color-bold-accent-purple-background-hovered: var(--background-accent-purple-bold-hovered); /** État survolé de card.color.bold.accent.purple.background.default. */
-  --card-color-bold-accent-purple-background-pressed: var(--background-accent-purple-bold-pressed); /** État pressé de card.color.bold.accent.purple.background.default. */
   --card-color-bold-accent-purple-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold accent purple, dans les deux thèmes. */
   --card-color-bold-accent-purple-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent purple, dans les deux thèmes. */
   --card-color-bold-accent-teal-background-default: var(--background-accent-teal-bold-default); /** Fond de la carte bold accent teal au repos. Texte en card.color.bold.accent.teal.text. */
-  --card-color-bold-accent-teal-background-hovered: var(--background-accent-teal-bold-hovered); /** État survolé de card.color.bold.accent.teal.background.default. */
-  --card-color-bold-accent-teal-background-pressed: var(--background-accent-teal-bold-pressed); /** État pressé de card.color.bold.accent.teal.background.default. */
   --card-color-bold-accent-teal-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold accent teal, dans les deux thèmes. */
   --card-color-bold-accent-teal-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent teal, dans les deux thèmes. */
   --card-color-bold-accent-turquoise-background-default: var(--background-accent-turquoise-bold-default); /** Fond de la carte bold accent turquoise au repos. Texte en card.color.bold.accent.turquoise.text. */
@@ -3827,74 +3834,85 @@
   --card-color-bold-accent-turquoise-icon: var(--icon-on-light-surface); /** Icônes posées sur la carte bold accent turquoise, dans les deux thèmes. */
   --card-color-bold-accent-turquoise-text: var(--text-on-light-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent turquoise, dans les deux thèmes. */
   --card-color-bold-accent-magenta-background-default: var(--background-accent-magenta-bold-default); /** Fond de la carte bold accent magenta au repos. Texte en card.color.bold.accent.magenta.text. */
-  --card-color-bold-accent-magenta-background-hovered: var(--background-accent-magenta-bold-hovered); /** État survolé de card.color.bold.accent.magenta.background.default. */
-  --card-color-bold-accent-magenta-background-pressed: var(--background-accent-magenta-bold-pressed); /** État pressé de card.color.bold.accent.magenta.background.default. */
   --card-color-bold-accent-magenta-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold accent magenta, dans les deux thèmes. */
   --card-color-bold-accent-magenta-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent magenta, dans les deux thèmes. */
   --card-color-bold-accent-blue-grey-background-default: var(--background-accent-blue-grey-bold-default); /** Fond de la carte bold accent blue-grey au repos. Texte en card.color.bold.accent.blue-grey.text. */
-  --card-color-bold-accent-blue-grey-background-hovered: var(--background-accent-blue-grey-bold-hovered); /** État survolé de card.color.bold.accent.blue-grey.background.default. */
-  --card-color-bold-accent-blue-grey-background-pressed: var(--background-accent-blue-grey-bold-pressed); /** État pressé de card.color.bold.accent.blue-grey.background.default. */
   --card-color-bold-accent-blue-grey-icon: var(--icon-on-dark-surface); /** Icônes posées sur la carte bold accent blue-grey, dans les deux thèmes. */
   --card-color-bold-accent-blue-grey-text: var(--text-on-dark-surface-neutral-boldest-default); /** Texte posé sur la carte bold accent blue-grey, dans les deux thèmes. */
-  --card-color-border-selected: var(--border-selected-default); /** Bordure d’une carte sélectionnée, toutes apparences. Distincte de l’anneau de focus. */
-  --card-color-outlined-neutral-border: var(--border-neutral-subtle); /** Bordure de la carte outlined neutral. */
-  --card-color-outlined-comete-border: var(--border-comete-primary-bold); /** Bordure de la carte outlined comete. */
-  --card-color-outlined-brand-border: var(--border-brand-bold); /** Bordure de la carte outlined brand. */
-  --card-color-outlined-success-border: var(--border-success-bold); /** Bordure de la carte outlined success. */
-  --card-color-outlined-warning-border: var(--border-warning-bold); /** Bordure de la carte outlined warning. */
-  --card-color-outlined-critical-border: var(--border-critical-bold); /** Bordure de la carte outlined critical. */
-  --card-color-outlined-information-border: var(--border-information-bold); /** Bordure de la carte outlined information. */
+  --card-color-border-selected: var(--border-comete-primary-bold); /** Contour de la carte sélectionnée dans un CardGroup, par-dessus son contour de repos. À combiner avec card.border-width.selected. Pas pour l’anneau de focus (utiliser border.focused.default). */
   --card-color-outlined-accent-purple-border: var(--border-accent-purple-bold); /** Bordure de la carte outlined accent purple. */
   --card-color-outlined-accent-teal-border: var(--border-accent-teal-bold); /** Bordure de la carte outlined accent teal. */
-  --card-color-outlined-accent-turquoise-border: var(--border-accent-turquoise-bold); /** Bordure de la carte outlined accent turquoise. */
   --card-color-outlined-accent-magenta-border: var(--border-accent-magenta-bold); /** Bordure de la carte outlined accent magenta. */
   --card-color-outlined-accent-blue-grey-border: var(--border-accent-blue-grey-bold); /** Bordure de la carte outlined accent blue-grey. */
+  --card-color-outlined-brand-border: var(--border-brand-bold); /** Bordure de la carte outlined brand. */
+  --card-color-outlined-comete-border: var(--border-comete-primary-bold); /** Bordure de la carte outlined comete. */
+  --card-color-outlined-critical-border: var(--border-critical-bold); /** Bordure de la carte outlined critical. */
+  --card-color-outlined-information-border: var(--border-information-bold); /** Bordure de la carte outlined information. */
+  --card-color-outlined-neutral-border: var(--border-neutral-subtle); /** Bordure de la carte outlined neutral. */
+  --card-color-outlined-success-border: var(--border-success-bold); /** Bordure de la carte outlined success. */
+  --card-color-outlined-surface-default: var(--surface-default); /** Surface de la carte outlined au repos, opaque sous son contour. Exemples : carte de profil, carte de document. */
+  --card-color-outlined-surface-hovered: var(--surface-raise-hovered); /** État survolé de card.color.outlined.surface.default. */
+  --card-color-outlined-surface-pressed: var(--surface-raise-pressed); /** État pressé de card.color.outlined.surface.default. */
+  --card-color-raised-border: var(--border-neutral-subtlest); /** Contour de la carte raised, qui la détache de la page quand l’ombre ne suffit pas. */
   --card-color-raised-surface-default: var(--surface-raise-default); /** Surface de la carte raised au repos. Exemples : tuile, carte cliquable neutre. */
   --card-color-raised-surface-hovered: var(--surface-raise-hovered); /** État survolé de card.color.raised.surface.default. */
   --card-color-raised-surface-pressed: var(--surface-raise-pressed); /** État pressé de card.color.raised.surface.default. */
   --card-color-subtle-neutral-background-default: var(--background-neutral-subtlest-default); /** Fond de la carte subtle neutral au repos. */
   --card-color-subtle-neutral-background-hovered: var(--background-neutral-subtlest-hovered); /** État survolé de card.color.subtle.neutral.background.default. */
   --card-color-subtle-neutral-background-pressed: var(--background-neutral-subtlest-pressed); /** État pressé de card.color.subtle.neutral.background.default. */
+  --card-color-subtle-neutral-border: var(--border-neutral-subtle); /** Contour discret de la carte subtle neutral, qui détache son fond teinté de la page. */
   --card-color-subtle-comete-background-default: var(--background-comete-primary-subtlest-default); /** Fond de la carte subtle comete au repos. */
   --card-color-subtle-comete-background-hovered: var(--background-comete-primary-subtlest-hovered); /** État survolé de card.color.subtle.comete.background.default. */
   --card-color-subtle-comete-background-pressed: var(--background-comete-primary-subtlest-pressed); /** État pressé de card.color.subtle.comete.background.default. */
+  --card-color-subtle-comete-border: var(--border-comete-primary-subtle); /** Contour discret de la carte subtle comete, qui détache son fond teinté de la page. */
   --card-color-subtle-brand-background-default: var(--background-brand-subtlest-default); /** Fond de la carte subtle brand au repos. */
   --card-color-subtle-brand-background-hovered: var(--background-brand-subtlest-hovered); /** État survolé de card.color.subtle.brand.background.default. */
   --card-color-subtle-brand-background-pressed: var(--background-brand-subtlest-pressed); /** État pressé de card.color.subtle.brand.background.default. */
+  --card-color-subtle-brand-border: var(--border-brand-subtle); /** Contour discret de la carte subtle brand, qui détache son fond teinté de la page. */
   --card-color-subtle-success-background-default: var(--background-success-subtlest-default); /** Fond de la carte subtle success au repos. */
   --card-color-subtle-success-background-hovered: var(--background-success-subtlest-hovered); /** État survolé de card.color.subtle.success.background.default. */
   --card-color-subtle-success-background-pressed: var(--background-success-subtlest-pressed); /** État pressé de card.color.subtle.success.background.default. */
+  --card-color-subtle-success-border: var(--border-success-subtle); /** Contour discret de la carte subtle success, qui détache son fond teinté de la page. */
   --card-color-subtle-warning-background-default: var(--background-warning-subtlest-default); /** Fond de la carte subtle warning au repos. */
   --card-color-subtle-warning-background-hovered: var(--background-warning-subtlest-hovered); /** État survolé de card.color.subtle.warning.background.default. */
   --card-color-subtle-warning-background-pressed: var(--background-warning-subtlest-pressed); /** État pressé de card.color.subtle.warning.background.default. */
+  --card-color-subtle-warning-border: var(--border-warning-subtle); /** Contour discret de la carte subtle warning, qui détache son fond teinté de la page. */
   --card-color-subtle-critical-background-default: var(--background-critical-subtlest-default); /** Fond de la carte subtle critical au repos. */
   --card-color-subtle-critical-background-hovered: var(--background-critical-subtlest-hovered); /** État survolé de card.color.subtle.critical.background.default. */
   --card-color-subtle-critical-background-pressed: var(--background-critical-subtlest-pressed); /** État pressé de card.color.subtle.critical.background.default. */
+  --card-color-subtle-critical-border: var(--border-critical-subtle); /** Contour discret de la carte subtle critical, qui détache son fond teinté de la page. */
   --card-color-subtle-information-background-default: var(--background-information-subtlest-default); /** Fond de la carte subtle information au repos. */
   --card-color-subtle-information-background-hovered: var(--background-information-subtlest-hovered); /** État survolé de card.color.subtle.information.background.default. */
   --card-color-subtle-information-background-pressed: var(--background-information-subtlest-pressed); /** État pressé de card.color.subtle.information.background.default. */
+  --card-color-subtle-information-border: var(--border-information-subtle); /** Contour discret de la carte subtle information, qui détache son fond teinté de la page. */
   --card-color-subtle-accent-purple-background-default: var(--background-accent-purple-subtlest-default); /** Fond de la carte subtle accent purple au repos. */
   --card-color-subtle-accent-purple-background-hovered: var(--background-accent-purple-subtlest-hovered); /** État survolé de card.color.subtle.accent.purple.background.default. */
   --card-color-subtle-accent-purple-background-pressed: var(--background-accent-purple-subtlest-pressed); /** État pressé de card.color.subtle.accent.purple.background.default. */
+  --card-color-subtle-accent-purple-border: var(--border-accent-purple-subtle); /** Contour discret de la carte subtle de l’accent purple, qui détache son fond teinté de la page. */
   --card-color-subtle-accent-teal-background-default: var(--background-accent-teal-subtlest-default); /** Fond de la carte subtle accent teal au repos. */
   --card-color-subtle-accent-teal-background-hovered: var(--background-accent-teal-subtlest-hovered); /** État survolé de card.color.subtle.accent.teal.background.default. */
   --card-color-subtle-accent-teal-background-pressed: var(--background-accent-teal-subtlest-pressed); /** État pressé de card.color.subtle.accent.teal.background.default. */
+  --card-color-subtle-accent-teal-border: var(--border-accent-teal-subtle); /** Contour discret de la carte subtle de l’accent teal, qui détache son fond teinté de la page. */
   --card-color-subtle-accent-turquoise-background-default: var(--background-accent-turquoise-subtlest-default); /** Fond de la carte subtle accent turquoise au repos. */
   --card-color-subtle-accent-turquoise-background-hovered: var(--background-accent-turquoise-subtlest-hovered); /** État survolé de card.color.subtle.accent.turquoise.background.default. */
   --card-color-subtle-accent-turquoise-background-pressed: var(--background-accent-turquoise-subtlest-pressed); /** État pressé de card.color.subtle.accent.turquoise.background.default. */
+  --card-color-subtle-accent-turquoise-border: var(--border-accent-turquoise-subtle); /** Contour discret de la carte subtle de l’accent turquoise, qui détache son fond teinté de la page. */
   --card-color-subtle-accent-magenta-background-default: var(--background-accent-magenta-subtlest-default); /** Fond de la carte subtle accent magenta au repos. */
   --card-color-subtle-accent-magenta-background-hovered: var(--background-accent-magenta-subtlest-hovered); /** État survolé de card.color.subtle.accent.magenta.background.default. */
   --card-color-subtle-accent-magenta-background-pressed: var(--background-accent-magenta-subtlest-pressed); /** État pressé de card.color.subtle.accent.magenta.background.default. */
+  --card-color-subtle-accent-magenta-border: var(--border-accent-magenta-subtle); /** Contour discret de la carte subtle de l’accent magenta, qui détache son fond teinté de la page. */
   --card-color-subtle-accent-blue-grey-background-default: var(--background-accent-blue-grey-subtlest-default); /** Fond de la carte subtle accent blue-grey au repos. */
   --card-color-subtle-accent-blue-grey-background-hovered: var(--background-accent-blue-grey-subtlest-hovered); /** État survolé de card.color.subtle.accent.blue-grey.background.default. */
   --card-color-subtle-accent-blue-grey-background-pressed: var(--background-accent-blue-grey-subtlest-pressed); /** État pressé de card.color.subtle.accent.blue-grey.background.default. */
+  --card-color-subtle-accent-blue-grey-border: var(--border-accent-blue-grey-subtle); /** Contour discret de la carte subtle de l’accent blue-grey, qui détache son fond teinté de la page. */
   --card-drag-handle-color-icon: var(--icon-neutral-subtlest); /** Icône de la poignée de glissement d’une carte. */
   --card-elevation-bold: var(--elevation-xsmall); /** Ombre de la carte bold, constante dans tous ses états. */
   --card-elevation-dragged: var(--elevation-large); /** Ombre d’une carte en cours de glissement, toutes apparences. */
-  --card-elevation-outlined-hovered: var(--elevation-small); /** Ombre au survol d’une carte outlined actionnable. Seul signal de survol de cette apparence. */
-  --card-elevation-outlined-pressed: var(--elevation-none); /** Ombre à l’appui d’une carte outlined actionnable. */
+  --card-elevation-outlined-hovered: var(--elevation-small); /** DEPRECATED : utiliser card.color.outlined.surface.hovered. */
+  --card-elevation-outlined-pressed: var(--elevation-none); /** DEPRECATED : utiliser card.color.outlined.surface.pressed. */
   --card-elevation-raised: var(--elevation-xsmall); /** Ombre de la carte raised, constante dans tous ses états. */
   --card-radius: var(--radius100); /** Coins de la carte, toutes apparences. Exemples : Card, aperçu de glissement. */
+  --card-selection-indicator-spacing-offset: var(--space150); /** Écart entre le coin de la carte sélectionnable et sa case ou son bouton radio. */
   --card-skeleton-spacing-gap: var(--space100); /** Écart entre les squelettes d’une carte en chargement. */
   --card-skeleton-spacing-padding: var(--space200); /** Marge intérieure d’une carte en chargement. */
   --checkbox-box-border-width: var(--border-width-selected); /** Épaisseur du contour de la case non cochée. */
@@ -4050,7 +4068,6 @@
   --button-radius-compact: var(--control-radius-compact); /** Rayon des coins du bouton en densité compact. */
   --button-radius-default: var(--control-radius-default); /** Rayon des coins du bouton en densité default. */
   --button-radius-touch: var(--control-radius-touch); /** Rayon des coins du bouton en densité touch. */
-  --card-color-raised-border: var(--border-surface-raise); /** Contour de la carte raised. */
   --drawer-color-blanket: var(--blanket-default); /** Voile plein écran sous un drawer modal (mode overlay). Un seul voile pour toute une pile de drawers. */
   --drawer-color-border: var(--border-surface-overlay-inner); /** Contour du drawer, qui le détache de la page quand son ombre se voit peu. */
   --drawer-stack-color-blanket: var(--blanket-default); /** Voile qui assombrit un drawer recouvert par un autre drawer empilé, plus dense à chaque niveau. */

@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.102.0",
- "count": 2172,
+ "version": "0.103.0",
+ "count": 2176,
  "groups": [
   {
    "path": "background",
@@ -668,6 +668,12 @@
    "tier": "component",
    "description": "Panneau qui glisse depuis un bord de l’écran, pour une tâche secondaire sans quitter la page : détails, filtres, édition courte, navigation sous tablet.",
    "since": "0.79.0"
+  },
+  {
+   "path": "drop-indicator",
+   "tier": "component",
+   "description": "Trait qui montre où l’élément sera déposé pendant un glisser-déposer. Exemples : réordonner une liste, les colonnes d’une Table, des cartes.",
+   "since": "0.103.0"
   },
   {
    "path": "illustration",
@@ -26326,6 +26332,54 @@
    "description": "Titre de l’en-tête du drawer, qui donne son nom accessible au panneau.",
    "deprecated": null,
    "since": "0.79.0"
+  },
+  {
+   "path": "drop-indicator.color.default",
+   "css": "--drop-indicator-color-default",
+   "tier": "component",
+   "type": "color",
+   "light": "#429aef",
+   "dark": "#66b8f4",
+   "alias": "border.selected.default",
+   "description": "Trait et extrémités du DropIndicator, pastilles rondes comme triangles. Exemple : position d’insertion entre deux lignes d’une Table.",
+   "deprecated": null,
+   "since": "0.103.0"
+  },
+  {
+   "path": "drop-indicator.size.angle",
+   "css": "--drop-indicator-size-angle",
+   "tier": "component",
+   "type": "dimension",
+   "light": "4px",
+   "dark": "4px",
+   "alias": "Size050",
+   "description": "Demi-hauteur du triangle rentrant aux extrémités du DropIndicator en apparence angle.",
+   "deprecated": null,
+   "since": "0.103.0"
+  },
+  {
+   "path": "drop-indicator.size.cap",
+   "css": "--drop-indicator-size-cap",
+   "tier": "component",
+   "type": "dimension",
+   "light": "6px",
+   "dark": "6px",
+   "alias": "Size075",
+   "description": "Diamètre de la pastille ronde aux extrémités du DropIndicator en apparence round.",
+   "deprecated": null,
+   "since": "0.103.0"
+  },
+  {
+   "path": "drop-indicator.size.thickness",
+   "css": "--drop-indicator-size-thickness",
+   "tier": "component",
+   "type": "dimension",
+   "light": "2px",
+   "dark": "2px",
+   "alias": "border-width.selected",
+   "description": "Épaisseur du trait du DropIndicator, horizontal ou vertical.",
+   "deprecated": null,
+   "since": "0.103.0"
   },
   {
    "path": "illustration.backdrop.color.surface",

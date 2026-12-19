@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.102.0",
+ "version": "0.103.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1990,6 +1990,10 @@
   "drawerStackSpacingInset": 10,
   "drawerSubtitleColorText": 12894645,
   "drawerTitleColorText": 16316663,
+  "dropIndicatorColorDefault": 16037990,
+  "dropIndicatorSizeAngle": 4,
+  "dropIndicatorSizeCap": 6,
+  "dropIndicatorSizeThickness": 2,
   "illustrationBackdropColorSurface": 1710104,
   "illustrationDeviceColorBackground": 13723428,
   "illustrationObjectColorBoldBackground": 16372375,
@@ -12209,6 +12213,26 @@
   {
    "name": "drawerTitleColorText",
    "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "dropIndicatorColorDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "dropIndicatorSizeAngle",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "dropIndicatorSizeCap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "dropIndicatorSizeThickness",
+   "type": "dimension",
    "tier": "component"
   },
   {

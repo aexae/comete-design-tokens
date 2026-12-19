@@ -3330,6 +3330,8 @@
   --drawer-handle-size-length: var(--size400); /** Longueur de la poignée de glissement d’un drawer bottom. */
   --drawer-handle-size-thickness: var(--size050); /** Épaisseur de la poignée de glissement d’un drawer bottom. */
   --drawer-stack-opacity-shade: var(--opacity-25); /** Part du voile posée sur un drawer recouvert, par niveau d’empilement. Exemple : fiche d’agent ouverte depuis une liste dans un drawer. */
+  --drop-indicator-size-angle: var(--size050); /** Demi-hauteur du triangle rentrant aux extrémités du DropIndicator en apparence angle. */
+  --drop-indicator-size-cap: var(--size075); /** Diamètre de la pastille ronde aux extrémités du DropIndicator en apparence round. */
   --illustration-object-color-bold-background: var(--comete-blue-300); /** Détail figuré sur un objet clair dessiné. Exemples : lignes de texte d’un badge. */
   --illustration-object-color-boldest-background: var(--comete-blue-600); /** Aplat d’accent d’un objet clair dessiné. Exemples : bandeau d’un badge. */
   --illustration-object-color-subtle-background: var(--comete-blue-200); /** Pavé en retrait sur un objet clair dessiné. Exemples : vignette de la photo d’un badge. */
@@ -3967,6 +3969,8 @@
   --drawer-stack-spacing-inset: var(--space125); /** Retrait d’un drawer recouvert sur ses bords libres, par niveau d’empilement, pour qu’il dépasse derrière le drawer du dessus. */
   --drawer-subtitle-color-text: var(--text-neutral-subtle-default); /** Sous-titre de l’en-tête du drawer, sous le titre. Exemples : site d’un agent, nombre de résultats filtrés. */
   --drawer-title-color-text: var(--text-neutral-boldest-default); /** Titre de l’en-tête du drawer, qui donne son nom accessible au panneau. */
+  --drop-indicator-color-default: var(--border-selected-default); /** Trait et extrémités du DropIndicator, pastilles rondes comme triangles. Exemple : position d’insertion entre deux lignes d’une Table. */
+  --drop-indicator-size-thickness: var(--border-width-selected); /** Épaisseur du trait du DropIndicator, horizontal ou vertical. */
   --illustration-backdrop-color-surface: var(--surface-sunken-default); /** Disque de fond d’une illustration, posé derrière la scène sur une page en surface par défaut. Exemples : NfcBadgeScan, illustrations d’état vide. */
   --illustration-device-color-background: var(--background-comete-primary-bold-default); /** Coque d’un appareil dessiné, identique dans les deux thèmes. Exemples : téléphone et ses boutons dans NfcBadgeScan. */
   --illustration-object-color-icon: var(--icon-on-light-surface-comete-primary); /** Symbole posé sur un objet clair dessiné, lisible dans les deux thèmes. Exemples : silhouette d’utilisateur d’un badge. */

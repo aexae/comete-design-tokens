@@ -2,6 +2,15 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-19 — DropIndicator : famille drop-indicator (0.103.0)
+
+- **Décision** (Axel) : famille `drop-indicator` pour que la page ❖ DropIndicator puisse passer
+  « Ready for dev ». `drop-indicator.color.default` aliase `border.selected.default` (couleur que lit
+  déjà le code, sa description cite DropIndicator), et non `border.focused.default`, réservé au focus
+  clavier, que Figma utilisait par la variable `DEPRECATED-drop-indicator/color/default`.
+- `drop-indicator.size.thickness` aliase `border-width.selected`, `size.cap` (pastille ronde)
+  `Size075`, `size.angle` (triangle rentrant) `Size050`.
+
 ## 2026-12-19 — Card : surface de la carte outlined, contrastes, sélection (0.100.0)
 
 - **Décision** (Axel, « traite tout » après l’audit de Card du 2026-12-18) : la carte outlined reçoit une surface opaque, `card.color.outlined.surface.default` (alias `surface.default`), avec ses états `hovered` et `pressed` (alias `surface.raise.hovered` et `.pressed`, `surface.default` n’ayant pas d’états). Elle réagit par sa surface, comme les trois autres apparences. `card.elevation.outlined.hovered` et `.pressed` sont dépréciés.

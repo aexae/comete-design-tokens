@@ -1,4 +1,4 @@
-# Tokens Comète 0.102.0
+# Tokens Comète 0.103.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (848)
+## Composants (852)
 
 ### autosave-indicator
 
@@ -1706,6 +1706,17 @@ Panneau qui glisse depuis un bord de l’écran, pour une tâche secondaire sans
 | `drawer.stack.spacing.inset` | `--drawer-stack-spacing-inset` | `10px` | = | Retrait d’un drawer recouvert sur ses bords libres, par niveau d’empilement, pour qu’il dépasse derrière le drawer du dessus. |
 | `drawer.subtitle.color.text` | `--drawer-subtitle-color-text` | `#49585b` | `#b5c1c4` | Sous-titre de l’en-tête du drawer, sous le titre. Exemples : site d’un agent, nombre de résultats filtrés. |
 | `drawer.title.color.text` | `--drawer-title-color-text` | `#252a2c` | `#f7f8f8` | Titre de l’en-tête du drawer, qui donne son nom accessible au panneau. |
+
+### drop-indicator
+
+Trait qui montre où l’élément sera déposé pendant un glisser-déposer. Exemples : réordonner une liste, les colonnes d’une Table, des cartes.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `drop-indicator.color.default` | `--drop-indicator-color-default` | `#429aef` | `#66b8f4` | Trait et extrémités du DropIndicator, pastilles rondes comme triangles. Exemple : position d’insertion entre deux lignes d’une Table. |
+| `drop-indicator.size.angle` | `--drop-indicator-size-angle` | `4px` | = | Demi-hauteur du triangle rentrant aux extrémités du DropIndicator en apparence angle. |
+| `drop-indicator.size.cap` | `--drop-indicator-size-cap` | `6px` | = | Diamètre de la pastille ronde aux extrémités du DropIndicator en apparence round. |
+| `drop-indicator.size.thickness` | `--drop-indicator-size-thickness` | `2px` | = | Épaisseur du trait du DropIndicator, horizontal ou vertical. |
 
 ### illustration
 

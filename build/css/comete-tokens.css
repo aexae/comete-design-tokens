@@ -3949,7 +3949,7 @@
   --code-color-text-selected: var(--text-selected-default); /** Texte du fragment de Code marqué actif, sur code.color.background.selected.default. */
   --code-radius: var(--radius0375); /** Arrondi du fond du fragment de Code. */
   --code-spacing-padding-x: var(--space050); /** Retrait du texte de chaque côté du fragment de Code. */
-  --divider-color-subtle: var(--border-neutral-subtlest); /** Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau. */
+  --divider-color-subtle: var(--border-neutral-subtle); /** Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau. */
   --divider-color-bold: var(--border-neutral-bold); /** Trait du Divider bold, pour une séparation plus marquée. Exemple : entre deux grandes sections d’une page. */
   --divider-size-thickness: var(--border-width-default); /** Épaisseur du trait du Divider, horizontal ou vertical. */
   --divider-spacing-margin: var(--space050); /** Marge de part et d’autre du trait du Divider, au-dessus et au-dessous en horizontal, à gauche et à droite en vertical. */

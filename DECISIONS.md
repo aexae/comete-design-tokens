@@ -34,6 +34,12 @@
   SectionMessage, accents du Tag) sont reliés, puis les 3 variables supprimées. Le fichier entier a
   été vérifié par l'API REST avant la suppression.
 
+## 2026-12-19 — Divider subtle sur border.neutral.subtle (0.101.0)
+
+- **Décision** (Axel) : `divider.color.subtle` aliase `border.neutral.subtle` au lieu de
+  `border.neutral.subtlest`. Le trait subtlest était presque invisible sur une surface claire,
+  surtout en vertical. Figma a été modifié de la même façon par Axel.
+
 ## 2026-12-18 — Divider : famille divider (0.97.0)
 
 - **Décision** (Axel) : famille `divider` pour que la page ❖ Divider puisse passer « Ready for

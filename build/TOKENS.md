@@ -1,4 +1,4 @@
-# Tokens Comète 0.100.0
+# Tokens Comète 0.101.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -1668,7 +1668,7 @@ Trait qui sépare deux groupes de contenu. Exemples : sections d’une liste, bl
 
 | Token | CSS | Clair | Sombre | Description |
 |---|---|---|---|---|
-| `divider.color.subtle` | `--divider-color-subtle` | `#eaedee` | `#3f4a4d` | Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau. |
+| `divider.color.subtle` | `--divider-color-subtle` | `#d8dedf` | `#49585b` | Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau. |
 | `divider.color.bold` | `--divider-color-bold` | `#b5c1c4` | `#6f8488` | Trait du Divider bold, pour une séparation plus marquée. Exemple : entre deux grandes sections d’une page. |
 | `divider.size.thickness` | `--divider-size-thickness` | `1px` | = | Épaisseur du trait du Divider, horizontal ou vertical. |
 | `divider.spacing.margin` | `--divider-spacing-margin` | `4px` | = | Marge de part et d’autre du trait du Divider, au-dessus et au-dessous en horizontal, à gauche et à droite en vertical. |

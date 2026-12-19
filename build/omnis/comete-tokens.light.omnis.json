@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.100.0",
+ "version": "0.101.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -1964,7 +1964,7 @@
   "codeColorTextSelected": 11162659,
   "codeRadius": 3,
   "codeSpacingPaddingX": 4,
-  "dividerColorSubtle": 15658474,
+  "dividerColorSubtle": 14671576,
   "dividerColorBold": 12894645,
   "dividerSizeThickness": 1,
   "dividerSpacingMargin": 4,

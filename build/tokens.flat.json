@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.100.0",
+ "version": "0.101.0",
  "count": 2170,
  "groups": [
   {
@@ -25960,9 +25960,9 @@
    "css": "--divider-color-subtle",
    "tier": "component",
    "type": "color",
-   "light": "#eaedee",
-   "dark": "#3f4a4d",
-   "alias": "border.neutral.subtlest",
+   "light": "#d8dedf",
+   "dark": "#49585b",
+   "alias": "border.neutral.subtle",
    "description": "Trait du Divider subtle, apparence par défaut. Exemples : entre les éléments d’une liste, d’un menu ou d’un panneau.",
    "deprecated": null,
    "since": "0.97.0"

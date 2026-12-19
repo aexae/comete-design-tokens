@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.104.0",
+ "version": "0.105.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -2049,6 +2049,50 @@
   "kbdSizeMinWidthM": 20,
   "kbdSizeMinWidthS": 16,
   "kbdSpacingPaddingX": 4,
+  "listBoxBorderWidth": 1,
+  "listBoxColorBorder": 15658474,
+  "listBoxColorSurface": 16777215,
+  "listBoxRadius": 4,
+  "listDividerBorderWidth": 1,
+  "listDividerColorBorder": 15658474,
+  "listHeadColorStickySurface": 16777215,
+  "listHeadColorText": 5986377,
+  "listHeadSpacingPaddingBottomDefault": 4,
+  "listHeadSpacingPaddingBottomDense": 2,
+  "listHeadSpacingPaddingTopDefault": 12,
+  "listHeadSpacingPaddingTopDense": 8,
+  "listHeadSpacingPaddingX": 16,
+  "listIconColorIconDefault": 7367513,
+  "listIconColorIconSelected": 14974508,
+  "listIconSizeMinWidth": 24,
+  "listItemBorderWidthFocus": 2,
+  "listItemColorBackgroundHovered": 14671576,
+  "listItemColorBackgroundPressed": 12894645,
+  "listItemColorBackgroundSelected": 16641756,
+  "listItemColorBackgroundSelectedHovered": 16573377,
+  "listItemColorBackgroundSelectedPressed": 16372375,
+  "listItemColorBackgroundFocus": 15702594,
+  "listItemColorTextDefault": 2894373,
+  "listItemColorTextSelected": 11162659,
+  "listItemOpacityDisabled": 0.38,
+  "listItemSizeMinHeightDefault": 40,
+  "listItemSizeMinHeightDense": 32,
+  "listItemSpacingGap": 12,
+  "listItemSpacingPaddingX": 16,
+  "listItemSpacingPaddingYDefault": 10,
+  "listItemSpacingPaddingYDense": 6,
+  "listOverlineColorText": 5986377,
+  "listSecondaryColorText": 5986377,
+  "listSecondaryActionSpacingGap": 8,
+  "listSecondaryActionSpacingInset": 16,
+  "listSecondaryActionSpacingReserve": 48,
+  "listSkeletonSpacingGap": 16,
+  "listSkeletonSpacingTextGap": 6,
+  "listStateSpacingPaddingX": 16,
+  "listStateSpacingPaddingY": 32,
+  "listTextSpacingGap": 2,
+  "listTrailingSizeMinHeight": 48,
+  "listTrailingSpacingGap": 4,
   "pageBarColorTitle": 2894373,
   "pageBarColorSubtitle": 5986377,
   "pageBarColorCompactBackground": 16777215,
@@ -12541,6 +12585,226 @@
   },
   {
    "name": "kbdSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listBoxBorderWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listBoxColorBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listBoxColorSurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listBoxRadius",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listDividerBorderWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listDividerColorBorder",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadColorStickySurface",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadSpacingPaddingBottomDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadSpacingPaddingBottomDense",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadSpacingPaddingTopDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadSpacingPaddingTopDense",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listHeadSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listIconColorIconDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listIconColorIconSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listIconSizeMinWidth",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemBorderWidthFocus",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorBackgroundHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorBackgroundPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorBackgroundSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorBackgroundSelectedHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorBackgroundSelectedPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorBackgroundFocus",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorTextDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemColorTextSelected",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listItemOpacityDisabled",
+   "type": "number",
+   "tier": "component"
+  },
+  {
+   "name": "listItemSizeMinHeightDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemSizeMinHeightDense",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemSpacingPaddingYDefault",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listItemSpacingPaddingYDense",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listOverlineColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listSecondaryColorText",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "listSecondaryActionSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listSecondaryActionSpacingInset",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listSecondaryActionSpacingReserve",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listSkeletonSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listSkeletonSpacingTextGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listStateSpacingPaddingX",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listStateSpacingPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listTextSpacingGap",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listTrailingSizeMinHeight",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "listTrailingSpacingGap",
    "type": "dimension",
    "tier": "component"
   },

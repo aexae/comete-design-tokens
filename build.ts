@@ -93,6 +93,7 @@ const COMPONENTS = new Set([
   "kbd",
   "divider",
   "drop-indicator",
+  "list",
   "spinner",
   "avatar",
   "avatar-group",

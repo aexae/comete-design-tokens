@@ -3348,6 +3348,13 @@
   --kbd-size-min-width-l: var(--size300); /** Largeur minimale de la touche Kbd en taille l, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. */
   --kbd-size-min-width-m: var(--size250); /** Largeur minimale de la touche Kbd en taille m, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. */
   --kbd-size-min-width-s: var(--size200); /** Largeur minimale de la touche Kbd en taille s, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. */
+  --list-divider-border-width: var(--size0125); /** Épaisseur du filet entre deux lignes d’une List ou d’une ListView avec séparateurs. */
+  --list-icon-size-min-width: var(--size300); /** Largeur minimale de l’emplacement d’icône en tête de ligne, qui aligne les textes d’une ligne à l’autre. Exemple : ListItemIcon. */
+  --list-item-border-width-focus: var(--size025); /** Épaisseur de l’anneau de focus clavier d’une ligne cliquable de liste. */
+  --list-item-opacity-disabled: var(--opacity-disabled); /** Estompe une ligne de liste désactivée, couleurs conservées. Exemples : ListItem désactivé, ligne désactivée d’une ListView. */
+  --list-item-size-min-height-default: var(--size500); /** Hauteur minimale d’une ligne de liste en densité par défaut. */
+  --list-item-size-min-height-dense: var(--size400); /** Hauteur minimale d’une ligne de liste dense. Exemple : liste de résultats de recherche. */
+  --list-trailing-size-min-height: var(--size600); /** Hauteur minimale du bloc de fin de ligne, qui réserve deux niveaux d’information. Exemple : heure au-dessus d’un Tag dans ListItemTrailing. */
   --page-bar-size-compact-min-height: var(--size700); /** Hauteur minimale de la barre compacte, hors zone de sécurité iOS */
   --page-size-content-max-width-wide: var(--breakpoint-laptop); /** Largeur maximale du contenu de la Page en contentWidth wide, alignée sur le breakpoint laptop. Exemples : page d’accueil, tableau de bord éditorial. */
   --quick-actions-menu-item-size-min-height: var(--size700); /** Hauteur minimale d’un item, qui contient la pastille d’icône et son padding vertical. */
@@ -4018,6 +4025,43 @@
   --kbd-color-text: var(--text-neutral-boldest-default); /** Texte de la touche Kbd, sur kbd.color.background. */
   --kbd-radius: var(--radius050); /** Arrondi de la touche Kbd. */
   --kbd-spacing-padding-x: var(--space050); /** Retrait du texte de chaque côté de la touche Kbd. */
+  --list-box-border-width: var(--border-width-default); /** Épaisseur de la bordure d’une liste encadrée. Exemple : List isBordered autonome. */
+  --list-box-color-border: var(--border-neutral-subtlest); /** Bordure d’une liste encadrée. Exemple : List isBordered autonome, hors d’une Card. */
+  --list-box-color-surface: var(--surface-default); /** Fond d’une liste encadrée. Exemple : List isBordered autonome, hors d’une Card. */
+  --list-box-radius: var(--radius050); /** Arrondi des coins d’une liste encadrée. */
+  --list-divider-color-border: var(--border-neutral-subtlest); /** Filet entre deux lignes d’une List ou d’une ListView avec séparateurs, et filet de fin de section. */
+  --list-head-color-sticky-surface: var(--surface-default); /** Fond opaque du titre de section collant, pour que les lignes ne transparaissent pas dessous. Exemple : ListSection collante dans une liste qui défile. */
+  --list-head-color-text: var(--text-neutral-subtle-default); /** Texte du titre de section d’une liste. Exemples : ListHead, titre de ListSection. */
+  --list-head-spacing-padding-bottom-default: var(--space050); /** Marge basse du titre de section d’une liste en densité par défaut. */
+  --list-head-spacing-padding-bottom-dense: var(--space025); /** Marge basse du titre de section d’une liste dense. */
+  --list-head-spacing-padding-top-default: var(--space150); /** Marge haute du titre de section d’une liste en densité par défaut. */
+  --list-head-spacing-padding-top-dense: var(--space100); /** Marge haute du titre de section d’une liste dense. */
+  --list-head-spacing-padding-x: var(--space200); /** Marge latérale du titre de section d’une liste, alignée sur celle des lignes. */
+  --list-icon-color-icon-default: var(--icon-neutral-subtle); /** Icône de tête d’une ligne de liste. Exemple : ListItemIcon d’une ligne de réglages. */
+  --list-icon-color-icon-selected: var(--icon-selected); /** Icône de tête d’une ligne de liste courante ou sélectionnée. Pendant de list.icon.color.icon.default. */
+  --list-item-color-background-hovered: var(--background-neutral-subtle-hovered); /** État survolé du fond d’une ligne cliquable de liste. Exemples : ListItemButton, ligne de ListView. */
+  --list-item-color-background-pressed: var(--background-neutral-subtle-pressed); /** État pressé du fond d’une ligne cliquable de liste. Exemples : ListItemButton, ligne de ListView. */
+  --list-item-color-background-selected: var(--background-selected-subtle-default); /** Fond d’une ligne de liste courante ou sélectionnée. Exemples : rubrique courante d’une liste de navigation, ligne choisie d’une ListView. */
+  --list-item-color-background-selected-hovered: var(--background-selected-subtle-hovered); /** État survolé de list.item.color.background.selected. */
+  --list-item-color-background-selected-pressed: var(--background-selected-subtle-pressed); /** État pressé de list.item.color.background.selected. */
+  --list-item-color-background-focus: var(--background-focused-default); /** Anneau de focus clavier tracé à l’intérieur d’une ligne cliquable de liste. Exemples : ListItemButton, ligne de ListView. */
+  --list-item-color-text-default: var(--text-neutral-boldest-default); /** Texte principal d’une ligne de liste. Exemple : nom d’un agent dans une ListView. */
+  --list-item-color-text-selected: var(--text-selected-default); /** Texte d’une ligne de liste courante ou sélectionnée. Pendant de list.item.color.text.default. */
+  --list-item-spacing-gap: var(--space150); /** Espace entre la tête, le texte et la fin d’une ligne de liste. */
+  --list-item-spacing-padding-x: var(--space200); /** Marge latérale d’une ligne de liste. Exemples : ListItem, ListItemButton, ligne de ListView. */
+  --list-item-spacing-padding-y-default: var(--space125); /** Marge verticale d’une ligne de liste en densité par défaut. */
+  --list-item-spacing-padding-y-dense: var(--space075); /** Marge verticale d’une ligne de liste dense. */
+  --list-overline-color-text: var(--text-neutral-subtle-default); /** Surtitre en capitales au-dessus du texte principal d’une ligne de liste. Exemple : type d’évènement dans la main courante. */
+  --list-secondary-color-text: var(--text-neutral-subtle-default); /** Texte secondaire sous le texte principal d’une ligne de liste. Exemple : matricule sous le nom d’un agent. */
+  --list-secondary-action-spacing-gap: var(--space100); /** Espace entre plusieurs actions en fin de ligne de liste. Exemple : ListItemSecondaryAction avec deux boutons. */
+  --list-secondary-action-spacing-inset: var(--space200); /** Retrait de l’action de fin de ligne par rapport au bord droit de la liste. Exemple : Switch d’une ligne de réglages. */
+  --list-secondary-action-spacing-reserve: var(--space600); /** Place réservée à droite du texte pour qu’il ne passe pas sous l’action de fin de ligne. Exemple : ligne avec ListItemSecondaryAction. */
+  --list-skeleton-spacing-gap: var(--space200); /** Espace entre le cercle et les traits d’une ligne squelette pendant le chargement d’une liste. */
+  --list-skeleton-spacing-text-gap: var(--space075); /** Espace entre les deux traits d’une ligne squelette pendant le chargement d’une liste. */
+  --list-state-spacing-padding-x: var(--space200); /** Marge latérale du message d’état vide ou d’erreur affiché à la place des lignes d’une liste. */
+  --list-state-spacing-padding-y: var(--space400); /** Marge verticale du message d’état vide ou d’erreur affiché à la place des lignes d’une liste. */
+  --list-text-spacing-gap: var(--space025); /** Espace entre le surtitre, le texte principal et le texte secondaire d’une ligne de liste. */
+  --list-trailing-spacing-gap: var(--space050); /** Espace entre les éléments empilés du bloc de fin de ligne d’une liste. Exemple : heure et Tag dans ListItemTrailing. */
   --page-bar-color-title: var(--text-neutral-boldest-default); /** Titre de la barre de page */
   --page-bar-color-subtitle: var(--text-neutral-subtle-default); /** Sous-titre de la barre de page, sous le titre. Exemples : site actif, entité. */
   --page-bar-color-compact-background: var(--surface-default); /** Fond de la barre compacte, épinglée en haut au défilement */

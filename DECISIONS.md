@@ -2,6 +2,13 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-19 — List : famille list (0.105.0)
+
+- **Décision** (Axel, « traite tout », audit de List face aux DS du marché) : famille `list.*` de 44 tokens, lue par `List` et `ListView` du DS, pour que la page ❖ List puisse passer « Ready for dev ».
+- Enfants : `box` (liste encadrée), `divider`, `head` (titre de section), `icon`, `item` (ligne), `overline`, `secondary`, `secondary-action`, `skeleton`, `state` (vide, erreur), `text`, `trailing`. Densités `default` et `dense` sur les marges et la hauteur des lignes et du titre.
+- Valeurs reprises du code (rendu inchangé). L’anneau de focus aliase `background.focused.default`, comme le code.
+- Famille ajoutée à `COMPLIANT` de `tests/component-naming.test.ts`.
+
 ## 2026-12-19 — IconTile : famille icon-tile (0.104.0)
 
 - **Décision** (Axel, 2026-12-19) : famille `icon-tile.*` de 34 tokens, sur le modèle d’Avatar. Fond `*.subtlest.default` et icône du même rôle pour chacune des 12 apparences, côté de tuile et taille d’icône par taille, arrondi carré et rond.

@@ -1,4 +1,4 @@
-# Tokens Comète 0.104.0
+# Tokens Comète 0.105.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (886)
+## Composants (930)
 
 ### autosave-indicator
 
@@ -1793,6 +1793,57 @@ Touche ou raccourci clavier dans une phrase. Exemples : Kbd dans un texte d’ai
 | `kbd.size.min-width.m` | `--kbd-size-min-width-m` | `20px` | = | Largeur minimale de la touche Kbd en taille m, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. |
 | `kbd.size.min-width.s` | `--kbd-size-min-width-s` | `16px` | = | Largeur minimale de la touche Kbd en taille s, pour qu’une touche d’un seul caractère ne soit pas plus étroite que haute. |
 | `kbd.spacing.padding-x` | `--kbd-spacing-padding-x` | `4px` | = | Retrait du texte de chaque côté de la touche Kbd. |
+
+### list
+
+Liste verticale d’éléments homogènes et ses lignes, statiques ou interactives. Exemples : List, ListView, page « Plus » de la BottomNav.
+
+| Token | CSS | Clair | Sombre | Description |
+|---|---|---|---|---|
+| `list.box.border-width` | `--list-box-border-width` | `1px` | = | Épaisseur de la bordure d’une liste encadrée. Exemple : List isBordered autonome. |
+| `list.box.color.border` | `--list-box-color-border` | `#eaedee` | `#3f4a4d` | Bordure d’une liste encadrée. Exemple : List isBordered autonome, hors d’une Card. |
+| `list.box.color.surface` | `--list-box-color-surface` | `#ffffff` | `#1d1d1f` | Fond d’une liste encadrée. Exemple : List isBordered autonome, hors d’une Card. |
+| `list.box.radius` | `--list-box-radius` | `4px` | = | Arrondi des coins d’une liste encadrée. |
+| `list.divider.border-width` | `--list-divider-border-width` | `1px` | = | Épaisseur du filet entre deux lignes d’une List ou d’une ListView avec séparateurs. |
+| `list.divider.color.border` | `--list-divider-color-border` | `#eaedee` | `#3f4a4d` | Filet entre deux lignes d’une List ou d’une ListView avec séparateurs, et filet de fin de section. |
+| `list.head.color.sticky.surface` | `--list-head-color-sticky-surface` | `#ffffff` | `#1d1d1f` | Fond opaque du titre de section collant, pour que les lignes ne transparaissent pas dessous. Exemple : ListSection collante dans une liste qui défile. |
+| `list.head.color.text` | `--list-head-color-text` | `#49585b` | `#b5c1c4` | Texte du titre de section d’une liste. Exemples : ListHead, titre de ListSection. |
+| `list.head.spacing.padding-bottom.default` | `--list-head-spacing-padding-bottom-default` | `4px` | = | Marge basse du titre de section d’une liste en densité par défaut. |
+| `list.head.spacing.padding-bottom.dense` | `--list-head-spacing-padding-bottom-dense` | `2px` | = | Marge basse du titre de section d’une liste dense. |
+| `list.head.spacing.padding-top.default` | `--list-head-spacing-padding-top-default` | `12px` | = | Marge haute du titre de section d’une liste en densité par défaut. |
+| `list.head.spacing.padding-top.dense` | `--list-head-spacing-padding-top-dense` | `8px` | = | Marge haute du titre de section d’une liste dense. |
+| `list.head.spacing.padding-x` | `--list-head-spacing-padding-x` | `16px` | = | Marge latérale du titre de section d’une liste, alignée sur celle des lignes. |
+| `list.icon.color.icon.default` | `--list-icon-color-icon-default` | `#596b70` | `#8d9fa3` | Icône de tête d’une ligne de liste. Exemple : ListItemIcon d’une ligne de réglages. |
+| `list.icon.color.icon.selected` | `--list-icon-color-icon-selected` | `#2c7ee4` | `#97d2f9` | Icône de tête d’une ligne de liste courante ou sélectionnée. Pendant de list.icon.color.icon.default. |
+| `list.icon.size.min-width` | `--list-icon-size-min-width` | `24px` | = | Largeur minimale de l’emplacement d’icône en tête de ligne, qui aligne les textes d’une ligne à l’autre. Exemple : ListItemIcon. |
+| `list.item.border-width.focus` | `--list-item-border-width-focus` | `2px` | = | Épaisseur de l’anneau de focus clavier d’une ligne cliquable de liste. |
+| `list.item.color.background.hovered` | `--list-item-color-background-hovered` | `#d8dedf` | `#49585b` | État survolé du fond d’une ligne cliquable de liste. Exemples : ListItemButton, ligne de ListView. |
+| `list.item.color.background.pressed` | `--list-item-color-background-pressed` | `#b5c1c4` | `#596b70` | État pressé du fond d’une ligne cliquable de liste. Exemples : ListItemButton, ligne de ListView. |
+| `list.item.color.background.selected` | `--list-item-color-background-selected` | `#dceefd` | `#1e3661` | Fond d’une ligne de liste courante ou sélectionnée. Exemples : rubrique courante d’une liste de navigation, ligne choisie d’une ListView. |
+| `list.item.color.background.selected-hovered` | `--list-item-color-background-selected-hovered` | `#c1e3fc` | `#224986` | État survolé de list.item.color.background.selected. |
+| `list.item.color.background.selected-pressed` | `--list-item-color-background-selected-pressed` | `#97d2f9` | `#2354aa` | État pressé de list.item.color.background.selected. |
+| `list.item.color.background.focus` | `--list-item-color-background-focus` | `#429aef` | `#66b8f4` | Anneau de focus clavier tracé à l’intérieur d’une ligne cliquable de liste. Exemples : ListItemButton, ligne de ListView. |
+| `list.item.color.text.default` | `--list-item-color-text-default` | `#252a2c` | `#f7f8f8` | Texte principal d’une ligne de liste. Exemple : nom d’un agent dans une ListView. |
+| `list.item.color.text.selected` | `--list-item-color-text-selected` | `#2354aa` | `#c1e3fc` | Texte d’une ligne de liste courante ou sélectionnée. Pendant de list.item.color.text.default. |
+| `list.item.opacity.disabled` | `--list-item-opacity-disabled` | `0.38` | = | Estompe une ligne de liste désactivée, couleurs conservées. Exemples : ListItem désactivé, ligne désactivée d’une ListView. |
+| `list.item.size.min-height.default` | `--list-item-size-min-height-default` | `40px` | = | Hauteur minimale d’une ligne de liste en densité par défaut. |
+| `list.item.size.min-height.dense` | `--list-item-size-min-height-dense` | `32px` | = | Hauteur minimale d’une ligne de liste dense. Exemple : liste de résultats de recherche. |
+| `list.item.spacing.gap` | `--list-item-spacing-gap` | `12px` | = | Espace entre la tête, le texte et la fin d’une ligne de liste. |
+| `list.item.spacing.padding-x` | `--list-item-spacing-padding-x` | `16px` | = | Marge latérale d’une ligne de liste. Exemples : ListItem, ListItemButton, ligne de ListView. |
+| `list.item.spacing.padding-y.default` | `--list-item-spacing-padding-y-default` | `10px` | = | Marge verticale d’une ligne de liste en densité par défaut. |
+| `list.item.spacing.padding-y.dense` | `--list-item-spacing-padding-y-dense` | `6px` | = | Marge verticale d’une ligne de liste dense. |
+| `list.overline.color.text` | `--list-overline-color-text` | `#49585b` | `#b5c1c4` | Surtitre en capitales au-dessus du texte principal d’une ligne de liste. Exemple : type d’évènement dans la main courante. |
+| `list.secondary.color.text` | `--list-secondary-color-text` | `#49585b` | `#b5c1c4` | Texte secondaire sous le texte principal d’une ligne de liste. Exemple : matricule sous le nom d’un agent. |
+| `list.secondary-action.spacing.gap` | `--list-secondary-action-spacing-gap` | `8px` | = | Espace entre plusieurs actions en fin de ligne de liste. Exemple : ListItemSecondaryAction avec deux boutons. |
+| `list.secondary-action.spacing.inset` | `--list-secondary-action-spacing-inset` | `16px` | = | Retrait de l’action de fin de ligne par rapport au bord droit de la liste. Exemple : Switch d’une ligne de réglages. |
+| `list.secondary-action.spacing.reserve` | `--list-secondary-action-spacing-reserve` | `48px` | = | Place réservée à droite du texte pour qu’il ne passe pas sous l’action de fin de ligne. Exemple : ligne avec ListItemSecondaryAction. |
+| `list.skeleton.spacing.gap` | `--list-skeleton-spacing-gap` | `16px` | = | Espace entre le cercle et les traits d’une ligne squelette pendant le chargement d’une liste. |
+| `list.skeleton.spacing.text-gap` | `--list-skeleton-spacing-text-gap` | `6px` | = | Espace entre les deux traits d’une ligne squelette pendant le chargement d’une liste. |
+| `list.state.spacing.padding-x` | `--list-state-spacing-padding-x` | `16px` | = | Marge latérale du message d’état vide ou d’erreur affiché à la place des lignes d’une liste. |
+| `list.state.spacing.padding-y` | `--list-state-spacing-padding-y` | `32px` | = | Marge verticale du message d’état vide ou d’erreur affiché à la place des lignes d’une liste. |
+| `list.text.spacing.gap` | `--list-text-spacing-gap` | `2px` | = | Espace entre le surtitre, le texte principal et le texte secondaire d’une ligne de liste. |
+| `list.trailing.size.min-height` | `--list-trailing-size-min-height` | `48px` | = | Hauteur minimale du bloc de fin de ligne, qui réserve deux niveaux d’information. Exemple : heure au-dessus d’un Tag dans ListItemTrailing. |
+| `list.trailing.spacing.gap` | `--list-trailing-spacing-gap` | `4px` | = | Espace entre les éléments empilés du bloc de fin de ligne d’une liste. Exemple : heure et Tag dans ListItemTrailing. |
 
 ### page-bar
 

@@ -1,4 +1,4 @@
-# Tokens Comète 0.101.0
+# Tokens Comète 0.102.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (846)
+## Composants (848)
 
 ### autosave-indicator
 
@@ -1875,6 +1875,8 @@ Tokens de la SideNav : panneau, rail, en-tête, items, sections, pied et état v
 | `side-nav.spacing.inset` | `--side-nav-spacing-inset` | `12px` | = | Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied |
 | `side-nav.spacing.item.gap` | `--side-nav-spacing-item-gap` | `12px` | = | Espace entre l’icône et le libellé |
 | `side-nav.spacing.item.padding-y` | `--side-nav-spacing-item-padding-y` | `4px` | = | Padding vertical d’un item. Avec l’icône, il fixe la hauteur de l’item. |
+| `side-nav.spacing.rail.gutter` | `--side-nav-spacing-rail-gutter` | `4px` | = | Retrait horizontal de la navigation latérale en rail, de chaque côté des items. Exemples : SideNav réduite en rail. Pendant de spacing.gutter du mode déployé. |
+| `side-nav.spacing.rail.header-padding-bottom` | `--side-nav-spacing-rail-header-padding-bottom` | `24px` | = | Marge basse de l’en-tête en rail, qui garde le premier item à la même hauteur qu’en mode déployé. Exemples : SideNav réduite en rail. Pendant de header.padding-bottom. |
 | `side-nav.spacing.rail.item-gap` | `--side-nav-spacing-rail-item-gap` | `2px` | = | Espace entre l’icône et le libellé court en rail |
 | `side-nav.spacing.rail.padding-x` | `--side-nav-spacing-rail-padding-x` | `4px` | = | Retrait horizontal des items et titres de section en rail |
 | `side-nav.spacing.section-title.padding-bottom` | `--side-nav-spacing-section-title-padding-bottom` | `2px` | = | Marge sous un titre de section |

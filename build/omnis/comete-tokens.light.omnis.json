@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.101.0",
+ "version": "0.102.0",
  "theme": "light",
  "backdrop": "#ffffff",
  "tokens": {
@@ -2101,6 +2101,8 @@
   "sideNavSpacingInset": 12,
   "sideNavSpacingItemGap": 12,
   "sideNavSpacingItemPaddingY": 4,
+  "sideNavSpacingRailGutter": 4,
+  "sideNavSpacingRailHeaderPaddingBottom": 24,
   "sideNavSpacingRailItemGap": 2,
   "sideNavSpacingRailPaddingX": 4,
   "sideNavSpacingSectionTitlePaddingBottom": 2,
@@ -12761,6 +12763,16 @@
   },
   {
    "name": "sideNavSpacingItemPaddingY",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingRailGutter",
+   "type": "dimension",
+   "tier": "component"
+  },
+  {
+   "name": "sideNavSpacingRailHeaderPaddingBottom",
    "type": "dimension",
    "tier": "component"
   },

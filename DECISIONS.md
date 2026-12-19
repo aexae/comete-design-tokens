@@ -944,3 +944,8 @@ Contexte : Axel demande de traiter le Popover (tokens de composant, arrondis con
 - **Décision** : les rôles de statut des icônes peuvent avoir un niveau `subtle`, réservé à l’accent d’une icône duotone. Le niveau actuel (`icon.warning`, etc.) reste celui d’une icône seule, lisible à 3:1. Premier token : `icon.warning.subtle` (même teinte que `background.warning.bold.default`, dans les deux thèmes).
 - **Contexte** : l’accent jaune de l’icône Edit était lié à un token de fond. Pas de déclinaison subtlest à boldest : une quarantaine de tokens sans usage. Les autres rôles (`success`, `critical`, `information`) recevront leur `subtle` au premier besoin.
 - **Conséquence** : `icon.warning` devient un groupe (`$root` + `subtle`). Le nom CSS `--icon-warning` ne change pas, les références JSON s’écrivent `{icon.warning.$root}`. Variable Figma `icon/warning/subtle` créée (VariableID:22124:11).
+
+## 2026-12-19 : SideNav, gouttière et marge basse d'en-tête propres au rail (0.102.0)
+
+- Décision : `side-nav.spacing.rail.gutter` (Space050) et `side-nav.spacing.rail.header-padding-bottom` (Space300).
+- Contexte : la gouttière du rail passe à 4 px (ajustement d'Axel dans Figma, valeur jusque-là non liée). La marge basse de l'en-tête en rail porte l'en-tête à la hauteur du mode déployé, pour que le premier item ne remonte pas au changement de mode.

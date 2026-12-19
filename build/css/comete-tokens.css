@@ -4050,6 +4050,8 @@
   --side-nav-spacing-inset: var(--space150); /** Retrait horizontal commun de l’en-tête, des items, titres de section, séparateurs et pied */
   --side-nav-spacing-item-gap: var(--space150); /** Espace entre l’icône et le libellé */
   --side-nav-spacing-item-padding-y: var(--space050); /** Padding vertical d’un item. Avec l’icône, il fixe la hauteur de l’item. */
+  --side-nav-spacing-rail-gutter: var(--space050); /** Retrait horizontal de la navigation latérale en rail, de chaque côté des items. Exemples : SideNav réduite en rail. Pendant de spacing.gutter du mode déployé. */
+  --side-nav-spacing-rail-header-padding-bottom: var(--space300); /** Marge basse de l’en-tête en rail, qui garde le premier item à la même hauteur qu’en mode déployé. Exemples : SideNav réduite en rail. Pendant de header.padding-bottom. */
   --side-nav-spacing-rail-item-gap: var(--space025); /** Espace entre l’icône et le libellé court en rail */
   --side-nav-spacing-rail-padding-x: var(--space050); /** Retrait horizontal des items et titres de section en rail */
   --side-nav-spacing-section-title-padding-bottom: var(--space025); /** Marge sous un titre de section */

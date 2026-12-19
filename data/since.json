@@ -1474,6 +1474,8 @@
  "--side-nav-spacing-inset": "0.31.0",
  "--side-nav-spacing-item-gap": "0.31.0",
  "--side-nav-spacing-item-padding-y": "0.31.0",
+ "--side-nav-spacing-rail-gutter": "0.102.0",
+ "--side-nav-spacing-rail-header-padding-bottom": "0.102.0",
  "--side-nav-spacing-rail-item-gap": "0.31.0",
  "--side-nav-spacing-rail-padding-x": "0.31.0",
  "--side-nav-spacing-section-title-padding-bottom": "0.31.0",

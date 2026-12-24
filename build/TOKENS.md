@@ -1,4 +1,4 @@
-# Tokens Comète 0.105.0
+# Tokens Comète 0.106.0
 
 > Fichier généré par `pnpm build` à partir de `tokens/**`. Ne pas éditer.
 > Une ligne par token : chemin, variable CSS, valeur claire et sombre, description. Les tokens dépréciés sont listés à part, avec leur remplaçant.
@@ -885,7 +885,7 @@ Couleurs des logos, par apparence du composant Logo.
 | `logo.comete.gradient-light` | `--logo-comete-gradient-light` | `#fff146` | = | Teinte claire du dégradé du logo Comète (apparence gradient). |
 | `logo.placeholder.default` | `--logo-placeholder-default` | `#596b70` | `#d8dedf` | Couleur du logo placeholder, logo client neutre des bases de démo. Exemple : Logo placeholder. Pas pour une marque réelle (utiliser logo.comete.default). |
 
-## Composants (930)
+## Composants (936)
 
 ### autosave-indicator
 
@@ -1074,7 +1074,7 @@ Tokens du Banner, bandeau de message en haut de page, par statut.
 | `banner.color.information.background` | `--banner-color-information-background` | `#0076d8` | = | Fond du bandeau information. Texte en banner.color.information.text. |
 | `banner.color.information.text` | `--banner-color-information-text` | `#ffffff` | = | Message du bandeau information (texte inversé) |
 | `banner.color.information.icon` | `--banner-color-information-icon` | `#ffffff` | = | Icône contextuelle du bandeau information |
-| `banner.spacing.gap` | `--banner-spacing-gap` | `12px` | = | Espace entre l’icône et le message |
+| `banner.spacing.gap` | `--banner-spacing-gap` | `8px` | = | Espace entre l’icône et le message |
 | `banner.spacing.padding` | `--banner-spacing-padding` | `12px` | = | Marge intérieure du bandeau sur les quatre côtés |
 | `banner.size.icon` | `--banner-size-icon` | `24px` | = | Largeur et hauteur de l’icône du bandeau |
 
@@ -1306,6 +1306,12 @@ Tokens du Button : couleurs par apparence et couleur, tailles, marges et rayons 
 | `button.color.link.inverted.text.default` | `--button-color-link-inverted-text-default` | `#ffffff` | `#252a2c` | Texte au repos du bouton link inverted. |
 | `button.color.link.inverted.text.hovered` | `--button-color-link-inverted-text-hovered` | `rgba(255, 255, 255, 0.8)` | `#3f4a4d` | État survolé de button.color.link.inverted.text.default. |
 | `button.color.link.inverted.text.pressed` | `--button-color-link-inverted-text-pressed` | `rgba(255, 255, 255, 0.7)` | `#49585b` | État pressé de button.color.link.inverted.text.default. |
+| `button.color.link.on-dark-surface.text.default` | `--button-color-link-on-dark-surface-text-default` | `#ffffff` | = | Texte au repos du bouton link posé sur un fond foncé qui ne change pas avec le thème. Exemples : action d’un Banner critical, success, information ou announcement. |
+| `button.color.link.on-dark-surface.text.hovered` | `--button-color-link-on-dark-surface-text-hovered` | `rgba(255, 255, 255, 0.8)` | = | État survolé de button.color.link.on-dark-surface.text.default. |
+| `button.color.link.on-dark-surface.text.pressed` | `--button-color-link-on-dark-surface-text-pressed` | `rgba(255, 255, 255, 0.7)` | = | État pressé de button.color.link.on-dark-surface.text.default. |
+| `button.color.link.on-light-surface.text.default` | `--button-color-link-on-light-surface-text-default` | `#252a2c` | = | Texte au repos du bouton link posé sur un fond clair qui ne change pas avec le thème. Exemples : action d’un Banner warning. |
+| `button.color.link.on-light-surface.text.hovered` | `--button-color-link-on-light-surface-text-hovered` | `#374043` | = | État survolé de button.color.link.on-light-surface.text.default. |
+| `button.color.link.on-light-surface.text.pressed` | `--button-color-link-on-light-surface-text-pressed` | `#3f4a4d` | = | État pressé de button.color.link.on-light-surface.text.default. |
 | `button.color.link.comete.text.default` | `--button-color-link-comete-text-default` | `#2467d1` | `#66b8f4` | Texte au repos du bouton link comete. |
 | `button.color.link.comete.text.hovered` | `--button-color-link-comete-text-hovered` | `#2354aa` | `#97d2f9` | État survolé de button.color.link.comete.text.default. |
 | `button.color.link.comete.text.pressed` | `--button-color-link-comete-text-pressed` | `#224986` | `#c1e3fc` | État pressé de button.color.link.comete.text.default. |

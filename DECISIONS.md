@@ -2,6 +2,12 @@
 
 > Journal des décisions (date, décision, contexte / raison).
 
+## 2026-12-24 — Button link sur fond fixe, gap du Banner (0.106.0)
+
+- **Décision** (Axel) : le bouton `link` gagne les couleurs `on-dark-surface` et `on-light-surface` (`button.color.link.on-{dark,light}-surface.text.{default,hovered,pressed}`). Elles aliasent `text.on-{dark,light}-surface.neutral.boldest.*` et ne changent pas avec le thème.
+- **Raison** : sur un fond de couleur fixe (Banner, Card bold, image), `inverted` et `neutral` suivent le thème et deviennent illisibles en sombre. Surcharger le bouton dans chaque composant conteneur dupliquerait la règle. Approche retenue après comparaison du marché : couleur statique portée par le bouton (Spectrum `staticColor`, Primer `onEmphasis`, Fluent `StaticInverted`), même vocabulaire que les couleurs `on-*-surface` d’Icon. Première version limitée à `link`.
+- **Banner** : `banner.spacing.gap` passe de `{Space150}` à `{Space100}`, reprise de la variable Figma modifiée par Axel.
+
 ## 2026-12-19 — List : famille list (0.105.0)
 
 - **Décision** (Axel, « traite tout », audit de List face aux DS du marché) : famille `list.*` de 44 tokens, lue par `List` et `ListView` du DS, pour que la page ❖ List puisse passer « Ready for dev ».

@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build#tokens-flat-v1",
- "version": "0.105.0",
- "count": 2254,
+ "version": "0.106.0",
+ "count": 2260,
  "groups": [
   {
    "path": "background",
@@ -19263,9 +19263,9 @@
    "css": "--banner-spacing-gap",
    "tier": "component",
    "type": "dimension",
-   "light": "12px",
-   "dark": "12px",
-   "alias": "Space150",
+   "light": "8px",
+   "dark": "8px",
+   "alias": "Space100",
    "description": "Espace entre l’icône et le message",
    "deprecated": null,
    "since": "0.31.0"
@@ -21797,6 +21797,78 @@
    "description": "État pressé de button.color.link.inverted.text.default.",
    "deprecated": null,
    "since": "0.42.0"
+  },
+  {
+   "path": "button.color.link.on-dark-surface.text.default",
+   "css": "--button-color-link-on-dark-surface-text-default",
+   "tier": "component",
+   "type": "color",
+   "light": "#ffffff",
+   "dark": "#ffffff",
+   "alias": "text.on-dark-surface.neutral.boldest.default",
+   "description": "Texte au repos du bouton link posé sur un fond foncé qui ne change pas avec le thème. Exemples : action d’un Banner critical, success, information ou announcement.",
+   "deprecated": null,
+   "since": "0.106.0"
+  },
+  {
+   "path": "button.color.link.on-dark-surface.text.hovered",
+   "css": "--button-color-link-on-dark-surface-text-hovered",
+   "tier": "component",
+   "type": "color",
+   "light": "rgba(255, 255, 255, 0.8)",
+   "dark": "rgba(255, 255, 255, 0.8)",
+   "alias": "text.on-dark-surface.neutral.boldest.hovered",
+   "description": "État survolé de button.color.link.on-dark-surface.text.default.",
+   "deprecated": null,
+   "since": "0.106.0"
+  },
+  {
+   "path": "button.color.link.on-dark-surface.text.pressed",
+   "css": "--button-color-link-on-dark-surface-text-pressed",
+   "tier": "component",
+   "type": "color",
+   "light": "rgba(255, 255, 255, 0.7)",
+   "dark": "rgba(255, 255, 255, 0.7)",
+   "alias": "text.on-dark-surface.neutral.boldest.pressed",
+   "description": "État pressé de button.color.link.on-dark-surface.text.default.",
+   "deprecated": null,
+   "since": "0.106.0"
+  },
+  {
+   "path": "button.color.link.on-light-surface.text.default",
+   "css": "--button-color-link-on-light-surface-text-default",
+   "tier": "component",
+   "type": "color",
+   "light": "#252a2c",
+   "dark": "#252a2c",
+   "alias": "text.on-light-surface.neutral.boldest.default",
+   "description": "Texte au repos du bouton link posé sur un fond clair qui ne change pas avec le thème. Exemples : action d’un Banner warning.",
+   "deprecated": null,
+   "since": "0.106.0"
+  },
+  {
+   "path": "button.color.link.on-light-surface.text.hovered",
+   "css": "--button-color-link-on-light-surface-text-hovered",
+   "tier": "component",
+   "type": "color",
+   "light": "#374043",
+   "dark": "#374043",
+   "alias": "text.on-light-surface.neutral.boldest.hovered",
+   "description": "État survolé de button.color.link.on-light-surface.text.default.",
+   "deprecated": null,
+   "since": "0.106.0"
+  },
+  {
+   "path": "button.color.link.on-light-surface.text.pressed",
+   "css": "--button-color-link-on-light-surface-text-pressed",
+   "tier": "component",
+   "type": "color",
+   "light": "#3f4a4d",
+   "dark": "#3f4a4d",
+   "alias": "text.on-light-surface.neutral.boldest.pressed",
+   "description": "État pressé de button.color.link.on-light-surface.text.default.",
+   "deprecated": null,
+   "since": "0.106.0"
   },
   {
    "path": "button.color.link.comete.text.default",

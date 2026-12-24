@@ -3491,7 +3491,7 @@
   --banner-color-information-background: var(--background-information-bold-default); /** Fond du bandeau information. Texte en banner.color.information.text. */
   --banner-color-information-text: var(--text-on-dark-surface-neutral-boldest-default); /** Message du bandeau information (texte inversé) */
   --banner-color-information-icon: var(--icon-on-dark-surface); /** Icône contextuelle du bandeau information */
-  --banner-spacing-gap: var(--space150); /** Espace entre l’icône et le message */
+  --banner-spacing-gap: var(--space100); /** Espace entre l’icône et le message */
   --banner-spacing-padding: var(--space150); /** Marge intérieure du bandeau sur les quatre côtés */
   --blanket-default: var(--surface-mask-default); /** Voile plein écran sous une couche modale (Drawer, ModalDialog, QuickActionsMenu, Spotlight) : un seul à la fois, couvre et bloque la page. Pour un voile local posé sur un élément, utiliser surface.mask. */
   --blanket-hovered: var(--surface-mask-hovered); /** État survolé de blanket.default, quand le voile est cliquable (fermeture de la couche). */
@@ -3687,6 +3687,12 @@
   --button-color-link-inverted-text-default: var(--text-inverted-boldest-default); /** Texte au repos du bouton link inverted. */
   --button-color-link-inverted-text-hovered: var(--text-inverted-boldest-hovered); /** État survolé de button.color.link.inverted.text.default. */
   --button-color-link-inverted-text-pressed: var(--text-inverted-boldest-pressed); /** État pressé de button.color.link.inverted.text.default. */
+  --button-color-link-on-dark-surface-text-default: var(--text-on-dark-surface-neutral-boldest-default); /** Texte au repos du bouton link posé sur un fond foncé qui ne change pas avec le thème. Exemples : action d’un Banner critical, success, information ou announcement. */
+  --button-color-link-on-dark-surface-text-hovered: var(--text-on-dark-surface-neutral-boldest-hovered); /** État survolé de button.color.link.on-dark-surface.text.default. */
+  --button-color-link-on-dark-surface-text-pressed: var(--text-on-dark-surface-neutral-boldest-pressed); /** État pressé de button.color.link.on-dark-surface.text.default. */
+  --button-color-link-on-light-surface-text-default: var(--text-on-light-surface-neutral-boldest-default); /** Texte au repos du bouton link posé sur un fond clair qui ne change pas avec le thème. Exemples : action d’un Banner warning. */
+  --button-color-link-on-light-surface-text-hovered: var(--text-on-light-surface-neutral-boldest-hovered); /** État survolé de button.color.link.on-light-surface.text.default. */
+  --button-color-link-on-light-surface-text-pressed: var(--text-on-light-surface-neutral-boldest-pressed); /** État pressé de button.color.link.on-light-surface.text.default. */
   --button-color-link-comete-text-default: var(--text-comete-primary-bold-default); /** Texte au repos du bouton link comete. */
   --button-color-link-comete-text-hovered: var(--text-comete-primary-bold-hovered); /** État survolé de button.color.link.comete.text.default. */
   --button-color-link-comete-text-pressed: var(--text-comete-primary-bold-pressed); /** État pressé de button.color.link.comete.text.default. */

@@ -1,6 +1,6 @@
 {
  "schema": "https://github.com/aexae/comete-design-tokens/tree/main/build/omnis#v1",
- "version": "0.105.0",
+ "version": "0.106.0",
  "theme": "dark",
  "backdrop": "#1d1d1f",
  "tokens": {
@@ -1438,7 +1438,7 @@
   "bannerColorInformationBackground": 14185984,
   "bannerColorInformationText": 16777215,
   "bannerColorInformationIcon": 16777215,
-  "bannerSpacingGap": 12,
+  "bannerSpacingGap": 8,
   "bannerSpacingPadding": 12,
   "bannerSizeIcon": 24,
   "blanketDefault": 7694684,
@@ -1642,6 +1642,12 @@
   "buttonColorLinkInvertedTextDefault": 2894373,
   "buttonColorLinkInvertedTextHovered": 5065279,
   "buttonColorLinkInvertedTextPressed": 5986377,
+  "buttonColorLinkOnDarkSurfaceTextDefault": 16777215,
+  "buttonColorLinkOnDarkSurfaceTextHovered": 13816530,
+  "buttonColorLinkOnDarkSurfaceTextPressed": 12369084,
+  "buttonColorLinkOnLightSurfaceTextDefault": 2894373,
+  "buttonColorLinkOnLightSurfaceTextHovered": 4407351,
+  "buttonColorLinkOnLightSurfaceTextPressed": 5065279,
   "buttonColorLinkCometeTextDefault": 16037990,
   "buttonColorLinkCometeTextHovered": 16372375,
   "buttonColorLinkCometeTextPressed": 16573377,
@@ -10550,6 +10556,36 @@
   },
   {
    "name": "buttonColorLinkInvertedTextPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "buttonColorLinkOnDarkSurfaceTextDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "buttonColorLinkOnDarkSurfaceTextHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "buttonColorLinkOnDarkSurfaceTextPressed",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "buttonColorLinkOnLightSurfaceTextDefault",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "buttonColorLinkOnLightSurfaceTextHovered",
+   "type": "color",
+   "tier": "component"
+  },
+  {
+   "name": "buttonColorLinkOnLightSurfaceTextPressed",
    "type": "color",
    "tier": "component"
   },
